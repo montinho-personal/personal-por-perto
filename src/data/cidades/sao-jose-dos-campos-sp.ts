@@ -112,14 +112,17 @@ export const cidade: Cidade = {
     },
   ],
 
-  vizinhas: ['sao-paulo-sp', 'guarulhos-sp', 'campinas-sp'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['jacarei-sp', 'cacapava-sp', 'taubate-sp'],
 
   fontes: [
     { nome: 'IBGE Cidades — São José dos Campos', url: 'https://cidades.ibge.gov.br/brasil/sp/sao-jose-dos-campos/panorama' },
     { nome: 'Prefeitura de São José dos Campos', url: 'https://www.sjc.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-13',
+  atualizadoEm: '2026-11-28',
   capaArte: {
     src: '/capas-cidade/sao-jose-dos-campos-sp.webp',
     w: 1200,
