@@ -64,6 +64,11 @@ export const cidade: Cidade = {
     'A cultura esportiva linense se apoia em caminhada, corrida de rua e nas academias de bairro, com forte presença do público universitário. O ritmo de cidade média, com bairros tranquilos e muitas casas, torna a atividade física ao ar livre parte natural da rotina.',
   academias:
     'A oferta reúne redes nacionais, academias de bairro e estúdios menores, além de professores autônomos, sustentados por um polo de ensino superior (UNILINS, FATEC e Unisalesiano) e por um comércio regional ativo.',
+  academiasProximas: [
+    { nome: 'Skyfit Academia Lins', detalhe: 'na Rua José Pacheco, 380, no Residencial Fortaleza' },
+    { nome: 'Academia Bioforma de Lins', detalhe: 'na Rua Guaiçara, 460' },
+  ],
+  academiasVerificadasEm: '2026-11-28',
 
   destaquesFitness: [
     'Polo de ensino superior (UNILINS, FATEC, Unisalesiano) sustentando público voltado a bem-estar.',
@@ -91,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Lins', url: 'https://www.lins.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-11-28',
 };

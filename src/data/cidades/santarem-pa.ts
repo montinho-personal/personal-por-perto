@@ -69,10 +69,8 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias se consolida, complementada por academias ao ar livre em praças de bairro (como a Praça das Flores) e pela orla fluvial como grande espaço de treino.',
 
-  academiasProximas: [
-    { nome: 'Selfit Santarém', detalhe: 'na Av. Mendonça Furtado, no Santa Clara' },
-    { nome: '26fit Santarém', detalhe: 'na Rua Rosa Vermelha, no Aeroporto Velho' },
-  ],
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-11-28',
 
   destaquesFitness: [
     'Orla fluvial como principal espaço de caminhada e treino.',
@@ -100,7 +98,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Santarém', url: 'https://www.santarem.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-13',
+  atualizadoEm: '2026-11-28',
 
   capaArte: {
     src: '/capas-cidade/santarem-pa.webp',

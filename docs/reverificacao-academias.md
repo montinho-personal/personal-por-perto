@@ -1243,3 +1243,27 @@ Texto corrido ajustado: o destaque "Academia ao ar livre no Parque Takebe" saiu,
 Saldo da leva: 7 entradas → 4 mantidas (as 4 com detalhe corrigido), 3 removidas. Diadema fica com 2 entradas e São Gonçalo com 2. 68 cidades seguem na fila.
 
 Parte A do dia (sem tabela de reverificação): **Santa Cruz do Capibaribe/PE** e **Barra do Corda/MA** ficam sem entradas. Em Santa Cruz, Republic Academia e Selfit Santa Cruz do Capibaribe só aparecem no Wellhub (fonte única; o site da Selfit não lista as unidades no HTML); em Barra do Corda, a "Fitness Club" só aparece num perfil profissional sem endereço, e a listagem do Wellhub com esse nome é de Açailândia.
+
+### 28/11/2026 — leva 54 (rotina, Parte B: Horizontina e Santarém)
+
+**Horizontina/RS** — página mudou; a cidade fica **sem entradas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| "Academias locais" — "musculação e funcional no Centro" | **removida**: não é academia com nome | — |
+| "Estrutura do Parque Logemann e praças" — "espaços públicos para caminhada e treino ao ar livre" | **removida**: não é academia; o parque já está nos parques e destaques da página | — |
+
+O texto corrido fala de academias do Centro sem citar nomes; fica como está.
+
+**Santarém/PA** — página mudou; a cidade fica **sem entradas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Selfit Santarém — "na Av. Mendonça Furtado, no Santa Clara" | **removida**: fonte única. Só o Wellhub lista (Av. Mendonça Furtado, 1474, Santa Clara); o site da Selfit não mostra as unidades no HTML, não há página no TotalPass nem notícia local | Wellhub (uma fonte só) |
+| 26fit Santarém — "na Rua Rosa Vermelha, no Aeroporto Velho" | **removida**: fonte única, e o bairro estava errado. O Wellhub dá Rua Rosa Vermelha, 788, **Interventória**; o site da rede não abre no ambiente | Wellhub (uma fonte só) |
+
+Nenhuma menção no texto corrido. Completar a lista vira tarefa à parte: as duas podem voltar com uma segunda fonte.
+
+Saldo da leva: 4 entradas → 0 mantidas, 4 removidas. 66 cidades seguem na fila.
+
+Parte A do dia: **Lins/SP** com 2 (Skyfit Academia Lins, Rua José Pacheco, 380, Residencial Fortaleza — Wellhub e TotalPass com o mesmo endereço e CEP; Academia Bioforma de Lins, Rua Guaiçara, 460 — Wellhub e TotalPass com mesmo número e CEP, bairro diverge entre "Jardim" e "Vila" Mafalda, então entra sem bairro). **Lapa/PR** com 1 (Academia Braço Forte, Rua Joaquim Linhares de Lacerda, 317 — Wellhub e TotalPass). Recusadas por fonte única (só Wellhub): em Lins, Power Fitness, Box Fitness, Sport Vida, Top Fit, F3, Mega Fit, Stronger Gym, Nadlins; em Lapa, Extreme, Corpo em Ação, M1 Fitness, Intensidade.

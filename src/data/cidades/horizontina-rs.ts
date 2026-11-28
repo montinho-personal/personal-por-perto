@@ -65,10 +65,8 @@ export const cidade: Cidade = {
   academias:
     'A oferta é formada por academias locais de musculação e treino funcional concentradas no Centro, com opções também em bairros como Eldorado, além de profissionais autônomos de personal trainer — em escala compatível com um município industrial de porte médio.',
 
-  academiasProximas: [
-    { nome: 'Academias locais', detalhe: 'musculação e funcional no Centro' },
-    { nome: 'Estrutura do Parque Logemann e praças', detalhe: 'espaços públicos para caminhada e treino ao ar livre' },
-  ],
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-11-28',
 
   destaquesFitness: [
     'Berço da colheitadeira automotriz nacional: sede histórica da SLC e hoje polo industrial da John Deere, o que molda a rotina de trabalho e de treino da cidade.',
@@ -114,5 +112,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Horizontina', url: 'https://www.horizontina.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-11-28',
 };

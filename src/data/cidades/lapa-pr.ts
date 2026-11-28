@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'A identidade da Lapa mistura memória histórica — do tropeirismo ao Cerco da Lapa, episódio da Revolução Federalista de 1894 em que a cidade resistiu por 26 dias — com uma vida esportiva ao ar livre, sustentada pelo cicloturismo dos Caminhos da Lapa, pelas trilhas do Monge e por grupos locais de corrida de rua.',
   academias:
     'A oferta reúne academias de bairro e estúdios, complementados pelo atendimento ao ar livre no Parque do Monge e nas ruas planas do centro histórico.',
+  academiasProximas: [
+    { nome: 'Academia Braço Forte', detalhe: 'na Rua Joaquim Linhares de Lacerda, 317' },
+  ],
+  academiasVerificadasEm: '2026-11-28',
 
   destaquesFitness: [
     'Parque Estadual do Monge, com trilhas e escarpa devoniana a poucos minutos do centro.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura da Lapa', url: 'https://www.lapa.pr.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-11-28',
 };
