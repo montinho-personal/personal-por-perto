@@ -77,7 +77,7 @@ inscrição, 5 FAQs novas/reescritas, Fontes; Última verificação 27/10.
 | item | pista |
 |---|---|
 | inscrição 2026 | aberta em 30/09/2026 na Ticket Sports; R$ 335,90; 60+ R$ 167,95; até 3 inscrições por CPF; 200 vagas PCD gratuitas |
-| esgotou? | "10 mil registros em 30 minutos" — não diz esgotou |
+| esgotou? | "10 mil registros em 30 minutos" — não diz esgotou ; 03/12: resumo de busca diz que a home oficial mostra "Inscrições esgotadas", mas o site oficial dá 403 aqui e nenhum veículo confirmou → **pedir print da home ao Renato**; não usar até ler |
 | regulamento 2026 | **recebido em 27/10** (ver acima) |
 | premiação, kit 2026, transmissão 2026 | nada confirmado |
 | regulamento 2026 (pista de 20/10) | resumo de busca diz que saosilvestre.com.br/regulamento/ já reproduz o regulamento da **101ª edição**, com quadro de premiação da Elite A "até 12/12/2026", e há um PDF em seguro.saosilvestre.com.br/pdf/regulamento_completo.pdf. Site (403) e static.saosilvestre.com.br (recusado pelo proxy) inacessíveis aqui → **pedir print/PDF ao Renato**. Não usar até ler a fonte. |
