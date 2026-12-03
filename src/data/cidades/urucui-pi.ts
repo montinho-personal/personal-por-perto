@@ -85,5 +85,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Uruçuí', url: 'https://urucui.pi.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-20',
+  atualizadoEm: '2026-12-03',
 };

@@ -103,7 +103,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Duque de Caxias', url: 'https://duquedecaxias.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-16',
+  atualizadoEm: '2026-12-03',
   capaArte: {
     src: '/capas-cidade/duque-de-caxias-rj.webp',
     w: 1200,

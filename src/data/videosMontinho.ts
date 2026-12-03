@@ -160,7 +160,7 @@ export const VIDEO_FIXO_POR_PAGINA: Record<string, VideoMontinho> = {
  *     Santana de Parnaíba, Aldeia da Serra.
  *   22/10/2026 — leva 1: as 10 cidades com mais impressões em 28 dias no GSC.
  *   26/10/2026 — leva 2: as 20 seguintes. 29/10/2026 — leva 3: mais 20. 01/11/2026 — leva 4: mais 20.
- *   19/11/2026 — leva 9: mais 20, já com vídeo do canal (vídeo duplo liberado pelo Renato). 22/11/2026 — leva 10: mais 20. 25/11/2026 — leva 11: mais 20.
+ *   19/11/2026 — leva 9: mais 20, já com vídeo do canal (vídeo duplo liberado pelo Renato). 22/11/2026 — leva 10: mais 20. 25/11/2026 — leva 11: mais 20. 03/12/2026 — leva 12: mais 20.
  */
 export const VIDEO_APP_ID = 'DPAQDPVffCg';
 export const CIDADES_COM_VIDEO_APP = new Set<string>([
@@ -224,6 +224,11 @@ export const CIDADES_COM_VIDEO_APP = new Set<string>([
   // 10/11/2026: fora da fila de impressões, junto com o piloto do modelo enxuto
   // (data/modeloCidade.ts). Caíram do índice com impressão no 3º trimestre.
   'natal-rn', 'contagem-mg', 'ananindeua-pa',
+  // leva 12 — 03/12/2026: as 20 seguintes por impressões em 28 dias no GSC (leva 11 conferida no ar)
+  'caucaia-ce', 'apucarana-pr', 'nova-serrana-mg', 'barra-velha-sc', 'itabuna-ba',
+  'lagarto-se', 'campo-limpo-paulista-sp', 'videira-sc', 'santa-cruz-do-capibaribe-pe', 'teresopolis-rj',
+  'sao-mateus-es', 'sarandi-pr', 'urucui-pi', 'jatai-go', 'joao-monlevade-mg',
+  'salgueiro-pe', 'cornelio-procopio-pr', 'porto-seguro-ba', 'rio-bonito-rj', 'bombinhas-sc',
 ]);
 
 /**
@@ -370,6 +375,17 @@ export const CIDADES_VIDEO_CANAL: string[] = [
   'confresa-mt', 'cordeiro-rj', 'coronel-fabriciano-mg', 'correntina-ba', 'corumba-de-goias-go',
   'cosmopolis-sp', 'costa-rica-ms', 'crateus-ce', 'crato-ce', 'cravinhos-sp',
   'cristalina-go', 'cristina-mg', 'cruz-alta-rs', 'cruzeiro-do-sul-ac', 'cubatao-sp',
+  // leva 12 — 03/12/2026: as 50 seguintes sem vídeo (19 com impressão em 28 dias no GSC; as demais em ordem alfabética; leva 11 conferida no ar)
+  'nova-serrana-mg', 'paracatu-mg', 'petropolis-rj', 'rio-verde-go', 'uruguaiana-rs',
+  'ourinhos-sp', 'ipojuca-pe', 'getulio-vargas-rs', 'sao-raimundo-nonato-pi', 'duque-de-caxias-rj',
+  'esmeraldas-mg', 'itapaci-go', 'jales-sp', 'pedro-ii-pi', 'grajau-ma',
+  'nova-prata-rs', 'sao-joaquim-de-bicas-mg', 'sarandi-rs', 'sertaozinho-sp', 'delfim-moreira-mg',
+  'delfinopolis-mg', 'diamantina-mg', 'diamantino-mt', 'dianopolis-to', 'dias-davila-ba',
+  'dois-irmaos-rs', 'dom-pedrito-rs', 'eldorado-sp', 'embu-das-artes-sp', 'embu-guacu-sp',
+  'esperanca-pb', 'estancia-velha-rs', 'esteio-rs', 'euclides-da-cunha-ba', 'extrema-mg',
+  'farroupilha-rs', 'fazenda-rio-grande-pr', 'francisco-morato-sp', 'franco-da-rocha-sp', 'garanhuns-pe',
+  'garca-sp', 'garibaldi-rs', 'goiana-pe', 'goncalves-mg', 'governador-celso-ramos-sc',
+  'gravata-pe', 'guaiuba-ce', 'guapore-rs', 'guarai-to', 'guaramiranga-ce',
 ];
 
 /** O vídeo do canal de uma cidade, ou undefined se ela não está nas levas. */

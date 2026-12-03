@@ -108,5 +108,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Grajaú', url: 'https://cidades.ibge.gov.br/brasil/ma/grajau/panorama' },
     { nome: 'Prefeitura de Grajaú', url: 'https://www.grajau.ma.gov.br/' },
   ],
-  atualizadoEm: '2026-07-28',
+  atualizadoEm: '2026-12-03',
 };

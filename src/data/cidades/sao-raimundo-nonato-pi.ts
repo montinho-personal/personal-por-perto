@@ -110,5 +110,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São Raimundo Nonato', url: 'https://www.saoraimundononato.pi.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-10-07',
+  atualizadoEm: '2026-12-03',
 };

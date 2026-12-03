@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Uruguaiana', url: 'https://www.uruguaiana.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/432240' },
   ],
-  atualizadoEm: '2026-11-03',
+  atualizadoEm: '2026-12-03',
 };

@@ -83,5 +83,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Economia de Itapaci — Caravela', url: 'https://www.caravela.info/en/regional/itapaci---go' },
   ],
-  atualizadoEm: '2026-07-05',
+  atualizadoEm: '2026-12-03',
 };

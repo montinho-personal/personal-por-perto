@@ -95,5 +95,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Dois Irmãos', url: 'https://doisirmaos.atende.net/' },
     { nome: 'Rota Romântica', url: 'https://rotaromantica.com.br/' },
   ],
-  atualizadoEm: '2026-11-11',
+  atualizadoEm: '2026-12-03',
 };

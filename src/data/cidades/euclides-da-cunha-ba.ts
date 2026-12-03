@@ -91,5 +91,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Euclides da Cunha — História', url: 'https://www.euclidesdacunha.ba.gov.br/cidade/historia' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/2910701' },
   ],
-  atualizadoEm: '2026-07-05',
+  atualizadoEm: '2026-12-03',
 };

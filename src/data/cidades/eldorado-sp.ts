@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Parque Estadual Caverna do Diabo', url: 'https://www.cavernadodiabo.com/' },
     { nome: 'Prefeitura de Eldorado', url: 'https://www.eldorado.sp.gov.br/' },
   ],
-  atualizadoEm: '2026-08-13',
+  atualizadoEm: '2026-12-03',
 };

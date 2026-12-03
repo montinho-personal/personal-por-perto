@@ -101,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Prefeitura de Embu-Guaçu', url: 'https://www.embuguacu.sp.gov.br/' },
   ],
-  atualizadoEm: '2026-11-20',
+  atualizadoEm: '2026-12-03',
 };

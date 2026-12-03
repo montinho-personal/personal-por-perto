@@ -98,5 +98,5 @@ export const cidade: Cidade = {
     { nome: 'Complexo Industrial Portuário de Suape', url: 'https://www.suape.pe.gov.br/' },
     { nome: 'Prefeitura de Ipojuca', url: 'https://ipojuca.pe.gov.br/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-03',
 };

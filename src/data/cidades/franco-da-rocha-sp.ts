@@ -101,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Franco da Rocha', url: 'https://www.francodarocha.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/3516408' },
   ],
-  atualizadoEm: '2026-06-29',
+  atualizadoEm: '2026-12-03',
 };
