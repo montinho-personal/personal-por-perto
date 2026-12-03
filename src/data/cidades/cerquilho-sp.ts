@@ -64,6 +64,11 @@ export const cidade: Cidade = {
     'A cultura esportiva mistura o uso de praças e ruas dos bairros residenciais para caminhada e corrida, o entorno do rio Sorocaba para lazer e esportes de aventura, e provas de rua que movimentam a comunidade da região de Sorocaba.',
   academias:
     'A oferta é formada por academias de musculação e estúdios de treino funcional distribuídos pelo centro e pelos bairros residenciais, com porte compatível com uma cidade média e industrializada do interior paulista.',
+  academiasProximas: [
+    { nome: 'Perfect Shape Gym', detalhe: 'na Rua Humaitá, no Jardim Esplanada' },
+    { nome: 'Studio Fitness Fábio Rosin', detalhe: 'na Rua Ângelo Módolo, no Nosso Teto' },
+  ],
+  academiasVerificadasEm: '2026-12-03',
 
   destaquesFitness: [
     'Cidade da região de Sorocaba, às margens do rio Sorocaba, com IDHM alto e qualidade de vida acima da média.',
@@ -91,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Cerquilho', url: 'https://www.cerquilho.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-27',
+  atualizadoEm: '2026-12-03',
 };

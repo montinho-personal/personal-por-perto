@@ -1267,3 +1267,27 @@ Nenhuma menção no texto corrido. Completar a lista vira tarefa à parte: as du
 Saldo da leva: 4 entradas → 0 mantidas, 4 removidas. 66 cidades seguem na fila.
 
 Parte A do dia: **Lins/SP** com 2 (Skyfit Academia Lins, Rua José Pacheco, 380, Residencial Fortaleza — Wellhub e TotalPass com o mesmo endereço e CEP; Academia Bioforma de Lins, Rua Guaiçara, 460 — Wellhub e TotalPass com mesmo número e CEP, bairro diverge entre "Jardim" e "Vila" Mafalda, então entra sem bairro). **Lapa/PR** com 1 (Academia Braço Forte, Rua Joaquim Linhares de Lacerda, 317 — Wellhub e TotalPass). Recusadas por fonte única (só Wellhub): em Lins, Power Fitness, Box Fitness, Sport Vida, Top Fit, F3, Mega Fit, Stronger Gym, Nadlins; em Lapa, Extreme, Corpo em Ação, M1 Fitness, Intensidade.
+
+### 03/12/2026 — leva 55 (rotina, Parte B: Pelotas e Ribeirão das Neves)
+
+**Pelotas/RS** — página mudou; a cidade fica com **1 entrada**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Skyfit Pelotas — "no bairro Fragata" | **corrigida**: o endereço nas duas fontes é Praça 20 de Setembro, 590, **Centro** (CEP 96015-360), não Fragata | Wellhub + TotalPass |
+| Skyfit Três Vendas — "na Av. Fernando Osório" | **removida**: fonte única. Só o Wellhub lista a unidade (Av. Fernando Osório, 2014, CEP 96055-030, que ele mesmo marca como "Centro"); não há página no TotalPass, e o site da rede recusa acesso | Wellhub (uma fonte só) |
+
+Texto corrido ("26Fit, SkyFit e +FIT", em `mercado` e `academias`): as três marcas existem na cidade por duas fontes — 26Fit (Wellhub: Santa Cruz e Ferreira Viana; TotalPass: Andrade Neves), +FIT (Wellhub e TotalPass, Rua Almirante Barroso, 2226, Centro) e Skyfit. Fica como está.
+
+**Ribeirão das Neves/MG** — página mudou; a cidade fica **sem entradas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Pratique Fitness Centro — "na Rua Ari Teixeira da Costa, no Centro" | **removida**: fonte única (só Wellhub, que dá só "Centro", sem rua), e a rua não se sustenta: a Rua Ari Teixeira da Costa aparece no cadastro de outra academia (Tribus Fit). O site da rede não abre no ambiente, nem há página no TotalPass | Wellhub (uma fonte só) |
+| Pratique Fitness Veneza — "na Av. Osvaldo Alves Araújo, no Veneza" | **removida**: fonte única, e a própria listagem diverge (o endereço cadastrado é Rua Alberto Galdêncio de Melo, 599; o texto de apresentação diz Av. Osvaldo Alves Araújo, 599). Mesmo caso da Pratique em Joinville (leva anterior): só Wellhub, site oficial bloqueado | Wellhub (uma fonte só) |
+
+O texto corrido fala de academias de bairro no Centro, em Justinópolis e no Veneza, sem nomes; fica como está. A Pratique pode voltar com uma segunda fonte.
+
+Saldo da leva: 4 entradas → 0 mantidas sem mudança, 1 corrigida, 3 removidas. 64 cidades seguem na fila.
+
+Parte A do dia: **Cerquilho/SP** com 2 (Perfect Shape Gym, Rua Humaitá, 810, Jardim Esplanada — Wellhub e TotalPass com o mesmo endereço; Studio Fitness Fábio Rosin, Rua Ângelo Módolo, 256, Nosso Teto — Wellhub e TotalPass, mesmo número e bairro). Recusadas: Starke Gym (só TotalPass), Gold's Classic Gym, Physical Fitness, Studio Vida e Upfit (só Wellhub). **Coxim/MS** fica sem entradas: nenhuma academia em Wellhub ou TotalPass; os nomes achados (Space Fitness, Maximus, Corpo e Saúde, Pro Sport, Korppus, Aqua Center) vêm só de consulta de CNPJ e diretórios que copiam esse cadastro, que não provam que a academia está aberta — e o endereço da Space Fitness e o da Corpo e Saúde divergem entre eles.

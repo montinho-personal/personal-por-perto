@@ -53,10 +53,8 @@ export const cidade: Cidade = {
   academias:
     'A oferta concentra-se em academias de bairro distribuídas pelas regiões do Centro, Justinópolis e Veneza, complementadas por personal trainers que atendem em domicílio e por treino online — formatos que conversam bem com o perfil popular e a rotina de deslocamento da cidade.',
 
-  academiasProximas: [
-    { nome: 'Pratique Fitness Centro', detalhe: 'na Rua Ari Teixeira da Costa, no Centro' },
-    { nome: 'Pratique Fitness Veneza', detalhe: 'na Av. Osvaldo Alves Araújo, no Veneza' },
-  ],
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-03',
 
   destaquesFitness: [
     'Academias de bairro espalhadas pelas três grandes regiões da cidade.',
@@ -84,7 +82,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Ribeirão das Neves', url: 'https://www.ribeiraodasneves.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-20',
+  atualizadoEm: '2026-12-03',
 
   capaArte: {
     src: '/capas-cidade/ribeirao-das-neves-mg.webp',

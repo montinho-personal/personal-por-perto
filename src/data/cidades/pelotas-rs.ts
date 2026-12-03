@@ -71,9 +71,9 @@ export const cidade: Cidade = {
     'A oferta reúne redes e academias locais (26Fit, SkyFit, +FIT), com um mercado de personal training qualificado pela universidade e bem complementado pelos espaços ao ar livre da orla.',
 
   academiasProximas: [
-    { nome: 'Skyfit Três Vendas', detalhe: 'na Av. Fernando Osório' },
-    { nome: 'Skyfit Pelotas', detalhe: 'no bairro Fragata' },
+    { nome: 'Skyfit Pelotas', detalhe: 'na Praça 20 de Setembro, no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-03',
 
   destaquesFitness: [
     'Pista do Parque Una (cerca de 890 m) no centro da cidade.',
@@ -101,7 +101,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Pelotas', url: 'https://www.pelotas.com.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-03',
 
   capaArte: {
     src: '/capas-cidade/pelotas-rs.webp',

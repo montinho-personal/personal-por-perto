@@ -69,6 +69,8 @@ export const cidade: Cidade = {
     'A cultura esportiva mistura o uso da orla do rio Taquari e do balneário para caminhada e corrida, a forte tradição da pesca esportiva — interrompida no período da piracema — e provas de rua que movimentam a comunidade local, tudo moldado pelo calor característico da região.',
   academias:
     'A oferta é formada principalmente por academias locais de musculação e treino funcional, distribuídas pelos bairros centrais e residenciais, com porte compatível com uma cidade média do interior.',
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-03',
 
   destaquesFitness: [
     'Capital do Peixe: cidade às margens do rio Taquari, com forte tradição de pesca e a orla como espaço de treino ao ar livre.',
