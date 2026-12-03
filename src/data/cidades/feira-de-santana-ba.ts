@@ -111,15 +111,19 @@ export const cidade: Cidade = {
     },
   ],
 
-  vizinhas: ['salvador-ba', 'aracaju-se'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['serrinha-ba', 'jacobina-ba'],
 
   fontes: [
     { nome: 'IBGE Cidades — Feira de Santana', url: 'https://cidades.ibge.gov.br/brasil/ba/feira-de-santana/panorama' },
     { nome: 'Prefeitura de Feira de Santana', url: 'https://www.feiradesantana.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
+    { nome: 'IBGE — Regiões geográficas (2017): região intermediária de Feira de Santana', url: 'https://servicodados.ibge.gov.br/api/v1/localidades/regioes-intermediarias/2910/municipios' },
   ],
   academiasVerificadasEm: '2026-10-29',
-  atualizadoEm: '2026-11-01',
+  atualizadoEm: '2026-12-03',
   capaArte: {
     src: '/capas-cidade/feira-de-santana-ba.webp',
     w: 1200,
