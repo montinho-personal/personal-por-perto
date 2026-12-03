@@ -18,6 +18,7 @@ import {
   estimar,
   exercicio,
   formataFaixaKg,
+  formataEntrada,
   formataFaixaPct,
   fraseEstimativa,
   parseNumero,
@@ -111,6 +112,19 @@ ok(rirValido(0) && rirValido(4) && !rirValido(5), 'reserva de 0 a 4');
 ok(parseNumero('62,5') === 62.5 && parseNumero('') === null, 'aceita vírgula');
 ok(arredondaCarga(12.3) === 12.5 && arredondaCarga(76.6) === 77, 'meio quilo abaixo de 20 kg, quilo inteiro acima');
 ok(FONTES.length === 7, 'sete referências com link');
+
+// Auditoria de 03/12/2026: a frase repetia a carga digitada já arredondada
+// (60,5 kg virava "Com 61 kg por 8 repetições").
+console.log('\nCasos da auditoria: a carga digitada aparece como foi digitada');
+ok(fraseEstimativa(estimar(60.5, 8)).startsWith('Com 60,5 kg por 8 repetições'), '60,5 kg × 8: a frase diz 60,5 kg, não 61');
+ok(fraseEstimativa(estimar(17.25, 1)).includes('1RM: 17,25 kg'), '17,25 kg × 1: o 1RM é a própria carga, sem arredondar');
+ok(formataEntrada(100) === '100' && formataEntrada(100.5) === '100,5', 'o 1RM digitado (100 e 100,5) volta como foi digitado');
+{
+  const e = estimar(60, 8);
+  ok(formataFaixaKg(e.min, e.max) === '72 a 77' && Math.round(e.central) === 75, 'exemplo da página: 72 a 77 kg, 75 no meio (mediana das sete)');
+  const q = estimar(40, 15);
+  ok(formataFaixaKg(q.min, q.max) === '52 a 65', '40 kg × 15: 52 a 65 kg (texto de limitações)');
+}
 
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
 process.exit(falhas ? 1 : 0);

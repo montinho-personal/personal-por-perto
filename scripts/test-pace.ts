@@ -226,5 +226,15 @@ console.log('\nAnalytics só em categoria');
   ok(faixaPace(330) === '5_6' && faixaPace(150) === 'abaixo_3' && faixaPace(800) === 'acima_12', 'pace → faixa "5_6"');
 }
 
+// Auditoria de 03/12/2026: com 99.999 km a tela dizia "um número maior que zero",
+// sem dizer que o limite é 1.000 km.
+console.log('\nCasos da auditoria');
+{
+  const { readFileSync } = await import('node:fs');
+  const cliente = readFileSync(new URL('../src/scripts/calculadoraPace.client.ts', import.meta.url), 'utf8');
+  ok(!distanciaValida(99999) && cliente.includes('de até 1.000 km') && !cliente.includes('maior que zero, com vírgula'), 'distância acima de 1.000 km: o aviso diz o limite');
+  ok(formataPace(paceParaFicarAbaixo(10, 3600)) === '5:59', '10 km abaixo de 1 hora: 5:59 (6:00 cravado empata)');
+}
+
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ Motor do pace: tudo certo.\n');
 process.exit(falhas ? 1 : 0);

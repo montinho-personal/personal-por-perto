@@ -325,6 +325,12 @@ export function arredondaCarga(kg: number): number {
 export const formataKg = (kg: number): string =>
   arredondaCarga(kg).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 
+/**
+ * O número que a pessoa digitou, repetido como ela digitou (até duas casas):
+ * 60,5 kg na frase é 60,5 kg, não os 61 kg da carga arredondada da academia.
+ */
+export const formataEntrada = (kg: number): string => kg.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
+
 export const formataFaixaKg = (min: number, max: number): string =>
   arredondaCarga(min) === arredondaCarga(max) ? formataKg(min) : `${formataKg(min)} a ${formataKg(max)}`;
 
@@ -336,10 +342,10 @@ export const formataFaixaPct = (min: number, max: number): string =>
 export const formataReps = (r: number): string => (r === 1 ? '1 repetição' : `${r} repetições`);
 
 export function fraseEstimativa(e: Estimativa): string {
-  if (e.exato) return `Uma repetição até a falha já é o seu 1RM: ${formataKg(e.carga)} kg.`;
+  if (e.exato) return `Uma repetição até a falha já é o seu 1RM: ${formataEntrada(e.carga)} kg.`;
   const serie = e.rir
-    ? `${formataKg(e.carga)} kg por ${formataReps(e.reps)}, com ${e.rir} na reserva (${e.repsAteFalha} até a falha)`
-    : `${formataKg(e.carga)} kg por ${formataReps(e.reps)} até a falha`;
+    ? `${formataEntrada(e.carga)} kg por ${formataReps(e.reps)}, com ${e.rir} na reserva (${e.repsAteFalha} até a falha)`
+    : `${formataEntrada(e.carga)} kg por ${formataReps(e.reps)} até a falha`;
   return `Com ${serie}, as sete fórmulas colocam o seu 1RM entre ${formataKg(e.min)} e ${formataKg(e.max)} kg — ${formataKg(e.central)} kg no meio.`;
 }
 

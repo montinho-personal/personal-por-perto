@@ -427,7 +427,7 @@ export function iniciarCalculadoraPace(): void {
     const t = tempoS();
 
     if (modo === 'pace' || modo === 'meta') {
-      if (!distId && algumPreenchido(f.distOutra) && km === null) return erro('Confira a distância: um número maior que zero, com vírgula ou ponto.', f.distOutra);
+      if (!distId && algumPreenchido(f.distOutra) && km === null) return erro('Confira a distância: um número maior que zero e de até 1.000 km, com vírgula ou ponto.', f.distOutra);
       if (algumPreenchido(f.h, f.m, f.s) && t === null) return erro(MSG_TEMPO, f.h, f.m, f.s);
       if (km === null || t === null) return vazio();
       const p = paceDe(km, t);
@@ -451,7 +451,7 @@ export function iniciarCalculadoraPace(): void {
 
     if (modo === 'tempo') {
       const p = pace(f.pm, f.ps);
-      if (!distId && algumPreenchido(f.distOutra) && km === null) return erro('Confira a distância: um número maior que zero, com vírgula ou ponto.', f.distOutra);
+      if (!distId && algumPreenchido(f.distOutra) && km === null) return erro('Confira a distância: um número maior que zero e de até 1.000 km, com vírgula ou ponto.', f.distOutra);
       if (paceDigitado(f.pm, f.ps) && p === null) return erro(MSG_PACE, f.pm, f.ps);
       if (km === null || p === null) return vazio();
       const tt = tempoDe(km, p);

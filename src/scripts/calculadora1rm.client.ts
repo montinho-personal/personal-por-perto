@@ -24,6 +24,7 @@ import {
   exercicio,
   formataFaixaKg,
   formataFaixaPct,
+  formataEntrada,
   formataKg,
   formataReps,
   fraseEstimativa,
@@ -110,7 +111,7 @@ export function iniciarCalculadora1rm(): void {
       '.rm-tabela-caption',
       modo === 'estimar'
         ? 'Carga por número de repetições, para o seu 1RM estimado'
-        : `Carga por número de repetições até a falha, para 1RM de ${formataKg(rm)} kg`,
+        : `Carga por número de repetições até a falha, para 1RM de ${formataEntrada(rm)} kg`,
     );
   }
 
@@ -125,7 +126,7 @@ export function iniciarCalculadora1rm(): void {
         return falha(`Repetições feitas mais as da reserva passam de ${REPS_MAX}: use uma série mais pesada para estimar.`);
       const e = estimar(c, r, rir, idExercicio);
       mostra();
-      set('.rm-numero', formataFaixaKg(e.min, e.max));
+      set('.rm-numero', e.exato ? formataEntrada(e.carga) : formataFaixaKg(e.min, e.max));
       set('.rm-unidade', 'kg de 1RM estimado');
       set('.rm-frase', fraseEstimativa(e));
       const nota = saida.querySelector<HTMLElement>('.rm-nota-exercicio');
@@ -151,8 +152,8 @@ export function iniciarCalculadora1rm(): void {
       set(
         '.rm-frase',
         rir
-          ? `Para ${formataReps(r)} deixando ${rir} na reserva — a carga de ${r + rir} até a falha —, as sete fórmulas dão ${formataFaixaPct(a.pctMin, a.pctMax)} do seu 1RM de ${formataKg(m)} kg.`
-          : `Para ${formataReps(r)} até a falha, as sete fórmulas dão ${formataFaixaPct(a.pctMin, a.pctMax)} do seu 1RM de ${formataKg(m)} kg — ${formataKg(a.central)} kg no meio.`,
+          ? `Para ${formataReps(r)} deixando ${rir} na reserva — a carga de ${r + rir} até a falha —, as sete fórmulas dão ${formataFaixaPct(a.pctMin, a.pctMax)} do seu 1RM de ${formataEntrada(m)} kg.`
+          : `Para ${formataReps(r)} até a falha, as sete fórmulas dão ${formataFaixaPct(a.pctMin, a.pctMax)} do seu 1RM de ${formataEntrada(m)} kg — ${formataKg(a.central)} kg no meio.`,
       );
       const nota = saida.querySelector<HTMLElement>('.rm-nota-exercicio');
       if (nota) nota.hidden = true;
