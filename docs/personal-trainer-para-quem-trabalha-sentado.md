@@ -45,3 +45,38 @@ atualizadoEm 20/11 (revisão real).
 - **Vale um artigo:** nenhuma.
 - **Não recomendo:** vaso/hemorroida/próstata (assunto médico), pré-treino
   para gamers (suplemento), treino de mira (fora do tema).
+
+## Revisão de 03/12/2026 (pauta do Montinho: ajuste de cadeira, mesa e tela)
+
+Busca no SerpApi (celular, São Paulo): "como ajustar cadeira e mesa home
+office" + autocompletar de "ergonomia home office" + visão de IA em duas
+etapas. JSON em `docs/pesquisas/2026-12-03-ergonomia-home-office/1.json`.
+
+**Formato:** blogs de loja de cadeira (Sensetup, Flexform, Bigazine, Escrimob),
+um de informática (Atec) e um de clínica (Pastore). Concorrência fraca, toda
+comercial; nenhuma fonte oficial no topo.
+
+**Visão de IA:** passo a passo em lista (altura do assento com joelhos a 90°,
+2 a 3 dedos de folga, apoio lombar, braços, mesa na linha dos cotovelos,
+70–75 cm, monitor na altura dos olhos a um braço). Cita Sensetup, Centro
+Médico Pastore, Ergomais, Bigazine, Escrimob e 4 vídeos do YouTube.
+
+**Fonte:** NR-17 (Ministério do Trabalho, gov.br, PDF atualizado em 2022),
+itens 17.6.2, 17.6.3, 17.6.4, 17.6.6, 17.7.3.1, 17.7.3.2 e Anexo II, item 3.1
+(medidas). OSHA, HSE, CCOHS, NIOSH e NHS não abrem no ambiente.
+
+| sinal | onde entrou / por que ficou fora |
+|---|---|
+| busca principal; PAA "Como arrumar meu home office?" | H2 "Como ajustar cadeira, mesa e tela no home office" (NR-17) |
+| PAA "Como ajustar a cadeira do escritório?" | FAQ "Como ajustar a cadeira do home office?" |
+| PAA "Qual a posição correta para sentar no PC?" | FAQ: não há postura única; ajustes + trocar de posição e levantar |
+| AC "nr 17 ergonomia home office", "ergonomia home office medidas" | a NR-17 é a fonte; as medidas do Anexo II (assento 37–50 cm, braço 20–25 cm, 45/70 cm sob a mesa) |
+| IA "joelhos a 90°", "2 a 3 dedos", "monitor na altura dos olhos, a um braço", "mesa 70–75 cm" | ✖ fora: a NR-17 não traz esses números e as fontes oficiais que trazem (OSHA, HSE) não abrem aqui |
+| AC "kit/itens ergonomia home office" | ✖ fora: lista de compras |
+| AC "consultoria ergonomia home office" | ✖ fora: serviço fora do tema |
+| AC "pdf", "cartilha" | ✖ fora: formato de material; a NR-17 já vai linkada |
+| AC "prevenir LER e dores crônicas" | ✖ fora: assunto médico; a seção manda ao médico ou fisioterapeuta |
+| PAA "encosto da cadeira descendo sozinho" | ✖ fora: conserto de cadeira |
+
+Título: sem proposta nova (o atual foi aprovado em 20/11 e já traz a busca
+principal da página). atualizadoEm 03/12 (seção e FAQs novas).

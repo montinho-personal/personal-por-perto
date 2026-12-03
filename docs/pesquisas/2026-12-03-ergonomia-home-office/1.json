@@ -1,0 +1,111 @@
+{
+ "busca": "como ajustar cadeira e mesa home office (autocompletar: ergonomia home office)",
+ "data": "2026-12-03",
+ "aparelho": "mobile",
+ "local": "Sao Paulo,State of Sao Paulo,Brazil",
+ "autocompletar": [
+  "ergonomia home office medidas",
+  "ergonomia home office pdf",
+  "kit ergonomia home office",
+  "itens ergonomia home office",
+  "cartilha ergonomia home office",
+  "consultoria ergonomia home office",
+  "dicas ergonomia home office",
+  "trabalho home office ergonomia",
+  "nr 17 ergonomia home office",
+  "a ergonomia no home office prevenir ler e dores cronicas",
+  "ergonomia en el home office"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Como ajustar a cadeira do escritório?",
+  "Como arrumar meu home office?",
+  "Por que o encosto da minha cadeira está descendo sozinho?",
+  "Qual a posição correta para sentar no PC?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "texto": [
+   "Para ajustar seu home office com ergonomia, [Início do texto destacado] comece regulando a altura da cadeira para que os pés fiquem totalmente apoiados no chão (ou em um apoio) com os joelhos em cerca de 90 graus, e posicione a mesa na altura dos seus cotovelos relaxados [Fim do texto destacado] . Confira mais detalhes no guia completo de cadeira home office da Sensetup .",
+   "Passo a passo para ajustar a cadeira",
+   "Altura do assento: Ajuste até os pés encostarem inteiros no chão e as coxas ficarem paralelas ao piso, com joelhos próximos a 90 graus. Se não alcançar, use um apoio para os pés (comum em quem tem menos de 1,65 m).",
+   "Profundidade do assento: Deixe uma folga de 2 a 3 dedos entre a borda do assento e a parte de trás dos joelhos para não forçar a circulação.",
+   "Apoio lombar: Posicione na curvatura inferior das costas, dando suporte firme sem empurrar o tronco para frente. Se faltar regulagem, use uma almofada firme ou toalha enrolada.",
+   "Apoios de braço: Regule para ficarem na linha dos cotovelos com os ombros relaxados, sem levantar os ombros.",
+   "Ajuste da mesa e do monitor",
+   "Altura da mesa: Idealmente na mesma linha dos cotovelos quando você está sentado com os ombros soltos, evitando elevar os ombros ou dobrar os pulsos. Mesas de escritório padrão costumam ficar na faixa de 700 a 750 mm (70 a 75 cm) de altura.",
+   "Teclado e mouse: Mantenha próximos e na altura dos cotovelos, com os pulsos retos e antebraços confortáveis.",
+   "Monitor: Deixe a borda superior perto da altura dos olhos (ou logo abaixo) e a cerca de um braço de distância, evitando inclinar o pescoço.",
+   "Veja como aplicar esses ajustes na prática para evitar dores durante o expediente:"
+  ],
+  "fontes": [
+   {
+    "fonte": "Sensetup",
+    "link": "https://sensetup.com.br/blogs/artigos/cadeira-home-office-guia-completo"
+   },
+   {
+    "fonte": "YouTube",
+    "link": "https://www.youtube.com/watch?t=10&v=Ztj7vc_zpmU"
+   },
+   {
+    "fonte": "YouTube",
+    "link": "https://www.youtube.com/watch?v=BFL7KdSuhqg"
+   },
+   {
+    "fonte": "Centro Médico Pastore",
+    "link": "https://www.centromedicopastore.com.br/home-office-dor-nas-costas-ajustes-ergonomicos/"
+   },
+   {
+    "fonte": "YouTube",
+    "link": "https://www.youtube.com/watch?t=18&v=MkpSAhaC9uI"
+   },
+   {
+    "fonte": "YouTube",
+    "link": "https://www.youtube.com/watch?t=55&v=gYGhmLap4bU"
+   },
+   {
+    "fonte": "Ergomais",
+    "link": "https://ergomais.com.br/altura-ideal-da-cadeira/"
+   },
+   {
+    "fonte": "Bigazine",
+    "link": "https://www.bigazine.com.br/blogs/blog/setup-home-office-como-escolher-a-configuracao-ideal"
+   },
+   {
+    "fonte": "Escrimob",
+    "link": "https://www.escrimob.com.br/blog/escolher-cadeira-e-mesa-para-home-office/"
+   }
+  ]
+ },
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Guia Completo: como escolher a cadeira home office ideal para sua rotina",
+   "endereco": "https://sensetup.com.br/blogs/artigos/cadeira-home-office-guia-completo"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Ergonomia em casa: como montar um espaço de trabalho saudável",
+   "endereco": "https://blog.flexform.com.br/home-office/ergonomia-em-casa-como-montar-um-espaco-de-trabalho-saudavel/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Home office: como montar e manter",
+   "endereco": "https://blog.flexform.com.br/home-office/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Setup Home Office: Como Montar um Espaço Ergonômico e Produtivo",
+   "endereco": "https://www.bigazine.com.br/blogs/blog/setup-home-office-como-escolher-a-configuracao-ideal"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Ergonomia no trabalho home office: 5 cuidados para ficar alerta",
+   "endereco": "https://www.atec.com.br/blog/home-office/ergonomia-no-trabalho-home-office/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Home office e dor nas costas: 5 ajustes ergonômicos recomendados por ortopedistas para proteger sua coluna",
+   "endereco": "https://www.centromedicopastore.com.br/home-office-dor-nas-costas-ajustes-ergonomicos/"
+  }
+ ]
+}
