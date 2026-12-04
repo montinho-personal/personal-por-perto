@@ -93,5 +93,5 @@ export const cidade: Cidade = {
     { nome: 'Visite Itamonte — portal oficial de turismo', url: 'https://visiteitamonte.mg.gov.br/' },
     { nome: 'ICMBio — Parque Nacional do Itatiaia', url: 'https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/mata-atlantica/lista-de-ucs/parna-do-itatiaia' },
   ],
-  atualizadoEm: '2026-08-11',
+  atualizadoEm: '2026-12-04',
 };

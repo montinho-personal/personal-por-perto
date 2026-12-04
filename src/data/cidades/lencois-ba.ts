@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'IPHAN — Lençóis (BA)', url: 'https://portal.iphan.gov.br/pagina/detalhes/115/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-04',
 };

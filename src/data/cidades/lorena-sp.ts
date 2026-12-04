@@ -115,5 +115,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Lorena', url: 'https://www.lorena.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/352720' },
   ],
-  atualizadoEm: '2026-07-28',
+  atualizadoEm: '2026-12-04',
 };

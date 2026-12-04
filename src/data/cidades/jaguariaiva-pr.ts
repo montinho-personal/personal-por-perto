@@ -93,5 +93,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Jaguariaíva', url: 'https://www.jaguariaiva.pr.gov.br/' },
     { nome: 'Viaje Paraná — Jaguariaíva', url: 'https://www.viajeparana.com/Jaguariaiva' },
   ],
-  atualizadoEm: '2026-08-11',
+  atualizadoEm: '2026-12-04',
 };

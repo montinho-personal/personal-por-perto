@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura da Estância Turística de Guaratinguetá', url: 'https://guaratingueta.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-06-29',
+  atualizadoEm: '2026-12-04',
 };

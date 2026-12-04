@@ -103,7 +103,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Guarujá', url: 'https://www.guaruja.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-23',
+  atualizadoEm: '2026-12-04',
   capaArte: {
     src: '/capas-cidade/guaruja-sp.webp',
     w: 1200,

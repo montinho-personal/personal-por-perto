@@ -386,6 +386,17 @@ export const CIDADES_VIDEO_CANAL: string[] = [
   'farroupilha-rs', 'fazenda-rio-grande-pr', 'francisco-morato-sp', 'franco-da-rocha-sp', 'garanhuns-pe',
   'garca-sp', 'garibaldi-rs', 'goiana-pe', 'goncalves-mg', 'governador-celso-ramos-sc',
   'gravata-pe', 'guaiuba-ce', 'guapore-rs', 'guarai-to', 'guaramiranga-ce',
+  // leva 13 — 04/12/2026: as 50 seguintes sem vídeo (1 com impressão em 28 dias no GSC; as demais em ordem alfabética; leva 12 conferida no ar)
+  'niquelandia-go', 'guarapuava-pr', 'guaraquecaba-pr', 'guararema-sp', 'guaratingueta-sp',
+  'guaratuba-pr', 'guaruja-sp', 'guaxupe-mg', 'ibicoara-ba', 'ibiuna-sp',
+  'ico-ce', 'igrejinha-rs', 'ilhabela-sp', 'imbe-rs', 'imbituba-sc',
+  'imperatriz-ma', 'indaial-sc', 'iporanga-sp', 'irati-pr', 'itabira-mg',
+  'itaitinga-ce', 'itamaraca-pe', 'itamaraju-ba', 'itamonte-mg', 'itanhandu-mg',
+  'itapecerica-mg', 'itapetinga-ba', 'itapipoca-ce', 'itapira-sp', 'itatiaia-rj',
+  'itatiba-sp', 'ituiutaba-mg', 'ivaipora-pr', 'ivoti-rs', 'jacobina-ba',
+  'jaguariaiva-pr', 'janauba-mg', 'japaratinga-al', 'japeri-rj', 'jardim-ms',
+  'joao-camara-rn', 'lagoa-da-prata-mg', 'lagoa-grande-pe', 'lajeado-rs', 'laranjal-do-jari-ap',
+  'leme-sp', 'lencois-ba', 'lima-duarte-mg', 'limoeiro-do-norte-ce', 'lorena-sp',
 ];
 
 /** O vídeo do canal de uma cidade, ou undefined se ela não está nas levas. */

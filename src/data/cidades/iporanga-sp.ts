@@ -93,5 +93,5 @@ export const cidade: Cidade = {
     { nome: 'Fundação Florestal — PETAR', url: 'https://www.infraestruturameioambiente.sp.gov.br/fundacaoflorestal/pagina-inicial/parques-estaduais/parque-estadual-turistico-do-alto-ribeira/' },
     { nome: 'Prefeitura de Iporanga', url: 'https://www.iporanga.sp.gov.br/' },
   ],
-  atualizadoEm: '2026-08-12',
+  atualizadoEm: '2026-12-04',
 };
