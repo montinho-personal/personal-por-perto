@@ -37,7 +37,7 @@ de ajuda da Smart Fit, Lloyd 2014 e AAP 2020 não abrem no ambiente.
 | IA "anabolizantes" | ✖ fora: sem fonte aberta; a página já manda desconfiar de "substância que prometa acelerar resultado" |
 | AC "studio de musculação para adolescente em Belo Horizonte" | ✖ não recomendo: negócio local |
 
-**Título (proposta, aguarda o Renato):**
+**Título — APROVADO pelo Renato em 04/12/2026 ("Pode seguir") e aplicado:**
 - ATUAL: "Personal trainer para adolescentes: o guia" (40)
 - PROPOSTA: "Musculação para Adolescentes: Idade, Cuidados e Personal" (56)
 - MOTIVO: a busca principal é "musculação para adolescente(s)"; o título atual não
