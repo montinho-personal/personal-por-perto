@@ -72,9 +72,10 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Jacareí', detalhe: 'na Av. Joaquim Miguel Martins de Siqueira, no Jardim Pereira do Amparo' },
-    { nome: 'Bluefit Jacareí Centro', detalhe: 'na mesma avenida, algumas quadras adiante' },
+    { nome: 'Bluefit Jacareí Centro', detalhe: 'na mesma avenida, também no Jardim Pereira do Amparo' },
     { nome: 'Smart Fit Villa Branca', detalhe: 'no Villa Branca' },
   ],
+  academiasVerificadasEm: '2026-12-04',
 
   destaquesFitness: [
     'Retomada do calendário oficial de corridas de rua, com distâncias de 3 a 10 km e provas kids.',
@@ -109,5 +110,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Jacareí', url: 'https://www.jacarei.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-17',
+  atualizadoEm: '2026-12-04',
 };

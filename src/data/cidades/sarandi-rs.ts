@@ -53,6 +53,8 @@ export const cidade: Cidade = {
     'A cultura esportiva local combina o cotidiano de trabalho ligado à indústria e ao agronegócio com o uso de espaços públicos como a Praça da Cidadania, que reúne pista de caminhada e Academia para a Terceira Idade, e o ginásio de esportes do bairro Vicentinos, alvo de reformas recentes da prefeitura.',
   academias:
     'A oferta de estruturas de treino é modesta, concentrada em academias de bairro e estúdios de musculação compatíveis com o porte de um município pequeno do interior gaúcho, complementada pelo trabalho de personal trainers que atendem em domicílio, ao ar livre e em espaços parceiros.',
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-04',
 
   destaquesFitness: [
     'BR-386, a "Rodovia da Produção", corta o município e liga Sarandi a Passo Fundo, Caxias do Sul e Porto Alegre.',

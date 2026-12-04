@@ -63,7 +63,11 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'O Paranaíba Esporte Clube, o "Galinho Carmense" fundado em 1917, é o time histórico da cidade e manda seus jogos no Estádio Prefeito João Luiz de Carvalho. O Ginásio Poliesportivo Agostinho de Deus recebe jogos escolares e eventos como o JECAP/OLECAP, enquanto o Carmo Country Club organiza torneios de vôlei e beach tennis em parceria com a Secretaria Municipal de Esportes e Lazer. A tradicional Expocarmo, com rodeio e shows, e o Circuito Regional de Vôlei reforçam o calendário esportivo-cultural da cidade.',
   academias:
-    'A cidade tem academias de bairro como a Marção Academia, na Avenida Tancredo Neves (bairro Alvorada), e a Academia Vida Saudável, no bairro Amazonas, com aulas de fitness, treinamento funcional e zumba — oferta compatível com o porte de um município médio do Alto Paranaíba.',
+    'A cidade tem academias de bairro, com musculação, treinamento funcional e aulas de fitness — oferta compatível com o porte de um município médio do Alto Paranaíba.',
+  academiasProximas: [
+    { nome: 'Academia Stylo Fit', detalhe: 'na Av. João Batista da Silva' },
+  ],
+  academiasVerificadasEm: '2026-12-04',
 
   destaquesFitness: [
     'Carmo do Paranaíba integra o Cerrado Mineiro, primeira região do Brasil com Denominação de Origem para café.',
@@ -92,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Carmo do Paranaíba/MG', url: 'https://carmodoparanaiba.mg.gov.br/' },
     { nome: 'Rota do Café Cerrado Mineiro — Carmo do Paranaíba', url: 'https://www.rotadocafecerradomg.com.br/carmodoparanaiba' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-04',
 };

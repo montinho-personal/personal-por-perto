@@ -70,10 +70,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias é ampla e bem distribuída pelos bairros, complementada pelas 12 pistas públicas e pelas academias ao ar livre dos parques, atendendo desde o público operário até os bairros de maior renda.',
   academiasProximas: [
-    { nome: 'Smart Fit', detalhe: 'várias unidades — Plaza Shopping, Shopping Metrópole, Rua João Pessoa, Vianas e Av. Taboão' },
+    { nome: 'Smart Fit', detalhe: 'várias unidades — Plaza Shopping, Shopping Metrópole, Rua João Pessoa e Vianas, entre outras' },
     { nome: 'Bluefit', detalhe: 'unidades no Centro (Rua Marechal Deodoro) e no Demarchi' },
     { nome: 'Academia ao ar livre do Parque Chácara Silvestre', detalhe: 'gratuita, com pista de caminhada e trilha de ~900 m' },
   ],
+  academiasVerificadasEm: '2026-12-04',
 
   destaquesFitness: [
     'Maior polo automotivo da América Latina, com grande público corporativo e operário.',
@@ -119,7 +120,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São Bernardo do Campo', url: 'https://www.saobernardo.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-29',
+  atualizadoEm: '2026-12-04',
   capaArte: {
     src: '/capas-cidade/sao-bernardo-do-campo-sp.webp',
     w: 1200,

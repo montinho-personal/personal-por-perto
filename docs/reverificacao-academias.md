@@ -1291,3 +1291,25 @@ O texto corrido fala de academias de bairro no Centro, em Justinópolis e no Ven
 Saldo da leva: 4 entradas → 0 mantidas sem mudança, 1 corrigida, 3 removidas. 64 cidades seguem na fila.
 
 Parte A do dia: **Cerquilho/SP** com 2 (Perfect Shape Gym, Rua Humaitá, 810, Jardim Esplanada — Wellhub e TotalPass com o mesmo endereço; Studio Fitness Fábio Rosin, Rua Ângelo Módolo, 256, Nosso Teto — Wellhub e TotalPass, mesmo número e bairro). Recusadas: Starke Gym (só TotalPass), Gold's Classic Gym, Physical Fitness, Studio Vida e Upfit (só Wellhub). **Coxim/MS** fica sem entradas: nenhuma academia em Wellhub ou TotalPass; os nomes achados (Space Fitness, Maximus, Corpo e Saúde, Pro Sport, Korppus, Aqua Center) vêm só de consulta de CNPJ e diretórios que copiam esse cadastro, que não provam que a academia está aberta — e o endereço da Space Fitness e o da Corpo e Saúde divergem entre eles.
+
+### 04/12/2026 — leva 56 (rotina, Parte B: Jacareí e São Bernardo do Campo)
+
+**Jacareí/SP** — página mudou (um detalhe); **3 entradas mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Jacareí — "na Av. Joaquim Miguel Martins de Siqueira, no Jardim Pereira do Amparo" | **mantida**: página oficial dá Av. Sen. Joaquim Miguel M. de Siqueira, 207, Jardim Pereira do Amparo (aberta) | smartfit.com.br/academias/jacarei |
+| Bluefit Jacareí Centro — "na mesma avenida, algumas quadras adiante" | **detalhe corrigido** para "na mesma avenida, também no Jardim Pereira do Amparo": a página oficial dá Av. Sen. Joaquim Miguel Martins de Siqueira, 400, Jardim Pereira do Amparo; "algumas quadras adiante" não tem fonte | bluefit.com.br/unidade/jacarei-centro |
+| Smart Fit Villa Branca — "no Villa Branca" | **mantida**: Avenida das Letras, 659, Villa Branca (aberta) | smartfit.com.br/academias/villa-branca |
+
+**São Bernardo do Campo/SP** — página mudou (um detalhe); **3 entradas mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit — "várias unidades — Plaza Shopping, Shopping Metrópole, Rua João Pessoa, Vianas e Av. Taboão" | **detalhe corrigido**: Plaza Shopping, Shopping Metrópole, Rua João Pessoa e Vianas estão na página oficial da cidade (abertas, com Av. Prestes Maia, Av. Castelo Branco e Assaí Anchieta); **"Av. Taboão" não aparece** e saiu | smartfit.com.br/academias/sao-bernardo-do-campo |
+| Bluefit — "unidades no Centro (Rua Marechal Deodoro) e no Demarchi" | **mantida**: Rua Marechal Deodoro, 1078, Centro, e Av. Maria Servidei Demarchi, 1231, Demarchi | bluefit.com.br/unidade/marechal e /unidade/demarchi |
+| Academia ao ar livre do Parque Chácara Silvestre — "gratuita, com pista de caminhada e trilha de ~900 m" | **mantida**: academia ao ar livre, pista de caminhada e trilha com circuito de 900 m citadas em dois veículos | ABC do ABC ("Conheça 9 parques em São Bernardo") + QuintoAndar (guia de parques de São Bernardo) |
+
+Saldo da leva: 6 entradas → 4 mantidas sem mudança, 2 detalhes corrigidos, 0 removidas. 62 cidades seguem na fila.
+
+Parte A do dia: **Carmo do Paranaíba/MG** com 1 (Academia Stylo Fit, Av. João Batista da Silva — Wellhub e TotalPass na mesma avenida, com o mesmo telefone; o bairro diverge entre "Juscelino Kubitschek" e "Village Veth", então entra sem bairro). Recusadas por fonte única (só Wellhub): Marção Academia, Academia Vida Saudável, Corpus Moviment. O texto corrido da página citava a Marção "na Avenida Tancredo Neves (bairro Alvorada)" — o Wellhub dá Rua Augusto Branquinho, e a Tancredo Neves é o endereço da Vida Saudável; o texto passou a não citar nomes. **Sarandi/RS** fica sem entradas: as buscas só trazem o bairro Sarandi, de Porto Alegre (CEP 91…, não 99560), e nenhuma academia da cidade gaúcha aparece no Wellhub ou no TotalPass.
