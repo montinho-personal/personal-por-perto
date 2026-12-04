@@ -440,12 +440,15 @@ export const formataVelocidade = (v: number): string =>
  * pergunta é feita e é assim que um mecanismo de resposta consegue citar —
  * "312 kcal" sozinho não se sustenta fora da página.
  */
+/** O peso digitado, como foi digitado (até uma casa): 70,5 kg não vira 71. */
+export const formataPeso = (kg: number): string => kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const onde = r.inclinacao > 0 ? ` com ${r.inclinacao.toLocaleString('pt-BR')}% de inclinação` : '';
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, ${formataTempo(r.minutos)} de caminhada a ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutos)} de caminhada a ` +
     `${formataVelocidade(r.velocidade)}${onde} representam um gasto estimado de aproximadamente ` +
-    `${arredondaKcal(r.kcal)} kcal — cerca de ${formataKm(r.km)} e ` +
+    `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal — cerca de ${formataKm(r.km)} e ` +
     `${arredondaPassos(r.passos).toLocaleString('pt-BR')} passos.`
   );
 }

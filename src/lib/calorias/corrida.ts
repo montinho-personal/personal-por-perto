@@ -335,10 +335,13 @@ export const formataFaixa = (r: Resultado): string =>
 export const faixaEmTexto = (r: Resultado): string =>
   `entre ${arredondaKcal(r.kcalMin).toLocaleString('pt-BR')} e ${arredondaKcal(r.kcalMax).toLocaleString('pt-BR')} kcal`;
 
+/** O peso digitado, como foi digitado (até uma casa): 70,5 kg não vira 71. */
+export const formataPeso = (kg: number): string => kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const onde = r.inclinacao > 0 ? ` com ${r.inclinacao.toLocaleString('pt-BR')}% de inclinação` : '';
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, correr ${formataKm(r.km)} em ritmo de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, correr ${formataKm(r.km)} em ritmo de ` +
     `${formataPace(r.paceMin)} por quilômetro${onde} leva ${formataTempo(r.minutos)} e representa ` +
     `um gasto estimado ${faixaEmTexto(r)}.`
   );

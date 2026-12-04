@@ -17,6 +17,7 @@ import {
   VELOCIDADE_MIN,
   arredondaKcal,
   dePassos,
+  fraseContexto,
   deDistancia,
   deKcal,
   deTempo,
@@ -215,6 +216,16 @@ console.log('\n[11] A simulação de 1 kg é simulação, e o número dela é ab
   const s = simulacaoUmQuilo(PESO_PADRAO, 5, 0, 100);
   ok(perto(s.kcal, KCAL_POR_KG_GORDURA), 'a simulação usa exatamente os 7.700 kcal');
   ok(s.minutos > 600, 'o tempo resultante passa de 10 horas — é o que mostra que caminhar sozinho é o caminho lento');
+}
+
+// Auditoria de 04/12/2026: o peso digitado voltava arredondado na frase
+// (70,5 kg virava 71 kg) e o gasto acima de mil saía sem separador ("4050 kcal").
+{
+  const r = deTempo(30, 70.5, 5, 0, 115);
+  ok(fraseContexto(70.5, r).startsWith('Para uma pessoa de 70,5 kg'), 'peso 70,5 kg aparece como 70,5 na frase');
+  const longa = dePassos(99999, 70, 5, 0, 115);
+  ok(/aproximadamente 4\.050 kcal/.test(fraseContexto(70, longa)), '99.999 passos: "4.050 kcal" com separador de milhar');
+  ok(Math.abs(metNoPlano(4.8) - 3.64) < 0.01, '4,8 km/h interpolado: 3,64 METs (o texto da metodologia diz 3,6)');
 }
 
 if (falhas.length) {

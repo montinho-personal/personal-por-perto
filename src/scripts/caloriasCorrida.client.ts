@@ -43,6 +43,7 @@ import {
   formataTempo,
   formataVelocidade,
   fraseContexto,
+  formataPeso,
   inclinacaoValida,
   kcalValida,
   kmValidos,
@@ -128,7 +129,7 @@ export function iniciarCalculadoraCorrida(): void {
 
     if (modo === 'distancia') {
       if (!kmValidos(v))
-        return falha(`Informe uma distância entre ${KM_MIN} e ${KM_MAX} km.`, !campos.distancia.value.trim());
+        return falha(`Informe uma distância entre ${KM_MIN.toLocaleString('pt-BR')} e ${KM_MAX} km.`, !campos.distancia.value.trim());
       res = deDistancia(v, p, pc, incl);
     } else if (modo === 'tempo') {
       if (!minutosValidos(v))
@@ -171,7 +172,7 @@ export function iniciarCalculadoraCorrida(): void {
       set('.cr-unidade', 'correndo');
       set(
         '.cr-frase',
-        `Para gastar aproximadamente ${arredondaKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg ` +
+        `Para gastar aproximadamente ${arredondaKcal(res.kcal).toLocaleString('pt-BR')} kcal com ${formataPeso(pesoKg)} kg ` +
           `em ritmo de ${formataPace(res.paceMin)} por quilômetro — cerca de ${formataTempo(res.minutos)}.`,
       );
     } else {

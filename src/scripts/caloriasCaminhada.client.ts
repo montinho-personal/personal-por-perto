@@ -46,6 +46,7 @@ import {
   formataTempo,
   formataVelocidade,
   fraseContexto,
+  formataPeso,
   inclinacaoValida,
   kcalValida,
   kmValidos,
@@ -151,7 +152,7 @@ export function iniciarCalculadoraCaminhada(): void {
       res = deTempo(v, p, r.velocidade, incl, r.cadencia);
     } else if (modo === 'distancia') {
       if (!kmValidos(v))
-        return falha(`Informe uma distância entre ${KM_MIN} e ${KM_MAX} km.`, !campos.distancia.value.trim());
+        return falha(`Informe uma distância entre ${KM_MIN.toLocaleString('pt-BR')} e ${KM_MAX} km.`, !campos.distancia.value.trim());
       res = deDistancia(v, p, r.velocidade, incl, r.cadencia);
     } else if (modo === 'passos') {
       if (!passosValidos(v))
@@ -207,7 +208,7 @@ export function iniciarCalculadoraCaminhada(): void {
       set('.cc-unidade', 'de caminhada');
       set(
         '.cc-frase',
-        `Para gastar aproximadamente ${kcal} kcal com ${Math.round(pesoKg)} kg a ` +
+        `Para gastar aproximadamente ${kcal.toLocaleString('pt-BR')} kcal com ${formataPeso(pesoKg)} kg a ` +
           `${formataVelocidade(res.velocidade)}${incl > 0 ? ` e ${incl}% de inclinação` : ''} — ` +
           `cerca de ${formataKm(res.km)}.`,
       );

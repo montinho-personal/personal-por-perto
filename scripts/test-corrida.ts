@@ -33,6 +33,7 @@ import {
   tabelaPorPace,
   tabelaPorPeso,
   velocidadeParaPace,
+  fraseContexto,
 } from '../src/lib/calorias/corrida';
 import { kcalPorKgPorKm as caminhadaPorKm } from '../src/lib/calorias/caminhada';
 
@@ -215,6 +216,15 @@ console.log('\n[12] Honestidade e formatação\n');
   const s = simulacaoUmQuilo(PESO_PADRAO, 6);
   ok(perto(s.kcal, KCAL_POR_KG_GORDURA), 'a simulação de 1 kg usa os 7.700 kcal');
   ok(s.km > 80, `e dá ${Math.round(s.km)} km — mais de duas maratonas, que é o ponto`);
+}
+
+// Auditoria de 04/12/2026: o FAQ dizia "menos de 4%" entre 7:00 e 4:30; a conta dá 4,06%.
+{
+  const lento = kcalPorKgPorKm(60 / 7);
+  const rapido = kcalPorKgPorKm(60 / 4.5);
+  const dif = (lento - rapido) / rapido;
+  ok(dif > 0.04 && dif < 0.045, `7:00 × 4:30 por km: ${(dif * 100).toFixed(2)}% ("cerca de 4%")`);
+  ok(fraseContexto(70.5, deTempo(30, 70.5, 6)).startsWith('Para uma pessoa de 70,5 kg'), 'peso 70,5 kg aparece como 70,5 na frase');
 }
 
 if (falhas.length) {

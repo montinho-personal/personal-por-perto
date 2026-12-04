@@ -8,7 +8,7 @@
  * é diferente. A caminhada responde por TEMPO, porque andar rápido custa
  * bem mais por quilômetro do que passear. A corrida responde por DISTÂNCIA,
  * porque o custo por quilômetro quase não muda com a velocidade: entre pace
- * 7:00 e 4:30 a variação é de menos de 4%.
+ * 7:00 e 4:30 a variação é de cerca de 4%.
  *
  * Isso dá à página uma tese própria, uma regra de bolso própria ("correr
  * 1 km custa mais ou menos o seu peso em calorias") e uma estrutura própria
@@ -68,7 +68,7 @@ import {
 import { kcalPorKgPorKm as caminhadaPorKm } from '../../lib/calorias/caminhada';
 
 const path = '/calorias/corrida';
-const atualizadoEm = '2026-10-05';
+const atualizadoEm = '2026-12-04';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -153,7 +153,7 @@ const faqs = [
   },
   {
     pergunta: 'Correr mais rápido gasta mais calorias?',
-    resposta: `Por minuto, sim. Por quilômetro, quase não. Entre um pace de 7:00 e um de 4:30, o custo de cada quilômetro varia menos de 4% — você gasta mais por minuto correndo rápido, mas termina antes, e as duas coisas se cancelam. Correr mais rápido gasta mais no total só se você correr a mesma quantidade de TEMPO, não a mesma distância.`,
+    resposta: `Por minuto, sim. Por quilômetro, quase não. Entre um pace de 7:00 e um de 4:30, o custo de cada quilômetro varia cerca de 4% — você gasta mais por minuto correndo rápido, mas termina antes, e as duas coisas se cancelam. Correr mais rápido gasta mais no total só se você correr a mesma quantidade de TEMPO, não a mesma distância.`,
   },
   {
     pergunta: 'Quantas kcal gasta em 1 hora de corrida?',

@@ -73,7 +73,7 @@ import {
 import { deSessao as musculacaoSessao } from '../../lib/calorias/musculacao';
 
 const path = '/calorias/caminhada';
-const atualizadoEm = '2026-10-14';
+const atualizadoEm = '2026-12-04';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -624,8 +624,10 @@ const schema = [
 {n(MOD.met)} × 3,5 × {PESO_PADRAO} ÷ 200 ≈ {n(POR_MIN)} kcal/min</pre>
         <p>
           Os valores de MET no plano vêm do <strong>{FONTES[0].rotuloCurto}</strong>, que{' '}
-          {FONTES[0].resumo} Entre uma faixa medida e outra a calculadora <strong>interpola</strong> —
-          e avisa quando faz isso. O Compêndio mediu faixas, não cada décimo de km/h, e apresentar
+          {FONTES[0].resumo} A calculadora põe cada valor na velocidade típica da faixa (4, 5, 6 e
+          6,5 km/h) e, entre esses pontos, <strong>interpola</strong> em linha reta — e avisa quando
+          faz isso. Por isso 4,8 km/h, a velocidade do 12-3-30, fica em 3,6 METs, e não nos 3,8 do
+          centro da faixa moderada. O Compêndio mediu faixas, não cada décimo de km/h, e apresentar
           valor interpolado como medido seria inventar precisão.
         </p>
         <p>
