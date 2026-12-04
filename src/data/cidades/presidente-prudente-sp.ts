@@ -95,7 +95,10 @@ export const cidade: Cidade = {
   conclusao:
     'Polo do oeste paulista, Presidente Prudente une qualidade de vida, grande parque urbano e cena de corrida forte. Um personal trainer ajuda a aproveitar o Parque do Povo e o Balneário da Amizade com método, ajustando os horários ao calor do verão.',
 
-  vizinhas: ['marilia-sp', 'bauru-sp'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['adamantina-sp'],
 
   capaArte: {
     src: '/capas-cidade/presidente-prudente-sp.webp',
@@ -108,6 +111,7 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Presidente Prudente', url: 'https://cidades.ibge.gov.br/brasil/sp/presidente-prudente/panorama' },
     { nome: 'Prefeitura de Presidente Prudente', url: 'https://www.presidenteprudente.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
+    { nome: 'IBGE — Regiões geográficas (2017): região intermediária de Presidente Prudente', url: 'https://servicodados.ibge.gov.br/api/v1/localidades/regioes-intermediarias/3505/municipios' },
   ],
-  atualizadoEm: '2026-11-13',
+  atualizadoEm: '2026-12-04',
 };
