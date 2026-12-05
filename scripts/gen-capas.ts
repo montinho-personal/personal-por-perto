@@ -4,10 +4,12 @@
  * Imagens) e PNG (para compartilhamento em redes sociais).
  *
  * Uso: npm run capas   (ou: npx tsx scripts/gen-capas.ts)
+ * Por padrão gera só as capas que faltam; `npm run capas -- --todas` refaz todas.
  * As imagens são versionadas em public/capas/ — não rodam no build da Vercel.
  */
 import sharp from 'sharp';
 import { mkdir, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { cidades } from '../src/data/cidades';
 import type { Cidade } from '../src/lib/types';
 
@@ -93,7 +95,10 @@ function svgFor(c: Cidade): string {
 async function main() {
   await mkdir(OUT, { recursive: true });
   let i = 0;
+  const todas = process.argv.includes('--todas');
   for (const c of cidades) {
+    if (!todas && existsSync(`${OUT}/personal-trainer-${c.slug}.webp`) && existsSync(`${OUT}/personal-trainer-${c.slug}.png`)) continue;
+    console.log(`  + ${c.slug}`);
     const svg = Buffer.from(svgFor(c));
     const base = `personal-trainer-${c.slug}`;
     await sharp(svg).png().toFile(`${OUT}/${base}.png`);
