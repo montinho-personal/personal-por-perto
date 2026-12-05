@@ -49,6 +49,7 @@ import {
   velocidadeValida,
   wattsValidos,
   MET_ALERTA,
+  fraseContexto,
 } from '../src/lib/calorias/bicicleta';
 import { kcalPorKgPorKm as corridaPorKm } from '../src/lib/calorias/corrida';
 
@@ -311,6 +312,10 @@ console.log('\n[12] Honestidade\n');
   ok(perto(s.kcal, KCAL_POR_KG_GORDURA), 'a simulação usa os 7.700 kcal');
   ok(s.km > 200, `e dá ${Math.round(s.km)} km — o ponto é justamente ser absurdo`);
 }
+
+// Auditoria de 05/12/2026: peso digitado arredondado na frase e gasto acima de mil sem separador ("2010 kcal").
+ok(fraseContexto(70.5, deTempoRua(60, 70.5, 20)).startsWith('Para uma pessoa de 70,5 kg'), 'peso 70,5 kg aparece como 70,5 na frase');
+ok(/aproximadamente 2\.010 kcal/.test(fraseContexto(250, deTempoRua(60, 250, 20))), '250 kg, 1 h a 20 km/h: "2.010 kcal" com separador de milhar');
 
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);

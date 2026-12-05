@@ -41,6 +41,7 @@ import {
   formataTempo,
   formataVelocidade,
   fraseContexto,
+  formataPeso,
   inclinacaoValida,
   kcalValida,
   kmValidos,
@@ -189,7 +190,7 @@ export function iniciarCalculadoraBicicleta(): void {
       set('.cb-unidade', 'pedalando');
       set(
         '.cb-frase',
-        `Para gastar aproximadamente ${arredondaKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg a ` +
+        `Para gastar aproximadamente ${arredondaKcal(res.kcal).toLocaleString('pt-BR')} kcal com ${formataPeso(pesoKg)} kg a ` +
           `${formataVelocidade(res.velocidade)} — cerca de ${formataTempo(res.minutos)}.`,
       );
     } else {
@@ -238,10 +239,10 @@ export function iniciarCalculadoraBicicleta(): void {
     if (!link) return;
     const oQue =
       modo === 'meta'
-        ? `Para bater ${arredondaKcal(res.kcal)} kcal, a conta deu ${formataKm(res.km)} de pedal.`
+        ? `Para bater ${arredondaKcal(res.kcal).toLocaleString('pt-BR')} kcal, a conta deu ${formataKm(res.km)} de pedal.`
         : res.onde === 'ergometrica'
-          ? `Minha estimativa deu cerca de ${arredondaKcal(res.kcal)} kcal em ${formataTempo(res.minutos)} de ergométrica.`
-          : `Minha estimativa deu cerca de ${arredondaKcal(res.kcal)} kcal em ${formataKm(res.km)} de pedal.`;
+          ? `Minha estimativa deu cerca de ${arredondaKcal(res.kcal).toLocaleString('pt-BR')} kcal em ${formataTempo(res.minutos)} de ergométrica.`
+          : `Minha estimativa deu cerca de ${arredondaKcal(res.kcal).toLocaleString('pt-BR')} kcal em ${formataKm(res.km)} de pedal.`;
     link.href = whatsappUrl(
       `Oi, Montinho! Vim pela calculadora de calorias do pedal do Personal por Perto. ${oQue} ` +
         `Queria entender como encaixar o pedal numa estratégia para o meu objetivo.`,

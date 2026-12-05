@@ -87,7 +87,7 @@ import { kcalPorKgPorKm as corridaPorKm } from '../../lib/calorias/corrida';
 import { deDistancia as caminhadaDistancia, ritmo as ritmoCaminhada } from '../../lib/calorias/caminhada';
 
 const path = '/calorias/bicicleta';
-const atualizadoEm = '2026-10-06';
+const atualizadoEm = '2026-12-05';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -194,7 +194,7 @@ const faqs = [
   },
   {
     pergunta: 'Pedalar na subida gasta mais calorias?',
-    resposta: `Bastante. A ${formataVelocidade(V)}, 5% de subida somam cerca de ${n(metDaSubida(V, 5, PESO_PADRAO))} METs ao pedal no plano — uma hora sobe de ${arredondaKcal(EX_60.kcal)} para ${arredondaKcal(EX_SUBIDA.kcal)} kcal. E aqui o peso da própria bicicleta entra na conta, porque é massa que precisa ser erguida.`,
+    resposta: `Bastante. A ${formataVelocidade(V)}, 5% de subida somam cerca de ${n(metDaSubida(V, 5, PESO_PADRAO))} METs ao pedal no plano — uma hora sobe de ${arredondaKcal(EX_60.kcal).toLocaleString('pt-BR')} para ${arredondaKcal(EX_SUBIDA.kcal).toLocaleString('pt-BR')} kcal. E aqui o peso da própria bicicleta entra na conta, porque é massa que precisa ser erguida.`,
   },
   {
     pergunta: 'É possível emagrecer pedalando 30 minutos por dia?',
@@ -642,7 +642,7 @@ const schema = [
         <p>
           A {formataVelocidade(V)}, 5% de subida acrescentam cerca de{' '}
           <strong>{n(metDaSubida(V, 5, PESO_PADRAO))} METs</strong> ao pedal no plano: uma hora sai
-          de {arredondaKcal(EX_60.kcal)} para {arredondaKcal(EX_SUBIDA.kcal)} kcal.
+          de {arredondaKcal(EX_60.kcal).toLocaleString('pt-BR')} para {arredondaKcal(EX_SUBIDA.kcal).toLocaleString('pt-BR')} kcal.
         </p>
         <p>
           A subida é também o único lugar em que o <strong>peso da bicicleta</strong> entra na conta.
@@ -706,8 +706,8 @@ ERGOMÉTRICA  MET por potência em watts    (5,0 a 13,8)</pre>
         <p>
           Essa escolha tem uma conferência embutida, e ela fecha: os 100 W da ergométrica valem
           6,8 METs no Compêndio, o que para {PESO_PADRAO} kg implica uma eficiência de cerca de 20%
-          — dentro da faixa da literatura e perto dos {n(EFICIENCIA * 100, 0)}% usados na conta de
-          subida. As duas pontas da ferramenta concordam.
+          descontando o gasto de repouso (17% sem descontar) — perto dos {n(EFICIENCIA * 100, 0)}%
+          usados na conta de subida. As duas pontas da ferramenta concordam.
         </p>
         <p>
           Os números são <strong>brutos</strong>: incluem o que você gastaria parado no mesmo tempo.

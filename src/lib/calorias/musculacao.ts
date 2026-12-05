@@ -346,16 +346,19 @@ export function formataTempo(min: number): string {
 
 const plural = (n: number, um: string, varios: string) => (n === 1 ? um : varios);
 
+/** O peso digitado, como foi digitado (até uma casa): 70,5 kg não vira 71. */
+export const formataPeso = (kg: number): string => kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function fraseSessao(pesoKg: number, s: Sessao): string {
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ${formataTempo(s.minutos)} de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ${formataTempo(s.minutos)} de ` +
     `${tipo(s.idTipo).nome.toLowerCase()} é de aproximadamente ${formataKcal(s.kcal)} kcal.`
   );
 }
 
 export function fraseSemana(pesoKg: number, s: Semana): string {
   return (
-    `Para ${Math.round(pesoKg)} kg, ${s.sessoes} ${plural(s.sessoes, 'sessão', 'sessões')} de ` +
+    `Para ${formataPeso(pesoKg)} kg, ${s.sessoes} ${plural(s.sessoes, 'sessão', 'sessões')} de ` +
     `${formataTempo(s.minutos)} de ${tipo(s.idTipo).nome.toLowerCase()} por semana ` +
     `${plural(s.sessoes, 'dá', 'dão')} aproximadamente ` +
     `${formataKcal(s.kcalSemana)} kcal por semana — cerca de ${formataKcal(s.kcalMes)} por mês.`

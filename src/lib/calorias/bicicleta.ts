@@ -441,6 +441,9 @@ export const simulacaoUmQuilo = (pesoKg: number, velocidade: number): Resultado 
 
 /* ───────────────────────── Formatação ───────────────────────── */
 
+/** O peso digitado, como foi digitado (até uma casa): 70,5 kg não vira 71. */
+export const formataPeso = (kg: number): string => kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
   if (k >= 1000) return Math.round(k / 10) * 10;
@@ -469,16 +472,16 @@ export const formataVelocidade = (v: number): string =>
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   if (r.onde === 'ergometrica') {
     return (
-      `Para uma pessoa de ${Math.round(pesoKg)} kg, ${formataTempo(r.minutos)} de bicicleta ` +
+      `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutos)} de bicicleta ` +
       `ergométrica a ${Math.round(r.watts)} W representam um gasto estimado de aproximadamente ` +
-      `${arredondaKcal(r.kcal)} kcal.`
+      `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
     );
   }
   const onde = r.inclinacao > 0 ? ` com ${r.inclinacao.toLocaleString('pt-BR')}% de subida` : '';
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, pedalar ${formataKm(r.km)} a ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, pedalar ${formataKm(r.km)} a ` +
     `${formataVelocidade(r.velocidade)}${onde} leva ${formataTempo(r.minutos)} e representa um ` +
-    `gasto estimado de aproximadamente ${arredondaKcal(r.kcal)} kcal.`
+    `gasto estimado de aproximadamente ${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
   );
 }
 

@@ -179,6 +179,9 @@ console.log('\n[9] Frases\n');
 }
 
 /* ------------------------------------------------------------------ */
+// Auditoria de 05/12/2026: o peso digitado voltava arredondado na frase (70,5 kg → 71 kg).
+ok(fraseSessao(70.5, deSessao(60, 70.5, 'variado')).startsWith('Para uma pessoa de 70,5 kg'), 'peso 70,5 kg aparece como 70,5 na frase');
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));
