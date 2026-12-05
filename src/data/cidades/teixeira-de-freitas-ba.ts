@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'As corridas de rua promovidas por academias e campanhas de saúde mostram uma cena ativa, e a cidade jovem e universitária favorece o engajamento fitness.',
   academias:
     'A oferta reúne academias que chegam a organizar suas próprias corridas, com mercado em expansão puxado pelo perfil universitário e pelo crescimento populacional.',
+  academiasProximas: [
+    { nome: 'Academia GeoFitness', detalhe: 'na Av. João Paulo II, na Vila Caraipe' },
+  ],
+  academiasVerificadasEm: '2026-12-05',
 
   destaquesFitness: [
     'Academias que organizam suas próprias corridas (Sport Center).',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Teixeira de Freitas', url: 'https://www.teixeiradefreitas.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-15',
+  atualizadoEm: '2026-12-05',
 };

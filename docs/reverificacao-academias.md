@@ -1313,3 +1313,25 @@ Parte A do dia: **Cerquilho/SP** com 2 (Perfect Shape Gym, Rua Humaitá, 810, Ja
 Saldo da leva: 6 entradas → 4 mantidas sem mudança, 2 detalhes corrigidos, 0 removidas. 62 cidades seguem na fila.
 
 Parte A do dia: **Carmo do Paranaíba/MG** com 1 (Academia Stylo Fit, Av. João Batista da Silva — Wellhub e TotalPass na mesma avenida, com o mesmo telefone; o bairro diverge entre "Juscelino Kubitschek" e "Village Veth", então entra sem bairro). Recusadas por fonte única (só Wellhub): Marção Academia, Academia Vida Saudável, Corpus Moviment. O texto corrido da página citava a Marção "na Avenida Tancredo Neves (bairro Alvorada)" — o Wellhub dá Rua Augusto Branquinho, e a Tancredo Neves é o endereço da Vida Saudável; o texto passou a não citar nomes. **Sarandi/RS** fica sem entradas: as buscas só trazem o bairro Sarandi, de Porto Alegre (CEP 91…, não 99560), e nenhuma academia da cidade gaúcha aparece no Wellhub ou no TotalPass.
+
+### 05/12/2026 — leva 57 (rotina, Parte B: Chapecó e Assis Chateaubriand)
+
+**Chapecó/SC** — página mudou (texto corrido); **1 entrada mantida**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Chapecó — "na Av. Fernando Machado, junto ao Pátio Chapecó" | **mantida**: página oficial dá Avenida Fernando Machado, 4000, Líder (CEP 89805-203); o Pátio Chapecó tem o mesmo número e CEP (Kupi e listagem da loja iPlace no shopping) | smartfit.com.br/academias/chapeco |
+
+Texto corrido (`mercado`): citava "redes nacionais (Smart Fit, Pratique, Tecfit)". Pratique (Chapecó e Presidente Médici) e Tecfit (Av. Fernando Machado, 900) só aparecem no Wellhub; o site da Pratique não abre aqui e não há página no TotalPass. O texto passou a citar só a Smart Fit.
+
+**Assis Chateaubriand/PR** — página mudou; a cidade fica **sem entradas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| "Academias locais" — "musculação e funcional no Centro" | **removida**: não é academia com nome | — |
+| "Parque São Francisco (Horto)" — "área verde tradicional para caminhada e corrida" | **removida**: não é academia; o parque já está nos parques e destaques da página | — |
+| "Praças com academia ao ar livre" — "estrutura pública gratuita nos bairros" | **removida**: não tem nome nem fonte; as praças já estão nos parques da página | — |
+
+Saldo da leva: 4 entradas → 1 mantida, 3 removidas (nenhuma era academia com nome), 1 texto corrido corrigido. 60 cidades seguem na fila.
+
+Parte A do dia: **Teixeira de Freitas/BA** com 1 (Academia GeoFitness, Av. João Paulo II, Vila Caraipe — Wellhub dá o nº 578 e o TotalPass o 588, em frente ao Hospital Costa das Baleias; entra sem número). Recusadas por fonte única: Seven Fitness, Império Fit, TH Prime, Gil Academia Prime, Studio Duarte e Planet Fitness (só Wellhub); EM Fit e Arena Multtreino (só TotalPass). **Rio Paranaíba/MG** fica sem entradas: a Academia Stylo Fit (Rua Matutina, 230, Progresso) só aparece no Wellhub; as demais da busca são de Carmo do Paranaíba/MG e de Paranaíba/MS.

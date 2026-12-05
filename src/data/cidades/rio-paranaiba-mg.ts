@@ -69,6 +69,8 @@ export const cidade: Cidade = {
     'A vida esportiva gira em torno do futebol e dos esportes coletivos nos espaços públicos, com o Estádio Municipal Jaime Silva como referência local. A presença do campus da UFV acrescenta um público jovem que movimenta corrida, esportes e atividade ao ar livre fora do calendário tradicional da cidade.',
   academias:
     'A oferta reúne academias locais de musculação e a estrutura da AABB, que soma musculação a modalidades coletivas como futsal, vôlei, natação e basquete, complementadas por profissionais que atendem em domicílio.',
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-05',
 
   destaquesFitness: [
     'Menor município do país com campus de universidade federal (UFV), o que sustenta um público jovem constante.',

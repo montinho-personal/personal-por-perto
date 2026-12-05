@@ -60,11 +60,8 @@ export const cidade: Cidade = {
   academias:
     'A oferta é formada por academias locais de musculação, funcional e ginástica, concentradas no Centro e em bairros como Jardim América, em porte compatível com uma cidade média do interior paranaense.',
 
-  academiasProximas: [
-    { nome: 'Academias locais', detalhe: 'musculação e funcional no Centro' },
-    { nome: 'Parque São Francisco (Horto)', detalhe: 'área verde tradicional para caminhada e corrida' },
-    { nome: 'Praças com academia ao ar livre', detalhe: 'estrutura pública gratuita nos bairros' },
-  ],
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-05',
 
   destaquesFitness: [
     'Parque São Francisco (Horto Municipal): pista de caminhada e corrida, academia da terceira idade e espaço natural de acesso gratuito.',
@@ -110,5 +107,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Assis Chateaubriand', url: 'https://www.assischateaubriand.pr.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-17',
+  atualizadoEm: '2026-12-05',
 };

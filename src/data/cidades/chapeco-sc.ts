@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'Principal polo do oeste catarinense, Chapecó é referência nacional em agroindústria de proteína animal (aves e suínos), sede da Cooperativa Central Aurora e com unidade da BRF — um dos maiores parques agroindustriais de proteína do mundo. É também centro regional de saúde, educação e serviços, com IDHM alto e crescimento populacional acelerado.',
 
   mercado:
-    'O mercado fitness é ativo e em expansão, com redes nacionais (Smart Fit, Pratique, Tecfit) e operações locais, além de forte presença de personal training e estúdios boutique (crossfit, pilates, beach tennis). O inverno rigoroso eleva a demanda por academias indoor.',
+    'O mercado fitness é ativo e em expansão, com redes nacionais, como a Smart Fit, e operações locais, além de forte presença de personal training e estúdios boutique (crossfit, pilates, beach tennis). O inverno rigoroso eleva a demanda por academias indoor.',
 
   bairrosNobres: ['Jardim Itália', 'Presidente Médici', 'Palmital', 'Desbravador'],
   bairrosPopulares: ['Efapi', 'Parque das Palmeiras', 'São Cristóvão', 'Santa Maria'],
@@ -73,6 +73,7 @@ export const cidade: Cidade = {
   academiasProximas: [
     { nome: 'Smart Fit Chapecó', detalhe: 'na Av. Fernando Machado, junto ao Pátio Chapecó' },
   ],
+  academiasVerificadasEm: '2026-12-05',
 
   destaquesFitness: [
     'Cerca de 255 mil habitantes e IDHM alto — base sólida para serviços de bem-estar.',
@@ -124,5 +125,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Chapecó', url: 'https://www.chapeco.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-27',
+  atualizadoEm: '2026-12-05',
 };
