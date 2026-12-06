@@ -94,6 +94,9 @@ export const cidade: Cidade = {
   conclusao:
     'Cidade jovem e em rápido crescimento da Região Metropolitana de Belém, Marituba ganha aos poucos praças, academias e eventos esportivos. Um personal trainer ajuda o morador a treinar com método nesse contexto em estruturação, aproveitando os espaços públicos e respeitando o calor equatorial.',
 
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
   vizinhas: ['belem-pa', 'ananindeua-pa', 'benevides-pa'],
 
   fontes: [
@@ -101,5 +104,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Marituba', url: 'https://marituba.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-06',
 };

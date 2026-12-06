@@ -1,0 +1,83 @@
+{
+ "busca": "personal trainer marituba",
+ "data": "2026-12-06",
+ "aparelho": "mobile",
+ "local": "Marituba,State of Para,Brazil",
+ "autocompletar": [],
+ "autocompletar_nota": "o Google devolveu sugestões de Curitiba (nenhuma de Marituba)",
+ "pessoas_tambem_perguntam": [
+  "Quanto custa 1h de personal trainer?",
+  "É vantajoso pagar um personal trainer?",
+  "Quem é a personal trainer mais famosa do Brasil?",
+  "Quanto custa um personal trainer em Teresina?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "texto": [
+   "Paula Borges | Personal Trainer atua como opção de personal trainer na divisa com Ananindeua, enquanto Centro de Treinamento Exclusive e STUDIO SUELEN COSTA oferecem estrutura de academia em Marituba.",
+   "Qual é o seu objetivo principal de treino, você prefere atendimento individual ou estrutura de academia , e em qual bairro ou região você busca treinar?"
+  ],
+  "fontes": []
+ },
+ "mapa": [
+  {
+   "titulo": "Centro de Treinamento Exclusive",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "STUDIO SUELEN COSTA",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Paula Borges | Personal Trainer",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academias em Rua do Mirizal, Marituba, PA, 67200-000, Brasil",
+   "endereco": "https://wellhub.com/pt-br/search/pa/marituba--bairro-mirizal/yoga/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "SUELEN COSTA CT FITNESS em MARITUBA - PA - NegóciosRio",
+   "endereco": "https://www.negociosrio.com.br/marituba/suelen-costa-ct-fitness-f0108"
+  },
+  {
+   "posicao": 3,
+   "titulo": "ONE Fitness | Marituba PA",
+   "endereco": "https://www.facebook.com/Onefitnessmarituba/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "A SkyFit Marituba acaba de elevar o nível da sua experiência! Chegou o Botão de Suporte",
+   "endereco": "https://www.instagram.com/reel/DaiMHhhOLb5/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Skyfit Academia - Marituba",
+   "endereco": "https://www.facebook.com/p/Skyfit-Academia-Marituba-61551881562254/?locale=pt_BR"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Aqui na SkyFit Marituba, nossas aulas coletivas são mais do que treino — são momentos de ...",
+   "endereco": "https://www.instagram.com/reel/DM3ggr7PTXv/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Novidade na SKY Fit Marituba! A partir da primeira segunda de junho, chegou o Pilates com a professora Maynara Werneck – referência em resultados e cuidado! Ideal pra quem quer",
+   "endereco": "https://www.instagram.com/reel/DKPjNFbuw3s/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Academias em Marituba (PA) — 3 unidades - FitClick",
+   "endereco": "https://www.fitclick.com.br/academias/pa/marituba"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Academia Milenium Fitness em Marituba-PA",
+   "endereco": "https://listapa.com.br/marituba-pa/esporte/32758839/academia-milenium-fitness"
+  }
+ ]
+}
