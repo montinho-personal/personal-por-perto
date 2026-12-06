@@ -1,0 +1,322 @@
+---
+/**
+ * Éden (Sorocaba) — leva 12 de bairros, 06/12/2026, a pedido do Renato.
+ * Primeiro bairro de Sorocaba no portal: a cidade teve 384 impressões em
+ * 28 dias no GSC e nenhum bairro, e o Google completa "personal trainer
+ * sorocaba" com "eden" (único bairro na lista; já registrado nos prints de
+ * 2026 da página da cidade).
+ *
+ * Pesquisa no SerpApi em 06/12/2026 (celular, Sorocaba), registrada em
+ * docs/pesquisas/2026-12-06-bairros-leva-12/: "personal trainer eden
+ * sorocaba" (sem PAA; orgânicos de diretório, Instagram e Wellhub) e
+ * "academia eden sorocaba" (autocompletar Ghimper, Premier, Viva, "no
+ * bairro", luta; PAA sobre Gympass e "2x no dia na Smart Fit").
+ *
+ * Fontes conferidas em 06/12/2026 — Prefeitura de Sorocaba, Agência de
+ * Notícias: Éden na Zona Leste; Praça Pedro José Ayrolla (bairro do Éden:
+ * quadra, academia ao ar livre, playground, LED); Praça José Bernardo de
+ * Andrade (Portal do Éden, ruas Salvador Pereira de Camargo e Cantídio
+ * Castello Alves: academia ao ar livre reformada, playground) e a fala do
+ * morador "não existem muitas praças no bairro do Éden"; área de lazer do
+ * Jardim Éden Ville (Rua Maria Aparecida Agostinho com Rua José Torres:
+ * academia ao ar livre, playground); pista de skate na Rua Rogério Pedroso
+ * de Souza; Casa do Cidadão Zeladoria Éden (Rua Bonifácio de Oliveira
+ * Cassú, 80). Academias com duas fontes (Wellhub + TotalPass, mesmo
+ * endereço): Ghimper Éden (Av. Independência, 6030) e Academia Movimento
+ * Éden (Rua Miguel Arcângelo Matielo, 282, Jardim Carolina). Smart Fit:
+ * nenhuma unidade no Éden (página oficial de Sorocaba).
+ * Fora: XTeam Éden (só Wellhub), Premier Gym e Viva Éden (endereço sem
+ * segunda fonte), Centro de Convivência Esportiva do Jardim Copaíba (obra
+ * anunciada, sem data de entrega confirmada) e população (o IBGE não
+ * publica bairros de Sorocaba no Censo 2022).
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  {
+    url: '/personal-trainer/sorocaba-sp/',
+    titulo: 'Personal trainer em Sorocaba',
+    descricao: 'O guia da cidade: preços, formatos de atendimento e onde treinar.',
+    tipo: 'Cidade',
+  },
+  {
+    url: '/guias/personal-trainer-a-domicilio/',
+    titulo: 'Personal trainer a domicílio',
+    descricao: 'Como funciona o treino em casa, com equipamento portátil.',
+    tipo: 'Guia',
+  },
+  {
+    url: '/guias/quanto-custa-personal-trainer/',
+    titulo: 'Quanto custa um personal trainer',
+    descricao: 'O que se paga por sessão e por pacote, e o que muda o valor.',
+    tipo: 'Guia',
+  },
+];
+
+const path = '/personal-trainer-eden-sorocaba';
+const atualizadoEm = '2026-12-06';
+const crumbs = crumbsBairro('personal-trainer-eden-sorocaba');
+
+const pracas = [
+  { nome: 'Praça Pedro José Ayrolla', onde: 'bairro do Éden', tem: 'quadra, academia ao ar livre e playground' },
+  { nome: 'Praça José Bernardo de Andrade', onde: 'Portal do Éden, ruas Salvador Pereira de Camargo e Cantídio Castello Alves', tem: 'academia ao ar livre e playground' },
+  { nome: 'Área de lazer do Jardim Éden Ville', onde: 'Rua Maria Aparecida Agostinho, esquina com a Rua José Torres', tem: 'academia ao ar livre e playground' },
+  { nome: 'Pista de skate do Éden', onde: 'Rua Rogério Pedroso de Souza', tem: 'pista usada pela Associação de Skate de Sorocaba' },
+];
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer no Éden, em Sorocaba?',
+    resposta:
+      'A referência de Sorocaba vai de R$ 75 a R$ 170 pela aula avulsa e de R$ 380 a R$ 1.000 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 170 e R$ 440 por mês. No Éden, o deslocamento pesa: um profissional que já atende na Zona Leste tende a cobrar menos do que um que sai do Centro.',
+  },
+  {
+    pergunta: 'Quais academias ficam no Éden?',
+    resposta:
+      'Pelo Wellhub e pelo TotalPass, que dão o mesmo endereço, a Ghimper Éden fica na Avenida Independência, 6030, e a Academia Movimento Éden, na Rua Miguel Arcângelo Matielo, 282, no Jardim Carolina. A Smart Fit não tem unidade no Éden, segundo a página oficial da rede. Se for treinar com personal na academia, confirme antes a regra da unidade para profissional externo.',
+  },
+  {
+    pergunta: 'Dá para treinar de graça no Éden?',
+    resposta:
+      'Dá. Segundo a Prefeitura, a Praça Pedro José Ayrolla, a Praça José Bernardo de Andrade, no Portal do Éden, e a área de lazer do Jardim Éden Ville têm academia ao ar livre. Os aparelhos servem para mobilidade e para quem está começando; para ganhar força, a carga precisa subir, e aí entram halteres, elástico ou a academia.',
+  },
+  {
+    pergunta: 'Quanto custa personal trainer 2 vezes por semana em Sorocaba?',
+    resposta:
+      'Duas sessões por semana somam cerca de 8 a 9 aulas no mês. O pacote mensal de 2 a 3 sessões semanais vai de R$ 380 a R$ 1.000 em Sorocaba; com duas, o valor tende a ficar na parte de baixo dessa faixa. Para fazer a conta com o seu caso, use a calculadora de preço de personal.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora no Éden?',
+    resposta:
+      'Funciona bem, e resolve a distância até o Centro: o profissional monta e ajusta o programa à distância e acompanha pela execução que você grava, com o treino na academia do bairro, em casa ou na praça. Em Sorocaba, o online custa de R$ 170 a R$ 440 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer no Éden, Sorocaba: Preço e Academias';
+const description =
+  'Personal trainer no Éden, em Sorocaba: preço por aula e por mês, as academias do bairro, as praças com academia ao ar livre e quando o online compensa.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Sorocaba</p>
+    <h1>Personal trainer no Éden, em Sorocaba: treino na Zona Leste, sem depender do Centro</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      O Éden fica na Zona Leste de Sorocaba e funciona como uma região à
+      parte: tem a sua própria Casa do Cidadão, a unidade de atendimento da
+      Prefeitura. Para quem mora aqui, o personal trainer bom é o que não
+      obriga a atravessar a cidade.
+    </p>
+
+    <p class="lead">
+      A boa notícia: dá para montar a semana inteira dentro do bairro, com
+      academia, praça e casa. Abaixo, o que existe e quanto custa.
+    </p>
+
+    <div class="prose">
+      <h2>Onde treinar no Éden, de graça</h2>
+      <p>
+        "Não existem muitas praças no bairro do Éden", disse um morador de
+        81 anos à Prefeitura, na entrega de uma delas. As que existem foram
+        reformadas e ganharam aparelhos, segundo a Agência de Notícias de
+        Sorocaba:
+      </p>
+
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr><th>Lugar</th><th>Onde</th><th>O que tem</th></tr>
+          </thead>
+          <tbody>
+            {pracas.map((p) => (
+              <tr><td>{p.nome}</td><td>{p.onde}</td><td>{p.tem}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        A academia ao ar livre serve para aquecer, trabalhar mobilidade e
+        começar do zero. Para ganhar força, a carga precisa subir semana a
+        semana — e aí o personal leva halteres e elástico, ou a sessão vai
+        para a academia.
+      </p>
+
+      <h2>As academias do bairro</h2>
+      <p>
+        Pelo Wellhub e pelo TotalPass, que dão o mesmo endereço, a
+        <strong> Ghimper Éden</strong> fica na Avenida Independência, 6030, e
+        a <strong>Academia Movimento Éden</strong>, na Rua Miguel Arcângelo
+        Matielo, 282, no Jardim Carolina. A Smart Fit não tem unidade no Éden,
+        segundo a página oficial da rede: as unidades de Sorocaba ficam em
+        bairros como Além Ponte, Vila Hortência, Campolim e na Avenida
+        Itavuvu.
+      </p>
+
+      <p>
+        Na academia, você paga a mensalidade e combina o personal à parte.
+        Cada unidade tem a sua regra para profissional externo — confirme
+        antes de fechar.
+      </p>
+
+      <h2>Em casa</h2>
+      <p>
+        Uma garagem, uma varanda ou a sala comportam um treino completo de
+        força com halteres, elástico e colchonete, e o profissional leva o
+        que faltar. É o formato que mais economiza tempo para quem mora
+        longe do Centro. O guia de{' '}
+        <a href="/guias/personal-trainer-a-domicilio/">personal trainer a
+        domicílio</a> mostra como funciona.
+      </p>
+
+      <h2>Quanto custa personal trainer no Éden</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/sorocaba-sp/">personal trainer em
+        Sorocaba</a>, vai de R$ 75 a R$ 170 pela aula avulsa e de R$ 380 a
+        R$ 1.000 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 170 e R$ 440 por mês.
+      </p>
+
+      <p>
+        No Éden, o que mais mexe no preço é o deslocamento: prefira um
+        profissional que já atenda na Zona Leste. Para fazer a conta com o
+        seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>.
+      </p>
+
+      <ContextualCta path={path} localidade="no Éden" assunto={title} posicao="meio" />
+
+      <h2>Presencial, online ou os dois</h2>
+      <p>
+        Um arranjo que funciona bem longe do Centro: uma sessão presencial
+        por semana, para corrigir a execução e ajustar a carga, e o resto do
+        treino com acompanhamento online, na academia do bairro, em casa ou
+        na praça. Fica mais barato do que três sessões presenciais e não
+        depende de o profissional chegar até o Éden toda vez.
+      </p>
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+
+      <p>
+        No Éden, pergunte também de onde ele sai, se cobra deslocamento e em
+        qual academia do bairro já atende.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer no Éden, em Sorocaba" />
+
+    <ContextualCta path={path} localidade="no Éden" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-eden-sorocaba"
+    guias={[
+      { url: '/guias/personal-trainer-a-domicilio/', texto: 'o atendimento em casa, com equipamento portátil' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .tabela-wrap {
+    overflow-x: auto;
+    margin-block: var(--sp-4);
+  }
+  .tabela-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+  .tabela-wrap th,
+  .tabela-wrap td {
+    text-align: left;
+    padding: var(--sp-2) var(--sp-3);
+    border-bottom: 1px solid var(--line, #ddd);
+    vertical-align: top;
+  }
+</style>
