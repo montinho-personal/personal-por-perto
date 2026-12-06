@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'Carinhosamente chamada de "Salinas", Salinópolis fica no litoral nordeste do Pará, a cerca de 216 km de Belém, e é o principal destino de veraneio dos paraenses. A economia gira em torno do turismo de praia, que explode em julho e nos feriados prolongados, da rede de hospedagem, bares e restaurantes, da pesca artesanal e do comércio que atende moradores e veranistas. Praias de mar aberto como o Atalaia, o Farol Velho e o balneário do Maçarico são o coração da cidade e de sua identidade.',
 
   mercado:
-    'O mercado de personal trainers em Salinópolis é influenciado pela sazonalidade do veraneio: a procura cresce na alta temporada, quando a cidade recebe milhares de visitantes, e se mantém ao longo do ano com o público local. A oferta se concentra no Centro e no entorno da orla do Maçarico, onde estão academias e estúdios, e parte do treino acontece ao ar livre, na faixa de areia e nos calçadões.',
+    'O mercado de personal trainers em Salinópolis é influenciado pela sazonalidade do veraneio: a procura cresce na alta temporada, quando a cidade recebe milhares de visitantes, e se mantém ao longo do ano com o público local. Parte do treino acontece ao ar livre, na faixa de areia e nos calçadões.',
 
   bairrosNobres: ['Centro', 'Farol Velho', 'Maçarico', 'Atalaia'],
   bairrosPopulares: ['São Tomé', 'Açaiteua', 'Caranã', 'Vila Nova'],
@@ -68,12 +68,10 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura de movimento em Salinópolis é indissociável do mar: caminhada e corrida na areia firme do Atalaia e do Farol Velho, banho e esportes de praia, além do uso intenso do calçadão do Maçarico no fim de tarde. O ritmo da cidade acompanha o veraneio, com pico de atividades ao ar livre na temporada.',
   academias:
-    'A oferta de academias se concentra no Centro e no entorno da orla do Maçarico, complementada por treino ao ar livre nas praias do Atalaia, Farol Velho e Maçarico e nos calçadões da beira-mar.',
+    'As academias da cidade se somam ao treino ao ar livre nas praias do Atalaia, Farol Velho e Maçarico e nos calçadões da beira-mar.',
 
-  academiasProximas: [
-    { nome: 'Estrutura pública da Orla do Maçarico', detalhe: 'calçadão usado para caminhada, corrida e funcional' },
-    { nome: 'Academias locais', detalhe: 'musculação no Centro, reforçadas na alta temporada' },
-  ],
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-06',
 
   destaquesFitness: [
     'Praia do Atalaia, com areia firme na maré baixa, para corrida e treino funcional.',
@@ -98,7 +96,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde o personal costuma atender em Salinópolis?',
       resposta:
-        'O treino acontece nas praias — o Atalaia, imenso na maré baixa, é uma pista natural de areia firme para corrida e funcional — no calçadão da Orla do Maçarico, nas academias do Centro e em casa ou nas casas de veraneio, formato que dispara no verão. O personal local costuma ter agenda dupla: moradores o ano todo e veranistas em julho e nas férias.',
+        'O treino acontece nas praias — o Atalaia, imenso na maré baixa, é uma pista natural de areia firme para corrida e funcional — no calçadão da Orla do Maçarico, nas academias da cidade e em casa ou nas casas de veraneio, formato que dispara no verão. O personal local costuma ter agenda dupla: moradores o ano todo e veranistas em julho e nas férias.',
     },
     {
       pergunta: 'Dá para manter o treino nas férias em Salinópolis?',
@@ -119,5 +117,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Salinópolis', url: 'https://salinopolis.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-28',
+  atualizadoEm: '2026-12-06',
 };

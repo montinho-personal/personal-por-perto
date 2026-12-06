@@ -70,6 +70,9 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias e estúdios concentrados no Centro e nos bairros centrais, complementada pelas praças urbanas e pelas trilhas da serra.',
 
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-06',
+
   destaquesFitness: [
     'Serra de Maranguape com trilhas e clima úmido e ameno para treino na natureza.',
     'Centro histórico ligado a Chico Anysio como circuito urbano de caminhada e corrida.',

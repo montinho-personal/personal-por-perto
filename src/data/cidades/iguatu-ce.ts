@@ -70,6 +70,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias acompanha o porte de polo regional, concentrada no Centro e nos bairros de classe média, e é complementada pelas praças, pelos corredores urbanos e pelos espaços de lazer próximos ao Açude Trussu.',
 
+  academiasProximas: [
+    { nome: 'InovaFit Iguatu', detalhe: 'na Rua José de Alencar, no bairro Areias I' },
+  ],
+  academiasVerificadasEm: '2026-12-06',
+
   destaquesFitness: [
     'Polo regional do Centro-Sul cearense, com demanda fitness vinda também das cidades vizinhas.',
     'Açude Trussu e a área histórica da estação ferroviária como cenários de atividade ao ar livre.',
@@ -96,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Iguatu', url: 'https://iguatu.ce.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-06',
 };

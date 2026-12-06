@@ -75,9 +75,10 @@ export const cidade: Cidade = {
     'A oferta reúne academias e estúdios distribuídos pelos núcleos urbanos (Nova Marabá, Cidade Nova e Velha Marabá), complementada pelas orlas dos rios.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Marabá Cidade Nova', detalhe: 'na Av. Hiléia, na Cidade Nova' },
+    { nome: 'Smart Fit Marabá - Cidade Nova', detalhe: 'na Av. Hiléia, no bairro Amapá' },
     { nome: 'Selfit Shopping Partage Marabá', detalhe: 'na Transamazônica, na Nova Marabá' },
   ],
+  academiasVerificadasEm: '2026-12-06',
 
   destaquesFitness: [
     'Orla do Rio Tocantins como principal corredor de caminhada, corrida e ciclismo.',

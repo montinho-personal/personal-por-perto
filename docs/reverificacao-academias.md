@@ -1335,3 +1335,25 @@ Texto corrido (`mercado`): citava "redes nacionais (Smart Fit, Pratique, Tecfit)
 Saldo da leva: 4 entradas → 1 mantida, 3 removidas (nenhuma era academia com nome), 1 texto corrido corrigido. 60 cidades seguem na fila.
 
 Parte A do dia: **Teixeira de Freitas/BA** com 1 (Academia GeoFitness, Av. João Paulo II, Vila Caraipe — Wellhub dá o nº 578 e o TotalPass o 588, em frente ao Hospital Costa das Baleias; entra sem número). Recusadas por fonte única: Seven Fitness, Império Fit, TH Prime, Gil Academia Prime, Studio Duarte e Planet Fitness (só Wellhub); EM Fit e Arena Multtreino (só TotalPass). **Rio Paranaíba/MG** fica sem entradas: a Academia Stylo Fit (Rua Matutina, 230, Progresso) só aparece no Wellhub; as demais da busca são de Carmo do Paranaíba/MG e de Paranaíba/MS.
+
+### 06/12/2026 — leva 58 (rotina, Parte B: Salinópolis e Marabá)
+
+**Salinópolis/PA** — página mudou; a cidade fica **sem entradas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| "Estrutura pública da Orla do Maçarico" — "calçadão usado para caminhada, corrida e funcional" | **removida**: não é academia; a orla já está nos destaques da página | — |
+| "Academias locais" — "musculação no Centro, reforçadas na alta temporada" | **removida**: não é academia com nome | — |
+
+Texto corrido (`mercado`, `academias` e FAQ "onde treinar"): dizia que as academias se concentram "no Centro e no entorno da orla do Maçarico", sem fonte. Passou a falar só em "academias da cidade", sem localizar.
+
+**Marabá/PA** — página mudou (detalhe corrigido); **2 entradas mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Marabá Cidade Nova — "na Av. Hiléia, na Cidade Nova" | **mantida com detalhe corrigido**: a página oficial da unidade "Marabá - Cidade Nova" dá Avenida Hiléia, 6638, bairro **Amapá**, aberta. O nome passa ao da rede e o detalhe a "na Av. Hiléia, no bairro Amapá" | smartfit.com.br/academias/maraba-cidade-nova |
+| Selfit Shopping Partage Marabá — "na Transamazônica, na Nova Marabá" | **mantida**: a página oficial dá Rod. Transamazônica, Folha 30, Quadra 15, Lote 10, Nova Marabá, CEP 68507-445, com `under_construction: false`. O Wellhub dá o mesmo endereço | selfitacademias.com.br/matricula/shopping-partage-maraba |
+
+Saldo da leva: 4 entradas → 2 mantidas (1 com detalhe corrigido), 2 removidas (nenhuma era academia com nome), 1 texto corrido corrigido. 58 cidades seguem na fila.
+
+Parte A do dia: **Iguatu/CE** com 1 (InovaFit Iguatu, Rua José de Alencar, 01, Areias I — Wellhub e TotalPass com o mesmo endereço). Recusadas: InovaFit unidade II e O2 Academia (só Wellhub); Degraufit (o TotalPass dá R. Cel. José Jucá, 16, Alto do Juca, mas a página do Wellhub já não existe — fonte única); Lion Fit (só Wellhub). Smart Fit não tem unidade em Iguatu (a busca da rede leva a Juazeiro do Norte e a Mossoró). **Maranguape/CE** fica sem entradas: Greenlife Maranguape (R. Chicó Anísio, 200, Centro) e Academia Power Core 2 (Rod. Sen. Almir Pinto, 2229) só aparecem no Wellhub, e o site da Greenlife não abre aqui. O TotalPass não tem academia em Maranguape/CE: os resultados com esse nome são do bairro Maranguape, em Paulista/PE (A2 Fitness, Sou Top, Meta Fit, 7FIT). Smart Fit não tem unidade na cidade (a mais próxima é a do Shopping Pitaguary, em Maracanaú).
