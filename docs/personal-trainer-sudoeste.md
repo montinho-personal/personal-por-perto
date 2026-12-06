@@ -55,10 +55,10 @@ Evidência em `docs/pesquisas/2026-12-06-sudoeste/` (1 = personal, 2 = academia)
 - Bluefit Sudoeste: a página oficial não mostra endereço e exibe "avise-me na inauguração".
 - População: o PDAD do IPEDF não abre daqui.
 
-## Título e descrição — PROPOSTA (aguarda o Renato)
+## Título e descrição — aprovados pelo Renato e aplicados em 06/12/2026
 
 - **ATUAL:** "Personal Trainer no Sudoeste (Brasília): guia por perfil" / "Personal trainer no Sudoeste: o guia por perfil — servidor, família das quadras, 60+ e corredor do Parque da Cidade — com preços de Brasília."
-- **PROPOSTA:** "Personal Trainer no Sudoeste, Brasília: Preço, Studio e Academia" (60) / "Personal trainer no Sudoeste, em Brasília: preço da aula e do mês, studio ou academia, as Smart Fit do setor e o Parque da Cidade ao lado." (139)
+- **PROPOSTA:** "Personal Trainer no Sudoeste, Brasília: Preço, Studio e Academia" (64 caracteres; a proposta dizia 60 por erro de contagem) / "Personal trainer no Sudoeste, em Brasília: preço da aula e do mês, studio ou academia, as Smart Fit do setor e o Parque da Cidade ao lado." (139)
 - **MOTIVO:** o texto deixou de ser "por perfil", então a descrição atual promete o que a página não tem mais. A proposta põe "Brasília" e "preço" no título, como na busca que já aparece ("personal no sudoeste em brasilia"), e traz "studio" e "academia" do autocompletar.
 
 ## Pendência anotada para a revisão da página de Brasília
