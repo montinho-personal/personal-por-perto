@@ -1,0 +1,279 @@
+---
+/**
+ * Vila Luzita (Santo André) — leva 13 de bairros, 06/12/2026, a pedido do
+ * Renato. Primeiro bairro de Santo André no portal: a cidade teve 404
+ * impressões em 28 dias e nenhum bairro, e o Google completa "academia
+ * santo andre" com "vila luzita" (o autocompletar de "personal trainer
+ * santo andre" não traz bairro).
+ *
+ * Pesquisa no SerpApi em 06/12/2026 (celular, Santo André), registrada em
+ * docs/pesquisas/2026-12-06-bairros-leva-13/: "personal trainer vila
+ * luzita" (PAA de valor; orgânicos de Instagram e diretórios, nenhuma
+ * página do bairro) e "academia vila luzita santo andre" (autocompletar
+ * Evoque, Panobianco, Revigora, Dynamic, Objetivo, Smart, Status, Froes).
+ *
+ * Fontes conferidas em 06/12/2026: IBGE, Censo 2022, tabela 9923 (Vila
+ * Luzita: 4.621 moradores no recorte de bairro); Prefeitura de Santo André
+ * — 22/07/2022: praça e boxes na esquina das avenidas Capitão Mário Toledo
+ * de Camargo e São Bernardo do Campo, junto ao terminal "por onde passam 40
+ * mil pessoas por dia", "principal polo comercial da região"; 22/11/2020:
+ * UPA Vila Luzita, a maior da cidade, 24 horas; 03/03/2022: Avenida
+ * Capitão Mário Toledo de Camargo com asfalto novo em toda a extensão.
+ * Smart Fit Vila Luzita, página oficial: Rua Alcides Maia, 51, aberta.
+ * Fora: Panobianco Vila Luzita (endereço sem segunda fonte; a página da
+ * rede não abriu), Evoque Vila Luzita (anunciava inauguração; sem
+ * confirmação de abertura), demais academias do autocompletar (sem fonte).
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  {
+    url: '/personal-trainer/santo-andre-sp/',
+    titulo: 'Personal trainer em Santo André',
+    descricao: 'O guia da cidade: preços, formatos de atendimento e onde treinar.',
+    tipo: 'Cidade',
+  },
+  {
+    url: '/guias/personal-trainer-a-domicilio/',
+    titulo: 'Personal trainer a domicílio',
+    descricao: 'Como funciona o treino em casa, com equipamento portátil.',
+    tipo: 'Guia',
+  },
+  {
+    url: '/guias/quanto-custa-personal-trainer/',
+    titulo: 'Quanto custa um personal trainer',
+    descricao: 'O que se paga por sessão e por pacote, e o que muda o valor.',
+    tipo: 'Guia',
+  },
+];
+
+const path = '/personal-trainer-vila-luzita';
+const atualizadoEm = '2026-12-06';
+const crumbs = crumbsBairro('personal-trainer-vila-luzita');
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer na Vila Luzita, em Santo André?',
+    resposta:
+      'A referência de Santo André vai de R$ 70 a R$ 150 pela aula avulsa e de R$ 340 a R$ 880 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 170 e R$ 420 por mês. O formato — academia, em casa ou online — e o deslocamento do profissional são o que mais mexe no valor.',
+  },
+  {
+    pergunta: 'Quanto custa 1 hora de personal trainer em Santo André?',
+    resposta:
+      'A aula avulsa, que costuma durar cerca de uma hora, vai de R$ 70 a R$ 150 em Santo André. É a forma mais cara por sessão; no pacote mensal, o valor por aula cai. A avulsa serve melhor para uma avaliação ou para conhecer o profissional antes de fechar o mês.',
+  },
+  {
+    pergunta: 'Tem Smart Fit na Vila Luzita?',
+    resposta:
+      'Tem: a Smart Fit Vila Luzita fica na Rua Alcides Maia, 51, segundo a página oficial da rede, e está aberta. O bairro tem outras academias, mas só citamos as que conseguimos confirmar em fonte oficial ou em duas fontes com o mesmo endereço. Se for treinar com personal na academia, confirme antes a regra da unidade para profissional externo.',
+  },
+  {
+    pergunta: 'Vale a pena pagar personal trainer?',
+    resposta:
+      'Vale para quem está começando, voltando depois de uma pausa, tem um objetivo com prazo ou não consegue manter a constância sozinho: o profissional ajusta carga, corrige a execução e cobra a presença. Para quem já treina com autonomia, um meio-termo é fechar uma ou duas sessões por semana, ou o acompanhamento online, e fazer o resto sozinho.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora na Vila Luzita?',
+    resposta:
+      'Funciona bem quando o treino já tem onde acontecer — numa academia do bairro ou em casa. No online, o profissional monta e ajusta o programa à distância e acompanha pela execução que você grava, e o valor fica abaixo do presencial: em Santo André, de R$ 170 a R$ 420 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer Vila Luzita, Santo André: Preço e Academia';
+const description =
+  'Personal trainer na Vila Luzita, em Santo André: preço por aula, por mês e online, a Smart Fit do bairro e como encaixar o treino no caminho do terminal.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Santo André</p>
+    <h1>Personal trainer na Vila Luzita, em Santo André: o treino no caminho de quem passa pelo terminal</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      Pelo terminal da Vila Luzita passam 40 mil pessoas por dia, segundo a
+      Prefeitura de Santo André, que chama o entorno de "principal polo
+      comercial da região". No recorte de bairro do IBGE, a Vila Luzita tem
+      4.621 moradores (Censo 2022) — mas o nome batiza uma região inteira,
+      que usa o bairro para pegar ônibus, comprar e ser atendida.
+    </p>
+
+    <p class="lead">
+      Para quem mora ou passa por aqui, o treino que dura é o que cabe no
+      caminho. Abaixo, como montar isso com um <strong>personal
+      trainer</strong>.
+    </p>
+
+    <div class="prose">
+      <h2>O treino que cabe no trajeto</h2>
+      <p>
+        Quem depende do terminal tem a rotina marcada pelo horário do ônibus.
+        O personal ajuda quando monta a semana em torno disso:
+      </p>
+      <ul>
+        <li>
+          <strong>Antes do trabalho:</strong> sessão cedo, na academia perto
+          do terminal, e o resto do dia livre.
+        </li>
+        <li>
+          <strong>Na volta:</strong> treino no fim da tarde, antes de chegar
+          em casa — quem passa em casa primeiro costuma não sair de novo.
+        </li>
+        <li>
+          <strong>Fim de semana:</strong> a sessão mais longa, com tempo para
+          avaliar a evolução e ajustar a carga.
+        </li>
+      </ul>
+      <p>
+        Duas sessões acompanhadas e uma feita sozinho, com o plano do
+        profissional, já sustentam o ganho de força para quem está começando.
+      </p>
+
+      <h2>Academia na Vila Luzita</h2>
+      <p>
+        A <strong>Smart Fit Vila Luzita</strong> fica na Rua Alcides Maia,
+        51, segundo a página oficial da rede, e está aberta. O bairro tem
+        outras academias — o Google completa a busca com vários nomes —, mas
+        aqui só entram as que conseguimos confirmar em fonte oficial ou em
+        duas fontes com o mesmo endereço.
+      </p>
+      <p>
+        Na academia, você paga a mensalidade e combina o personal à parte.
+        Cada unidade tem a sua regra para profissional externo — confirme
+        antes de fechar.
+      </p>
+
+      <h2>Em casa</h2>
+      <p>
+        Para quem chega tarde ou não quer depender da academia, uma sala ou
+        uma garagem comportam um treino completo de força com halteres,
+        elástico e colchonete, e o profissional leva o que faltar. O guia de{' '}
+        <a href="/guias/personal-trainer-a-domicilio/">personal trainer a
+        domicílio</a> mostra como funciona.
+      </p>
+
+      <h2>Quanto custa personal trainer na Vila Luzita</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/santo-andre-sp/">personal trainer em
+        Santo André</a>, vai de R$ 70 a R$ 150 pela aula avulsa e de R$ 340
+        a R$ 880 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 170 e R$ 420 por mês.
+      </p>
+
+      <p>
+        Para fazer a conta com o seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>. Somar a mensalidade da academia às sessões
+        acompanhadas — e não fechar sessão em todos os dias de treino — é o
+        jeito mais simples de fazer o acompanhamento caber no orçamento.
+      </p>
+
+      <ContextualCta path={path} localidade="na Vila Luzita" assunto={title} posicao="meio" />
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+
+      <p>
+        Na Vila Luzita, pergunte também em que horário ele atende — cedo e
+        no fim da tarde são os mais disputados — e se já trabalha na
+        academia em que você quer treinar.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer na Vila Luzita, em Santo André" />
+
+    <ContextualCta path={path} localidade="na Vila Luzita" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-vila-luzita"
+    guias={[
+      { url: '/guias/personal-trainer-a-domicilio/', texto: 'o atendimento em casa, com equipamento portátil' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+</style>
