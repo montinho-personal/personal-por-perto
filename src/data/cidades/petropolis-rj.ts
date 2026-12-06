@@ -130,5 +130,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Petrópolis', url: 'https://www.petropolis.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-06',
 };

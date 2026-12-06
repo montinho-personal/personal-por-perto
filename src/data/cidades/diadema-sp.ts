@@ -118,7 +118,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Diadema', url: 'https://www.diadema.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-27',
+  atualizadoEm: '2026-12-06',
   capaArte: {
     src: '/capas-cidade/diadema-sp.webp',
     w: 1200,
