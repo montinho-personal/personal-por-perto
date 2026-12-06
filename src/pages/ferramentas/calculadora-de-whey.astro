@@ -64,6 +64,7 @@ import {
   diasQueDura,
   doses,
   formataDoses,
+  faltaExibida,
   formataFalta,
   formataInteiro,
   formataPct,
@@ -74,7 +75,7 @@ import {
 } from '../../lib/nutricao/whey';
 
 const path = '/ferramentas/calculadora-de-whey';
-const atualizadoEm = '2026-10-01';
+const atualizadoEm = '2026-12-06';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -122,7 +123,7 @@ const faqs = [
   },
   {
     pergunta: 'Quantas gramas de whey uma pessoa de 70 kg deve tomar?',
-    resposta: `Depende do que ela já come. Com ${PESO_PADRAO} kg treinando para ganhar músculo, a meta é ${EX_META} g de proteína por dia. Com ${JA_COME_PADRAO} g na comida, faltam ${formataFalta(EX.faltaMin, EX.faltaMax)} g — ${faixaDoses(EX)} doses de ${PROTEINA_DOSE_PADRAO} g. Com 120 g na comida, o mínimo já está batido e o whey vira opcional. Sem comer proteína nenhuma, seriam ${faixaDoses(EX_ZERO)} doses — e aí o problema é o prato, não o pote.`,
+    resposta: `Depende do que ela já come. Com ${PESO_PADRAO} kg treinando para ganhar músculo, a meta é ${EX_META} g de proteína por dia. Com ${JA_COME_PADRAO} g na comida, faltam ${faltaExibida(EX)} g — ${faixaDoses(EX)} doses de ${PROTEINA_DOSE_PADRAO} g. Com 120 g na comida, o mínimo já está batido e o whey vira opcional. Sem comer proteína nenhuma, seriam ${faixaDoses(EX_ZERO)} doses — e aí o problema é o prato, não o pote.`,
   },
   {
     pergunta: 'Quantos scoops de whey tomar por dia?',
@@ -138,11 +139,11 @@ const faqs = [
   },
   {
     pergunta: 'Quanto de whey tomar por dia para emagrecer?',
-    resposta: `A faixa de proteína para emagrecer preservando músculo é de 1,2 a 2,0 g por kg por dia, junto com treino de força. O whey entra no que a comida não cobre: com 80 kg e 70 g de proteína no prato, faltam ${formataFalta(EX_EMAGRECER.faltaMin, EX_EMAGRECER.faltaMax)} g — ${faixaDoses(EX_EMAGRECER)} doses. Whey não emagrece por si: ajuda a manter a proteína alta com poucas calorias quando a dieta aperta. ${NOTA_CALORIAS}`,
+    resposta: `A faixa de proteína para emagrecer preservando músculo é de 1,2 a 2,0 g por kg por dia, junto com treino de força. O whey entra no que a comida não cobre: com 80 kg e 70 g de proteína no prato, faltam ${faltaExibida(EX_EMAGRECER)} g — ${faixaDoses(EX_EMAGRECER)} doses. Whey não emagrece por si: ajuda a manter a proteína alta com poucas calorias quando a dieta aperta. ${NOTA_CALORIAS}`,
   },
   {
     pergunta: 'Quanto de whey tomar por dia tomando Mounjaro?',
-    resposta: `A diretriz de 2025 para quem usa remédio da classe GLP-1 indica 1,2 a 1,6 g de proteína por kg de peso saudável para a altura, não do peso atual. Com 110 kg e 1,65 m, a conta usa ${pesoSaudavel165} kg e dá ${formataFaixaGramas(EX_GLP1.meta.gramasMin, EX_GLP1.meta.gramasMax)} g por dia; com 50 g na comida, faltam ${formataFalta(EX_GLP1.faltaMin, EX_GLP1.faltaMax)} g — ${faixaDoses(EX_GLP1)} doses. Com o apetite reduzido, o shake costuma ser a parte fácil de encaixar. O ajuste é com o médico e o nutricionista.`,
+    resposta: `A diretriz de 2025 para quem usa remédio da classe GLP-1 indica 1,2 a 1,6 g de proteína por kg de peso saudável para a altura, não do peso atual. Com 110 kg e 1,65 m, a conta usa ${pesoSaudavel165} kg e dá ${formataFaixaGramas(EX_GLP1.meta.gramasMin, EX_GLP1.meta.gramasMax)} g por dia; com 50 g na comida, faltam ${faltaExibida(EX_GLP1)} g — ${faixaDoses(EX_GLP1)} doses. Com o apetite reduzido, o shake costuma ser a parte fácil de encaixar. O ajuste é com o médico e o nutricionista.`,
   },
   {
     pergunta: 'Tomar whey todo dia engorda?',
@@ -295,7 +296,7 @@ const schema = [
           <dl class="wy-detalhes">
             <div><dt>Meta do dia</dt><dd class="wy-d-meta">{EX_META} g</dd></div>
             <div><dt>Já na comida</dt><dd class="wy-d-come">{JA_COME_PADRAO} g</dd></div>
-            <div><dt>Falta</dt><dd class="wy-d-falta">{formataFalta(EX.faltaMin, EX.faltaMax)} g</dd></div>
+            <div><dt>Falta</dt><dd class="wy-d-falta">{faltaExibida(EX)} g</dd></div>
           </dl>
 
           <p class="wy-nota wy-nota-ajustado" hidden>{NOTA_PESO_AJUSTADO}</p>
@@ -380,11 +381,11 @@ const schema = [
           força, {EX_META} g. Segundo, quanto você já come: ovo no café, frango no almoço, carne no
           jantar, o feijão de todo dia. Terceiro, a diferença dividida pela proteína de uma dose do seu
           rótulo. Com {JA_COME_PADRAO} g no prato e {PROTEINA_DOSE_PADRAO} g por dose, faltam{' '}
-          {formataFalta(EX.faltaMin, EX.faltaMax)} g: <strong>{faixaDoses(EX)} doses por dia</strong>.
+          {faltaExibida(EX)} g: <strong>{faixaDoses(EX)} doses por dia</strong>.
         </p>
         <p>
           A parte do meio muda tudo. Com 120 g no prato, a mesma pessoa já bate o mínimo da faixa e o
-          whey vira opcional ({faixaDoses(EX_TOPO)} dose para chegar ao topo, se quiser). Sem comer
+          whey vira opcional (até {EX_TOPO.dosesMax} {EX_TOPO.dosesMax === 1 ? 'dose' : 'doses'} para chegar ao topo, se quiser). Sem comer
           proteína nenhuma, seriam {faixaDoses(EX_ZERO)} doses — um número que a calculadora mostra, mas
           lê do jeito certo: o problema é o prato, não o pote.
         </p>
@@ -434,7 +435,7 @@ const schema = [
           Para emagrecer preservando músculo, a faixa é de 1,2 a 2,0 g de proteína por kg, junto com
           treino de força. O whey não emagrece: ajuda a manter a proteína alta gastando poucas calorias
           quando a dieta aperta. Com 80 kg e 70 g no prato, faltam{' '}
-          {formataFalta(EX_EMAGRECER.faltaMin, EX_EMAGRECER.faltaMax)} g — {faixaDoses(EX_EMAGRECER)}{' '}
+          {faltaExibida(EX_EMAGRECER)} g — {faixaDoses(EX_EMAGRECER)}{' '}
           doses. {NOTA_CALORIAS}
         </p>
         <p>
@@ -442,7 +443,7 @@ const schema = [
           é diferente: a diretriz de 2025 dá a faixa (1,2 a 1,6 g/kg) por quilo de peso saudável para a
           altura, não do peso atual. Com 110 kg e 1,65 m, a meta usa {pesoSaudavel165} kg e fica em{' '}
           {formataFaixaGramas(EX_GLP1.meta.gramasMin, EX_GLP1.meta.gramasMax)} g; com 50 g no prato,
-          faltam {formataFalta(EX_GLP1.faltaMin, EX_GLP1.faltaMax)} g — {faixaDoses(EX_GLP1)} doses. Com
+          faltam {faltaExibida(EX_GLP1)} g — {faixaDoses(EX_GLP1)} doses. Com
           o apetite reduzido pelo remédio, o shake costuma ser a parte fácil de encaixar; o treino que
           protege o músculo está no guia de{' '}
           <a href="/mounjaro-e-treino/como-evitar-perda-de-massa-muscular/">como evitar perda de massa

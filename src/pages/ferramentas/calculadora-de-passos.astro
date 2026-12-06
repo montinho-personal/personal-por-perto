@@ -64,7 +64,7 @@ import {
 } from '../../lib/caminhada/passos';
 
 const path = '/ferramentas/calculadora-de-passos';
-const atualizadoEm = '2026-10-14';
+const atualizadoEm = '2026-12-06';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -137,7 +137,7 @@ const faqs = [
   },
   {
     pergunta: 'Quantos passos devo dar para perder 1 kg?',
-    resposta: `Não existe um número: 1 kg de peso não corresponde a uma quantidade fixa de passos. Na conta teórica, ${formataPassos(10000)} passos a mais por dia somariam a energia de 1 kg de gordura (${formataPassos(KCAL_POR_KG_GORDURA)} kcal) em uns ${DIAS_1KG} dias para quem pesa 70 kg — mas o corpo compensa parte do gasto, e em estudos com programas de caminhada a perda média foi de cerca de 1,3 kg em 16 semanas. O que decide é o balanço do dia inteiro, alimentação incluída.`,
+    resposta: `Não existe um número: 1 kg de peso não corresponde a uma quantidade fixa de passos. Na conta teórica, ${formataPassos(10000)} passos a mais por dia somariam a energia de 1 kg de gordura (${formataPassos(KCAL_POR_KG_GORDURA)} kcal) em uns ${DIAS_1KG} dias para quem pesa 70 kg — mas o corpo compensa parte do gasto, e em estudos com programas de caminhada a perda média foi de cerca de 1,3 kg, em programas de 4 semanas a 1 ano (16 semanas na mediana). O que decide é o balanço do dia inteiro, alimentação incluída.`,
   },
   {
     pergunta: 'É bom dar 5 mil passos por dia? E 3 mil?',
@@ -538,7 +538,7 @@ const urlCompartilhar = new URL(`${path}/`, site.dominio).href;
         </p>
         <p>
           Na prática, numa revisão de programas só de caminhada com contador de passos, sem dieta, a perda
-          média foi de cerca de 1,3 kg em 16 semanas. Os passos ajudam porque somam gasto todos os dias sem
+          média foi de cerca de 1,3 kg, em programas de 4 semanas a 1 ano (16 semanas na mediana). Os passos ajudam porque somam gasto todos os dias sem
           cansar a ponto de atrapalhar o resto da rotina — esse movimento do dia a dia, fora do treino, é o
           que a fisiologia chama de NEAT. O resultado no peso, porém, depende do balanço do dia inteiro,
           alimentação incluída, e a musculação é o que segura a massa magra no processo.

@@ -233,6 +233,18 @@ export const porRefeicaoGkg = (pesoKg: number): number => proteina(pesoKg, 170, 
 
 export const formataDoses = (min: number, max: number): string => (min === max ? `${min}` : `${min} a ${max}`);
 
+/**
+ * O que falta, como o leitor confere: a meta mostrada (arredondada de 5 em 5 g)
+ * menos o que ele já come. "Faixa de 110 a 155 g, 90 g no prato" → "20 a 65 g",
+ * não os 22 a 64 g da meta sem arredondar (auditoria de 06/12/2026). As doses
+ * continuam saindo da conta exata.
+ */
+export const faltaExibida = (d: Doses): string => {
+  const min = Math.max(0, arredondaGramas(d.meta.gramasMin) - Math.round(d.jaCome));
+  const max = Math.max(0, arredondaGramas(d.meta.gramasMax) - Math.round(d.jaCome));
+  return min === max ? `${min}` : `${min} a ${max}`;
+};
+
 export const formataFalta = (min: number, max: number): string =>
   Math.round(min) === Math.round(max) ? `${Math.round(min)}` : `${Math.round(min)} a ${Math.round(max)}`;
 
@@ -253,12 +265,12 @@ export function fraseDoses(d: Doses): string {
     case 'fecha':
       return `Com ${come} g de proteína na comida, você já passa do topo da sua faixa, ${faixa} g por dia. Hoje não falta nada para o pó cobrir: whey é opcional.`;
     case 'topo':
-      return `Com ${come} g na comida, você já bate o mínimo da sua faixa (${faixa} g por dia). Para chegar ao topo faltam até ${Math.round(d.faltaMax)} g — ${d.dosesMax} ${plural(d.dosesMax, 'dose', 'doses')} de ${dose} de proteína ${plural(d.dosesMax, 'cobre', 'cobrem')} isso, se você quiser.`;
+      return `Com ${come} g na comida, você já bate o mínimo da sua faixa (${faixa} g por dia). Para chegar ao topo faltam até ${Math.max(0, arredondaGramas(d.meta.gramasMax) - come)} g — ${d.dosesMax} ${plural(d.dosesMax, 'dose', 'doses')} de ${dose} de proteína ${plural(d.dosesMax, 'cobre', 'cobrem')} isso, se você quiser.`;
     case 'falta':
-      return `Faltam ${formataFalta(d.faltaMin, d.faltaMax)} g para a sua faixa de ${faixa} g por dia. Em doses com ${dose} de proteína, são ${formataDoses(d.dosesMin, d.dosesMax)} ${plural(d.dosesMax, 'dose', 'doses')} por dia.`;
+      return `Faltam ${faltaExibida(d)} g para a sua faixa de ${faixa} g por dia. Em doses com ${dose} de proteína, são ${formataDoses(d.dosesMin, d.dosesMax)} ${plural(d.dosesMax, 'dose', 'doses')} por dia.`;
     case 'muitas':
       return (
-        `Faltam ${formataFalta(d.faltaMin, d.faltaMax)} g para a sua faixa de ${faixa} g por dia: seriam ${formataDoses(d.dosesMin, d.dosesMax)} doses de ${dose}. ` +
+        `Faltam ${faltaExibida(d)} g para a sua faixa de ${faixa} g por dia: seriam ${formataDoses(d.dosesMin, d.dosesMax)} doses de ${dose}. ` +
         (d.glp1
           ? 'Com o apetite reduzido pelo remédio, o shake costuma ser a parte fácil de encaixar — mesmo assim, um número assim é para conversar com o nutricionista, não para resolver só com pó.'
           : `Mais de ${DOSES_TETO} doses por dia é sinal de que a comida está curta, não de que falta pó: vale olhar o prato antes do pote.`)

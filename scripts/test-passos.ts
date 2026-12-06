@@ -204,5 +204,13 @@ console.log('\nHistórico (fase 2)');
   ok(comparaSemanas(ant.slice(0, 1), atu) === null, 'um dia só não vira tendência');
 }
 
+// Auditoria de 06/12/2026: Richardson 2008 tem programas de 4 semanas a 1 ano (mediana de 16);
+// a página dizia "1,3 kg em 16 semanas".
+{
+  const { readFileSync } = await import('node:fs');
+  const pg = readFileSync(new URL('../src/pages/ferramentas/calculadora-de-passos.astro', import.meta.url), 'utf8');
+  ok(!pg.includes('1,3 kg em 16 semanas') && pg.includes('16 semanas na mediana'), 'Richardson 2008: duração dita como faixa, com a mediana de 16 semanas');
+}
+
 console.log(falhas ? `\n✗ ${falhas} falha(s)` : '\n✓ tudo certo');
 process.exit(falhas ? 1 : 0);

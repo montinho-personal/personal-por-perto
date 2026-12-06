@@ -42,6 +42,7 @@ import {
   doses,
   entre,
   formataDoses,
+  faltaExibida,
   formataFalta,
   formataInteiro,
   formataPct,
@@ -162,7 +163,7 @@ export function iniciarCalculadoraWhey(): void {
     set(saidaDoses, '.wy-frase', fraseDoses(d));
     set(saidaDoses, '.wy-d-meta', `${formataFaixaGramas(d.meta.gramasMin, d.meta.gramasMax)} g`);
     set(saidaDoses, '.wy-d-come', `${Math.round(d.jaCome)} g`);
-    set(saidaDoses, '.wy-d-falta', `${formataFalta(d.faltaMin, d.faltaMax)} g`);
+    set(saidaDoses, '.wy-d-falta', `${faltaExibida(d)} g`);
     set(saidaDoses, '.wy-nota-perfil', perfil(d.meta.idPerfil).nota);
     const ajustado = saidaDoses.querySelector<HTMLElement>('.wy-nota-ajustado');
     if (ajustado) ajustado.hidden = !d.meta.pesoTotalSuperestima;

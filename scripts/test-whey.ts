@@ -20,6 +20,7 @@ import {
   custo,
   diasQueDura,
   doses,
+  faltaExibida,
   entre,
   formataDoses,
   formataReais,
@@ -104,6 +105,17 @@ ok(perto(porRefeicaoGkg(70), 28, 1e-9), 'por refeição, 0,4 g/kg: 28 g para 70 
 ok(NOTA_SEM_DOSE_POR_KG.includes('Não existe dose de whey por quilo'), 'a nota diz que não existe dose por kg');
 ok(entre(24, 1, 100) && !entre(0, 1, 100) && !entre(null, 1, 100), 'validação de faixa');
 ok(FONTES.length === 5 && FONTES.some((f) => f.rotulo.includes('TACO')), 'cinco referências, com a TACO');
+
+// Auditoria de 06/12/2026: "Faltam 22 a 64 g para a sua faixa de 110 a 155 g" — a conta
+// do leitor dá 20 a 65. O que falta passa a sair da meta mostrada; as doses, da conta exata.
+{
+  const d = doses(70, 170, 'forca', 90, 24);
+  ok(faltaExibida(d) === '20 a 65', `70 kg, força, 90 g no prato: falta mostrada 20 a 65 g (deu ${faltaExibida(d)})`);
+  ok(d.dosesMin === 1 && d.dosesMax === 3, '  as doses continuam 1 a 3');
+  ok(fraseDoses(d).startsWith('Faltam 20 a 65 g para a sua faixa de 110 a 155 g'), '  a frase bate com a faixa mostrada');
+  ok(faltaExibida(doses(80, 170, 'emagrecer', 70, 24)) === '25 a 90', '80 kg, emagrecer, 70 g: 25 a 90 g');
+  ok(faltaExibida(doses(110, 165, 'glp1', 50, 24)) === '30 a 60', 'GLP-1, 110 kg, 1,65 m, 50 g: 30 a 60 g');
+}
 
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
 process.exit(falhas ? 1 : 0);
