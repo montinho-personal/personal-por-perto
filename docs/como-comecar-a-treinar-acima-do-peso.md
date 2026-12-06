@@ -34,7 +34,7 @@ Europe PMC, PMID 15986358).
 | PAA "O que não comer quando se faz academia?" | ✖ não recomendo: alimentação é com nutricionista |
 | PAA "Como o anatoly é tão forte?" | ✖ não recomendo: meme/pessoa |
 
-**Título (proposta, aguarda o Renato):**
+**Título — APROVADO pelo Renato em 06/12/2026 ("Pode agir"), aplicada a PROPOSTA:**
 - ATUAL: "Como começar a treinar estando acima do peso" (44)
 - PROPOSTA: "Treino para Obesos Iniciantes: Como Começar com Segurança" (57)
 - MOTIVO: o autocompletar da secundária é todo "treino para obeso(s)"; o título atual

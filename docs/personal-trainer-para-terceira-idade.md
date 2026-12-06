@@ -32,9 +32,10 @@ PMC9523684, texto completo); OMS 2020 (PMC7719906).
 | Outras "personal dos avós" | ✖ não recomendo: nome de perfil |
 | IA (estúdios, nomes, telefones, registro) | ✖ regra do site |
 
-**Título (proposta, aguarda o Renato):**
+**Título — APROVADO pelo Renato em 06/12/2026 ("Pode agir") e aplicado:**
 - ATUAL: "Personal trainer para terceira idade: como escolher (2026)" (57)
 - PROPOSTA: "Personal Trainer para Idosos: Como Escolher e Treinar em Casa" (59)
+- APLICADO: "Personal Trainer para Idosos: Como Escolher e Treino em Casa" (60) — a proposta tinha 61 caracteres (contei errado, 59); "Treinar" virou "Treino" para caber no limite.
 - MOTIVO: a busca é "personal trainer para idosos" (o autocompletar não usa "terceira
   idade"), "em casa" é a variação mais forte; e o "(2026)" envelhece em janeiro.
 
