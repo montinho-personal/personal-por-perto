@@ -1,0 +1,95 @@
+{
+ "busca": "academia medeiros jundiai",
+ "data": "2026-12-06",
+ "aparelho": "mobile",
+ "local": "Jundiai,State of Sao Paulo,Brazil",
+ "autocompletar": {
+  "busca": "academia medeiros jundiai",
+  "sugestoes": [
+   "academia bairro medeiros jundiai",
+   "academia medeiros jundiaí",
+   "academia medeiros neto"
+  ]
+ },
+ "pessoas_tambem_perguntam": [
+  "Qual o valor da mensalidade da academia do Sesc?",
+  "Pode ir 2x no dia na Smart Fit?",
+  "Qual é a nova academia em Jundiaí?",
+  "O bairro Medeiros em Jundiaí é bom?"
+ ],
+ "outras_pesquisas": [
+  "Beta Fit Medeiros",
+  "Academia new life medeiros",
+  "New life academia jundiaí",
+  "Academia Beta Fit",
+  "Academia beta fit unidade medeiros fotos",
+  "Beta Fit itupeva"
+ ],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Academia Beta Fit - Unidade Medeiros",
+   "tipo": "Sala de fitness"
+  },
+  {
+   "titulo": "BetaFit Academia - Medeiros",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Planer Fit Academia",
+   "tipo": "Academia"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academia Beta FIT (@betafit_medeiros)",
+   "endereco": "https://www.instagram.com/betafit_medeiros/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Betafit Academia - Jundiaí",
+   "endereco": "https://wellhub.com/pt-br/search/partners/betafit-academia-medeiros-jundiai/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "New Life Fit (@newlifefit__) · Jundiaí, SP",
+   "endereco": "https://www.instagram.com/newlifefit__/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "ACC STUDIO PILATES - Medeiros - Jundiaí",
+   "endereco": "https://www.gurupass.com.br/detalhes-da-academia/acc-studio-pilates/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "BetaFit Academia - Medeiros | Jundiaí SP",
+   "endereco": "https://www.facebook.com/betafitmedeiros/?locale=pt_BR"
+  },
+  {
+   "posicao": 6,
+   "titulo": "PLANER FIT - Medeiros",
+   "endereco": "https://wellhub.com/pt-br/search/partners/planer-fit/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Planer Fit (@planerfitacademia) · Jundiaí, SP",
+   "endereco": "https://www.instagram.com/planerfitacademia/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Academias em Jundiaí - SP | Encontre a Smart Fit mais próxima",
+   "endereco": "https://www.smartfit.com.br/academias/jundiai-hortolandia"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Venha conhecer a Academia New Life Fit . Ampla variedade de aparelhos para ...",
+   "endereco": "https://www.instagram.com/reel/DMEJIaGJiwj/"
+  },
+  {
+   "posicao": 10,
+   "titulo": "CROSSFIT MEDEIROS na TotalPass",
+   "endereco": "https://totalpass.com/br/academias/crossfit-medeiros-c54fb703-cc0a-48fd-b061-be11f6749603/"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+---
+/**
+ * Medeiros (Jundiaí) — leva 14 de bairros, 06/12/2026, a pedido do Renato
+ * ("vai pela reserva", no lugar da Zona 7 de Maringá, que ficou sem fonte
+ * oficial acessível). Primeiro bairro de Jundiaí no portal: a cidade teve
+ * 271 impressões em 28 dias e nenhum bairro, e o Google completa "personal
+ * trainer jundiai" com "medeiros" — único bairro na lista.
+ *
+ * Pesquisa no SerpApi em 06/12/2026 (celular, Jundiaí), registrada em
+ * docs/pesquisas/2026-12-06-bairros-leva-14/: "personal trainer medeiros
+ * jundiai" (PAA: 1 mês, vale a pena; visão de IA lista academias do bairro
+ * citando Treinar.me, Loqal e fichas do Google; orgânicos de diretório) e
+ * "academia medeiros jundiai" (PAA "O bairro Medeiros em Jundiaí é bom?";
+ * outras pesquisas Beta Fit e New Life).
+ *
+ * Fontes conferidas em 06/12/2026: IBGE, Censo 2022, tabela 9923 (Medeiros:
+ * 14.151 moradores, 8º de 73 bairros); Prefeitura de Jundiaí — Medeiros na
+ * Região Oeste (notícias de 14/08 e 12/09/2022); Complexo Esportivo Léo
+ * Pereira Lemos Nogueira, no Medeiros/Jardim Sarapiranga: gramado do campo
+ * trocado (2022/2024), quadra poliesportiva entregue inacabada e reformada
+ * em 2025 (redes, grades, portão, bebedouros, iluminação; banheiros como
+ * próximo passo), espaço infantil. Academia com duas fontes (Wellhub +
+ * TotalPass, mesmo endereço): Planer Fit, Av. Francisco Nobre, 1031.
+ * Smart Fit: nenhuma unidade no Medeiros (página oficial de Jundiaí).
+ * Fora: Beta Fit (só Wellhub e mapa, com dois endereços na Av. Reynaldo
+ * Porcari), New Life Fit (o TotalPass com esse nome é de Eunápolis/BA),
+ * CrossFit Medeiros (o Wellhub põe no Distrito Industrial), ginásio do
+ * complexo (notícia de 2024 o dava como "quase entregue"; sem confirmação).
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  {
+    url: '/personal-trainer/jundiai-sp/',
+    titulo: 'Personal trainer em Jundiaí',
+    descricao: 'O guia da cidade: preços, formatos de atendimento e onde treinar.',
+    tipo: 'Cidade',
+  },
+  {
+    url: '/guias/personal-trainer-a-domicilio/',
+    titulo: 'Personal trainer a domicílio',
+    descricao: 'Como funciona o treino em casa, com equipamento portátil.',
+    tipo: 'Guia',
+  },
+  {
+    url: '/guias/quanto-custa-personal-trainer/',
+    titulo: 'Quanto custa um personal trainer',
+    descricao: 'O que se paga por sessão e por pacote, e o que muda o valor.',
+    tipo: 'Guia',
+  },
+];
+
+const path = '/personal-trainer-medeiros-jundiai';
+const atualizadoEm = '2026-12-06';
+const crumbs = crumbsBairro('personal-trainer-medeiros-jundiai');
+
+const ficha = [
+  { item: 'Moradores', valor: '14.151 (Censo 2022), o 8º bairro mais populoso de 73', fonte: 'IBGE' },
+  { item: 'Região', valor: 'Oeste de Jundiaí', fonte: 'Prefeitura' },
+  { item: 'Espaço público de esporte', valor: 'Complexo Esportivo Léo Pereira Lemos Nogueira: campo, quadra poliesportiva reformada em 2025 e espaço infantil', fonte: 'Prefeitura' },
+  { item: 'Academia confirmada', valor: 'Planer Fit, na Av. Francisco Nobre, 1031', fonte: 'Wellhub e TotalPass' },
+  { item: 'Smart Fit no bairro', valor: 'nenhuma unidade', fonte: 'Smart Fit' },
+];
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer no Medeiros, em Jundiaí?',
+    resposta:
+      'A referência de Jundiaí vai de R$ 85 a R$ 195 pela aula avulsa e de R$ 420 a R$ 1.150 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 190 e R$ 480 por mês. O formato — academia, em casa ou online — e o deslocamento do profissional são o que mais mexe no valor.',
+  },
+  {
+    pergunta: 'Quanto custa 1 mês de personal trainer em Jundiaí?',
+    resposta:
+      'O pacote mensal vai de R$ 420 a R$ 1.150 em Jundiaí, com 2 a 3 sessões por semana. A diferença entre a ponta de baixo e a de cima vem do número de sessões, da duração, do formato e da experiência do profissional. No online, o mês fica entre R$ 190 e R$ 480.',
+  },
+  {
+    pergunta: 'O bairro Medeiros é bom para treinar?',
+    resposta:
+      'Tem o básico perto de casa: o Complexo Esportivo Léo Pereira Lemos Nogueira, com campo e quadra poliesportiva reformada pela Prefeitura em 2025, e academia no bairro, como a Planer Fit, na Avenida Francisco Nobre. Não tem Smart Fit. Para musculação com carga, o caminho é a academia; para o resto, o treino em casa e o complexo esportivo resolvem boa parte da semana.',
+  },
+  {
+    pergunta: 'Quais academias ficam no Medeiros?',
+    resposta:
+      'Pelo Wellhub e pelo TotalPass, que dão o mesmo endereço, a Planer Fit fica na Avenida Francisco Nobre, 1031. O bairro tem outras academias, mas só citamos as que conseguimos confirmar em duas fontes com o mesmo endereço. Se for treinar com personal na academia, confirme antes a regra da unidade para profissional externo.',
+  },
+  {
+    pergunta: 'Vale a pena pagar personal trainer?',
+    resposta:
+      'Vale para quem está começando, voltando depois de uma pausa, tem um objetivo com prazo ou não consegue manter a constância sozinho: o profissional ajusta carga, corrige a execução e cobra a presença. Para quem já treina com autonomia, um meio-termo é fechar uma ou duas sessões por semana, ou o acompanhamento online, e fazer o resto sozinho.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora no Medeiros?',
+    resposta:
+      'Funciona bem quando o treino já tem onde acontecer — numa academia do bairro ou em casa. No online, o profissional monta e ajusta o programa à distância e acompanha pela execução que você grava, e o valor fica abaixo do presencial: em Jundiaí, de R$ 190 a R$ 480 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer no Medeiros, Jundiaí: Preço e Academia';
+const description =
+  'Personal trainer no Medeiros, em Jundiaí: preço por aula e por mês, a ficha do bairro para quem treina, a academia confirmada e o complexo esportivo.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Jundiaí</p>
+    <h1>Personal trainer no Medeiros, em Jundiaí: o que o bairro tem para quem treina</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      O Medeiros tem 14.151 moradores, segundo o Censo 2022 — é o 8º bairro
+      mais populoso de Jundiaí, entre 73. Fica na Região Oeste da cidade e
+      é o único bairro que o Google sugere a quem procura personal trainer
+      em Jundiaí.
+    </p>
+
+    <p class="lead">
+      "O bairro Medeiros é bom?" está entre as perguntas que o Google mostra
+      nessa busca. Para quem treina, a resposta está na ficha abaixo.
+    </p>
+
+    <div class="prose">
+      <h2>A ficha do bairro para quem treina</h2>
+
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr><th>Item</th><th>No Medeiros</th><th>Fonte</th></tr>
+          </thead>
+          <tbody>
+            {ficha.map((f) => (
+              <tr><td>{f.item}</td><td>{f.valor}</td><td>{f.fonte}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>O complexo esportivo</h2>
+      <p>
+        O Complexo Esportivo Léo Pereira Lemos Nogueira atende o Medeiros e o
+        Jardim Sarapiranga. Em 2025, a Prefeitura reformou a quadra
+        poliesportiva — que tinha sido entregue inacabada — com redes, grades,
+        portão, bebedouros e iluminação; o campo já tinha recebido gramado
+        novo. Funciona para o treino ao ar livre: tiros, circuitos com o peso
+        do corpo e mobilidade.
+      </p>
+
+      <h2>A academia</h2>
+      <p>
+        Pelo Wellhub e pelo TotalPass, que dão o mesmo endereço, a
+        <strong> Planer Fit</strong> fica na Avenida Francisco Nobre, 1031. O
+        bairro tem outras academias, mas aqui só entram as que conseguimos
+        confirmar em duas fontes com o mesmo endereço. A Smart Fit não tem
+        unidade no Medeiros, segundo a página oficial da rede.
+      </p>
+      <p>
+        Na academia, você paga a mensalidade e combina o personal à parte.
+        Cada unidade tem a sua regra para profissional externo — confirme
+        antes de fechar.
+      </p>
+
+      <h2>Em casa</h2>
+      <p>
+        Uma garagem, uma varanda ou a sala comportam um treino completo de
+        força com halteres, elástico e colchonete, e o profissional leva o
+        que faltar. Somado a uma sessão na academia por semana, para a carga
+        alta, é um bom começo para a maior parte dos objetivos. O guia de{' '}
+        <a href="/guias/personal-trainer-a-domicilio/">personal trainer a
+        domicílio</a> mostra como funciona.
+      </p>
+
+      <h2>Quanto custa personal trainer no Medeiros</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/jundiai-sp/">personal trainer em
+        Jundiaí</a>, vai de R$ 85 a R$ 195 pela aula avulsa e de R$ 420 a
+        R$ 1.150 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 190 e R$ 480 por mês.
+      </p>
+
+      <p>
+        Para fazer a conta com o seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>. Treinar em casa tira a mensalidade da academia
+        da conta; combinar sessões acompanhadas com outras feitas sozinho é o
+        jeito mais simples de fazer o acompanhamento caber no orçamento.
+      </p>
+
+      <ContextualCta path={path} localidade="no Medeiros" assunto={title} posicao="meio" />
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+
+      <p>
+        No Medeiros, pergunte também se ele já atende na Região Oeste, em que
+        academia do bairro trabalha e se cobra deslocamento para o treino em
+        casa.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer no Medeiros, em Jundiaí" />
+
+    <ContextualCta path={path} localidade="no Medeiros" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-medeiros-jundiai"
+    guias={[
+      { url: '/guias/personal-trainer-a-domicilio/', texto: 'o atendimento em casa, com equipamento portátil' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .tabela-wrap {
+    overflow-x: auto;
+    margin-block: var(--sp-4);
+  }
+  .tabela-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+  .tabela-wrap th,
+  .tabela-wrap td {
+    text-align: left;
+    padding: var(--sp-2) var(--sp-3);
+    border-bottom: 1px solid var(--line, #ddd);
+    vertical-align: top;
+  }
+</style>
