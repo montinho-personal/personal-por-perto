@@ -1,0 +1,291 @@
+---
+/**
+ * Noroeste (Brasília) — leva 11 de bairros, 06/12/2026, a pedido do Renato
+ * ("pode criar próximos 2 artigos de SEO local"). Escolha pelos dados:
+ * Brasília é a cidade com mais impressões do site e a Asa Norte é a página
+ * de bairro que mais aparece; o Google autocompleta "personal trainer
+ * noroeste brasilia" e o GSC já registra "personal no noroeste".
+ *
+ * Pesquisa no SerpApi em 06/12/2026 (celular, Brasília), registrada em
+ * docs/pesquisas/2026-12-06-bairros-leva-11/: autocompletar, PAA (valor,
+ * "é vantajoso", melhor academia), visão de IA (estúdios e small group do
+ * bairro, citando diretórios e o Wellhub) e orgânicos (Instagram e
+ * diretórios — nenhuma página dedicada ao bairro).
+ *
+ * Fontes conferidas em 06/12/2026: Agência Brasília (01/07/2022) — Parque
+ * Ecológico Burle Marx entre o Noroeste e a Asa Norte, gerido pelo
+ * Brasília Ambiental; Ilha Oeste voltada às SQNW 107 e 108, com quadra
+ * poliesportiva, duas de areia, duas de tênis, campo de futebol e
+ * parquinhos, das 6h às 21h; animais com guia permitidos, bicicleta não;
+ * parque estruturado "dez anos depois da criação do bairro". Smart Fit
+ * (página oficial de busca pelo Noroeste): nenhuma unidade no bairro; as
+ * mais próximas da lista ficam na Asa Norte (712, 515 e 509 Norte) e no
+ * Sudoeste.
+ * Fora por fonte única (só Wellhub ou só TotalPass, sites oficiais fora do
+ * ar aqui): Ultra Academia Noroeste, Green Fit, Vasco Neto 510, Vida
+ * Funcional, Believe Studio, SlimFit, DoctorFit. Fora por divergência entre
+ * fontes: a área do parque (280 ha na Agência, 259 ha no decreto de 2023
+ * citado na página da Asa Norte). Sem população: a PDAD não separa o
+ * Noroeste do Plano Piloto em fonte aberta aqui.
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  {
+    url: '/personal-trainer/brasilia-df/',
+    titulo: 'Personal trainer em Brasília',
+    descricao: 'O guia da cidade: preços, formatos de atendimento e onde treinar.',
+    tipo: 'Cidade',
+  },
+  {
+    url: '/guias/personal-trainer-a-domicilio/',
+    titulo: 'Personal trainer a domicílio',
+    descricao: 'Como funciona o treino em casa, com equipamento portátil.',
+    tipo: 'Guia',
+  },
+  {
+    url: '/guias/quanto-custa-personal-trainer/',
+    titulo: 'Quanto custa um personal trainer',
+    descricao: 'O que se paga por sessão e por pacote, e o que muda o valor.',
+    tipo: 'Guia',
+  },
+];
+
+const path = '/personal-trainer-noroeste-brasilia';
+const atualizadoEm = '2026-12-06';
+const crumbs = crumbsBairro('personal-trainer-noroeste-brasilia');
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer no Noroeste, em Brasília?',
+    resposta:
+      'A referência de Brasília vai de R$ 90 a R$ 220 pela aula avulsa e de R$ 450 a R$ 1.300 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 200 e R$ 520 por mês. No Noroeste, o que mais mexe no valor é o formato — no prédio, no parque ou numa academia da Asa Norte ou do Sudoeste — e o deslocamento do profissional.',
+  },
+  {
+    pergunta: 'Quanto custa 1 hora de personal trainer em Brasília?',
+    resposta:
+      'A aula avulsa, que costuma durar cerca de uma hora, vai de R$ 90 a R$ 220 em Brasília. É a forma mais cara por sessão; no pacote mensal, o valor por aula cai. A avulsa serve melhor para uma avaliação ou para conhecer o profissional antes de fechar o mês.',
+  },
+  {
+    pergunta: 'Vale a pena pagar personal trainer?',
+    resposta:
+      'Vale para quem está começando, voltando depois de uma pausa, tem um objetivo com prazo ou não consegue manter a constância sozinho: o profissional ajusta carga, corrige a execução e cobra a presença. Para quem já treina com autonomia, um meio-termo é fechar uma ou duas sessões por semana, ou o acompanhamento online, e fazer o resto sozinho.',
+  },
+  {
+    pergunta: 'Tem Smart Fit no Noroeste?',
+    resposta:
+      'Não, segundo a página oficial da rede: buscando pelo Noroeste, as unidades mais próximas da lista ficam na Asa Norte (712, 515 e 509 Norte) e no Sudoeste. Os estúdios e academias do próprio bairro aparecem nos apps de benefício, como Wellhub e TotalPass. Se for treinar na academia com personal, confirme antes a regra da unidade para profissional externo.',
+  },
+  {
+    pergunta: 'Dá para treinar no Parque Burle Marx?',
+    resposta:
+      'Dá. Segundo a Agência Brasília, a Ilha Oeste do parque, voltada às SQNW 107 e 108, tem quadra poliesportiva, duas quadras de areia, duas de tênis, campo de futebol e parquinhos, aberta das 6h às 21h. Por ser área de preservação, há regras: na abertura, em 2022, animais com guia eram permitidos e bicicleta não. Confira as regras atuais na portaria.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora no Noroeste?',
+    resposta:
+      'Funciona bem quando o treino já tem onde acontecer — no prédio, no parque ou numa academia perto. No online, o profissional monta e ajusta o programa à distância e acompanha pela execução que você grava, e o valor fica abaixo do presencial: em Brasília, de R$ 200 a R$ 520 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer no Noroeste, Brasília: Preço e Onde Treinar';
+const description =
+  'Personal trainer no Setor Noroeste, em Brasília: preço por aula, por mês e online, treino no prédio, o Parque Burle Marx e as academias mais perto.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Brasília</p>
+    <h1>Personal trainer no Noroeste, em Brasília: o bairro novo que ainda monta onde treinar</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      O Noroeste é um bairro novo. O parque que o separa da Asa Norte só
+      ganhou estrutura de esporte em 2022, "dez anos depois da criação do
+      bairro", segundo a Agência Brasília — e a Smart Fit, que tem várias
+      unidades na Asa Norte, não tem nenhuma dentro dele.
+    </p>
+
+    <p class="lead">
+      Por isso, quem procura um <strong>personal trainer</strong> no
+      Noroeste costuma montar a semana em três lugares: o prédio, as quadras
+      do parque e uma academia nos bairros vizinhos.
+    </p>
+
+    <div class="prose">
+      <h2>Onde o treino acontece no Noroeste</h2>
+      <p>
+        <strong>No prédio.</strong> O bairro é de superquadras residenciais,
+        as SQNW. Uma sala, a varanda ou o espaço comum do condomínio comportam
+        um treino de força completo com halteres, elástico e colchonete, e o
+        profissional leva o que faltar. Antes, vale perguntar ao síndico a
+        regra do condomínio para profissional externo. O guia de{' '}
+        <a href="/guias/personal-trainer-a-domicilio/">personal trainer a
+        domicílio</a> mostra como funciona.
+      </p>
+
+      <p>
+        <strong>No parque.</strong> Segundo a Agência Brasília, a Ilha Oeste
+        do Parque Ecológico Burle Marx, voltada às SQNW 107 e 108, tem quadra
+        poliesportiva, duas quadras de areia, duas de tênis e um campo de
+        futebol, aberta das 6h às 21h. Serve para o treino ao ar livre —
+        sprints, circuitos com o peso do corpo, mobilidade — e para quem quer
+        alternar a semana com um esporte. O parque fica numa das maiores
+        manchas de cerrado de Brasília e tem regras de uso: na abertura, em
+        2022, animais com guia eram permitidos e bicicleta não.
+      </p>
+
+      <p>
+        <strong>Na academia do bairro vizinho.</strong> A Smart Fit não tem
+        unidade no Noroeste: buscando pelo bairro na página oficial da rede,
+        as mais próximas da lista ficam na Asa Norte (712, 515 e 509 Norte) e
+        no Sudoeste. Estúdios e academias menores do próprio Noroeste aparecem
+        nos apps de benefício, como Wellhub e TotalPass. Antes de combinar o
+        treino com personal na academia, confirme a regra da unidade para
+        profissional externo.
+      </p>
+
+      <h2>O arranjo mais comum: duas sessões perto, uma com carga</h2>
+      <p>
+        Com a Smart Fit fora do bairro, o desenho que melhor funciona é treinar
+        perto de casa na maior parte da semana — no prédio ou no parque — e
+        levar uma sessão para a academia, onde estão as máquinas e a carga
+        alta. Assim o deslocamento não vira a desculpa para faltar, e a
+        progressão de força não para.
+      </p>
+
+      <p>
+        Quem mora no Noroeste divide parque e academias com a Asa Norte, do
+        outro lado do Burle Marx, e com o Sudoeste. As páginas de{' '}
+        <a href="/personal-trainer-asa-norte/">personal trainer na Asa
+        Norte</a> e de{' '}
+        <a href="/personal-trainer-sudoeste/">personal trainer no
+        Sudoeste</a> mostram o que cada um tem.
+      </p>
+
+      <h2>Quanto custa personal trainer no Noroeste</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/brasilia-df/">personal trainer em
+        Brasília</a>, vai de R$ 90 a R$ 220 pela aula avulsa e de R$ 450 a
+        R$ 1.300 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 200 e R$ 520 por mês.
+      </p>
+
+      <p>
+        Para fazer a conta com o seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>. Treinar no prédio e no parque tira a
+        mensalidade da academia da conta; combinar sessões acompanhadas com
+        outras feitas sozinho é o jeito mais simples de fazer o
+        acompanhamento caber no orçamento.
+      </p>
+
+      <ContextualCta path={path} localidade="no Noroeste" assunto={title} posicao="meio" />
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+
+      <p>
+        No Noroeste, pergunte também se ele atende no condomínio e no parque,
+        que equipamento leva e em que academia faria a sessão de carga — de
+        preferência uma no caminho que você já faz.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer no Noroeste, em Brasília" />
+
+    <ContextualCta path={path} localidade="no Noroeste" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-noroeste-brasilia"
+    guias={[
+      { url: '/guias/personal-trainer-a-domicilio/', texto: 'o atendimento em casa e no condomínio' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+</style>

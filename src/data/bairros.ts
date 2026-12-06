@@ -207,6 +207,13 @@ export const bairros: Bairro[] = [
   { slug: 'personal-trainer-moinhos-de-vento', nome: 'Moinhos de Vento', locucao: 'no Moinhos de Vento', cidade: 'porto-alegre-rs' },
   { slug: 'personal-trainer-morada-da-colina', nome: 'Morada da Colina', locucao: 'na Morada da Colina', cidade: 'uberlandia-mg' },
   { slug: 'personal-trainer-nazare-belem', nome: 'Nazaré', locucao: 'em Nazaré', cidade: 'belem-pa' },
+  { slug: 'personal-trainer-noroeste-brasilia', nome: 'Noroeste', locucao: 'no Noroeste', cidade: 'brasilia-df', zona: 'Plano Piloto',
+    descricao: 'O bairro novo do Plano Piloto: superquadras SQNW, as quadras do Parque Burle Marx e academia de rede só nos vizinhos.',
+    relacionados: [
+      { slug: 'personal-trainer-asa-norte', motivo: 'do outro lado do Parque Burle Marx, com as unidades de rede mais próximas' },
+      { slug: 'personal-trainer-sudoeste', motivo: 'o outro setor planejado vizinho, com academia de rede' },
+    ],
+  },
   { slug: 'personal-trainer-pampulha', nome: 'Pampulha', locucao: 'na Pampulha', cidade: 'belo-horizonte-mg', zona: 'Pampulha',
     descricao: 'Os 18 km de orla da lagoa — a melhor estrutura pública de corrida da capital.',
   },
@@ -273,6 +280,10 @@ export const bairros: Bairro[] = [
   },
   { slug: 'personal-trainer-vila-nova-conceicao', nome: 'Vila Nova Conceição', locucao: 'na Vila Nova Conceição', cidade: 'sao-paulo-sp', zona: 'Zona Sul',
     descricao: 'Pequeno, horizontal e caríssimo, colado no Ibirapuera — domicílio e studio dominam.',
+  },
+  { slug: 'personal-trainer-vila-nova-joinville', nome: 'Vila Nova', locucao: 'na Vila Nova', cidade: 'joinville-sc',
+    descricao: 'Um dos bairros mais populosos de Joinville: 32 mil moradores, 14 km² e famílias maiores que a média.',
+    relacionados: [{ slug: 'personal-trainer-america-joinville', motivo: 'o bairro de casas perto do Centro — perfil oposto, na mesma cidade' }],
   },
 ];
 
