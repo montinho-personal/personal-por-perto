@@ -1,4 +1,35 @@
 ---
+/**
+ * Sudoeste (Brasília) — revisão de 06/12/2026, a pedido do Renato.
+ *
+ * Por quê: a página teve zero impressões em 90 dias no GSC, enquanto
+ * "personal no sudoeste em brasilia" (213 impressões, posição 21) caía na
+ * página da cidade. O texto de 2026 não tinha nenhuma fonte e trazia
+ * afirmações que não se sustentam ("maior parque urbano da América
+ * Latina", "um dos maiores IDHs do Brasil", circuitos de 4/6/10 km,
+ * ocupação "a partir dos anos 1990") — todas saíram.
+ *
+ * Pesquisa no SerpApi em 06/12/2026 (celular, Brasília), registrada em
+ * docs/pesquisas/2026-12-06-sudoeste/: "personal trainer sudoeste
+ * brasilia" (autocompletar com "studio personal trainer sudoeste"; PAA de
+ * valor, melhor academia, "2x por dia"; orgânicos só de diretórios e
+ * academias) e "academia sudoeste brasilia" (autocompletar com Smart Fit,
+ * Unique, Evolve, Bluefit, Bodytech, Runway, "econômico", "cara"; PAA de
+ * mensalidade e "quanto custa 1h de personal").
+ *
+ * Fontes conferidas em 06/12/2026: Smart Fit, páginas oficiais das
+ * unidades Sudoeste I (CLSW 300A, Bloco B) e Sudoeste II (CLSW 504,
+ * Bloco A, subsolo), abertas; Brasília Ambiental (Ibram), Guia de Parques
+ * do DF — Parque da Cidade Dona Sarah Kubitschek: 420 ha de área de
+ * visitação, entrada franca, aberto todos os dias das 5h à 0h, "um dos
+ * maiores parques urbanos do mundo"; Agência Brasília (12/08/2023) — a
+ * região administrativa Sudoeste/Octogonal tem administração própria.
+ * Fora: Unique, Evolve, Runway e Bodytech (sites oficiais fora do ar
+ * aqui; só Wellhub), Bluefit Sudoeste (página oficial sem endereço e com
+ * "avise-me na inauguração"), distâncias dos circuitos do parque (sem
+ * fonte oficial; a página da cidade diverge entre si) e população (PDAD
+ * do IPEDF fora do ar aqui).
+ */
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Faq from '../components/Faq.astro';
@@ -9,17 +40,25 @@ import RelatedArticles from '../components/RelatedArticles.astro';
 import InstagramFollow from '../components/InstagramFollow.astro';
 import AutorMontinho from '../components/AutorMontinho.astro';
 import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
 import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
 import { formatDateLong } from '../lib/slug';
 import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
 import { rotas } from '../lib/links';
 
 const relacionados = [
   {
     url: '/personal-trainer/brasilia-df/',
     titulo: 'Personal trainer em Brasília',
-    descricao: 'O guia completo do DF: preços, formatos de atendimento e onde treinar.',
+    descricao: 'O guia da cidade: preços, formatos de atendimento e onde treinar.',
     tipo: 'Cidade',
+  },
+  {
+    url: '/guias/quanto-custa-personal-trainer/',
+    titulo: 'Quanto custa um personal trainer',
+    descricao: 'O que se paga por sessão e por pacote, e o que muda o valor.',
+    tipo: 'Guia',
   },
   {
     url: rotas.comoEscolher,
@@ -27,47 +66,42 @@ const relacionados = [
     descricao: 'Os critérios objetivos para filtrar profissionais antes de fechar pacote.',
     tipo: 'Guia',
   },
-  {
-    url: '/personal-trainer-lago-sul/',
-    titulo: 'Personal trainer no Lago Sul',
-    descricao: 'O guia do bairro das mansões e do treino a domicílio em Brasília.',
-    tipo: 'Bairros',
-  },
 ];
 
 const path = '/personal-trainer-sudoeste';
-const atualizadoEm = '2026-10-17';
-const crumbs = [
-  { nome: 'Início', url: '/' },
-  { nome: 'Personal Trainer em Brasília', url: '/personal-trainer/brasilia-df/' },
-  { nome: 'Personal Trainer no Sudoeste', url: path },
-];
+const atualizadoEm = '2026-12-06';
+const crumbs = crumbsBairro('personal-trainer-sudoeste');
 
 const faqs = [
   {
-    pergunta: 'Quanto custa um personal trainer no Sudoeste?',
+    pergunta: 'Quanto custa um personal trainer no Sudoeste, em Brasília?',
     resposta:
-      'Em Brasília, a aula avulsa varia de R$ 90 a R$ 220 e o pacote mensal de R$ 450 a R$ 1.300 — as faixas mais altas do Centro-Oeste. No Sudoeste, de IDH altíssimo, os profissionais experientes trabalham no topo delas.',
+      'A referência de Brasília vai de R$ 90 a R$ 220 pela aula avulsa e de R$ 450 a R$ 1.300 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 200 e R$ 520 por mês. No Sudoeste, o que mais mexe no valor é o formato: studio, academia, condomínio ou Parque da Cidade.',
   },
   {
-    pergunta: 'Onde treinar ao ar livre no Sudoeste?',
+    pergunta: 'Quanto custa 1 hora de personal trainer em Brasília?',
     resposta:
-      'O Parque da Cidade Sarah Kubitschek, vizinho ao setor, é o maior parque urbano da América Latina e oferece circuitos de 4, 6 e 10 km para caminhada, corrida e bike. Dentro do setor, as superquadras arborizadas e as ciclovias completam o circuito diário.',
+      'A aula avulsa, que costuma durar cerca de uma hora, vai de R$ 90 a R$ 220 em Brasília. É a forma mais cara por sessão; no pacote mensal, o valor por aula cai. A avulsa serve melhor para uma avaliação ou para conhecer o profissional antes de fechar o mês.',
   },
   {
-    pergunta: 'Como funcionam as quadras do Sudoeste para quem treina?',
+    pergunta: 'Studio de personal ou academia: qual escolher no Sudoeste?',
     resposta:
-      'O setor segue o modelo das superquadras de Brasília: as SQSW são residenciais, verdes e com passagem livre entre blocos — ótimas para caminhada e corrida leve —, enquanto as CLSW concentram comércio, studios e academias, tudo em raio curto.',
+      'O studio é feito para o atendimento individual ou em grupo pequeno: costuma ter menos gente, horário marcado e o equipamento livre na hora da sessão, e o preço já inclui o espaço. Na academia, você paga a mensalidade e combina o personal à parte — mais barato no total, mas com aparelho disputado no horário de pico e regra própria para profissional externo. Quem treina às 6h ou às 19h sente mais essa diferença.',
   },
   {
-    pergunta: 'Personal atende nos prédios do Sudoeste?',
+    pergunta: 'Tem Smart Fit no Sudoeste?',
     resposta:
-      'Sim, e é formato consolidado: os blocos residenciais do setor contam com espaços fitness, e o atendimento no condomínio elimina deslocamento. Nos prédios sem estrutura, o treino no apartamento com equipamento portátil resolve.',
+      'Tem duas, segundo a página oficial da rede: a Sudoeste I, na CLSW 300A, Bloco B, e a Sudoeste II, na CLSW 504, Bloco A, no subsolo, ambas abertas. Outras redes e studios do setor aparecem nos apps de benefício, como Wellhub e TotalPass. Se for treinar com personal na academia, confirme antes a regra da unidade para profissional externo.',
   },
   {
-    pergunta: 'Sudoeste ou Lago Sul: onde treinar?',
+    pergunta: 'Dá para treinar com personal no Parque da Cidade?',
     resposta:
-      'São perfis opostos. O Lago Sul é horizontal, de mansões e treino a domicílio; o Sudoeste é vertical, compacto e caminhável, com o Parque da Cidade na porta. A escolha é pela logística da sua semana — e vários profissionais atendem nos dois.',
+      'Dá, e é o vizinho do Sudoeste. Segundo o Brasília Ambiental, o Parque da Cidade Dona Sarah Kubitschek tem 420 hectares de área de visitação, entrada franca e abre todos os dias das 5h à meia-noite. Serve para caminhada, corrida e circuito com o peso do corpo — e combina com uma sessão de força na academia ou no condomínio durante a semana.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora no Sudoeste?',
+    resposta:
+      'Funciona bem quando o treino já tem onde acontecer — no condomínio, numa das academias do setor ou no Parque da Cidade. No online, o profissional monta e ajusta o programa à distância e acompanha pela execução que você grava, e o valor fica abaixo do presencial: em Brasília, de R$ 200 a R$ 520 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
   },
 ];
 
@@ -88,134 +122,115 @@ const schema = [
   <div class="container guide-layout">
     <article class="article-page">
     <p class="eyebrow">Bairros de Brasília</p>
-    <h1>Personal trainer no Sudoeste: o guia certo para cada perfil do setor</h1>
+    <h1>Personal trainer no Sudoeste, em Brasília: studio, academia ou Parque da Cidade</h1>
     <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
 
     <p class="lead">
-      O Sudoeste tem um dos maiores IDHs do Brasil e um privilégio
-      geográfico raro: divide a cerca com o Parque da Cidade Sarah
-      Kubitschek, o maior parque urbano da América Latina. Poucos
-      endereços do país colocam 10 km de pista a uma caminhada de casa.
+      No Sudoeste, o personal trainer atende em quatro lugares: no studio,
+      numa das academias do comércio local, no condomínio ou no Parque da
+      Cidade, que fica ao lado do setor. A aula avulsa custa de R$ 90 a
+      R$ 220 em Brasília, e o mês, de R$ 450 a R$ 1.300.
     </p>
 
     <p class="lead">
-      Quem procura um <strong>personal trainer no Sudoeste</strong> se
-      encaixa em um dos quatro perfis abaixo. Encontre o seu — e o
-      formato que combina com ele.
+      Escolher o lugar certo para a sua rotina pesa tanto quanto escolher o
+      profissional. Abaixo, o que cada formato oferece no setor.
     </p>
 
     <div class="prose">
-      <h2>O território: superquadras, comércio local e o parque</h2>
+      <h2>Studio de personal</h2>
       <p>
-        O setor segue a gramática de Brasília: as SQSW residenciais são
-        verdes, arborizadas e de passagem livre entre blocos; as CLSW
-        concentram comércio, serviços, studios e academias. Tudo em raio
-        curto, a pé — o que faz do Sudoeste um dos setores mais
-        caminháveis do Plano Piloto.
+        O Google completa a busca pelo bairro com "studio personal trainer
+        sudoeste". O studio é feito para o
+        atendimento individual ou em grupo pequeno — horário marcado, pouca
+        gente e o equipamento livre na hora da sessão. O espaço entra no
+        preço, por isso a hora costuma sair mais cara do que o personal na
+        academia. Compensa para quem não gosta de academia cheia, está
+        voltando de lesão com liberação do médico ou do fisioterapeuta, ou
+        treina nos horários de pico.
+      </p>
+
+      <h2>Academia do comércio local</h2>
+      <p>
+        O Sudoeste segue a lógica das quadras de Brasília: as residenciais
+        são as SQSW, e o comércio fica nas CLSW — é ali que estão as
+        academias. A Smart Fit tem duas unidades abertas no setor, segundo a
+        página oficial da rede: a <strong>Sudoeste I</strong>, na CLSW 300A,
+        Bloco B, e a <strong>Sudoeste II</strong>, na CLSW 504, Bloco A, no
+        subsolo. Outras redes e studios do Sudoeste aparecem nos apps de
+        benefício, como Wellhub e TotalPass, que mostram endereço e horário
+        de cada unidade.
       </p>
 
       <p>
-        Do lado de fora, o Parque da Cidade fecha a conta com circuitos
-        de 4, 6 e 10 km para caminhada, corrida e bike, além de quadras
-        e áreas de convivência. É a maior estrutura pública de treino do
-        Centro-Oeste.
+        Na academia, você paga a mensalidade e combina o personal à parte.
+        Sai mais barato no total, mas cada unidade tem a sua regra para
+        profissional externo — confirme antes de fechar.
       </p>
 
-      <h2>Perfil 1 — O servidor de agenda cheia</h2>
+      <h2>Condomínio e apartamento</h2>
       <p>
-        Trabalha na Esplanada ou nos órgãos do eixo e mora a minutos
-        deles. Para esse perfil, a sessão de 45 a 60 minutos às 6h30, no
-        prédio ou no studio da quadra comercial, é a que atravessa a
-        semana — e o online (R$ 200 a R$ 520 mensais na referência do
-        DF) segura os períodos de viagem a serviço.
+        Uma sala ou a área comum do prédio comportam um treino completo de
+        força com halteres, elástico e colchonete, e o profissional leva o
+        que faltar. Antes, pergunte ao síndico a regra para profissional
+        externo e o horário de uso do espaço. O guia de{' '}
+        <a href="/guias/personal-trainer-a-domicilio/">personal trainer a
+        domicílio</a> mostra como funciona.
       </p>
 
-      <h2>Perfil 2 — A família das quadras</h2>
+      <h2>Parque da Cidade, ao lado</h2>
       <p>
-        Nas SQSW, o treino é assunto de bloco: casal em dupla, filhos
-        adolescentes iniciando musculação com supervisão e o mesmo
-        profissional atendendo em sequência de horários. O formato
-        divide custo e cria constância — desde que carga e progressão
-        sejam individualizadas para cada um.
-      </p>
-
-      <h2>Perfil 3 — O morador 60+ do setor que amadureceu</h2>
-      <p>
-        O Sudoeste foi ocupado a partir dos anos 1990 e hoje tem uma
-        geração que envelheceu no mesmo endereço. Para esse público, o
-        arranjo ideal combina caminhada no Parque da Cidade, nos
-        horários frescos, com duas sessões semanais de força em casa ou
-        no condomínio.
+        O Parque da Cidade Dona Sarah Kubitschek tem 420 hectares de área de
+        visitação, entrada franca e abre todos os dias das 5h à meia-noite,
+        segundo o Brasília Ambiental, que o põe entre os maiores parques
+        urbanos do mundo. Para quem mora no Sudoeste, é a pista de caminhada
+        e corrida mais perto de casa, e o lugar do treino ao ar livre:
+        tiros, circuitos com o peso do corpo e mobilidade.
       </p>
 
       <p>
-        A regra inegociável do portal vale aqui como em todo lugar:
-        dores e limitações passam primeiro por médico ou fisioterapeuta,
-        e o treino se constrói a partir da liberação.
-      </p>
-
-      <h2>Perfil 4 — O corredor do Parque da Cidade</h2>
-      <p>
-        É o perfil mais bem servido do DF. Os circuitos de 4, 6 e 10 km
-        permitem periodizar volume sem repetir paisagem, e a marcação
-        por distância vira régua de evolução semana a semana.
-      </p>
-
-      <p>
-        O personal de corrida usa o parque para os treinos longos e de
-        ritmo, as ciclovias do setor para os deslocamentos e a academia
-        do prédio para a força complementar — o tripé que sustenta
-        qualquer prova de rua.
-      </p>
-
-      <h2>O clima de Brasília entra no plano</h2>
-      <p>
-        A seca do inverno pede hidratação redobrada e atenção às vias
-        aéreas; o verão chuvoso concentra as pancadas no fim da tarde.
-        Bons profissionais do Sudoeste montam a semana em torno disso —
-        e mantêm plano B indoor sempre engatilhado.
+        O arranjo mais comum junta dois formatos: força na academia, no
+        studio ou no condomínio durante a semana, e o parque para o cardio e
+        o treino longo.
       </p>
 
       <h2>Quanto custa personal trainer no Sudoeste</h2>
       <p>
-        A referência do DF, publicada no guia de
+        A referência da cidade, publicada no guia de{' '}
         <a href="/personal-trainer/brasilia-df/">personal trainer em
-        Brasília</a>, vai de R$ 90 a R$ 220 pela aula avulsa e de R$ 450
-        a R$ 1.300 pelo pacote mensal com 2 a 3 sessões semanais.
+        Brasília</a>, vai de R$ 90 a R$ 220 pela aula avulsa e de R$ 450 a
+        R$ 1.300 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 200 e R$ 520 por mês.
       </p>
 
       <p>
-        No Sudoeste, o mercado trabalha no topo — perfil semelhante ao
-        do <a href="/personal-trainer-lago-sul/">Lago Sul</a>, com a
-        diferença do formato: lá o domicílio nas mansões, aqui o
-        condomínio e o parque. O treino em dupla é o caminho mais comum
-        para dividir o custo por pessoa.
+        Para fazer a conta com o seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>. Na academia, some a mensalidade; no studio, o
+        espaço já vem no preço. Treinar em dupla e combinar sessões
+        acompanhadas com outras feitas sozinho são os jeitos mais simples de
+        fazer o acompanhamento caber no orçamento.
       </p>
 
-      <!--
-        CTA de meio de artigo, ancorado no fim da seção de preço.
-        Quem acabou de ler a faixa de valores tem uma pergunta
-        imediata — "e no meu caso?" —, e a calculadora responde
-        exatamente isso. Único ponto uniforme nas 93 páginas de
-        bairro, que no resto são escritas à mão.
-      -->
       <ContextualCta path={path} localidade="no Sudoeste" assunto={title} posicao="meio" />
 
-      <h2>Como escolher, seja qual for o seu perfil</h2>
+      <h2>Como escolher o profissional</h2>
       <p>
-        Os critérios objetivos valem para todos: avaliação física na
-        primeira semana, periodização que o profissional explique sem
-        jargão, experiência real com o seu objetivo e honestidade sobre
-        prazos — o passo a passo está no guia
-        <a href={rotas.comoEscolher}>como escolher um personal
-        trainer</a>.
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
       </p>
 
       <p>
-        No Sudoeste, some o filtro do parque: pergunte qual circuito o
-        candidato usa em cada fase do plano. Quem atende no setor
-        responde com quilometragem — e sabe que o maior patrimônio
-        esportivo do endereço fica do outro lado da cerca.
+        No Sudoeste, pergunte também onde ele atende — studio próprio, qual
+        academia, condomínio ou parque — e se a academia em que você treina
+        aceita o trabalho dele. Quem circula pelos setores vizinhos pode
+        comparar com as páginas de{' '}
+        <a href="/personal-trainer-noroeste-brasilia/">personal trainer no
+        Noroeste</a> e de{' '}
+        <a href="/personal-trainer-asa-sul/">personal trainer na Asa Sul</a>.
       </p>
     </div>
 
@@ -226,7 +241,7 @@ const schema = [
       short
     />
 
-    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer no Sudoeste" />
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer no Sudoeste, em Brasília" />
 
     <ContextualCta path={path} localidade="no Sudoeste" assunto={title} posicao="fim" />
     <InstagramFollow tema="geral" />
@@ -237,6 +252,14 @@ const schema = [
 
     <Sidebar />
   </div>
+
+  <BairroLocal
+    slug="personal-trainer-sudoeste"
+    guias={[
+      { url: '/guias/personal-trainer-a-domicilio/', texto: 'o atendimento em casa e no condomínio' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
 
   <section class="section-sm">
     <div class="container">

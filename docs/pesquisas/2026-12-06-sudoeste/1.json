@@ -1,0 +1,88 @@
+{
+ "busca": "personal trainer sudoeste brasilia",
+ "data": "2026-12-06",
+ "aparelho": "mobile",
+ "local": "Brasilia,Federal District,Brazil",
+ "autocompletar": {
+  "busca": "personal trainer sudoeste",
+  "sugestoes": [
+   "personal trainer brasilia sudoeste",
+   "studio personal trainer sudoeste",
+   "personal sudoeste"
+  ]
+ },
+ "pessoas_tambem_perguntam": [
+  "Qual o valor que cobra um personal trainer?",
+  "Pode ir 2x por dia na academia?",
+  "Qual a melhor academia de Brasília?",
+  "Quantos personal trainers existem no Brasil?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Mari Personal Trainer",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Danielle Camargos Personal Trainer | Brasília",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "DoctorFit Brasília Sudoeste | Estúdio de Treinamento Físico Personalizado | Academia",
+   "tipo": "Academia"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academias em Comercio Local Sudoeste 300 A, Brasília",
+   "endereco": "https://conecta.fitness/academias/df/bras%C3%ADlia/comercio-local-sudoeste-300-a"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal Trainer Aguas Claras DF Contato: 61 993977851",
+   "endereco": "https://www.instagram.com/p/DX64t1Njp6B/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "seu personal trainer na asa norte",
+   "endereco": "https://nolopersonaltrainer.com.br/personal-trainer-na-asa-norte/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Personal Trainer no Distrito Federal: orçamento grátis - Loqal",
+   "endereco": "https://loqal.com.br/servicos/personal-trainer/df"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Personal que trabalhe na smartfit brasilia - asa norte/ sul/ e/ou lago norte",
+   "endereco": "https://www.getninjas.com.br/aulas/bem-estar/personal-trainer/df/brasilia/orcamentos/3244877-personal-que-trabalhe-na-smartfit"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Lista de personal trainers em Brasília - DF com telefone e WhatsApp - HuntLead",
+   "endereco": "https://www.huntlead.com.br/lista/personal-trainers/df/brasilia"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Academia BlueFit Sudoeste — Academia em Zona Industrial, Brasília (DF) | FitClick",
+   "endereco": "https://fitclick.com.br/academia/academia-bluefit-sudoeste"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Personal Trainer em Águas Claras-DF® (@gledsonjr_personal)",
+   "endereco": "https://www.instagram.com/gledsonjr_personal/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Academia Smart Fit - Sudoeste II - FitClick",
+   "endereco": "https://fitclick.com.br/academia/academia-smart-fit-sudoeste-ii"
+  },
+  {
+   "posicao": 10,
+   "titulo": "Personal trainer com cadastro na academia blue fit em brasília (lago) e com preço acessível",
+   "endereco": "https://www.getninjas.com.br/aulas/bem-estar/personal-trainer/df/brasilia/orcamentos/8648344-personal-trainer-com-cadastro-na"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "busca": "academia sudoeste brasilia",
+ "data": "2026-12-06",
+ "aparelho": "mobile",
+ "local": "Brasilia,Federal District,Brazil",
+ "autocompletar": {
+  "busca": "academia sudoeste",
+  "sugestoes": [
+   "academia sudoeste brasilia",
+   "academia sudoeste df",
+   "academia sudoeste economico",
+   "academia sudoeste unique",
+   "academia sudoeste goiania",
+   "academia sudoeste smart fit",
+   "academia sudoeste evolve",
+   "academia sudoeste 304",
+   "academia sudoeste bluefit",
+   "academia sudoeste cara",
+   "academia runway sudoeste",
+   "academia bodytech sudoeste",
+   "ultra academia sudoeste",
+   "academia evolve sudoeste fotos",
+   "academia setor sudoeste"
+  ]
+ },
+ "pessoas_tambem_perguntam": [
+  "Qual é o valor da mensalidade da academia UNIQUE Sudoeste?",
+  "Qual é a academia mais cara em Brasília?",
+  "Quanto custa 1h de personal?",
+  "Pode ir 2x por dia na academia?"
+ ],
+ "outras_pesquisas": [
+  "Academia Unique sudoeste",
+  "Valor mensalidade academia Unique",
+  "Mensalidade Unique sudoeste",
+  "Valor academia Unique brasilia",
+  "Academia Brasília asa Norte",
+  "Academia Runway Sudoeste",
+  "Academia Evolve Sudoeste",
+  "Six academia Brasília",
+  "Academia em Brasília",
+  "Academia Noroeste",
+  "Academia Unique asa sul",
+  "Imagens de Unique athletic resort Sudoeste"
+ ],
+ "visao_de_ia": {
+  "texto": [
+   "Academia Acuas Fitness Sudoeste",
+   "Deseja comparar preços e planos, filtrar por modalidades específicas ou ver mais academias no Sudoeste ?"
+  ],
+  "fontes": [
+   {
+    "fonte": "Academia Unique",
+    "titulo": "Academia Unique | Sudoeste, Asa Sul e Parkshopping Brasilia",
+    "link": "https://www.academiaunique.com.br/"
+   },
+   {
+    "fonte": "Acuas Fitness",
+    "titulo": "Sudoeste (105) — Acuas Fitness",
+    "link": "https://www.acuasfitness.com.br/sudoeste"
+   },
+   {
+    "fonte": "Instagram",
+    "titulo": "Academia Unique (@academiaunique) • Instagram photos and videos",
+    "link": "https://www.instagram.com/academiaunique/"
+   }
+  ]
+ },
+ "mapa": [
+  {
+   "titulo": "Academia Acuas Fitness Sudoeste",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Unique Athletic Resort Sudoeste",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Academia Evolve Sudoeste",
+   "tipo": "Academia"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academia Unique | Sudoeste, Asa Sul e Parkshopping Brasilia",
+   "endereco": "https://www.academiaunique.com.br/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Unidade Sudoeste",
+   "endereco": "https://www.bluefit.com.br/academia/sudoeste"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Academias em Sudoeste, Distrito Federal, DF, Brasil",
+   "endereco": "https://wellhub.com/pt-br/search/df/brasilia--sudoeste/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Academia Smart Fit - DF - Brasília Sudoeste I",
+   "endereco": "https://www.smartfit.com.br/academias/sudoeste-i"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Academia Evolve | Unidades em Brasília e DF | 7 Dias Grátis",
+   "endereco": "https://www.academiaevolve.com.br/unidades/evolve-sudoeste"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Academia Unique (@academiaunique)",
+   "endereco": "https://www.instagram.com/academiaunique/"
+  }
+ ]
+}
