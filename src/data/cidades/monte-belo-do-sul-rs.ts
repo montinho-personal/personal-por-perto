@@ -85,5 +85,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Monte Belo do Sul', url: 'https://www.montebelodosul.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-03',
+  atualizadoEm: '2026-12-06',
 };

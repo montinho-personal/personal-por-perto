@@ -98,5 +98,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'IPHAN — Conjunto Arquitetônico e Paisagístico de Mucugê', url: 'https://portal.iphan.gov.br/pagina/detalhes/480' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-06',
 };

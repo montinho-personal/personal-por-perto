@@ -129,5 +129,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Marabá', url: 'https://www.maraba.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-08-27',
+  atualizadoEm: '2026-12-06',
 };

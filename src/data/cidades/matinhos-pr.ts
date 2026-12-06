@@ -101,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Prefeitura de Matinhos', url: 'https://matinhos.atende.net/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-06',
 };

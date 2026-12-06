@@ -397,6 +397,17 @@ export const CIDADES_VIDEO_CANAL: string[] = [
   'jaguariaiva-pr', 'janauba-mg', 'japaratinga-al', 'japeri-rj', 'jardim-ms',
   'joao-camara-rn', 'lagoa-da-prata-mg', 'lagoa-grande-pe', 'lajeado-rs', 'laranjal-do-jari-ap',
   'leme-sp', 'lencois-ba', 'lima-duarte-mg', 'limoeiro-do-norte-ce', 'lorena-sp',
+  // leva 14 — 06/12/2026: as 50 seguintes sem vídeo (4 com impressão em 28 dias no GSC; as demais em ordem alfabética; leva 13 conferida no ar)
+  'macau-rn', 'orleans-sc', 'queimados-rj', 'sarzedo-mg', 'macaiba-rn',
+  'manhuacu-mg', 'maraba-pa', 'maracanau-ce', 'maragogi-al', 'maravilha-sc',
+  'mata-de-sao-joao-ba', 'mateiros-to', 'mateus-leme-mg', 'matinhos-pr', 'maua-sp',
+  'miranda-ms', 'mirassol-sp', 'mococa-sp', 'mogi-mirim-sp', 'mongagua-sp',
+  'monte-belo-do-sul-rs', 'monte-mor-sp', 'monte-siao-mg', 'monteiro-pb', 'morada-nova-ce',
+  'morrinhos-go', 'morro-redondo-rs', 'mucuge-ba', 'nao-me-toque-rs', 'nisia-floresta-rn',
+  'nova-andradina-ms', 'nova-friburgo-rj', 'nova-odessa-sp', 'nova-petropolis-rs', 'nova-santa-rita-rs',
+  'novo-airao-am', 'novo-hamburgo-rs', 'oiapoque-ap', 'olimpia-sp', 'osorio-rs',
+  'ouro-preto-mg', 'pacaraima-rr', 'pacatuba-ce', 'paco-do-lumiar-ma', 'palmares-pe',
+  'palotina-pr', 'paraty-rj', 'parauapebas-pa', 'parobe-rs', 'passos-mg',
 ];
 
 /** O vídeo do canal de uma cidade, ou undefined se ela não está nas levas. */

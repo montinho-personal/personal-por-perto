@@ -100,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Maravilha', url: 'https://maravilha.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-12',
+  atualizadoEm: '2026-12-06',
 };

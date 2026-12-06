@@ -119,7 +119,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Mauá', url: 'https://www.maua.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-30',
+  atualizadoEm: '2026-12-06',
   capaArte: {
     src: '/capas-cidade/maua-sp.webp',
     w: 1200,
