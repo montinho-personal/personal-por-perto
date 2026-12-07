@@ -9,7 +9,7 @@
  *    histórico; esta página atende a intenção de ferramenta. As duas se
  *    linkam em vez de se canibalizar.
  *
- * 2. Os dados de todas as 980 cidades são embutidos como JSON estático
+ * 2. Os dados de todas as cidades do portal são embutidos como JSON estático
  *    e enxuto (~40 KB). Cálculo instantâneo, sem requisição, sem servidor
  *    — e o conteúdo editorial inteiro já vem no HTML.
  */
@@ -57,6 +57,9 @@ const dadosCidades = cidades.map((c) => ({
   m: [c.precos.mensalMin, c.precos.mensalMax],
   o: [c.precos.onlineMin, c.precos.onlineMax],
 }));
+
+// Contagem viva: o texto dizia "980" fixo e ficou para trás (auditoria de 07/12/2026).
+const totalCidades = cidades.length.toLocaleString('pt-BR');
 
 // Exemplo real renderizado no servidor, para a página valer mesmo sem JS
 // e para o buscador ver números concretos em vez de um formulário vazio.
@@ -166,7 +169,7 @@ const schema = [
           </div>
         </div>
         <p class="cp-exemplo-nota">
-          Use a calculadora acima para ver a faixa da sua cidade. Todas as 980
+          Use a calculadora acima para ver a faixa da sua cidade. Todas as {totalCidades}
           cidades do portal estão na base.
         </p>
       </section>
@@ -302,7 +305,7 @@ const schema = [
     <ContextualCta path={path} assunto={title} />
   </div>
 
-  <!-- Dados de preço das 980 cidades, para cálculo instantâneo no cliente. -->
+  <!-- Dados de preço de todas as cidades, para cálculo instantâneo no cliente. -->
   <script type="application/json" id="cp-dados" set:html={JSON.stringify(dadosCidades)} />
 
   <script>

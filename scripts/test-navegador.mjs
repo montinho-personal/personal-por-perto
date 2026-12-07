@@ -198,8 +198,11 @@ async function testar(browser, origem, url, tela) {
   const nBotoes = Math.min(await botoes.count(), 15);
   for (let i = 0; i < nBotoes; i++) {
     const b = botoes.nth(i);
-    const tipo = (await b.getAttribute('type').catch(() => null)) ?? '';
-    const rotulo = ((await b.getAttribute('aria-label').catch(() => '')) ?? '') + ((await b.innerText().catch(() => '')) ?? '');
+    // Um clique anterior pode esconder botões (ex.: "Online" esconde a frequência na calculadora de
+    // preço): sem timeout curto, cada leitura de botão que sumiu esperava 30 s (auditoria de 07/12/2026).
+    if (!(await b.isVisible().catch(() => false))) continue;
+    const tipo = (await b.getAttribute('type', { timeout: 300 }).catch(() => null)) ?? '';
+    const rotulo = ((await b.getAttribute('aria-label', { timeout: 300 }).catch(() => '')) ?? '') + ((await b.innerText({ timeout: 300 }).catch(() => '')) ?? '');
     if (tipo === 'submit' && /buscar/i.test(rotulo)) continue; // busca leva para outra página
     await b.click({ timeout: 300, noWaitAfter: true }).catch(() => {});
     await page.waitForTimeout(40);

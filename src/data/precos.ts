@@ -92,8 +92,13 @@ export const SEMANAS_POR_MES = 52 / 12;
  */
 export const SESSOES_MES_PACOTE = Math.round(2.5 * SEMANAS_POR_MES); // 11
 
-/** Data da última revisão editorial das faixas. */
-export const ATUALIZADO_EM = '2026-08-26';
+/**
+ * Data da última revisão editorial das faixas. Subiu para 18/11/2026 na
+ * auditoria de 07/12/2026: as faixas da região de Alphaville foram revistas
+ * nesse dia (preços informados pelo Renato) e o máximo da referência
+ * nacional (R$ 3.300) já vem delas.
+ */
+export const ATUALIZADO_EM = '2026-11-18';
 
 /* ------------------------------------------------------------------ *
  * Acesso

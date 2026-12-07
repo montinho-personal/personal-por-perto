@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 /**
  * Testes da Calculadora de Preço.
  *
@@ -19,7 +20,7 @@ import {
   ROTULO_CONFIANCA,
   type Frequencia,
 } from '../src/lib/calculadoraPreco';
-import { registroDaCidade, validarRegistro, SESSOES_MES_PACOTE, SEMANAS_POR_MES } from '../src/data/precos';
+import { registroDaCidade, validarRegistro, SESSOES_MES_PACOTE, SEMANAS_POR_MES, ATUALIZADO_EM } from '../src/data/precos';
 
 const falhas: string[] = [];
 const ok = (c: boolean, m: string) => {
@@ -193,6 +194,17 @@ console.log('\n[8] Online não é vendido por sessão\n');
   const pres = calcularPreco(cidades, { cidadeSlug: 'campinas-sp', formato: 'presencial', frequencia: 3 });
   ok(!!pres.porSessao, 'presencial apresenta valor por sessão');
   console.log(`     presencial 3×: ${faixaBrl(pres.mensal)}/mês | online: ${faixaBrl(on.mensal)}/mês`);
+}
+
+/* ------------------------------------------------------------------ */
+console.log('\n[9] Texto da página sem contagem de cidades fixa\n');
+{
+  // Auditoria de 07/12/2026: a página dizia "Todas as 980 cidades" com 992 na base.
+  const fonte = readFileSync(new URL('../src/pages/ferramentas/calculadora-preco-personal.astro', import.meta.url), 'utf8');
+  ok(!/\b\d{3,4}\s+cidades\b/.test(fonte), 'nenhum número de cidades digitado no texto da página (usa cidades.length)');
+  ok(/cidades\.length/.test(fonte), 'a contagem de cidades vem da base');
+  // A data de "Faixas revisadas" não pode ser anterior à última revisão real das faixas (região de Alphaville, 18/11/2026).
+  ok(ATUALIZADO_EM >= '2026-11-18', 'a data de revisão das faixas acompanha a última mudança (18/11/2026)');
 }
 
 console.log('\n' + '='.repeat(68));
