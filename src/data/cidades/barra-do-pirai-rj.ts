@@ -70,6 +70,12 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias é típica de cidade média do interior fluminense, distribuída pelos bairros e bem complementada pelo uso das praças, das margens dos rios e das estradas do Vale do Café para treino ao ar livre.',
 
+  academiasProximas: [
+    { nome: 'Infinity Fit Academia', detalhe: 'na Rua Aureliano Garcia, no Centro' },
+    { nome: 'Studio Nem Pedroza', detalhe: 'na Rua Paulo de Frontin, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-07',
+
   destaquesFitness: [
     'Santuário de Vida Silvestre da Serra da Concórdia para trilhas e ecoturismo.',
     'Margens do Paraíba do Sul e do Rio Piraí para caminhada e corrida.',
@@ -96,5 +102,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Barra do Piraí', url: 'https://portalbarradopirai.com.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-07',
 };

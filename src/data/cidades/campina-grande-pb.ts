@@ -71,11 +71,12 @@ export const cidade: Cidade = {
     'A oferta reúne redes, estúdios e academias locais, com forte demanda do público jovem e universitário, complementada pelas academias populares públicas a céu aberto.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Catolé', detalhe: 'na Av. Prefeito Severino Bezerra Cabral' },
-    { nome: 'Smart Fit Cruzeiro', detalhe: 'segunda unidade da rede na cidade' },
-    { nome: 'Selfit Campina Grande', detalhe: 'na Rua Dr. Severino Cruz, no Centro: musculação, funcional e lutas' },
-    { nome: 'Bluefit Campina Grande', detalhe: 'unidade da rede na cidade' },
+    { nome: 'Smart Fit Catolé', detalhe: 'na Rua Basílio Araújo, no Catolé' },
+    { nome: 'Smart Fit Cruzeiro', detalhe: 'na Rua Almirante Barroso, no bairro Santa Cruz' },
+    { nome: 'Selfit Campina Grande', detalhe: 'na Rua Dr. Severino Cruz, no Centro' },
+    { nome: 'Bluefit Campina Grande', detalhe: 'na Rua Miguel Couto, no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-07',
 
   destaquesFitness: [
     'Clima de altitude favorável ao treino ao ar livre o ano todo.',
@@ -103,7 +104,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Campina Grande', url: 'https://campinagrande.pb.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-07',
   capaArte: {
     src: '/capas-cidade/campina-grande-pb.webp',
     w: 1200,

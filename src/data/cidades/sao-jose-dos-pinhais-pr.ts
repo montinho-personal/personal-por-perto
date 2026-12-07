@@ -72,9 +72,10 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Shopping São José', detalhe: 'na Rua Dona Izabel a Redentora, no Centro' },
-    { nome: 'Smart Fit Rua Joinville', detalhe: 'na Rua Joinville' },
-    { nome: 'Smart Fit Afonso Pena', detalhe: 'no bairro Afonso Pena' },
+    { nome: 'Smart Fit Rua Joinville', detalhe: 'na Rua Rafael Puchetti, no Jardim Itália' },
+    { nome: 'Smart Fit Afonso Pena', detalhe: 'na Av. Rui Barbosa, no bairro Iná' },
   ],
+  academiasVerificadasEm: '2026-12-07',
 
   destaquesFitness: [
     'Ginásio Ney Braga como epicentro de provas de rua.',
@@ -102,7 +103,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São José dos Pinhais', url: 'https://www.sjp.pr.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-23',
+  atualizadoEm: '2026-12-07',
 
   capaArte: {
     src: '/capas-cidade/sao-jose-dos-pinhais-pr.webp',

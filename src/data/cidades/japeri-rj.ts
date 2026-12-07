@@ -70,6 +70,14 @@ export const cidade: Cidade = {
   academias:
     'A oferta é formada principalmente por academias de bairro com preços acessíveis, distribuídas pelo Centro, por Engenheiro Pedreira e pelos bairros residenciais, complementadas por treino domiciliar e por atividades em praças e nas margens do Guandu.',
 
+  academiasProximas: [
+    { nome: 'Academia Mega Fit', detalhe: 'na Estrada Santo Antônio, em Engenheiro Pedreira' },
+    { nome: 'Academia Boa Forma', detalhe: 'na Rua L, na Chacrinha' },
+    { nome: 'Centro de Aptidão Física', detalhe: 'na Rua José Palatnik' },
+    { nome: 'Academia Primefit', detalhe: 'na Estrada Ary Schiavo' },
+  ],
+  academiasVerificadasEm: '2026-12-07',
+
   destaquesFitness: [
     'Margens do rio Guandu como cenário natural para caminhada e treino ao ar livre.',
     'Relevo plano da Baixada, favorável a corrida e caminhada de rua.',
@@ -96,5 +104,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Japeri', url: 'https://japeri.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-04',
+  atualizadoEm: '2026-12-07',
 };

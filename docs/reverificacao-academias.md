@@ -1357,3 +1357,26 @@ Texto corrido (`mercado`, `academias` e FAQ "onde treinar"): dizia que as academ
 Saldo da leva: 4 entradas → 2 mantidas (1 com detalhe corrigido), 2 removidas (nenhuma era academia com nome), 1 texto corrido corrigido. 58 cidades seguem na fila.
 
 Parte A do dia: **Iguatu/CE** com 1 (InovaFit Iguatu, Rua José de Alencar, 01, Areias I — Wellhub e TotalPass com o mesmo endereço). Recusadas: InovaFit unidade II e O2 Academia (só Wellhub); Degraufit (o TotalPass dá R. Cel. José Jucá, 16, Alto do Juca, mas a página do Wellhub já não existe — fonte única); Lion Fit (só Wellhub). Smart Fit não tem unidade em Iguatu (a busca da rede leva a Juazeiro do Norte e a Mossoró). **Maranguape/CE** fica sem entradas: Greenlife Maranguape (R. Chicó Anísio, 200, Centro) e Academia Power Core 2 (Rod. Sen. Almir Pinto, 2229) só aparecem no Wellhub, e o site da Greenlife não abre aqui. O TotalPass não tem academia em Maranguape/CE: os resultados com esse nome são do bairro Maranguape, em Paulista/PE (A2 Fitness, Sou Top, Meta Fit, 7FIT). Smart Fit não tem unidade na cidade (a mais próxima é a do Shopping Pitaguary, em Maracanaú).
+
+### 07/12/2026 — leva 59 (rotina, Parte B: São José dos Pinhais e Campina Grande)
+
+**São José dos Pinhais/PR** — página mudou (2 detalhes corrigidos); **3 entradas mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Shopping São José — "na Rua Dona Izabel a Redentora, no Centro" | **mantida**: R. Dona Izabel A Redentora, 1434, Centro, aberta | smartfit.com.br/academias/shopping-sao-jose |
+| Smart Fit Rua Joinville — "na Rua Joinville" | **mantida com detalhe corrigido**: a unidade se chama "Rua Joinville", mas o endereço é Rua Rafael Puchetti, 70, Jardim Itália (aberta) → "na Rua Rafael Puchetti, no Jardim Itália" | smartfit.com.br/academias/sao-jose-dos-pinhais-rua-joinville |
+| Smart Fit Afonso Pena — "no bairro Afonso Pena" | **mantida com detalhe corrigido**: Avenida Rui Barbosa, 5225, bairro **Iná** (aberta) → "na Av. Rui Barbosa, no bairro Iná" | smartfit.com.br/academias/afonso-pena |
+
+**Campina Grande/PB** — página mudou (4 detalhes corrigidos); **4 entradas mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Catolé — "na Av. Prefeito Severino Bezerra Cabral" | **mantida com detalhe corrigido**: Rua Basílio Araújo, 1190, Catolé (aberta) | smartfit.com.br/academias/campina-grande-catole |
+| Smart Fit Cruzeiro — "segunda unidade da rede na cidade" | **mantida com detalhe corrigido**: Rua Almirante Barroso, 2150, bairro Santa Cruz (aberta) | smartfit.com.br/academias/campina-grande-cruzeiro |
+| Selfit Campina Grande — "na Rua Dr. Severino Cruz, no Centro: musculação, funcional e lutas" | **mantida, detalhe reduzido**: a rua e o Centro conferem (`under_construction: false`); o número diverge na própria página (155 e 771) e as modalidades não foram conferidas → "na Rua Dr. Severino Cruz, no Centro" | selfitacademias.com.br/academias/paraiba/campina-grande/campina-grande |
+| Bluefit Campina Grande — "unidade da rede na cidade" | **mantida com detalhe**: Rua Miguel Couto, 227, Loja 34, Centro, na página oficial; a página tem o botão de "inauguração" em todo o site (ligado por API que o ambiente bloqueia), então a abertura foi confirmada pela página de parceiro ativo do Wellhub, no mesmo endereço | bluefit.com.br/academia/campina-grande + Wellhub |
+
+Saldo da leva: 7 entradas → 7 mantidas, 6 detalhes corrigidos, nenhuma removida. 56 cidades seguem na fila.
+
+Parte A do dia: **Japeri/RJ** com 4 (Wellhub e TotalPass concordando): Academia Mega Fit (Estrada Santo Antônio, Engenheiro Pedreira), Academia Boa Forma (Rua L, Chacrinha), Centro de Aptidão Física (Rua José Palatnik — o bairro diverge entre Vila Japeri e Nova Belém, entra sem bairro) e Academia Primefit (Estrada Ary Schiavo — bairro diverge, entra sem bairro). Recusadas por fonte única (só Wellhub): Extreme Fit, Groppo Fitness, Domênica, Grupo Leal Gym, Kratos Performance. Smart Fit não tem unidade em Japeri (as mais próximas são de Queimados). **Barra do Piraí/RJ** com 2: Infinity Fit Academia (Rua Aureliano Garcia, Centro — número 202 no Wellhub e 196 no TotalPass, entra sem número) e Studio Nem Pedroza (Rua Paulo de Frontin, 305, Centro). Recusadas: Fênix Academia, Arena Fitness e Arena Royal (só Wellhub); Academia Firjan SESI (só TotalPass; site da Firjan não abre aqui). Smart Fit não tem unidade na cidade (as mais próximas são de Volta Redonda e Barra Mansa).
