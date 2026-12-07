@@ -97,14 +97,18 @@ export const cidade: Cidade = {
   conclusao:
     'Polo industrial da Grande BH, Betim tem uma demanda muito ligada à rotina de trabalho — e boa estrutura pública e privada para atendê-la. Um personal trainer ajuda a encaixar o treino no dia a dia, com método, seja na academia, na praça ou no formato online.',
 
-  vizinhas: ['belo-horizonte-mg', 'contagem-mg', 'juiz-de-fora-mg'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true, duasVezes: true },
+
+  vizinhas: ['belo-horizonte-mg', 'contagem-mg', 'ibirite-mg'],
 
   fontes: [
     { nome: 'IBGE Cidades — Betim', url: 'https://cidades.ibge.gov.br/brasil/mg/betim/panorama' },
+    { nome: 'IBGE — região imediata de Belo Horizonte (API de localidades)', url: 'https://servicodados.ibge.gov.br/api/v1/localidades/regioes-imediatas/310001/municipios' },
     { nome: 'Prefeitura de Betim', url: 'https://www.betim.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-07',
   capaArte: {
     src: '/capas-cidade/betim-mg.webp',
     w: 1200,
