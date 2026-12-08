@@ -94,14 +94,29 @@ export const cidade: Cidade = {
   conclusao:
     'Coração do Cariri e da fé nordestina, Juazeiro do Norte une a subida do Horto a uma cena de corrida ativa. Um personal trainer ajuda a aproveitar os Caminhos do Horto e as provas locais com método, ajustando horários e hidratação ao calor do sertão.',
 
-  vizinhas: ['fortaleza-ce', 'petrolina-pe'],
+  faqsExtra: [
+    {
+      pergunta: 'Juazeiro do Norte é a mesma cidade que Juazeiro (BA)?',
+      resposta:
+        'Não. Juazeiro do Norte fica no Ceará, na região do Cariri, ao lado de Crato e Barbalha. Juazeiro é outra cidade, na Bahia, à beira do Rio São Francisco e vizinha de Petrolina (PE). Cada uma tem a sua página no portal, com os preços de personal da própria cidade.',
+    },
+  ],
+
+  // Revisão de 08/12/2026 (rotina de cidades, SerpApi): PAA de preço.
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  // Vizinhas corrigidas em 08/12/2026: Petrolina (PE, outra região) saiu; Crato e
+  // Barbalha são da mesma região imediata de Juazeiro do Norte (API do IBGE, nas fontes).
+  vizinhas: ['crato-ce', 'barbalha-ce', 'fortaleza-ce'],
 
   fontes: [
     { nome: 'IBGE Cidades — Juazeiro do Norte', url: 'https://cidades.ibge.gov.br/brasil/ce/juazeiro-do-norte/panorama' },
     { nome: 'Prefeitura de Juazeiro do Norte', url: 'https://juazeirodonorte.ce.gov.br/' },
+    { nome: 'IBGE — região imediata de Juazeiro do Norte (municípios)', url: 'https://servicodados.ibge.gov.br/api/v1/localidades/regioes-imediatas/230011/municipios' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-08',
 
   capaArte: {
     src: '/capas-cidade/juazeiro-do-norte-ce.webp',
