@@ -70,6 +70,9 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias e estúdios se concentra no centro e nos bairros residenciais, com porte compatível com uma cidade média de fronteira, complementada por personal trainers que atendem em domicílio e em espaços ao ar livre.',
 
+  academiasProximas: [{ nome: 'Profit', detalhe: 'na Avenida Tamandaré, 1943' }],
+  academiasVerificadasEm: '2026-12-08',
+
   destaquesFitness: [
     'Fronteira da Paz com Rivera (Uruguai): a Praça Internacional é a única praça binacional do mundo.',
     'Clube Campestre de Livramento, um dos clubes de golfe mais antigos do Brasil, fundado em 1917 no bairro Armour.',
@@ -96,5 +99,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Santana do Livramento', url: 'https://www.santanadolivramento.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-08',
 };
