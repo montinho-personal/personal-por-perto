@@ -1380,3 +1380,15 @@ Parte A do dia: **Iguatu/CE** com 1 (InovaFit Iguatu, Rua José de Alencar, 01, 
 Saldo da leva: 7 entradas → 7 mantidas, 6 detalhes corrigidos, nenhuma removida. 56 cidades seguem na fila.
 
 Parte A do dia: **Japeri/RJ** com 4 (Wellhub e TotalPass concordando): Academia Mega Fit (Estrada Santo Antônio, Engenheiro Pedreira), Academia Boa Forma (Rua L, Chacrinha), Centro de Aptidão Física (Rua José Palatnik — o bairro diverge entre Vila Japeri e Nova Belém, entra sem bairro) e Academia Primefit (Estrada Ary Schiavo — bairro diverge, entra sem bairro). Recusadas por fonte única (só Wellhub): Extreme Fit, Groppo Fitness, Domênica, Grupo Leal Gym, Kratos Performance. Smart Fit não tem unidade em Japeri (as mais próximas são de Queimados). **Barra do Piraí/RJ** com 2: Infinity Fit Academia (Rua Aureliano Garcia, Centro — número 202 no Wellhub e 196 no TotalPass, entra sem número) e Studio Nem Pedroza (Rua Paulo de Frontin, 305, Centro). Recusadas: Fênix Academia, Arena Fitness e Arena Royal (só Wellhub); Academia Firjan SESI (só TotalPass; site da Firjan não abre aqui). Smart Fit não tem unidade na cidade (as mais próximas são de Volta Redonda e Barra Mansa).
+
+### 08/12/2026 — leva 60 (rotina, Parte B: Betim e Lorena)
+
+**Lorena/SP** — página mudou; **3 entradas removidas, 0 mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias locais — "musculação e funcional no Centro e bairros" | **removida**: não é academia com nome | — |
+| Orla do Rio Paraíba do Sul — "percurso plano tradicional de caminhada e corrida" | **removida**: não é academia (espaço público; a lista é de academias) | — |
+| Centros esportivos de bairro — "estrutura pública para treino orientado" | **removida**: não é academia com nome | — |
+
+Lorena fica com 0 entradas (`academiasProximas: []`, verificada em 08/12): completar com academias conferidas é tarefa à parte. Texto corrido sem menção a academia com nome (nada a ajustar).

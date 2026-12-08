@@ -65,11 +65,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias de bairro, estúdios de treinamento funcional e musculação, complementados por praças e centros esportivos públicos com atividades gratuitas.',
 
-  academiasProximas: [
-    { nome: 'Academias locais', detalhe: 'musculação e funcional no Centro e bairros' },
-    { nome: 'Orla do Rio Paraíba do Sul', detalhe: 'percurso plano tradicional de caminhada e corrida' },
-    { nome: 'Centros esportivos de bairro', detalhe: 'estrutura pública para treino orientado' },
-  ],
+  // Reverificação de 08/12/2026: as 3 entradas da importação inicial não eram
+  // academias com nome ("Academias locais", a orla do rio e "Centros esportivos
+  // de bairro") e saíram. Completar a lista com academias conferidas é tarefa à parte.
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-08',
 
   destaquesFitness: [
     'Polo universitário do Vale (EEL-USP e FATEA) que movimenta corrida e treino ao ar livre.',
@@ -115,5 +115,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Lorena', url: 'https://www.lorena.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/352720' },
   ],
-  atualizadoEm: '2026-12-04',
+  atualizadoEm: '2026-12-08',
 };
