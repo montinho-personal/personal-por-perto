@@ -263,3 +263,27 @@ a de Águas Lindas; a de Cruzeiro, a de Lorena).
 não foi medida. Ela precisa de 60 dias, a contar de 26/10. Estas duas
 entram na mesma leitura. Se as quatro ficarem sem impressão, parar de
 criar cidades por tamanho e voltar à demanda medida.
+
+## 08/12/2026 — três cidades novas, a pedido do Renato ("escolhe 3 cidades boas, de maneira inteligente")
+
+**Leitura antes de criar.** As 4 cidades criadas por tamanho em outubro já aparecem no GSC (28 dias): Santo Antônio do Descoberto 6 impressões, Cruzeiro 5, Biguaçu 4, Goianira 2. A aposta não zerou, mas rende pouco; a leitura de 60 dias (a partir de 26/10) fecha no fim de dezembro.
+
+**Critério desta vez: sinal de busca local, e não só tamanho.** Cruzei a tabela 4709 do SIDRA (Censo 2022) com `src/data/cidades/`: as cidades sem página já são todas de 57 a 84 mil habitantes (Santa Bárbara d'Oeste, Santana do Livramento e Dias d'Ávila já existem com outro slug). Para cada candidata, o autocompletar do Google (SerpApi) de "academia <cidade>" mostrou se há busca local com nome de academia, e conferi se a Prefeitura abre no ambiente:
+
+| candidata | sinal no autocompletar | Prefeitura | resultado |
+|---|---|---|---|
+| **Canaã dos Carajás/PA** (77 mil) | "personal trainer canaa dos carajas", "personal fit canaã"; academias Suprema, Biofit, Athletica, Skyfit | abre | **criada** |
+| **Ibitinga/SP** (60 mil) | "personal ibitinga"; Skyfit, Panobianco, Prime, Tribo, PhD, Shalom | abre | **criada** |
+| **Campo Formoso/BA** (71 mil) | sem autocompletar de personal; academias F5, Top Fit, "da mulher" | abre | **criada** (sinal mais fraco das três) |
+| Moju/PA (84 mil) | fraco (só "em moju pará", Vitória, Tiger) | abre | fica para depois |
+| Iranduba/AM (61 mil) | Olympia, Invictus, Black Fitness | já descartada em 29/10 (fonte oficial bloqueada, sem TotalPass) | fora |
+| Itaberaba/BA (65 mil) | Destak, Gaviões, Santé | 403 | fora |
+| Conceição do Coité/BA (68 mil) | Corpus, King | não abre | fora |
+
+Pesquisa no SerpApi (celular) em `docs/pesquisas/2026-12-08-cidades-novas/`. Fatos só de IBGE, Prefeitura e FAPESPA (Governo do Pará), conferidos um a um; academias com Wellhub + TotalPass no mesmo endereço; INMET bloqueado (clima de Canaã pela FAPESPA, de Ibitinga pela Prefeitura, e de Campo Formoso sem números). Capas automáticas geradas no mesmo commit.
+
+- **Canaã dos Carajás:** cidade da mineração com o maior PIB per capita do Pará (FAPESPA, 2021), população quase triplicada entre 2010 e 2022, parques lineares de 2024–2025, Corrida da Mulher. 5 academias em duas fontes + Skyfit só pelo nome. Ângulo próprio: treino para quem trabalha em turno.
+- **Ibitinga:** Capital Nacional do Bordado, Estância Turística no Tietê, pista de atletismo pública do Nicolão e mais de 20 programas esportivos municipais. Skyfit + 5 academias locais.
+- **Campo Formoso:** "cidade das esmeraldas", Toca da Boa Vista (maior caverna conhecida do Brasil, pela Prefeitura), 1ª Corrida das Esmeraldas com mais de 2 mil atletas. 1 academia em duas fontes.
+
+Variedade: mineração na Amazônia, cidade-feira do interior paulista e sertão baiano. Ler as três junto com as de outubro no relatório de fevereiro; se Campo Formoso não aparecer, o critério "academia com nome no autocompletar" sozinho não basta.

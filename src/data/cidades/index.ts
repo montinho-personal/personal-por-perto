@@ -1022,8 +1022,13 @@ import { cidade as goianira } from './goianira-go';
 import { cidade as biguacu } from './biguacu-sc';
 import { cidade as santoAntonioDoDescoberto } from './santo-antonio-do-descoberto-go';
 import { cidade as cruzeiroSp } from './cruzeiro-sp';
+import { cidade as canaaDosCarajas } from './canaa-dos-carajas-pa';
+import { cidade as campoFormoso } from './campo-formoso-ba';
+import { cidade as ibitinga } from './ibitinga-sp';
 
 export const cidades: Cidade[] = [
+  // Bloco 48 (08/12/2026: acima de 60 mil sem página, com sinal de busca local e Prefeitura acessível)
+  canaaDosCarajas, ibitinga, campoFormoso,
   // Bloco 47 (26/10/2026: municípios acima de 60 mil sem página, vizinhos de capitais fortes no GSC)
   goianira, biguacu,
   // Bloco 47 (29/10/2026: mesmo critério; Iranduba/AM trocada por Cruzeiro/SP por falta de fonte aberta)
