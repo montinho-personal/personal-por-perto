@@ -65,6 +65,15 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias se concentra no Centro e nos setores de maior valorização, complementada pelas academias ao ar livre das praças e pelas pistas de caminhada espalhadas pela cidade.',
 
+  academiasProximas: [
+    { nome: 'Skyfit Mineiros' },
+    { nome: 'Academia Body Action', detalhe: 'na Avenida Vilhena, no Residencial Vilhena' },
+    { nome: 'Império do Corpo', detalhe: 'na Vila Santa Isabel' },
+    { nome: 'Sport Fitness', detalhe: 'na Rua 9' },
+    { nome: 'TF Treinamento Funcional', detalhe: 'na Rua Ravenala' },
+  ],
+  academiasVerificadasEm: '2026-12-08',
+
   destaquesFitness: [
     'Proximidade do Parque Nacional das Emas, Patrimônio Mundial da UNESCO e referência em ecoturismo no Cerrado.',
     'Altitude elevada na Serra dos Caiapós, que ameniza o calor em relação a outras cidades do interior goiano.',
@@ -91,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Mineiros', url: 'https://www.mineiros.go.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-08',
 };
