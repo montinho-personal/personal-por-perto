@@ -126,4 +126,5 @@ de pontuação (toda combinação de respostas leva a um resultado, e o resultad
 
 ## Decisões do Renato
 
+- **08/12/2026 ("A"):** natação — o "bruto" do cenário piscina segue contando só os minutos de nado (opção a). A página passou a dizer isso com todas as letras: no modo piscina o número é o gasto do nado, e a borda (cerca de 22 kcal em 18 min para 70 kg) fica fora; os 43% de inflação continuam. Conta e motor não mudaram.
 - **06/12/2026 ("Deixa tudo como está"):** (1) calculadora de proteína e de whey — o perfil "Mounjaro + treino" mantém o teto de 2,2 g/kg do peso saudável, e o perfil "Definição" segue aplicando 2,3–3,1 g/kg sobre o peso total, com o aviso de teto que a página já dá (dúvidas (a) e (b) da auditoria de 28/11); (2) calculadora de passos × calculadora de caminhada — os 10 mil passos continuam dando 401 kcal numa e 405 na outra (velocidade pelo passo × cadência versus 5 km/h cravados), sem alinhar. Nenhuma mudança no site.

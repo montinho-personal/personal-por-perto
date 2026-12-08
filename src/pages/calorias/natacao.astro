@@ -61,6 +61,7 @@ import {
   deTempo,
   estilo,
   formataMetros,
+  kcalPorMinuto,
   formataRitmo,
   formataRitmoCurto,
   formataTempo,
@@ -526,6 +527,12 @@ const schema = [
           de extremo — é uma aula comum, com séries e descanso entre elas.
         </p>
         <p>
+          Um detalhe da conta, para ser exato: no modo piscina, o número é o gasto{' '}
+          <strong>do nado</strong>. O tempo parado na borda não entra — e ele custaria pouco, o
+          equivalente a ficar em repouso (cerca de {Math.round(kcalPorMinuto(1, PESO_PADRAO) * (60 - EX_PISCINA.minutosNado))} kcal
+          nesses {formataTempo(60 - EX_PISCINA.minutosNado)} para {PESO_PADRAO} kg).
+        </p>
+        <p>
           É por isso que esta página tem um modo próprio para isso, e por isso quem responde
           quanto descansou é você. Ninguém de fora sabe se a sua hora foi nado contínuo ou
           conversa de borda, e fingir que sabe é o que produz os números redondos e generosos que
@@ -701,8 +708,8 @@ const schema = [
         <p>
           Os números são <strong>brutos</strong>: incluem o que você gastaria parado no mesmo tempo.
           O acréscimo real ao dia é menor, e a calculadora mostra os dois. No cenário de piscina, o
-          desconto de repouso é aplicado só aos minutos de nado — na borda você gastaria o de
-          repouso de qualquer maneira.
+          bruto é o do tempo de nado — o tempo de borda fica fora da conta —, e o desconto de
+          repouso também é aplicado só aos minutos de nado.
         </p>
         <p class="cn-revisao">
           Revisado em {formatDateLong(atualizadoEm)} por <a href="/montinho-personal/">Montinho</a>,
