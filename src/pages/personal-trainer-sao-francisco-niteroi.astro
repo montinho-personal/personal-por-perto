@@ -1,0 +1,314 @@
+---
+/**
+ * São Francisco (Niterói) — leva 15 de bairros, 08/12/2026, a pedido do
+ * Renato ("quero mais 3 artigos de SEO local de alguma cidade"). Ver o
+ * comentário de personal-trainer-santa-rosa-niteroi.astro para a escolha.
+ *
+ * Pesquisa no SerpApi em 08/12/2026 (celular, Niterói), em
+ * docs/pesquisas/2026-12-08-bairros-leva-15/2.json: "personal trainer sao
+ * francisco niteroi" — PAA de preço (1 hora, sessão em Niterói); orgânicos de
+ * diretório e Instagram (um deles: treino funcional na Praia de São
+ * Francisco); mapa com estúdio e "treino personalizado na praia"; sem visão
+ * de IA; o autocompletar não traz o bairro.
+ *
+ * Fontes conferidas em 08/12/2026: IBGE, Censo 2022, tabela 9923 (São
+ * Francisco: 8.974 moradores, 15º de 52); Lei 1.967/2002 (PUR das Praias da
+ * Baía: o nome oficial é "Saco de São Francisco"; comércio permitido só nas
+ * avenidas Quintino Bocaiúva, Rui Barbosa, Silvio Picanço e Carlos Ermelindo
+ * Marins); Prefeitura — Administração Regional de São Francisco e Charitas;
+ * ciclovia da orla São Francisco–Charitas (2,3 km, 2021); LED na orla, Praça
+ * Rádio Amador, Skatepark e Praça do Soldado (2024); aulão de yoga na Praça do
+ * Rádio Amador (SMEL, 2025); estação NitBike com 21 vagas na Quintino
+ * Bocaiúva (12/2025); Parque da Cidade no alto do Morro da Viração, com
+ * Centro de Visitantes "em São Francisco", Trilha do Platô (3,26 km ida e
+ * volta), Bosque dos Eucaliptos (pouco mais de 1 km, esforço leve), trilhas
+ * sinalizadas. Academias: Bodytech São Francisco pelo site oficial (Av. Rui
+ * Barbosa, 87); Health Fitness e Studio In Prime por Wellhub + TotalPass.
+ * Fora: extensão da praia (sem número oficial), academia ao ar livre na orla
+ * (nenhuma fonte), Performance e Vida, Studio Paralello e Ativa Idade (só
+ * Wellhub), clubes de canoa (Wellhub em São Francisco × TotalPass em
+ * Charitas), Academia Espaço São Francisco (nome diverge entre plataformas).
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  { url: '/personal-trainer/niteroi-rj/', titulo: 'Personal trainer em Niterói', descricao: 'O guia da cidade: preços, formatos e onde treinar.', tipo: 'Cidade' },
+  { url: '/personal-trainer-icarai/', titulo: 'Personal trainer em Icaraí', descricao: 'Do outro lado do túnel, a orla de frente para o Pão de Açúcar.', tipo: 'Bairro' },
+  { url: '/guias/treinar-ao-ar-livre/', titulo: 'Treinar ao ar livre', descricao: 'Como montar um treino completo na praça, na praia e na trilha.', tipo: 'Guia' },
+];
+
+const path = '/personal-trainer-sao-francisco-niteroi';
+const atualizadoEm = '2026-12-08';
+const crumbs = crumbsBairro('personal-trainer-sao-francisco-niteroi');
+
+const espacos = [
+  { onde: 'Orla', oQueTem: 'Ciclovia na Avenida Quintino Bocaiúva, que segue até Charitas (2,3 km no trecho todo); iluminação de LED no canteiro central; estação NitBike com 21 bicicletas gratuitas', treino: 'Caminhada, corrida leve, pedal' },
+  { onde: 'Praças da orla', oQueTem: 'Praça do Rádio Amador, Skatepark e Praça do Soldado; aulões gratuitos da Prefeitura, como o de yoga em 2025', treino: 'Circuito com peso do corpo, mobilidade' },
+  { onde: 'Parque da Cidade', oQueTem: 'No alto do Morro da Viração, com acesso pelo bairro: trilhas sinalizadas, como a do Platô (3,26 km ida e volta) e a do Bosque dos Eucaliptos (pouco mais de 1 km, leve)', treino: 'Subida, trilha, resistência' },
+  { onde: 'Academias', oQueTem: 'Bodytech, Health Fitness e Studio In Prime, nas avenidas e ruas do comércio', treino: 'Carga progressiva, máquinas' },
+];
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer em São Francisco, Niterói?',
+    resposta:
+      'A referência de Niterói vai de R$ 80 a R$ 190 pela aula avulsa e de R$ 400 a R$ 1.150 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 190 e R$ 480 por mês. Treino na orla ou na trilha não paga academia, mas o profissional pode cobrar o deslocamento.',
+  },
+  {
+    pergunta: 'Qual o valor de 1 hora de personal trainer em Niterói?',
+    resposta:
+      'A aula avulsa, que costuma ter cerca de uma hora, vai de R$ 80 a R$ 190 em Niterói. No pacote mensal, o valor por aula cai: com 2 ou 3 sessões por semana, o mês fica entre R$ 400 e R$ 1.150.',
+  },
+  {
+    pergunta: 'Quais academias ficam em São Francisco?',
+    resposta:
+      'A Bodytech São Francisco fica na Avenida Rui Barbosa, 87, segundo o site da rede. Pelo Wellhub e pelo TotalPass, com o mesmo endereço, ficam a Health Fitness, na Rua Hélio da Silva Carneiro, 78, e o Studio In Prime, na Avenida Rui Barbosa, 251. A Smart Fit não tem unidade no bairro; as mais próximas, pelo site da rede, ficam em Icaraí e no Ingá.',
+  },
+  {
+    pergunta: 'Dá para treinar no Parque da Cidade?',
+    resposta:
+      'Dá, e é o treino de subida mais perto do bairro. O Parque da Cidade fica no alto do Morro da Viração, e o Centro de Visitantes fica em São Francisco, segundo a Prefeitura. A Trilha do Platô tem 3,26 km ida e volta, e a do Bosque dos Eucaliptos, pouco mais de 1 km de esforço leve. As trilhas são sinalizadas; vá acompanhado, com água, e avise alguém do horário de volta.',
+  },
+  {
+    pergunta: 'Tem ciclovia em São Francisco?',
+    resposta:
+      'Tem. A ciclovia da orla segue pela Avenida Quintino Bocaiúva até Charitas, num trecho de 2,3 km entre partes novas e requalificadas, segundo a Prefeitura. Desde dezembro de 2025, a orla tem também uma estação de bicicletas compartilhadas e gratuitas NitBike, com 21 vagas, na esquina com a Presidente Roosevelt.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora em São Francisco?',
+    resposta:
+      'Funciona bem para quem já treina na orla, na trilha ou numa academia do bairro: o profissional monta e ajusta o programa à distância e acompanha pela execução que você grava. Em Niterói, o online fica entre R$ 190 e R$ 480 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer em São Francisco, Niterói: Orla e Preço';
+const description =
+  'Personal trainer em São Francisco, Niterói: valor da hora e do mês, a ciclovia da orla, as trilhas do Parque da Cidade e as academias confirmadas.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Niterói</p>
+    <h1>Personal trainer em São Francisco, Niterói: da orla ao Parque da Cidade</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      São Francisco é pequeno — 8.974 moradores, segundo o Censo 2022 —, mas
+      tem uma geografia rara para quem treina: a orla plana, com ciclovia, de
+      um lado, e o Morro da Viração, com as trilhas do Parque da Cidade, do
+      outro. Fica na Zona Sul de Niterói, ligado a Icaraí pelos túneis.
+    </p>
+
+    <p class="lead">
+      Na lei de urbanismo da cidade, o nome oficial do bairro é "Saco de São
+      Francisco". Para quem mora, é só São Francisco.
+    </p>
+
+    <div class="prose">
+      <h2>Onde treinar no bairro</h2>
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr><th>Onde</th><th>O que tem</th><th>Serve para</th></tr>
+          </thead>
+          <tbody>
+            {espacos.map((e) => (
+              <tr><td>{e.onde}</td><td>{e.oQueTem}</td><td>{e.treino}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Fontes: Prefeitura de Niterói (ciclovia, 2021; LED, 2024; aulão de
+        yoga, 2025; NitBike, 2025; trilhas do Parque da Cidade) e as academias
+        listadas abaixo.
+      </p>
+
+      <h2>A orla: plana, iluminada e com bicicleta</h2>
+      <p>
+        A ciclovia da orla fica no canteiro central da Avenida Quintino
+        Bocaiúva e segue até Charitas. A Prefeitura iluminou com LED o
+        canteiro, a Praça do Rádio Amador, o Skatepark e a Praça do Soldado,
+        o que estende a janela de treino para o começo da noite. E, desde
+        dezembro de 2025, há uma estação do NitBike, o sistema de bicicletas
+        compartilhadas e gratuito da cidade, na esquina com a Presidente
+        Roosevelt.
+      </p>
+      <p>
+        Para um personal, a orla é sala de aula pronta: tiros de corrida,
+        circuito com elástico e peso do corpo, mobilidade na praça. O que ela
+        não oferece é carga progressiva alta — para isso, a academia.
+      </p>
+
+      <h2>O morro: o Parque da Cidade</h2>
+      <p>
+        O Parque da Cidade fica no alto do Morro da Viração, e o Centro de
+        Visitantes, de onde saem as trilhas, fica em São Francisco, segundo a
+        Prefeitura. A Trilha do Platô tem 3,26 km ida e volta; a do Bosque dos
+        Eucaliptos, pouco mais de 1 km de esforço leve. É o treino de subida
+        que pouco bairro tem na porta de casa.
+      </p>
+      <p>
+        As trilhas são sinalizadas, mas a Guarda Ambiental já precisou
+        resgatar quem se perdeu nelas. Vá acompanhado, leve água, saia cedo e
+        avise alguém do horário de volta. Quem tem problema no joelho, no
+        tornozelo ou no coração deve conversar antes com o médico ou o
+        fisioterapeuta.
+      </p>
+
+      <h2>As academias</h2>
+      <p>
+        A <strong>Bodytech São Francisco</strong> fica na Avenida Rui
+        Barbosa, 87, segundo o site da rede. Pelo Wellhub e pelo TotalPass,
+        com o mesmo endereço, ficam a <strong>Health Fitness</strong>, na Rua
+        Hélio da Silva Carneiro, 78, com musculação e cross, e o
+        <strong> Studio In Prime</strong>, na Avenida Rui Barbosa, 251. A
+        Smart Fit não tem unidade no bairro; pelo site da rede, as mais
+        próximas ficam em Icaraí e no Ingá.
+      </p>
+      <p>
+        Cada academia tem a sua regra para personal de fora — confirme antes
+        de fechar. O guia de{' '}
+        <a href="/guias/personal-trainer-em-academia/">personal trainer em
+        academia</a> mostra o que perguntar.
+      </p>
+
+      <h2>Quanto custa personal trainer em São Francisco</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/niteroi-rj/">personal trainer em
+        Niterói</a>, vai de R$ 80 a R$ 190 pela aula avulsa e de R$ 400 a
+        R$ 1.150 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 190 e R$ 480 por mês.
+      </p>
+      <p>
+        Um arranjo que encaixa bem no bairro: uma ou duas sessões
+        acompanhadas por semana na academia, para a carga, e o resto na orla
+        ou na trilha, com o programa passado pelo profissional. Para fazer a
+        conta com o seu formato, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>.
+      </p>
+
+      <ContextualCta path={path} localidade="em São Francisco" assunto={title} posicao="meio" />
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+      <p>
+        Em São Francisco, pergunte também se ele já dá treino na orla ou no
+        Parque da Cidade e o que leva para o treino ao ar livre.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer em São Francisco, Niterói" />
+
+    <ContextualCta path={path} localidade="em São Francisco" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-sao-francisco-niteroi"
+    guias={[
+      { url: '/guias/treinar-ao-ar-livre/', texto: 'o treino completo na praça, na praia e na trilha' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .tabela-wrap {
+    overflow-x: auto;
+    margin-block: var(--sp-4);
+  }
+  .tabela-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+  .tabela-wrap th,
+  .tabela-wrap td {
+    text-align: left;
+    padding: var(--sp-2) var(--sp-3);
+    border-bottom: 1px solid var(--line, #ddd);
+    vertical-align: top;
+  }
+</style>

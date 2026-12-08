@@ -1,0 +1,296 @@
+---
+/**
+ * Santa Rosa (Niterói) — leva 15 de bairros, 08/12/2026, a pedido do Renato
+ * ("quero mais 3 artigos de SEO local de alguma cidade"). Niterói teve 501
+ * impressões em 28 dias e um bairro só (Icaraí); o Google completa
+ * "academia niteroi" com "santa rosa", "são francisco" e "centro" — os três
+ * da leva.
+ *
+ * Pesquisa no SerpApi em 08/12/2026 (celular, Niterói), registrada em
+ * docs/pesquisas/2026-12-08-bairros-leva-15/1.json: "personal trainer santa
+ * rosa niteroi" — PAA de preço (1 hora, sessão em Niterói); outras pesquisas
+ * de academia (Bodytech, Elitte, Gold, Fisiomaster Santa Rosa); orgânicos de
+ * diretório e Instagram; sem visão de IA.
+ *
+ * Fontes conferidas em 08/12/2026: IBGE, Censo 2022, tabela 9923 (Santa
+ * Rosa: 34.112 moradores, 3º de 52 bairros); Prefeitura — "Santa Rosa, na
+ * Zona Sul de Niterói", Administração Regional de Santa Rosa, Região Praias
+ * da Baía (lista de vacinação), Praça Raul de Oliveira no Largo do Marrão
+ * com núcleo do Niterói 60UP, revitalização do Viradouro e União (2024) com
+ * quadra e academia para a terceira idade, parque público no Caio Martins
+ * (Icaraí; demolição das arquibancadas em 24/11/2026, obra). Academias:
+ * Bodytech Santa Rosa pelo site oficial da rede (Rua Santa Rosa, 176; a
+ * própria rede registra o bairro como Icaraí); Elitte, Fitness Life,
+ * Fisiomaster e Round Studio por Wellhub + TotalPass, mesmo endereço.
+ * Fora: Gold Academia, Xtreme Fit e Brito (só Wellhub), Foco Fitness
+ * (endereços divergentes), Selfit e Smart Fit (oficiais: em Icaraí).
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  { url: '/personal-trainer/niteroi-rj/', titulo: 'Personal trainer em Niterói', descricao: 'O guia da cidade: preços, formatos e onde treinar.', tipo: 'Cidade' },
+  { url: '/personal-trainer-icarai/', titulo: 'Personal trainer em Icaraí', descricao: 'O bairro vizinho, com a orla e o Campo de São Bento.', tipo: 'Bairro' },
+  { url: '/guias/personal-trainer-em-academia/', titulo: 'Personal trainer em academia', descricao: 'Se a academia aceita personal de fora e quanto custa.', tipo: 'Guia' },
+];
+
+const path = '/personal-trainer-santa-rosa-niteroi';
+const atualizadoEm = '2026-12-08';
+const crumbs = crumbsBairro('personal-trainer-santa-rosa-niteroi');
+
+const academias = [
+  { nome: 'Elitte Academia', rua: 'Rua Noronha Torrezão, 23', fonte: 'Wellhub e TotalPass' },
+  { nome: 'Academia Fitness Life', rua: 'Rua Noronha Torrezão, 53', fonte: 'Wellhub e TotalPass' },
+  { nome: 'Fisiomaster Santa Rosa', rua: 'Rua Américo Oberlaender, 60', fonte: 'Wellhub e TotalPass' },
+  { nome: 'Round Studio (funcional e bike indoor)', rua: 'Rua Doutor Mario Vianna, 329', fonte: 'Wellhub e TotalPass' },
+  { nome: 'Bodytech Santa Rosa', rua: 'Rua Santa Rosa, 176 (a rede registra o bairro como Icaraí)', fonte: 'site da Bodytech' },
+];
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer em Santa Rosa, Niterói?',
+    resposta:
+      'A referência de Niterói vai de R$ 80 a R$ 190 pela aula avulsa e de R$ 400 a R$ 1.150 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 190 e R$ 480 por mês. O formato — academia, em casa ou online — e a experiência do profissional são o que mais mexe no valor.',
+  },
+  {
+    pergunta: 'Qual o valor de 1 hora de personal trainer em Niterói?',
+    resposta:
+      'A aula avulsa, que costuma ter cerca de uma hora, vai de R$ 80 a R$ 190 em Niterói. No pacote mensal, o valor por aula cai: com 2 ou 3 sessões por semana, o mês fica entre R$ 400 e R$ 1.150.',
+  },
+  {
+    pergunta: 'Quais academias ficam em Santa Rosa?',
+    resposta:
+      'Pelo Wellhub e pelo TotalPass, com o mesmo endereço: Elitte Academia e Academia Fitness Life, na Rua Noronha Torrezão; Fisiomaster Santa Rosa, na Rua Américo Oberlaender; e o Round Studio, de funcional e bike indoor, na Rua Doutor Mario Vianna. A Bodytech Santa Rosa fica na Rua Santa Rosa, 176, segundo o site da rede, que registra a unidade em Icaraí. Não há Smart Fit nem Selfit no bairro: as duas ficam em Icaraí.',
+  },
+  {
+    pergunta: 'Tem atividade física gratuita em Santa Rosa?',
+    resposta:
+      'Tem para quem tem 60 anos ou mais: o programa Niterói 60UP, da Prefeitura, tem núcleo no Largo do Marrão, na Rua João Pessoa. E as comunidades do Viradouro e União ganharam da Prefeitura, em 2024, quadra poliesportiva e academia para a terceira idade.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem mora em Santa Rosa?',
+    resposta:
+      'Funciona bem quando o treino já tem onde acontecer — numa das academias do bairro ou em casa. O profissional monta e ajusta o programa à distância e acompanha pela execução que você grava, e o valor fica abaixo do presencial: em Niterói, de R$ 190 a R$ 480 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer em Santa Rosa, Niterói: Preço e Academias';
+const description =
+  'Personal trainer em Santa Rosa, Niterói: valor da hora e do mês, as academias confirmadas do bairro, rua por rua, e o 60UP gratuito no Largo do Marrão.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Niterói</p>
+    <h1>Personal trainer em Santa Rosa, Niterói: as academias do bairro e quanto custa</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      Santa Rosa tem 34.112 moradores, segundo o Censo 2022 — é o 3º bairro
+      mais populoso de Niterói, entre 52. Fica na Zona Sul, colado em
+      Icaraí, e é um bairro residencial, sem praia: o treino aqui acontece na
+      academia, em casa e nas praças.
+    </p>
+
+    <p class="lead">
+      A boa notícia é que academia não falta. Só numa rua, a Noronha
+      Torrezão, há duas academias de musculação e dois estúdios.
+    </p>
+
+    <div class="prose">
+      <h2>As academias confirmadas, rua por rua</h2>
+      <p>
+        Na lista abaixo, só entra academia confirmada pelo site da rede ou
+        por duas plataformas com o mesmo endereço. O bairro tem outras;
+        estas são as que conseguimos conferir.
+      </p>
+
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr><th>Academia</th><th>Endereço</th><th>Fonte</th></tr>
+          </thead>
+          <tbody>
+            {academias.map((a) => (
+              <tr><td>{a.nome}</td><td>{a.rua}</td><td>{a.fonte}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Na mesma Rua Noronha Torrezão, no número 160, ficam dois estúdios
+        confirmados nas duas plataformas: o Studio Eleva, de aéreos e pole, e
+        o Movitta, de pilates. A Smart Fit e a Selfit não têm unidade em Santa
+        Rosa: pelos sites oficiais, as mais próximas ficam em Icaraí, na Rua
+        Mariz e Barros e na Avenida Sete de Setembro.
+      </p>
+      <p>
+        Na academia, você paga a mensalidade e combina o personal à parte.
+        Cada unidade tem a sua regra para profissional externo — algumas
+        cobram taxa, outras só aceitam os da casa. O guia de{' '}
+        <a href="/guias/personal-trainer-em-academia/">personal trainer em
+        academia</a> mostra o que perguntar.
+      </p>
+
+      <h2>O treino de graça: Largo do Marrão e Viradouro</h2>
+      <p>
+        Para quem tem 60 anos ou mais, o programa Niterói 60UP, da
+        Prefeitura, tem núcleo na Praça Raul de Oliveira, no Largo do Marrão,
+        na Rua João Pessoa. Em 2024, a Prefeitura entregou nas comunidades do
+        Viradouro e União, em Santa Rosa, uma quadra poliesportiva com
+        vestiários e academia para a terceira idade, além de revitalizar o
+        Campo dos Padres.
+      </p>
+      <p>
+        Do lado de Icaraí, o terreno do antigo Estádio Caio Martins vai virar
+        parque público com quadras e academia de ginástica, segundo a
+        Prefeitura; a demolição das arquibancadas começou em novembro de
+        2026. Por enquanto, é obra.
+      </p>
+
+      <h2>Em casa</h2>
+      <p>
+        Em bairro de prédio e de casa, a sala ou a varanda comportam um treino
+        completo de força com halteres, elástico e colchonete, e o
+        profissional leva o que faltar. O guia de{' '}
+        <a href="/guias/personal-trainer-a-domicilio/">personal trainer a
+        domicílio</a> mostra como funciona.
+      </p>
+
+      <h2>Quanto custa personal trainer em Santa Rosa</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/niteroi-rj/">personal trainer em
+        Niterói</a>, vai de R$ 80 a R$ 190 pela aula avulsa e de R$ 400 a
+        R$ 1.150 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 190 e R$ 480 por mês.
+      </p>
+      <p>
+        Para fazer a conta com o seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>.
+      </p>
+
+      <ContextualCta path={path} localidade="em Santa Rosa" assunto={title} posicao="meio" />
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+      <p>
+        Em Santa Rosa, pergunte também em qual academia do bairro ele já
+        atende — com tantas na mesma rua, é comum o profissional já ter a
+        entrada liberada em uma delas.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer em Santa Rosa, Niterói" />
+
+    <ContextualCta path={path} localidade="em Santa Rosa" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-santa-rosa-niteroi"
+    guias={[
+      { url: '/guias/personal-trainer-em-academia/', texto: 'como funciona o personal dentro da academia' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .tabela-wrap {
+    overflow-x: auto;
+    margin-block: var(--sp-4);
+  }
+  .tabela-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+  .tabela-wrap th,
+  .tabela-wrap td {
+    text-align: left;
+    padding: var(--sp-2) var(--sp-3);
+    border-bottom: 1px solid var(--line, #ddd);
+    vertical-align: top;
+  }
+</style>

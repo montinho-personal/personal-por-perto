@@ -1,0 +1,283 @@
+---
+/**
+ * Centro (Niterói) — leva 15 de bairros, 08/12/2026, a pedido do Renato
+ * ("quero mais 3 artigos de SEO local de alguma cidade"). Ver o comentário de
+ * personal-trainer-santa-rosa-niteroi.astro para a escolha.
+ *
+ * Pesquisa no SerpApi em 08/12/2026 (celular, Niterói), em
+ * docs/pesquisas/2026-12-08-bairros-leva-15/3.json: "personal trainer centro
+ * niteroi" — sem autocompletar; PAA genérica (preço médio); outras pesquisas
+ * "Academia Niterói Centro", "Wellhub academias niterói", "Gympass niterói";
+ * orgânicos de diretório e Instagram; sem visão de IA.
+ *
+ * Fontes conferidas em 08/12/2026: IBGE, Censo 2022, tabela 9923 (Centro:
+ * 17.938 moradores, 6º de 52); Prefeitura — o Centro perdeu moradores depois
+ * de deixar de ser capital do antigo Estado do Rio, em 1975; Orla do Centro
+ * (inaugurada em 04/2025, liga a praça ao Caminho Niemeyer, com ciclovia nova);
+ * Caminho Niemeyer "no Centro da cidade"; Bicicletário Arariboia, ao lado da
+ * estação das barcas, ampliado de 446 para 850 vagas (04/2025), "o
+ * bicicletário público mais movimentado do Brasil" (fala do prefeito);
+ * Terminal João Goulart na Av. Visconde do Rio Branco. AGETRANSP/dados abertos
+ * RJ: linha Niterói das barcas com 10.366.040 passageiros em 2024 (a conta de
+ * ~28 mil por dia é nossa: total ÷ 366). Academias por Wellhub + TotalPass,
+ * mesmo endereço: Halternativa Centro 2, SM Fitness, BTW Training. Smart Fit:
+ * nenhuma no Centro; a mais próxima, pela página oficial de Niterói, é a do
+ * Ingá (Rua Tiradentes, 155).
+ * Fora: passageiros do terminal de ônibus (sem número oficial), tarifa das
+ * barcas (muda; a fonte é de 2025), Arena Niterói (a Prefeitura ora a põe no
+ * Centro, ora em São Domingos), Halternativa Centro 1 (TotalPass: São
+ * Domingos), Iron Body, Physical, SM+, Brave (só Wellhub). Sites bloqueados
+ * aqui: halternativa.com.br, CCR Barcas, Barcas Rio, NitTrans.
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Faq from '../components/Faq.astro';
+import VideoYouTube from '../components/VideoYouTube.astro';
+import CtaMontinho from '../components/CtaMontinho.astro';
+import Sidebar from '../components/Sidebar.astro';
+import RelatedArticles from '../components/RelatedArticles.astro';
+import InstagramFollow from '../components/InstagramFollow.astro';
+import AutorMontinho from '../components/AutorMontinho.astro';
+import ContextualCta from '../components/ContextualCta.astro';
+import BairroLocal from '../components/BairroLocal.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../lib/schema';
+import { formatDateLong } from '../lib/slug';
+import { site } from '../data/site';
+import { crumbsBairro } from '../lib/geo';
+import { rotas } from '../lib/links';
+
+const relacionados = [
+  { url: '/personal-trainer/niteroi-rj/', titulo: 'Personal trainer em Niterói', descricao: 'O guia da cidade: preços, formatos e onde treinar.', tipo: 'Cidade' },
+  { url: '/guias/personal-trainer-para-quem-trabalha-sentado/', titulo: 'Treino para quem trabalha sentado', descricao: 'O que fazer com as horas de escritório e de travessia.', tipo: 'Guia' },
+  { url: '/guias/personal-online-funciona/', titulo: 'Personal online funciona?', descricao: 'Quando o acompanhamento à distância dá resultado.', tipo: 'Guia' },
+];
+
+const path = '/personal-trainer-centro-niteroi';
+const atualizadoEm = '2026-12-08';
+const crumbs = crumbsBairro('personal-trainer-centro-niteroi');
+
+const faqs = [
+  {
+    pergunta: 'Quanto custa um personal trainer no Centro de Niterói?',
+    resposta:
+      'A referência de Niterói vai de R$ 80 a R$ 190 pela aula avulsa e de R$ 400 a R$ 1.150 pelo pacote mensal, com 2 a 3 sessões por semana. O acompanhamento online fica entre R$ 190 e R$ 480 por mês. Para quem só passa pelo Centro, a conta muda: muitas vezes o melhor é treinar acompanhado perto do trabalho e seguir o programa sozinho no resto da semana.',
+  },
+  {
+    pergunta: 'Quais academias ficam no Centro de Niterói?',
+    resposta:
+      'Pelo Wellhub e pelo TotalPass, com o mesmo endereço: a Halternativa Centro 2, na Rua da Conceição, 152; a SM Fitness, na Rua Luiz Leopoldo Fernandes Pinheiro, 614; e a BTW Training, de treino funcional, na Rua da Conceição, 13, no Edifício Sulacap. A Smart Fit não tem unidade no Centro; pela página oficial da rede, a mais próxima é a do Ingá, na Rua Tiradentes, 155.',
+  },
+  {
+    pergunta: 'Onde caminhar e correr no Centro de Niterói?',
+    resposta:
+      'Na Orla do Centro, inaugurada pela Prefeitura em 2025, que liga a praça ao Caminho Niemeyer e ganhou ciclovia nova. O Caminho Niemeyer, também no Centro, tem espaço aberto para caminhar à beira da baía.',
+  },
+  {
+    pergunta: 'Dá para ir de bicicleta até as barcas?',
+    resposta:
+      'Dá. O Bicicletário Arariboia, ao lado da estação das barcas, passou de 446 para 850 vagas em 2025, segundo a Prefeitura. Pedalar até a estação é um jeito de colocar atividade física no trajeto de todo dia.',
+  },
+  {
+    pergunta: 'Personal trainer online funciona para quem trabalha no Centro?',
+    resposta:
+      'Funciona bem para quem tem horário apertado: o profissional monta o programa, você treina na academia mais perto do trabalho ou de casa e grava a execução para ele ajustar. Em Niterói, o online fica entre R$ 190 e R$ 480 por mês. É o formato em que o Montinho Personal atende fora da região de Alphaville, em São Paulo.',
+  },
+];
+
+const title = 'Personal Trainer no Centro de Niterói: Preço e Academias';
+const description =
+  'Personal trainer no Centro de Niterói: preço por aula e por mês, as academias confirmadas perto das barcas, a Orla do Centro e o treino de quem passa por lá.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Bairros de Niterói</p>
+    <h1>Personal trainer no Centro de Niterói: o treino de quem mora e de quem passa</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      O Centro de Niterói tem 17.938 moradores, segundo o Censo 2022, e
+      muito mais gente de passagem. Só a linha Niterói das barcas levou
+      10.366.040 passageiros em 2024, pelos dados da agência reguladora do
+      estado — em média, perto de 28 mil por dia.
+    </p>
+
+    <p class="lead">
+      Por isso, a pergunta do treino no Centro tem duas versões: a de quem
+      mora no bairro e a de quem só passa por ele, entre a barca, o ônibus e
+      o trabalho.
+    </p>
+
+    <div class="prose">
+      <h2>Se você só passa pelo Centro</h2>
+      <p>
+        Para quem trabalha no Centro e mora em outro bairro, ou atravessa a
+        baía todo dia, o melhor lugar para treinar é o que cabe no trajeto. Há
+        três jeitos que funcionam:
+      </p>
+      <ol>
+        <li><strong>Antes ou depois do expediente, numa academia do Centro.</strong> Ir direto do trabalho tira a desculpa do "chego em casa e não saio mais".</li>
+        <li><strong>No caminho.</strong> O Bicicletário Arariboia, ao lado da estação das barcas, passou de 446 para 850 vagas em 2025, segundo a Prefeitura. Pedalar até a barca é atividade física que não pede horário extra.</li>
+        <li><strong>Em casa, com o programa pronto.</strong> Nos dias em que a travessia atrasa ou o expediente estica, um treino curto em casa mantém a semana de pé.</li>
+      </ol>
+      <p>
+        Nesse arranjo, o personal presencial costuma entrar uma ou duas vezes
+        por semana, e o resto segue com o programa que ele passa — ou tudo
+        pelo acompanhamento online. O guia de{' '}
+        <a href="/guias/personal-trainer-para-quem-trabalha-sentado/">treino
+        para quem trabalha sentado</a> ajuda a montar a semana.
+      </p>
+
+      <h2>Se você mora no Centro</h2>
+      <p>
+        Quem mora no Centro tem à mão a Orla do Centro, inaugurada pela
+        Prefeitura em 2025, que liga a praça ao Caminho Niemeyer e ganhou
+        ciclovia nova. É espaço plano e aberto, à beira da baía, para
+        caminhar, correr e fazer circuito com o peso do corpo.
+      </p>
+      <p>
+        O bairro está mudando: a Prefeitura conta que o Centro perdeu
+        moradores depois de deixar de ser a capital do antigo Estado do Rio,
+        em 1975, e hoje tem programas para trazer gente de volta. Para quem
+        chega, o treino em casa, com halteres e elástico, e uma academia por
+        perto resolvem a maior parte dos objetivos.
+      </p>
+
+      <h2>As academias confirmadas</h2>
+      <p>
+        Pelo Wellhub e pelo TotalPass, com o mesmo endereço, ficam no Centro
+        a <strong>Halternativa Centro 2</strong>, na Rua da Conceição, 152; a
+        <strong> SM Fitness</strong>, na Rua Luiz Leopoldo Fernandes Pinheiro,
+        614; e a <strong>BTW Training</strong>, de treino funcional, na Rua da
+        Conceição, 13, no Edifício Sulacap. O bairro tem outras academias, mas
+        só citamos as que conseguimos confirmar em duas fontes.
+      </p>
+      <p>
+        A Smart Fit não tem unidade no Centro. Pela página oficial da rede em
+        Niterói, a mais próxima é a do Ingá, na Rua Tiradentes, 155. Cada
+        academia tem a sua regra para personal de fora — confirme antes de
+        fechar.
+      </p>
+
+      <h2>Quanto custa personal trainer no Centro</h2>
+      <p>
+        A referência da cidade, publicada no guia de{' '}
+        <a href="/personal-trainer/niteroi-rj/">personal trainer em
+        Niterói</a>, vai de R$ 80 a R$ 190 pela aula avulsa e de R$ 400 a
+        R$ 1.150 pelo pacote mensal, com 2 a 3 sessões semanais. O
+        acompanhamento online fica entre R$ 190 e R$ 480 por mês.
+      </p>
+      <p>
+        Para fazer a conta com o seu formato e a sua frequência, use a{' '}
+        <a href="/ferramentas/calculadora-preco-personal/">calculadora de
+        preço de personal</a>.
+      </p>
+
+      <ContextualCta path={path} localidade="no Centro de Niterói" assunto={title} posicao="meio" />
+
+      <h2>Como escolher o profissional</h2>
+      <p>
+        Valem os critérios do guia <a href={rotas.comoEscolher}>como
+        escolher um personal trainer</a>: avaliação na primeira semana,
+        plano explicado com clareza, experiência com o seu objetivo e
+        nenhuma promessa de resultado rápido. Dor ou limitação passa por
+        médico ou fisioterapeuta antes do programa.
+      </p>
+      <p>
+        No Centro, pergunte também se ele atende no horário de antes ou de
+        depois do expediente e o que acontece com a aula quando a travessia
+        atrasa.
+      </p>
+    </div>
+
+    <VideoYouTube
+      id="Dg8Sbv6_V8w"
+      titulo="Montinho Personal: meu maior conselho para quem quer emagrecer"
+      legenda="No vídeo: o maior conselho do Montinho Personal para quem quer emagrecer."
+      short
+    />
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre personal trainer no Centro de Niterói" />
+
+    <ContextualCta path={path} localidade="no Centro de Niterói" assunto={title} posicao="fim" />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <BairroLocal
+    slug="personal-trainer-centro-niteroi"
+    guias={[
+      { url: '/guias/personal-trainer-para-quem-trabalha-sentado/', texto: 'o treino de quem passa o dia sentado' },
+      { url: '/guias/quanto-custa-personal-trainer/', texto: 'o que se paga por sessão e por pacote' },
+    ]}
+  />
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" path={path} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .tabela-wrap {
+    overflow-x: auto;
+    margin-block: var(--sp-4);
+  }
+  .tabela-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+  }
+  .tabela-wrap th,
+  .tabela-wrap td {
+    text-align: left;
+    padding: var(--sp-2) var(--sp-3);
+    border-bottom: 1px solid var(--line, #ddd);
+    vertical-align: top;
+  }
+</style>
