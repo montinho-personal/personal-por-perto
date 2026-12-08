@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'Um dos principais polos industriais da Grande Belo Horizonte e líder econômico de Minas Gerais em PIB per capita, Betim abriga uma das maiores plantas da Stellantis (ex-Fiat) do mundo e a Refinaria Gabriel Passos (REGAP). O perfil industrial e o grande contingente de trabalhadores moldam uma demanda específica por treino — com horários flexíveis, antes e depois dos turnos.',
 
   mercado:
-    'O mercado fitness é consolidado, com a Smart Fit (Betim Shopping e bairro Angola) e dezenas de academias e boxes locais de funcional e crossfit. O perfil operário e industrial gera forte demanda por musculação acessível e por treino que se encaixe na rotina de trabalho.',
+    'O mercado fitness é consolidado, com a Smart Fit (no Betim Shopping, bairro Angola) e dezenas de academias e boxes locais de funcional e crossfit. O perfil operário e industrial gera forte demanda por musculação acessível e por treino que se encaixe na rotina de trabalho.',
 
   bairrosNobres: ['Angola', 'Jardim da Cidade', 'Brasiléia', 'Filadélfia'],
   bairrosPopulares: ['Bueno Franco', 'Parque das Cachoeiras', 'Citrolândia', 'Teresópolis'],
@@ -71,12 +71,9 @@ export const cidade: Cidade = {
     'A oferta reúne a Smart Fit e dezenas de academias e boxes locais de musculação e funcional, com demanda puxada pelo grande público industrial da cidade.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Betim Shopping', detalhe: 'unidade da rede dentro do shopping' },
-    { nome: 'Pratique Fitness São Caetano', detalhe: 'na Av. Tapajós: maior rede da região metropolitana de BH' },
-    { nome: 'Pratique Fitness Chácaras', detalhe: 'na Av. Bandeirantes' },
-    { nome: 'Pratique Fitness Decamão', detalhe: 'na Av. Edmeia Matos Lazzarotti' },
-    { nome: 'Pratique Fitness Senhora das Graças', detalhe: 'na Rua do Acre' },
+    { nome: 'Smart Fit Betim Shopping', detalhe: 'no Betim Shopping, na Av. Edméia Mattos Lazzarotti, no bairro Angola' },
   ],
+  academiasVerificadasEm: '2026-12-08',
 
   destaquesFitness: [
     'Público trabalhador, que demanda horários flexíveis (cedo e pós-turno).',
@@ -108,7 +105,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Betim', url: 'https://www.betim.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-07',
+  atualizadoEm: '2026-12-08',
   capaArte: {
     src: '/capas-cidade/betim-mg.webp',
     w: 1200,

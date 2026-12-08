@@ -1392,3 +1392,17 @@ Parte A do dia: **Japeri/RJ** com 4 (Wellhub e TotalPass concordando): Academia 
 | Centros esportivos de bairro — "estrutura pública para treino orientado" | **removida**: não é academia com nome | — |
 
 Lorena fica com 0 entradas (`academiasProximas: []`, verificada em 08/12): completar com academias conferidas é tarefa à parte. Texto corrido sem menção a academia com nome (nada a ajustar).
+
+**Betim/MG** — página mudou; **1 entrada mantida (detalhe corrigido), 4 removidas**, texto corrido corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Betim Shopping — "unidade da rede dentro do shopping" | **mantida com detalhe corrigido**: Avenida Edméia Mattos Lazzarotti, 1655, Angola, aberta → "no Betim Shopping, na Av. Edméia Mattos Lazzarotti, no bairro Angola" | smartfit.com.br/academias/betim-shopping (e TotalPass, mesmo endereço) |
+| Pratique Fitness São Caetano — "na Av. Tapajós: maior rede da RMBH" | **removida**: nenhuma fonte acha essa unidade (o Wellhub lista 5 Pratique em Betim, nenhuma São Caetano); "maior rede da RMBH" sem fonte | wellhub.com/pt-br/search/mg/betim/ |
+| Pratique Fitness Chácaras — "na Av. Bandeirantes" | **removida**: só o Wellhub ("Pratique Chácara Betim", Av. Bandeirantes, 275); a Pratique não está no TotalPass e o site oficial (pratiquefitness.com.br) dá 403 no ambiente — fonte única | Wellhub |
+| Pratique Fitness Decamão — "na Av. Edmeia Matos Lazzarotti" | **removida**: só o Wellhub, e com outro endereço (R. Duque de Caxias, 495, Decamão) — o detalhe publicado era o da avenida do shopping | Wellhub |
+| Pratique Fitness Senhora das Graças — "na Rua do Acre" | **removida**: só o Wellhub (R. do Acre, 680), fonte única | Wellhub |
+
+Texto corrido: "a Smart Fit (Betim Shopping e bairro Angola)" contava a mesma unidade duas vezes — a lista oficial de Betim tem uma só, no Betim Shopping, que fica no Angola → "a Smart Fit (no Betim Shopping, bairro Angola)". **Para voltar com a Pratique** (5 unidades no Wellhub: Centro, Chácara, Decamão, Jardim Alterosa, Senhora das Graças), basta abrir a página oficial da rede: liberar pratiquefitness.com.br no ambiente ou um print do Renato.
+
+Saldo da leva: 8 entradas → 1 mantida (detalhe corrigido), 7 removidas, 1 texto corrido corrigido. 54 cidades seguem na fila.
