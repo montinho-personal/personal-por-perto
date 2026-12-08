@@ -9,6 +9,10 @@ Informado pelo Renato: 31/12/2026, 15 km, largada e chegada na Av. Paulista.
 - **saosilvestre.com.br, "Serviços no percurso" (print do Renato, 13/10)**: hidratação km 3 (Pacaembu), 5,8 (Rudge), 8 (Ipiranga), 10,4 (República), 13 (Brigadeiro) e chegada (Paulista, 900); banheiros na largada, km 7 e chegada; equipe médica em todo o trajeto. "Informações sujeitas a alterações".
 - Pendente: total de vagas 2026 (55 mil só em resumo/snippet), regulamento 2026 (ondas, tempo limite, idade), retirada do kit 2026, premiação, transmissão.
 
+- **Gazeta Esportiva (FCL), 12/11/2026** — https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-revela-medalha-da-101a-edicao-e-aposta-em-novo-visual/ : medalha da 101ª com o novo logotipo e a frase "A primeira dos próximos cem anos" na fita, grafismos da marca na borda, percurso de 15 km em alto-relevo sobre o mapa de SP no verso, primeira vez em dourado e prateado; liga Zamak Z5; designer Rafael Gaiani (FCL).
+- **Gazeta Esportiva (FCL), 19/11/2026** — https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-trt-2-campanha-trabalho-infantil/ : Expo São Silvestre de 26 a 30/12, no prédio da Bienal, Ibirapuera (bate com o regulamento); estande do TRT-2 ("Corra contra o Trabalho Infantil", 4º ano). Diretor executivo Erick Castelhero; CEO Laerte Gueller Júnior.
+- **Gazeta Esportiva (FCL), 17/11/2026** — https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-anuncia-embaixadores-ze-roberto/ : embaixadores da 101ª (Emerson Iser Bem, Adriana Aparecida da Silva, Aline Rocha, Ana Animal, grupo KM41, Zé Roberto). Não entrou no artigo (não muda nada para quem corre).
+
 ## Confirmado (fonte oficial — Prefeitura de SP / CET; tudo sobre 2025)
 
 - **2025 foi a 100ª edição** ("chega, em 2025, à sua 100ª edição" / "Criada em 1925") → 2026 é a 101ª por conta; nenhuma página oficial aberta diz "101ª". https://prefeitura.sp.gov.br/w/s%C3%A3o-silvestre-2025-100-edi%C3%A7%C3%B5es-correndo-junto-com-a-hist%C3%B3ria-de-s%C3%A3o-paulo
@@ -93,3 +97,5 @@ Recebidos em 13/10 (`prints/sao-silvestre-2026/`): autocompletar, visão geral d
 ## Artigo
 
 Publicado em 13/10/2026: `/guias/sao-silvestre-2026/` (`src/pages/guias/sao-silvestre-2026.astro`).
+
+**Atualizado em 08/12/2026 (varredura):** medalha (seção de premiação + FAQ nova), Expo confirmada pela Gazeta (Fontes); inscrição passou ao passado — pelo regulamento iam até 27/11 (tabela-resumo, lead, seção e FAQ "Ainda dá para se inscrever?"); os prints de 13/10 deixaram de aparecer como "conferidos em" a data da última verificação (variável `dataDosPrints`). Última verificação 08/12. Segue pendente: esgotamento, total de vagas, quadro de premiação (até 12/12), percurso e bloqueios da CET 2026, transmissão; site oficial segue 403.

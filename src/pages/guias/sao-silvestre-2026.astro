@@ -26,12 +26,18 @@ import { site } from '../../data/site';
  */
 
 /** Data de conferência das fontes, no formato DD/MM/AAAA. */
-const ultimaVerificacao = '27/10/2026';
+const ultimaVerificacao = '08/12/2026';
+/** Data dos prints da plataforma de inscrição e do site oficial (o site dá 403 aqui). */
+const dataDosPrints = '13/10/2026';
 
 const SITE_OFICIAL = 'https://www.saosilvestre.com.br/';
 const REGULAMENTO = 'https://www.saosilvestre.com.br/regulamento/';
 const GAZETA_2026 =
   'https://www.gazetaesportiva.com/sao-silvestre-conteudo/primeira-sao-silvestre-do-proximo-seculo-abre-inscricoes-nesta-terca-feira/';
+const GAZETA_MEDALHA =
+  'https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-revela-medalha-da-101a-edicao-e-aposta-em-novo-visual/';
+const GAZETA_EXPO =
+  'https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-trt-2-campanha-trabalho-infantil/';
 const PREFEITURA_CET_2025 =
   'https://prefeitura.sp.gov.br/w/cet-monta-opera%C3%A7%C3%A3o-especial-de-tr%C3%A2nsito-para-s%C3%A3o-silvestre-1';
 const PREFEITURA_RESULTADO_2025 =
@@ -107,7 +113,7 @@ const relacionados = [
 
 const path = '/guias/sao-silvestre-2026';
 const publicadoEm = '2026-10-13';
-const atualizadoEm = '2026-10-27';
+const atualizadoEm = '2026-12-08';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Guias', url: '/guias/' },
@@ -126,9 +132,9 @@ const faqs = [
       '15 km, com largada na Avenida Paulista, entre as ruas Frei Caneca e Augusta, e chegada na Paulista, altura do número 900, em frente ao Edifício Cásper Líbero, segundo o regulamento de 2026.',
   },
   {
-    pergunta: 'Quando abrem as inscrições da São Silvestre 2026?',
+    pergunta: 'Ainda dá para se inscrever na São Silvestre 2026?',
     resposta:
-      'Já estão abertas, desde o fim de setembro, pela Ticket Sports by Ingresse, com acesso pelo site saosilvestre.com.br. Pelo regulamento, vão até 27 de novembro de 2026 ou até acabarem as vagas, o que vier primeiro. Inscrição em outro site não vale.',
+      'Pelo regulamento, não: as inscrições abriram no fim de setembro, pela Ticket Sports by Ingresse, e iam até 27 de novembro de 2026 ou até acabarem as vagas, o que viesse primeiro. Desconfie de quem vende inscrição fora da plataforma oficial: ela não é reconhecida. Quem já se inscreveu pode trocar o titular só na retirada do kit, com taxa de R$ 100.',
   },
   {
     pergunta: 'Quanto custa a inscrição da São Silvestre 2026?',
@@ -170,6 +176,11 @@ const faqs = [
       'Prêmio em dinheiro e troféu só para a categoria Elite A: troféus para os cinco primeiros do masculino e do feminino, e o quadro de valores será anunciado até 12 de dezembro de 2026. Os três primeiros cadeirantes recebem troféu ou medalha especial. Todos que terminam recebem medalha de participação; não há premiação por faixa etária.',
   },
   {
+    pergunta: 'Como é a medalha da São Silvestre 2026?',
+    resposta:
+      'A organização divulgou a medalha da 101ª edição em novembro: tem o novo logotipo da prova e a frase "A primeira dos próximos cem anos" na fita, grafismos da nova marca na borda e, no verso, o percurso de 15 km em alto-relevo sobre o mapa de São Paulo. Pela primeira vez, combina dourado e prateado. Recebe quem termina a prova.',
+  },
+  {
     pergunta: 'Quem ganhou a São Silvestre 2025?',
     resposta:
       'Na 100ª edição, em 31/12/2025, a Prefeitura de São Paulo registrou a vitória da tanzaniana Sicilia Panga no feminino e do etíope Muse Chizachew no masculino, com os brasileiros Fábio Jesus e Núbia Oliveira em terceiro. A grafia dos nomes varia entre veículos; a de 2026 entra aqui depois da prova, com a fonte.',
@@ -201,7 +212,7 @@ const schema = [
     <p class="lead">
       A 101ª Corrida Internacional de São Silvestre é na <strong>quinta-feira,
       31 de dezembro de 2026</strong>: 15 km com largada e chegada na Avenida
-      Paulista. As inscrições vão até 27 de novembro ou até acabarem as vagas.
+      Paulista. As inscrições, pelo regulamento, iam até 27 de novembro ou até acabarem as vagas.
       Abaixo, o que está confirmado para 2026 — agora com o regulamento —, o que ainda vale como referência de 2025 — sempre
       dito qual é qual — e como chegar bem aos 15 km.
     </p>
@@ -215,10 +226,10 @@ const schema = [
             <tr><th scope="row">Edição</th><td>101ª, a primeira depois do centenário</td></tr>
             <tr><th scope="row">Distância</th><td>15 km</td></tr>
             <tr><th scope="row">Largada e chegada</th><td>Av. Paulista: largada entre as ruas Frei Caneca e Augusta; chegada na altura do nº 900, em frente ao Edifício Cásper Líbero</td></tr>
-            <tr><th scope="row">Inscrição</th><td>Abertas, só pela Ticket Sports by Ingresse, a partir do site oficial, até 27/11/2026 ou até esgotar</td></tr>
+            <tr><th scope="row">Inscrição</th><td>Só pela Ticket Sports by Ingresse, a partir do site oficial; pelo regulamento, iam até 27/11/2026 ou até esgotar</td></tr>
             <tr><th scope="row">Idade mínima</th><td>18 anos completos até 31/12/2026</td></tr>
             <tr><th scope="row">Valor (Lote 1)</th><td>Kit Básico R$ 335,90 (60+: R$ 167,95) · Intermediário R$ 459,90 · Premium R$ 1.039,90</td></tr>
-            <tr><th scope="row">Vagas</th><td>Total não conferido; à venda em {ultimaVerificacao}</td></tr>
+            <tr><th scope="row">Vagas</th><td>Total não conferido; estavam à venda em {dataDosPrints}</td></tr>
             <tr><th scope="row">Largadas</th><td>7h25 cadeirantes · 7h40 elite feminina · 8h05 elite masculina · 8h06 demais PCD · 8h07 Premium · 8h08 geral, em ondas</td></tr>
             <tr><th scope="row">Tempo máximo</th><td>3 horas a partir das 9h50; a prova fecha às 12h50, com cortes por km</td></tr>
             <tr><th scope="row">Kit</th><td>Expo São Silvestre, Bienal do Ibirapuera, 26 a 30/12; não há entrega no dia</td></tr>
@@ -249,9 +260,10 @@ const schema = [
       <p>
         As inscrições da 101ª edição abriram no fim de setembro, numa
         plataforma nova: a <strong>Ticket Sports by Ingresse</strong>, acessada
-        pelo site oficial, saosilvestre.com.br. Pelo regulamento, vão até
+        pelo site oficial, saosilvestre.com.br. Pelo regulamento, iam até
         <strong>27 de novembro de 2026</strong> ou até acabarem as vagas, o que
-        vier primeiro. Inscrição feita em outro site não é reconhecida.
+        viesse primeiro — o prazo já passou. Inscrição vendida em outro site não
+        é reconhecida.
       </p>
       <p>
         Regras que valem saber antes de pagar, todas do regulamento: cada CPF
@@ -265,7 +277,7 @@ const schema = [
       </p>
       <p>
         Valores do <strong>Lote 1</strong> na plataforma oficial, conferidos
-        em {ultimaVerificacao}, quando as inscrições ainda estavam à venda:
+        em {dataDosPrints}, quando as inscrições ainda estavam à venda:
       </p>
       <div class="table-wrap">
         <table>
@@ -396,6 +408,12 @@ const schema = [
         sem pódio.
       </p>
       <p>
+        A medalha da 101ª edição foi divulgada em novembro: novo logotipo e a
+        frase "A primeira dos próximos cem anos" na fita, grafismos da nova
+        marca na borda e, no verso, o percurso de 15 km em alto-relevo sobre o
+        mapa de São Paulo, pela primeira vez em dourado e prateado.
+      </p>
+      <p>
         A idade mínima é de <strong>18 anos completos até 31 de dezembro de
         2026</strong> — nascidos até 2008 —, pela regra da Confederação
         Brasileira de Atletismo para provas de 15 km.
@@ -467,13 +485,22 @@ const schema = [
         </li>
         <li>
           Site oficial, seção "Serviços no percurso" (conferida por print em
-          {ultimaVerificacao}): pontos de hidratação, banheiros e serviço
+          {dataDosPrints}): pontos de hidratação, banheiros e serviço
           médico de 2026.
         </li>
         <li>
           Ticket Sports by Ingresse, plataforma oficial de inscrição
-          (conferida por print em {ultimaVerificacao}): valores do Lote 1 por
+          (conferida por print em {dataDosPrints}): valores do Lote 1 por
           kit e horário de início, 7h25.
+        </li>
+        <li>
+          <a href={GAZETA_MEDALHA} target="_blank" rel="noopener">Gazeta
+          Esportiva, 12/11/2026</a>: a medalha da 101ª edição.
+        </li>
+        <li>
+          <a href={GAZETA_EXPO} target="_blank" rel="noopener">Gazeta
+          Esportiva, 19/11/2026</a>: Expo São Silvestre de 26 a 30 de dezembro, no
+          prédio da Bienal, no Ibirapuera.
         </li>
         <li>
           <a href={PREFEITURA_CET_2025} target="_blank" rel="noopener">Prefeitura
