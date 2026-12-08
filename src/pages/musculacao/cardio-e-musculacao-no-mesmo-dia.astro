@@ -47,7 +47,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/cardio-e-musculacao-no-mesmo-dia';
-const atualizadoEm = '2026-08-01';
+const atualizadoEm = '2026-12-08';
 const capa = '/capas-conteudo/cardio-e-musculacao-no-mesmo-dia.webp';
 const capaAlt =
   'Arte combinando halteres e esteira representando cardio e musculação na mesma sessão, capa do artigo sobre como combinar os dois treinos — Personal por Perto';
@@ -61,12 +61,12 @@ const faqs = [
   {
     pergunta: 'Fazer cardio depois da musculação atrapalha a hipertrofia?',
     resposta:
-      'Para a maioria das pessoas, não de forma relevante. Meta-análises recentes sobre treino concorrente indicam que combinar aeróbico e força não compromete de forma significativa os ganhos de massa muscular e de força máxima, em comparação com fazer só musculação. O ponto que parece mais sensível é a potência (força explosiva), especialmente quando os dois treinos acontecem na mesma sessão — algo que pesa mais para atletas do que para quem treina por saúde e estética.',
+      'Para a maioria das pessoas, não de forma relevante. A meta-análise de 2022 publicada na Sports Medicine, com 43 estudos, concluiu que combinar aeróbico e força não compromete o ganho de massa muscular nem o de força máxima, em comparação com fazer só musculação. O ponto sensível é a força explosiva, que cresceu menos quando os dois treinos eram feitos na mesma sessão — algo que pesa mais para atletas do que para quem treina por saúde e estética.',
   },
   {
     pergunta: 'Quantas horas devo separar o cardio da musculação?',
     resposta:
-      'Não existe um número exato comprovado, mas a lógica da literatura é: quanto mais espaço entre os estímulos, menor a chance de um treino atrapalhar a qualidade do outro. Quando der, separar por algumas horas (manhã e fim de tarde, por exemplo) é uma boa organização; quando não der, fazer os dois em sequência na mesma sessão continua sendo válido — só ordene de acordo com a prioridade. Não é preciso abandonar o plano por falta de tempo para separar.',
+      'Não há um número único, mas os estudos dão uma faixa. Na meta-análise de 2022, a perda de força explosiva apareceu com os dois treinos na mesma sessão e não quando eles ficavam pelo menos 3 horas separados. Num estudo com jogadores de rúgbi, separar por menos de 6 horas atrapalhou o ganho de força, e os autores recomendam evitar intervalos menores que esse. Para quem não é atleta, separar quando der e fazer em sequência quando não der continua valendo — só ordene pela prioridade.',
   },
   {
     pergunta: 'É melhor fazer cardio antes ou depois dos pesos?',
@@ -81,7 +81,27 @@ const faqs = [
   {
     pergunta: 'Quantas vezes por semana posso combinar os dois?',
     resposta:
-      'Depende do seu volume total de treino, da sua recuperação (sono, alimentação, estresse) e do objetivo. Estudos que analisaram diferentes frequências de treino concorrente não encontraram prejuízo consistente para força e hipertrofia, mas o limite prático é individual: se o desempenho na musculação começar a cair de forma persistente, é sinal de que o conjunto está pesado demais. Ajustar essa dose é exatamente o tipo de trabalho de um profissional de educação física.',
+      'Depende do seu volume total de treino, da sua recuperação (sono, alimentação, estresse) e do objetivo. A meta-análise de 2022 não encontrou diferença entre fazer mais ou menos de 5 sessões combinadas por semana; uma meta-análise anterior, de 2012, viu o ganho de massa cair à medida que o cardio ficava mais frequente e mais longo. O limite prático é individual: se o desempenho na musculação cair de forma persistente, o conjunto está pesado demais.',
+  },
+  {
+    pergunta: 'Quantos minutos de aeróbico fazer depois da musculação?',
+    resposta:
+      'Para saúde, a Organização Mundial da Saúde recomenda de 150 a 300 minutos por semana de aeróbico moderado (ou de 75 a 150 de vigoroso), além de fortalecimento muscular em pelo menos 2 dias. Distribuído em 5 dias, dá de 30 a 60 minutos por dia; quem faz cardio depois dos pesos costuma encaixar de 20 a 30 minutos em ritmo moderado e completar o resto em outros dias. Mais tempo não é proibido, mas cardio muito longo e frequente pesa mais na recuperação.',
+  },
+  {
+    pergunta: 'Pode fazer cardio todo dia e ganhar massa muscular?',
+    resposta:
+      'Pode, se o cardio for moderado e a alimentação e o sono derem conta. A meta-análise de 2022 não viu prejuízo ao ganho de massa nem com mais de 5 sessões combinadas por semana; a de 2012 mostrou que o efeito negativo cresce quando o cardio fica longo e muito frequente. Caminhada rápida ou bicicleta leve todo dia convivem bem com a hipertrofia; tiros de corrida todo dia, não.',
+  },
+  {
+    pergunta: 'É melhor fazer cardio e musculação em dias alternados?',
+    resposta:
+      'É a forma mais completa de separar os dois, e é a melhor escolha para quem tem um objetivo de desempenho em força. Num estudo com jogadores de rúgbi, quem separou os treinos por 24 horas teve resultados melhores de força e de capacidade aeróbica do que quem fez os dois em sequência. Para quem treina por saúde, alternar dias ou juntar os dois no mesmo dia funcionam: vale o que cabe na sua semana.',
+  },
+  {
+    pergunta: 'O que emagrece mais, musculação ou cardio?',
+    resposta:
+      'O cardio gasta mais calorias por sessão; a musculação preserva a massa magra enquanto você perde peso. Os dois juntos costumam dar o melhor resultado, e quem decide o emagrecimento é o saldo de calorias da semana. O comparativo completo está no artigo musculação ou cardio para emagrecer.',
   },
 ];
 
@@ -161,7 +181,10 @@ const schema = [
         Sports Medicine</a> que reuniu dezenas de estudos — indicam
         que combinar aeróbico e musculação <strong>não compromete de
         forma significativa</strong> os ganhos de massa muscular e de
-        força máxima, em comparação com fazer apenas musculação.
+        força máxima, em comparação com fazer apenas musculação. Essa
+        meta-análise, de 2022, reuniu 43 estudos com adultos saudáveis e
+        não viu diferença por tipo de cardio (bicicleta ou corrida), por
+        frequência, por nível de treino nem por idade.
       </p>
 
       <p>
@@ -220,9 +243,14 @@ const schema = [
       </p>
 
       <p>
-        A literatura não crava um número mágico de horas, mas o
-        princípio é consistente: quanto mais espaço entre sessões
-        intensas, menor a competição entre elas. Dito isso, não trate
+        Não há um número mágico de horas, mas há uma faixa. Na
+        meta-análise de 2022, a força explosiva só cresceu menos quando
+        os dois treinos estavam na mesma sessão; com pelo menos 3 horas
+        entre eles, a diferença sumiu. Num estudo de 7 semanas com
+        jogadores de rúgbi amadores, separar força e aeróbico por menos
+        de 6 horas atrapalhou o ganho de força, e os melhores resultados
+        vieram com 24 horas — os autores recomendam evitar intervalos
+        menores que 6 horas para quem busca desempenho. Dito isso, não trate
         a separação como obrigação — se a única janela viável é uma
         sessão única, fazer os dois em sequência é muito melhor do que
         cortar um deles.
@@ -258,11 +286,30 @@ const schema = [
       </p>
 
       <p>
-        Alguns estudos também sugerem que a bicicleta tende a
-        interferir menos que a corrida no nível das fibras musculares,
-        possivelmente pelo menor impacto e dano muscular. Se você quer
+        Sobre o tipo de cardio, os estudos divergem. Uma meta-análise de
+        2012, com 21 estudos, viu a corrida atrapalhar o ganho de massa e
+        de força, e a bicicleta não; a de 2022, maior, não encontrou
+        diferença entre as duas. A mesma análise de 2012 mostrou que o
+        prejuízo cresce quando o cardio fica mais frequente e mais longo. Se você quer
         manter HIIT na rotina, uma organização comum é colocá-lo longe
         dos treinos de perna mais pesados.
+      </p>
+
+      <h2>Quantos minutos de aeróbico depois da musculação?</h2>
+      <p>
+        Para saúde, a referência é a da Organização Mundial da Saúde: de
+        <strong>150 a 300 minutos por semana</strong> de aeróbico
+        moderado, ou de 75 a 150 de vigoroso, além de fortalecimento
+        muscular em pelo menos 2 dias. Em 5 dias, são de 30 a 60 minutos
+        por dia.
+      </p>
+      <p>
+        Quem faz o cardio depois dos pesos costuma encaixar de 20 a 30
+        minutos em ritmo moderado no fim da sessão e completar o resto da
+        semana em outros dias, inclusive em dias alternados. Cardio todo
+        dia não é proibido para quem quer ganhar massa: em intensidade
+        moderada, convive bem; o que pesa é somar muito volume, com
+        sessões longas e intensas quase todos os dias.
       </p>
 
       <h2>E quando o objetivo é emagrecer?</h2>
@@ -296,6 +343,15 @@ const schema = [
         <a href={acsm.url} target="_blank" rel="noopener">{acsm.nome}</a> e a
         <a href={nsca.url} target="_blank" rel="noopener">{nsca.nome}</a>.
       </div>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/34757594/" target="_blank" rel="noopener noreferrer">Schumann M, Feuerbacher JF, Sünkeler M, et al. Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: an updated systematic review and meta-analysis. Sports Medicine, 2022</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/22002517/" target="_blank" rel="noopener noreferrer">Wilson JM, Marin PJ, Rhea MR, et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. Journal of Strength and Conditioning Research, 2012</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/25546450/" target="_blank" rel="noopener noreferrer">Robineau J, Babault N, Piscione J, et al. Specific training effects of concurrent aerobic and strength exercises depend on recovery duration. Journal of Strength and Conditioning Research, 2016</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" target="_blank" rel="noopener noreferrer">Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. British Journal of Sports Medicine, 2020</a></li>
+        <li>Conferidas em 08/12/2026.</li>
+      </ul>
     </div>
 
     <VideoYouTube
