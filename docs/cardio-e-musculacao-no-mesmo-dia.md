@@ -44,7 +44,7 @@ com nome e números.
 - FAQs reescritas (3) e novas (4); seção Referências com 4 fontes.
 - `atualizadoEm` 2026-12-08.
 
-## Título e descrição (proposta, aguarda o Renato)
+## Título e descrição — aprovados pelo Renato em 08/12/2026 ("Pode seguir") e aplicados
 
 - ATUAL título: "Cardio e musculação no mesmo dia: como combinar" (47).
 - PROPOSTA: "Cardio e Musculação no Mesmo Dia: Ordem, Horas e Minutos" (56).

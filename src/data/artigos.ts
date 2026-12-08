@@ -190,7 +190,7 @@ export const artigos: Artigo[] = [
   { categoria: 'Musculação', url: '/musculacao/progressao-de-carga/', titulo: 'Como progredir de carga na musculação' },
   { categoria: 'Musculação', url: '/musculacao/descanso-entre-series/', titulo: 'Quanto tempo descansar entre séries: calculadora e timer' },
   { categoria: 'Musculação', url: '/musculacao/treinar-ate-a-falha/', titulo: 'Treinar até a falha funciona?' },
-  { categoria: 'Musculação', url: '/musculacao/cardio-e-musculacao-no-mesmo-dia/', titulo: 'Cardio e musculação no mesmo dia: como combinar' },
+  { categoria: 'Musculação', url: '/musculacao/cardio-e-musculacao-no-mesmo-dia/', titulo: 'Cardio e musculação no mesmo dia: ordem, horas e minutos' },
   { categoria: 'Musculação', url: '/musculacao/quanto-tempo-para-ver-resultados/', titulo: 'Quanto tempo demora para ver resultados na musculação?' },
   { categoria: 'Musculação', url: '/musculacao/dor-muscular-pos-treino/', titulo: 'Dor muscular pós-treino: posso treinar mesmo assim?' },
   { categoria: 'Musculação', url: '/musculacao/treino-em-casa-para-iniciantes/', titulo: 'Treino em casa para iniciantes: como começar sem equipamentos' },
