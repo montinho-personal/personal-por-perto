@@ -1,0 +1,293 @@
+---
+/**
+ * Academia de bairro ou academia de rede — como escolher.
+ *
+ * Item 10 da pauta (docs/seo/pauta.md), pedido do Renato em 08/12/2026 ("pode
+ * criar os 3 próximos artigos"). Escrito DEPOIS da pesquisa no SerpApi
+ * (celular, São Paulo, 08/12/2026): "academia de bairro ou academia de rede"
+ * + autocompletar de "academia de bairro" ("vs academia de rede", "ou de rede
+ * para iniciantes"). Registro em docs/academia-de-bairro-ou-rede.md; JSON em
+ * docs/pesquisas/2026-12-08-academia-de-bairro-ou-rede/.
+ *
+ * Recorte conferido: personal-trainer-em-academia = levar personal para a
+ * academia; academia-lotada-como-treinar = treinar no pico;
+ * treinar-sozinho-na-academia = o iniciante sem professor. Aqui = escolher
+ * entre os dois tipos de academia; os três são linkados.
+ * Fonte de fato: página oficial de planos da Smart Fit (08/12/2026). O resto é
+ * critério de escolha, escrito como o que conferir, sem afirmar que "toda
+ * academia de bairro" ou "toda rede" é assim — não há fonte aberta para isso
+ * (o artigo acadêmico citado pela visão de IA está em site bloqueado aqui).
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const relacionados = [
+  { url: '/guias/personal-trainer-em-academia/', titulo: 'Personal trainer em academia', descricao: 'Se a academia aceita personal de fora e quanto custa.', tipo: 'Guias' },
+  { url: '/musculacao/academia-lotada-como-treinar/', titulo: 'Academia lotada: como treinar', descricao: 'O que fazer quando o aparelho do treino está ocupado.', tipo: 'Musculação' },
+  { url: '/musculacao/treinar-sozinho-na-academia/', titulo: 'Treinar sozinho na academia', descricao: 'Como começar sendo iniciante e sem professor do lado.', tipo: 'Musculação' },
+];
+
+const path = '/guias/academia-de-bairro-ou-rede';
+const atualizadoEm = '2026-12-08';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Guias', url: '/guias/' },
+  { nome: 'Academia de bairro ou de rede', url: path },
+];
+
+const tituloFaq = 'Perguntas frequentes sobre academia de bairro e de rede';
+const faqs = [
+  {
+    pergunta: 'Academia de bairro ou de rede: qual é melhor para iniciante?',
+    resposta:
+      'A que oferece alguém para ensinar você nas primeiras semanas, no horário em que você vai treinar. Isso pode existir nas duas. Antes de assinar, pergunte quantos professores ficam na sala no seu horário e se eles montam e ajustam o treino, e veja com os próprios olhos numa visita.',
+  },
+  {
+    pergunta: 'Academia de bairro é mais barata que a de rede?',
+    resposta:
+      'Nem sempre. Compare o custo do ano inteiro, e não só a mensalidade: matrícula, taxa anual, desconto por fidelidade e multa de cancelamento mudam a conta. Na Smart Fit, por exemplo, o plano mais barato exige 12 meses de fidelidade, e o sem fidelidade custa mais por mês.',
+  },
+  {
+    pergunta: 'Vale a pena plano com fidelidade?',
+    resposta:
+      'Vale se você já sabe que vai continuar treinando ali e o desconto compensa. Se está começando, mudando de bairro ou ainda não sabe se gosta da academia, o plano sem fidelidade custa mais por mês, mas sai mais barato do que pagar multa para sair. Leia as regras de cancelamento antes de assinar.',
+  },
+  {
+    pergunta: 'Posso levar personal trainer na academia de rede?',
+    resposta:
+      'Depende da regra de cada academia, e algumas cobram uma taxa do profissional de fora. Pergunte antes de fechar com o personal e com a academia. O guia de personal trainer em academia explica como funciona.',
+  },
+  {
+    pergunta: 'O que observar na aula experimental?',
+    resposta:
+      'Vá no mesmo dia e horário em que pretende treinar: veja se os aparelhos do seu treino ficam livres, quantos professores estão na sala e se alguém se aproxima para ajudar, a limpeza, o vestiário e o tempo que você leva de casa ou do trabalho até lá.',
+  },
+];
+
+/* 45 caracteres. */
+const title = 'Academia de Bairro ou de Rede: Qual Escolher?';
+/* 155 caracteres. */
+const description =
+  'Academia de bairro ou de rede? O que muda no preço, na fidelidade, no horário de pico e no apoio ao iniciante, e o que conferir na visita antes de assinar.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Guias</p>
+    <h1>Academia de bairro ou academia de rede: como escolher a sua</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      Não existe tipo de academia melhor para todo mundo. A rede vende um
+      padrão e, em alguns planos, o acesso a várias unidades; a de bairro é
+      independente, e com ela você negocia direto com quem decide. O que
+      decide a escolha, na prática, são quatro perguntas: é perto do seu caminho? No seu
+      horário dá para treinar sem fila? Quanto custa o ano inteiro, com a
+      fidelidade? E tem alguém para ensinar você, se você está começando?
+    </p>
+
+    <div class="prose">
+      <h2>O que muda entre uma e outra</h2>
+      <p>
+        "Academia de rede" é a que tem várias unidades com a mesma marca e o
+        mesmo modelo de plano. "Academia de bairro" é a independente, com uma
+        ou poucas unidades e o dono, muitas vezes, por perto. Dentro de cada
+        grupo há academias muito diferentes — uma de bairro pode ser maior e
+        mais equipada do que a unidade da rede ao lado —, por isso a
+        comparação certa é entre as academias que você tem perto, e não entre
+        os dois tipos no geral.
+      </p>
+      <table>
+        <thead>
+          <tr><th>o que pesar</th><th>a rede costuma oferecer</th><th>a de bairro costuma oferecer</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Preço e plano</td><td>Tabela fixa, com desconto para quem aceita fidelidade</td><td>Mais espaço para negociar pausa, horário ou desconto</td></tr>
+          <tr><td>Várias unidades</td><td>Em alguns planos, dá para treinar em outras unidades</td><td>Só a unidade, ou poucas</td></tr>
+          <tr><td>Horário</td><td>Muitas unidades abrem cedo e fecham tarde</td><td>Varia muito; confira se bate com o seu</td></tr>
+          <tr><td>Atendimento</td><td>Padronizado</td><td>Mais pessoal, para o bem e para o mal</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Leia a tabela como um ponto de partida, não como regra: cada linha é
+        algo para conferir na visita, e não uma promessa de nenhum dos lados.
+      </p>
+
+      <h2>Como funciona o plano de uma rede: um exemplo real</h2>
+      <p>
+        A página oficial de planos da Smart Fit, consultada em 8 de dezembro
+        de 2026, mostra bem a lógica de uma rede grande:
+      </p>
+      <ul>
+        <li><strong>Plano Smart:</strong> sem fidelidade, a partir de R$ 119,90 por mês, só na unidade de matrícula.</li>
+        <li><strong>Plano Fit:</strong> o mais barato, a partir de R$ 99,90 por mês, com 12 meses de fidelidade, também só na unidade de matrícula.</li>
+        <li><strong>Plano Black:</strong> com 12 meses de fidelidade, a partir de R$ 159,90 por mês, e acesso a mais de 2.000 unidades em 17 países.</li>
+      </ul>
+      <p>
+        Três lições servem para qualquer academia: o "a partir de" muda de
+        unidade para unidade, então confira o preço da que você vai usar; o
+        preço mais baixo vem com fidelidade; e treinar em outras unidades
+        costuma estar só no plano mais caro. Se você não vai usar outra
+        unidade, não precisa pagar por ela.
+      </p>
+
+      <h2>As perguntas que decidem</h2>
+      <p>
+        <strong>1. É perto do seu caminho?</strong> A academia que você
+        frequenta vale mais do que a melhor academia da cidade. Perto de casa
+        ou do trabalho, no trajeto que você já faz, ela vence a desculpa do
+        dia cansado. Ter várias unidades só faz diferença se você realmente
+        vai treinar em mais de um lugar.
+      </p>
+
+      <FerramentaInline
+        id="constancia"
+        texto="Se a distância, o horário ou o cansaço já fizeram você largar uma academia antes, vale descobrir o que derruba a sua rotina antes de assinar outra. O diagnóstico aponta as suas barreiras e o que fazer com cada uma."
+        acao="Descobrir o que derruba a minha constância"
+      />
+
+      <p>
+        <strong>2. No seu horário, dá para treinar?</strong> Uma academia
+        vazia às 15h pode ter fila em todo aparelho às 19h. Visite no dia e no
+        horário em que você vai treinar de verdade. Se o único horário
+        possível é o de pico, o guia de
+        <a href="/musculacao/academia-lotada-como-treinar/">academia lotada</a>
+        mostra como montar o treino para não depender de um aparelho só.
+      </p>
+      <p>
+        <strong>3. Quanto custa o ano inteiro?</strong> Some a matrícula, a
+        taxa anual, se houver, e as 12 mensalidades, e leia as regras de
+        cancelamento: quanto custa sair antes do fim da fidelidade. Um plano
+        que parece barato pode sair caro se você mudar de bairro no meio.
+      </p>
+      <p>
+        <strong>4. Tem o equipamento do seu treino?</strong> Quem faz
+        musculação precisa de pesos livres, bancos e racks suficientes; quem
+        quer aulas coletivas precisa da grade no horário certo; quem nada
+        precisa de piscina. Leve a sua lista e confira.
+      </p>
+      <p>
+        <strong>5. Quem está na sala?</strong> Pergunte quantos professores
+        ficam no salão no seu horário e o que eles fazem: montam o treino,
+        corrigem a execução, ajustam a ficha de tempos em tempos?
+      </p>
+      <p>
+        <strong>6. Aceita personal de fora?</strong> Se você treina ou quer
+        treinar com um personal, confirme a regra antes — algumas academias
+        não permitem, outras cobram uma taxa. O guia de
+        <a href="/guias/personal-trainer-em-academia/">personal trainer em academia</a>
+        detalha isso.
+      </p>
+
+      <h2>Para quem está começando</h2>
+      <p>
+        O iniciante precisa, mais do que tudo, de alguém que ensine os
+        movimentos e monte um treino que caiba na rotina. Isso pode existir
+        nas duas, e pode faltar nas duas: uma academia grande com dois
+        professores para um salão cheio ensina pouco, e uma de bairro com o
+        professor ocupado no celular também. Na visita, observe se alguém se
+        aproxima de quem parece perdido.
+      </p>
+      <p>
+        Se você vai começar sozinho, chegue com o treino pronto. O guia de
+        <a href="/musculacao/treinar-sozinho-na-academia/">treinar sozinho na academia</a>
+        mostra os primeiros passos.
+      </p>
+
+      <h2>Na dúvida, um resumo</h2>
+      <ul>
+        <li><strong>A rede tende a fazer mais sentido</strong> para quem viaja ou alterna entre casa e trabalho e vai usar várias unidades, para quem precisa de horário estendido e para quem quer preço fixo e previsível.</li>
+        <li><strong>A de bairro tende a fazer mais sentido</strong> para quem quer ser reconhecido na recepção, precisa negociar pausas ou horários, ou tem uma academia bem equipada a poucos minutos de casa.</li>
+        <li><strong>Nos dois casos</strong>, faça uma visita no seu horário, leia o contrato e comece pelo plano que deixa você sair sem multa, se ainda não tem certeza.</li>
+      </ul>
+      <p>
+        Para comparar as academias da sua cidade, as páginas de cada cidade
+        do portal listam academias conferidas, com o bairro. Comece pela
+        <a href="/personal-trainer/">lista de cidades</a>.
+      </p>
+    </div>
+
+    <Faq faqs={faqs} titulo={tituloFaq} />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="hipertrofia" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+    margin: var(--sp-4) 0;
+  }
+  .prose th,
+  .prose td {
+    text-align: left;
+    padding: var(--sp-2);
+    border-bottom: 1px solid var(--line, #e5e5e5);
+    vertical-align: top;
+  }
+</style>

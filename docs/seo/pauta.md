@@ -24,14 +24,14 @@ fica "—" até haver número. O sinal de demanda é onde a busca apareceu
 | 5 | ~~Cansaço depois do treino: quando é normal~~ → `cansaco-depois-do-treino`, 17/11 | PAA "É normal ficar muito cansado depois do treino?" | — | só nas páginas de fraqueza com Mounjaro |
 | 6 | ~~Primeiros sinais de que você está emagrecendo (além da balança)~~ → `sinais-de-que-esta-emagrecendo`, 17/11 | PAA "Quais são os primeiros sinais de emagrecimento no corpo?" (busca de 17/11, `docs/peso-varia-de-um-dia-para-o-outro.md`) | — | nada com "sinais de emagrecimento"; ⚠️ conferir contra `recomposicao-corporal` |
 | 7 | ~~Princípios do treinamento~~ → `principios-do-treinamento`, 20/11 | PAA "Quais são os 7 princípios básicos do treinamento?" (baixa prioridade) | — | nada; liga em progressão de carga |
-| 8 | O que fazer (e evitar) depois do treino | PAA "O que não se deve fazer depois do treino?" (Palhoça; baixa) | — | **conferir contra** `dor-muscular-pos-treino` antes de escrever |
+| 8 | ~~O que fazer (e evitar) depois do treino~~ → `o-que-fazer-depois-do-treino`, 08/12 (recorte conferido contra `dor-muscular-pos-treino` e `cansaco-depois-do-treino`) | PAA "O que não se deve fazer depois do treino?" (Palhoça; baixa) | — | **conferir contra** `dor-muscular-pos-treino` antes de escrever |
 | 9 | ~~Treinar na praia: o que a areia muda~~ → `treino-na-areia` (a pesquisa trocou "praia" por "areia"), 20/11 | lista de guias de cidade (09/2026); Trends: pico dez–jan | — | recorte de `treinar-ao-ar-livre` conferido |
-| 10 | Academia de bairro ou rede grande | idem | — | ⚠️ conferir contra `personal-trainer-em-academia` |
+| 10 | ~~Academia de bairro ou rede grande~~ → `guias/academia-de-bairro-ou-rede`, 08/12 (recorte conferido contra `personal-trainer-em-academia`; o autocompletar confirmou demanda: "academia de bairro vs academia de rede", "…para iniciantes") | idem | — | ⚠️ conferir contra `personal-trainer-em-academia` |
 | 11 | Mudei de cidade: como retomar o treino | idem | — | ⚠️ sem demanda medida; por último ou não entra |
 | 12 | Musculação para crianças (10 a 12 anos) | Outras pesquisas "musculação para crianças de 10/11/12 anos", "criança de 12 anos pode fazer musculação", "pode fazer academia com 11 anos"; AC "pré-adolescentes"; PAA "treino ideal para criança de 12 anos" (busca de 04/12, `docs/personal-trainer-para-adolescentes.md`) | — | o guia de adolescentes cobre só a idade da academia; **fonte é o gargalo**: SBP, Lloyd 2014 e AAP 2020 não abrem aqui — só escrever com fonte oficial lida (pedir print/PDF ao Renato) |
-| 12 | Jogar videogame gasta calorias? (gancho do GTA 6) | publicado lá em 20/11 (`jogar-videogame-gasta-calorias`); METs do Compêndio 2024 | — | ⚠️ conferir contra `guias/gta-6-tem-academia` (publicado em 20/11 por outra sessão), que cita videogame; se lá já responde quanto gasta, vira seção dele. Senão entra em `calorias/`. Texto do zero, sem copiar o de lá |
-| 13 | Prancha lateral: como fazer | exercício sem página nos dois sites | 27.100 (Planejador, pauta do Montinho) | só `prancha-abdominal-como-fazer`; liga nela |
-| 14 | Abdominal bicicleta: como fazer | idem | 18.100 (idem) | só `treino-de-abdomen` |
+| 12 | ⏹ Jogar videogame gasta calorias? (gancho do GTA 6) — **não entra** (08/12): na busca de 08/12 a visão de IA já cita o artigo do site do Montinho; uma página aqui concorreria com ele | publicado lá em 20/11 (`jogar-videogame-gasta-calorias`); METs do Compêndio 2024 | — | ⚠️ conferir contra `guias/gta-6-tem-academia` (publicado em 20/11 por outra sessão), que cita videogame; se lá já responde quanto gasta, vira seção dele. Senão entra em `calorias/`. Texto do zero, sem copiar o de lá |
+| 13 | ⏹ Prancha lateral: como fazer — **não entra** (08/12): o site do Montinho publicou `/blog/prancha-lateral/` depois desta pauta; o "sem página nos dois sites" deixou de valer | exercício sem página nos dois sites | 27.100 (Planejador, pauta do Montinho) | só `prancha-abdominal-como-fazer`; liga nela |
+| 14 | ~~Abdominal bicicleta: como fazer~~ → `abdominal-bicicleta-como-fazer`, 08/12 (conferido: sem página no site do Montinho) | idem | 18.100 (idem) | só `treino-de-abdomen` |
 | 15 | Tríceps no banco: como fazer | idem | 18.100 (idem) | nada; liga em `treino-de-bracos` |
 | 16 | Rosca 21: como fazer | idem | 14.800 (idem) | nada; liga em `rosca-direta-como-fazer` |
 | 17 | Tríceps coice: como fazer | idem | 14.800 (idem) | "coice" só no de glúteo |
@@ -49,6 +49,10 @@ fica "—" até haver número. O sinal de demanda é onde a busca apareceu
 | 29 | ~~Treino de força para ciclistas~~ → `musculacao-para-ciclistas`, 25/11/2026 | pauta do Montinho (09/03/2027) | — | recorte conferido contra `pedalar-como-treino` |
 | 30 | Zonas de treino (Z1 a Z5): o que são e como usar | PAA "O que é Z1, Z2, Z3, Z4, Z5 ciclismo?" (busca de 25/11, `docs/musculacao-para-ciclistas.md`); baixa | — | nada sobre zonas; serve corrida e bike; só com fonte (ACSM) |
 | 31 | Treino híbrido: corrida e força na mesma semana | outras pesquisas de "corrida e musculação" (25/11, `docs/personal-trainer-para-corredores.md`); baixa | — | ⚠️ conferir contra `personal-trainer-para-corredores` e `treino-hyrox`; pode virar só seção |
+| 32 | O que comer antes do treino | AC "o que fazer antes e depois do treino" (busca de 08/12, `docs/o-que-fazer-depois-do-treino.md`) | — | só cafeína, aquecimento e alongamento antes do treino; nada sobre a refeição; fonte: ISSN 2017 (nutrient timing), já lida |
+| 33 | Fibromialgia: pode fazer academia? | PAA "Quem tem fibromialgia pode fazer academia?" (busca de 08/12, `docs/academia-de-bairro-ou-rede.md`) | — | nada com "fibromialgia"; só com fonte (recomendação da EULAR 2017) e ressalva de médico |
+| 34 | Abdominal remador: como fazer | OP "abdominal remador" (busca de 08/12, `docs/abdominal-bicicleta-como-fazer.md`) | — | nada; liga em `abdominal-bicicleta-como-fazer` e `treino-de-abdomen`; conferir o site do Montinho antes |
+| 35 | Abdominal infra: como fazer | OP "abdominal infra" (idem) | — | só citado em `treino-de-abdomen`; conferir o site do Montinho antes |
 
 Gancho do lançamento do GTA 6 (19/11/2026), pedido do Renato em 20/11 ("pode fazer os 3"): ~~Memes do GTA 6 para quem treina~~ → `memes-gta-6`, 20/11; ~~GTA 6 tem academia?~~ → `gta-6-tem-academia`, 20/11; ~~ficar muito tempo sentado faz mal~~ → virou revisão de `personal-trainer-para-quem-trabalha-sentado` (página nova canibalizaria), 20/11.
 
@@ -344,3 +348,6 @@ improvisada.
 - `/musculacao/principios-do-treinamento/` — Princípios do treinamento (publicado em 2026-11-20)
 - `/guias/treino-no-carnaval/` — Treino no Carnaval (publicado em 2026-11-25)
 - `/guias/musculacao-para-ciclistas/` — Musculação para ciclistas (publicado em 2026-11-25)
+- `/musculacao/o-que-fazer-depois-do-treino/` — O que fazer depois do treino — e o que não fazer (publicado em 2026-12-08)
+- `/guias/academia-de-bairro-ou-rede/` — Academia de bairro ou academia de rede: como escolher a sua (publicado em 2026-12-08)
+- `/musculacao/abdominal-bicicleta-como-fazer/` — Abdominal bicicleta: como fazer, para que serve e os erros comuns (publicado em 2026-12-08)

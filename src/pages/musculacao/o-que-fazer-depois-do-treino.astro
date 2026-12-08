@@ -1,0 +1,323 @@
+---
+/**
+ * O que fazer (e o que não fazer) depois do treino — água, comida, alongamento,
+ * banho gelado, álcool e sono.
+ *
+ * Item 8 da pauta (docs/seo/pauta.md), pedido do Renato em 08/12/2026 ("pode
+ * criar os 3 próximos artigos"). Escrito DEPOIS da pesquisa no SerpApi
+ * (celular, São Paulo, 08/12/2026): "o que fazer depois do treino".
+ * Registro em docs/o-que-fazer-depois-do-treino.md; JSON em
+ * docs/pesquisas/2026-12-08-o-que-fazer-depois-do-treino/.
+ *
+ * Recorte: dor-muscular-pos-treino = a dor dos dias seguintes;
+ * cansaco-depois-do-treino = o cansaço; aqui = a rotina das horas depois do
+ * treino. Os dois são linkados, não repetidos.
+ * Fontes (08/12/2026, resumos no PubMed): ACSM 2007 (hidratação), ISSN 2017
+ * (nutrient timing), Schoenfeld 2013 (protein timing), Herbert 2011
+ * (Cochrane, alongamento), Van Hooren 2018 (volta à calma), Roberts 2015
+ * (imersão em água fria), Parr 2014 (álcool), Lamon 2021 (noite sem sono).
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const relacionados = [
+  { url: '/musculacao/dor-muscular-pos-treino/', titulo: 'Dor muscular pós-treino', descricao: 'A dor dos dias seguintes: o que é, o que ajuda e quando preocupa.', tipo: 'Musculação' },
+  { url: '/musculacao/cansaco-depois-do-treino/', titulo: 'Cansaço depois do treino', descricao: 'Quando é normal e quando o cansaço tem outra causa.', tipo: 'Musculação' },
+  { url: '/musculacao/whey-protein-o-que-e-como-tomar/', titulo: 'Whey protein: como tomar', descricao: 'Quando o suplemento ajuda e quando a comida resolve.', tipo: 'Musculação' },
+];
+
+const path = '/musculacao/o-que-fazer-depois-do-treino';
+const atualizadoEm = '2026-12-08';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Musculação', url: '/musculacao/' },
+  { nome: 'O que fazer depois do treino', url: path },
+];
+
+const tituloFaq = 'Perguntas frequentes sobre o pós-treino';
+const faqs = [
+  {
+    pergunta: 'O que é bom tomar depois do treino?',
+    resposta:
+      'Água, antes de tudo, para repor o que você perdeu no suor. Se a próxima refeição vai demorar, um copo de leite, um iogurte ou uma vitamina de fruta com leite juntam proteína e carboidrato. Whey é uma opção prática, não uma obrigação: a comida faz o mesmo papel.',
+  },
+  {
+    pergunta: 'Preciso comer logo depois do treino?',
+    resposta:
+      'Não precisa ser nos primeiros 30 minutos. Uma meta-análise de 2013 mostrou que o que mais pesa no ganho de massa é a proteína total do dia, não o horário exato. Comer proteína até umas 2 horas depois do treino é uma boa prática; se você comeu bem antes de treinar, a pressa é ainda menor.',
+  },
+  {
+    pergunta: 'Pode tomar banho gelado depois do treino?',
+    resposta:
+      'Um banho rápido, na temperatura que você gosta, não tem problema. O que os estudos questionam é a imersão em água fria como rotina: num estudo de 2015, quem ficou 10 minutos na água fria depois de cada treino ganhou menos força e massa em 12 semanas do que quem fez recuperação ativa. Para quem treina para ganhar músculo, não vale fazer disso um hábito.',
+  },
+  {
+    pergunta: 'Alongar depois do treino ajuda na dor muscular?',
+    resposta:
+      'Quase nada. A revisão Cochrane de 2011 juntou 12 estudos e concluiu que alongar antes ou depois do exercício não reduz de forma importante a dor dos dias seguintes. Alongue se você gosta ou se precisa ganhar mobilidade, sabendo que não é isso que tira a dor.',
+  },
+  {
+    pergunta: 'Pode tomar cerveja depois do treino?',
+    resposta:
+      'Um copo não desfaz o treino, mas beber muito atrapalha a recuperação. Num estudo de 2014, uma dose alta de álcool depois do treino (cerca de 12 doses) reduziu em 24% a 37% a produção de proteína no músculo, mesmo com proteína junto. Se for beber, beba pouco, coma bem e não troque a água pela cerveja.',
+  },
+  {
+    pergunta: 'O que acelera a recuperação muscular?',
+    resposta:
+      'Dormir bem, comer proteína suficiente ao longo do dia e respeitar o intervalo entre treinos do mesmo músculo. Uma única noite sem dormir já reduziu em 18% a produção de proteína no músculo num estudo de 2021. Nenhum truque compensa sono e comida em falta.',
+  },
+  {
+    pergunta: 'O que fazer depois do treino de perna?',
+    resposta:
+      'O mesmo de qualquer treino: água, uma refeição com proteína e carboidrato e uma boa noite de sono. A perna costuma doer mais nos dois dias seguintes, e caminhar leve ajuda a soltar. Se a dor vier forte, com inchaço, ou não passar em alguns dias, procure um médico ou fisioterapeuta.',
+  },
+];
+
+/* 48 caracteres. */
+const title = 'O Que Fazer Depois do Treino (e o Que Não Fazer)';
+/* 144 caracteres. */
+const description =
+  'O que fazer depois do treino: água, o que comer e quando, alongamento, banho gelado, álcool e sono. O que os estudos dizem de cada um, sem mito.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Musculação</p>
+    <h1>O que fazer depois do treino — e o que não fazer</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      Depois do treino, três coisas fazem diferença: repor a água que você
+      perdeu, comer proteína e carboidrato nas horas seguintes e dormir bem à
+      noite. O resto pesa menos do que parece: a "janela de 30 minutos" é
+      exagero, alongar não tira a dor do dia seguinte e o banho gelado como
+      rotina pode até atrapalhar quem quer ganhar músculo. O que atrapalha de
+      verdade é beber muito e dormir pouco.
+    </p>
+
+    <div class="prose">
+      <h2>Nos primeiros minutos: desacelerar sem pressa</h2>
+      <p>
+        Terminou a última série ou o último quilômetro? Andar uns minutos até
+        a respiração voltar ao normal é confortável, mas não é obrigação. Uma
+        revisão de 2018 sobre a "volta à calma" concluiu que ela pouco muda o
+        desempenho do dia seguinte, não previne lesão nem reduz a dor
+        muscular. Também não atrapalha: faça se gostar, sem culpa se pular.
+      </p>
+      <p>
+        Uma exceção prática: depois de um esforço muito forte, como um tiro
+        de corrida ou uma série pesada de perna, não pare de uma vez e sente
+        no chão. Caminhar leve por um ou dois minutos evita aquela tontura de
+        quem para de repente.
+      </p>
+
+      <h2>Água: quanto repor</h2>
+      <p>
+        A regra mais simples vem do posicionamento do American College of
+        Sports Medicine sobre hidratação: pese-se antes e depois de um treino
+        longo ou no calor. A diferença é quase toda água, e o objetivo depois
+        do exercício é repor esse déficit. O mesmo documento recomenda não
+        perder mais de 2% do peso durante o exercício, porque a partir daí o
+        desempenho cai.
+      </p>
+      <p>
+        Na prática, para quem treina uma hora na academia, beber água à
+        vontade depois resolve. Isotônico ou água de coco ficam para treinos
+        longos e muito suados; num treino comum, não são necessários.
+      </p>
+
+      <h2>O que comer depois do treino (e quando)</h2>
+      <p>
+        O ideal é uma refeição com <strong>proteína</strong>, que ajuda o
+        músculo a se recuperar, e <strong>carboidrato</strong>, que repõe a
+        energia gasta. O posicionamento da International Society of Sports
+        Nutrition sobre o horário dos nutrientes diz que proteína de boa
+        qualidade até 2 horas depois do treino estimula bem a produção de
+        proteína no músculo, e que doses de 20 a 40 g a cada 3 ou 4 horas ao
+        longo do dia funcionam melhor do que concentrar tudo numa refeição.
+      </p>
+      <p>
+        E a famosa janela de 30 minutos? Uma meta-análise de 2013, com 23
+        estudos sobre ganho de massa, não encontrou diferença entre comer
+        proteína perto do treino ou longe dele quando a quantidade total do
+        dia era a mesma. O que mais pesou foi a proteína total. Não precisa
+        sair correndo do vestiário com o shake na mão.
+      </p>
+      <ul>
+        <li><strong>Se o treino foi perto do almoço ou do jantar:</strong> a própria refeição resolve — arroz, feijão, uma carne, frango, ovo ou peixe e salada.</li>
+        <li><strong>Se a refeição vai demorar:</strong> iogurte com fruta, pão com ovo ou queijo, vitamina de fruta com leite.</li>
+        <li><strong>Se a comida não dá conta da proteína do dia:</strong> aí o <a href="/musculacao/whey-protein-o-que-e-como-tomar/">whey protein</a> entra como praticidade.</li>
+      </ul>
+
+      <FerramentaInline
+        id="calculadora-de-proteina"
+        texto="Se o que conta é a proteína do dia inteiro, vale saber quanto é a sua. A calculadora transforma o seu peso e o seu objetivo em gramas por dia e mostra como dividir entre as refeições."
+        acao="Calcular a minha proteína do dia"
+      />
+
+      <h2>Alongar depois do treino: ajuda ou não?</h2>
+      <p>
+        Para a dor do dia seguinte, quase nada. A revisão Cochrane de 2011
+        reuniu 12 estudos: alongar depois do exercício reduziu a dor, em
+        média, em 1 ponto numa escala de 100. Os autores concluíram que alongar
+        antes, depois ou nos dois momentos não reduz a dor muscular tardia de
+        forma importante em adultos saudáveis.
+      </p>
+      <p>
+        Isso não torna o alongamento inútil. Quem precisa ganhar amplitude de
+        movimento, por exemplo para agachar mais fundo, pode usar o fim do
+        treino para isso, quando o corpo já está aquecido. Só não espere dele
+        o que ele não faz. Antes do treino, a conversa é outra, e está no
+        guia de <a href="/musculacao/alongamento-antes-do-treino/">alongamento antes do treino</a>.
+      </p>
+
+      <h2>Banho gelado e gelo: cuidado se o objetivo é músculo</h2>
+      <p>
+        Tomar banho depois do treino, na temperatura que você gosta, é só
+        higiene: tira o suor e a roupa molhada. O ponto de atenção é a
+        imersão em água fria como rotina. Num estudo de 2015, homens que
+        treinaram força duas vezes por semana durante 12 semanas e ficaram 10
+        minutos na água fria depois de cada sessão ganharam menos força e
+        massa muscular do que os que fizeram recuperação ativa. Os autores
+        recomendaram repensar a água fria como estratégia regular.
+      </p>
+      <p>
+        Para um atleta que compete de novo no dia seguinte, a conta pode ser
+        outra. Para quem treina para ficar mais forte e ganhar músculo, deixe
+        o gelo para quando houver uma lesão e um profissional indicar.
+      </p>
+
+      <h2>O que não fazer depois do treino</h2>
+      <p>
+        <strong>Beber muito álcool.</strong> Num estudo de 2014, depois de
+        um treino de força seguido de bicicleta, uma dose alta de álcool —
+        cerca de 12 doses ao longo de algumas horas — reduziu a produção de
+        proteína no músculo em 24% mesmo com proteína junto, e em 37% sem
+        ela. A dose do estudo é grande, mas o recado vale: a cerveja depois
+        do treino não é recuperação.
+      </p>
+      <p>
+        <strong>Dormir pouco.</strong> É dormindo que boa parte da
+        recuperação acontece. Num estudo de 2021, uma única noite sem dormir
+        reduziu em 18% a produção de proteína no músculo no dia seguinte. Se
+        treinar à noite tira o seu sono, vale testar outro horário.
+      </p>
+      <p>
+        <strong>Ficar o dia sem comer "para compensar".</strong> Pular as
+        refeições depois do treino, achando que assim emagrece mais, costuma
+        terminar em fome forte mais tarde e em pouca proteína no dia.
+      </p>
+      <p>
+        <strong>Treinar o mesmo músculo pesado no dia seguinte.</strong> O
+        músculo precisa de tempo para se recuperar. Se ontem foi perna pesada,
+        hoje é dia de outro grupo, de caminhada ou de descanso.
+      </p>
+
+      <h2>Depende do treino?</h2>
+      <p>
+        Pouco. Depois de musculação, de corrida, de treino em casa ou de
+        perna, o básico é o mesmo: água, comida e sono. O que muda é a
+        dose. Um treino longo de corrida no calor pede mais água e mais
+        carboidrato; um treino de perna pesado costuma deixar mais dor nos
+        dois dias seguintes. Essa dor tem explicação e cuidados próprios, no
+        guia de <a href="/musculacao/dor-muscular-pos-treino/">dor muscular pós-treino</a>.
+      </p>
+
+      <h2>Quando o pós-treino pede atenção</h2>
+      <p>
+        Cansaço que dura o dia inteiro, que se acumula de um dia para o outro
+        ou que vem com queda de desempenho não é normal — as causas estão no
+        guia de <a href="/musculacao/cansaco-depois-do-treino/">cansaço depois do treino</a>.
+        Dor no peito, falta de ar fora do comum, tontura forte, desmaio, ou
+        urina escura depois de um treino muito pesado são motivo para
+        procurar atendimento médico na hora.
+      </p>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/17277604/" target="_blank" rel="noopener noreferrer">American College of Sports Medicine; Sawka MN, Burke LM, Eichner ER, et al. Exercise and fluid replacement. Medicine &amp; Science in Sports &amp; Exercise, 2007</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/28919842/" target="_blank" rel="noopener noreferrer">Kerksick CM, Arent S, Schoenfeld BJ, et al. International Society of Sports Nutrition position stand: nutrient timing. Journal of the International Society of Sports Nutrition, 2017</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/24299050/" target="_blank" rel="noopener noreferrer">Schoenfeld BJ, Aragon AA, Krieger JW. The effect of protein timing on muscle strength and hypertrophy: a meta-analysis. Journal of the International Society of Sports Nutrition, 2013</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/21735398/" target="_blank" rel="noopener noreferrer">Herbert RD, de Noronha M, Kamper SJ. Stretching to prevent or reduce muscle soreness after exercise. Cochrane Database of Systematic Reviews, 2011</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/29663142/" target="_blank" rel="noopener noreferrer">Van Hooren B, Peake JM. Do we need a cool-down after exercise? Sports Medicine, 2018</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/26174323/" target="_blank" rel="noopener noreferrer">Roberts LA, Raastad T, Markworth JF, et al. Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training. The Journal of Physiology, 2015</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/24533082/" target="_blank" rel="noopener noreferrer">Parr EB, Camera DM, Areta JL, et al. Alcohol ingestion impairs maximal post-exercise rates of myofibrillar protein synthesis following a single bout of concurrent training. PLoS One, 2014</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33400856/" target="_blank" rel="noopener noreferrer">Lamon S, Morabito A, Arentson-Lantz E, et al. The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment. Physiological Reports, 2021</a></li>
+        <li>Conferidas em 08/12/2026.</li>
+      </ul>
+    </div>
+
+    <Faq faqs={faqs} titulo={tituloFaq} />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="hipertrofia" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .fontes {
+    font-size: var(--step--1);
+  }
+</style>

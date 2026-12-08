@@ -1,0 +1,100 @@
+{
+ "busca": "academia de bairro ou academia de rede",
+ "data": "2026-12-08",
+ "aparelho": "mobile",
+ "local": "Sao Paulo,State of Sao Paulo,Brazil",
+ "autocompletar": [
+  "academia de bairro ou academia de rede",
+  "academia de bairro ou de rede para iniciantes"
+ ],
+ "pessoas_tambem_perguntam": [
+  "É permitido ar condicionado em academia?",
+  "É correto falar treinar ou malhar?",
+  "Qual é mais barato, Gympass ou TotalPass?",
+  "Quem tem fibromialgia pode fazer academia?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "texto": [
+   "A escolha [Início do texto destacado] depende do que pesa mais na sua rotina: atendimento próximo e flexibilidade (academia de bairro) ou estrutura padronizada, horários amplos e acesso a várias unidades (academia de rede) [Fim do texto destacado] .",
+   "Academia de bairro",
+   "Atendimento e clima: Costuma ser mais próximo e acolhedor, com professores que conhecem seu rosto, seu ritmo e suas limitações.",
+   "Lotação: Em geral, tem menos giro de gente do que as grandes redes, o que ajuda a revezar menos aparelhos nos horários de pico.",
+   "Negociação e flexibilidade: É mais fácil conversar sobre planos, pausas ou ajustes direto com a gestão local.",
+   "Ponto de atenção: O espaço pode ser menor, os equipamentos podem variar bastante entre unidades e a grade de aulas ou horários pode ser mais enxuta.",
+   "Academia de rede",
+   "Estrutura e padrão: Oferece ambientes maiores, mais aparelhos e um padrão parecido entre as unidades, além de muitas vezes contar com planos integrados ou benefícios corporativos.",
+   "Conveniência: Costuma ter horários mais estendidos e várias unidades espalhadas pela cidade, o que facilita treinar perto do trabalho ou em viagem.",
+   "Ponto de atenção: Nos horários de pico, pode ficar bem cheia e exigir fila ou revezamento nos aparelhos. O atendimento tende a ser mais corrido, exigindo mais autonomia no treino.",
+   "Na prática, vale fazer um treino experimental no mesmo horário em que você pretende ir de verdade para sentir o movimento, o estado das máquinas e o suporte da equipe.",
+   "Se você me contar o seu objetivo principal (como musculação, emagrecimento ou aulas coletivas), o horário do treino e se você prefere treinar sozinho ou com acompanhamento , eu te ajudo a escolher a melhor opção."
+  ],
+  "fontes": [
+   {
+    "fonte": "Revista Eixos Tech",
+    "link": "https://eixostech.pas.ifsuldeminas.edu.br/index.php/eixostech/article/view/397/259"
+   },
+   {
+    "fonte": "Instagram",
+    "link": "https://www.instagram.com/reel/Dd4POSESOyb/"
+   },
+   {
+    "fonte": "TikTok",
+    "link": "https://www.tiktok.com/@felipe_perius/video/7092045098552151301"
+   },
+   {
+    "fonte": "ResearchGate",
+    "link": "https://www.researchgate.net/publication/381713525_ACADEMIA_DE_REDE_VERSUS_ACADEMIA_DE_BAIRRO_EXPLORACAO_DE_PROPOSTA_DE_VALORES"
+   },
+   {
+    "fonte": "Instagram",
+    "link": "https://www.instagram.com/p/DdT9NUUDsuP/"
+   },
+   {
+    "fonte": "Reddit",
+    "link": "https://www.reddit.com/r/Maromba/comments/1vv1kpy/treinar_em_academia_de_bairroclube_ou_franquia/"
+   },
+   {
+    "fonte": "Threads",
+    "link": "https://www.threads.com/@robertcbsilva/post/DXUNGo_jvUk/fiz-um-comparativo-entre-gympass-e-total-pass-para-algumas-modalidades-e"
+   }
+  ]
+ },
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academias de rede não dão o mesmo suporte que academias de bairro, fato. Nem tudo é aparelhagem, e isso deve ser deixado claro. #academia #rede #bairro",
+   "endereco": "https://www.instagram.com/reel/Dd4POSESOyb/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Treinar em academia de Bairro/clube ou Franquia? : r/Maromba",
+   "endereco": "https://www.reddit.com/r/Maromba/comments/1vv1kpy/treinar_em_academia_de_bairroclube_ou_franquia/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "academia de rede versus academia de bairro: exploração de proposta de valores",
+   "endereco": "https://www.researchgate.net/publication/381713525_ACADEMIA_DE_REDE_VERSUS_ACADEMIA_DE_BAIRRO_EXPLORACAO_DE_PROPOSTA_DE_VALORES"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Remada na Academia: Comparação entre Bairro e Rede",
+   "endereco": "https://www.tiktok.com/@galdinow_/video/7590038981937499413"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Academia de Rede vs Academia de Bairro: A Diferença Revelada",
+   "endereco": "https://www.tiktok.com/@aarth_imperador/video/7357111399790726405"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Às vezes, parece que uma academia de bairro precisa provar o tempo todo que é tão boa quanto uma academia de rede. E talvez esse seja o maior desafio",
+   "endereco": "https://www.instagram.com/p/DdT9NUUDsuP/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Academia de Rico vs. Rede vs. Raiz de Bairro: Qual Você Treina?",
+   "endereco": "https://www.tiktok.com/@felipe_perius/video/7092045098552151301"
+  }
+ ]
+}

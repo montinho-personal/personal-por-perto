@@ -238,3 +238,6 @@ A análise completa — dúvida de cada artigo, frase literal de cada encaixe e 
 - 17/11 — `/musculacao/cansaco-depois-do-treino/` — artigo novo: bloco rotina na causa "Treino acima da recuperação" — "como fica a semana com descanso?"
 - 17/11 — `/emagrecimento/sinais-de-que-esta-emagrecendo/` — artigo novo: bloco percentual-de-gordura depois da cintura — "com a fita na mão, quanto é gordura?"
 - 18/11 — `/emagrecimento/deficit-calorico-como-funciona/` — revisão: bloco trocado de constancia para gasto-calorico-diario em "Como a conta é feita" — a busca pede calculadora ("como calcular", "calcular grátis")
+- 08/12 — `/musculacao/o-que-fazer-depois-do-treino/` — artigo novo: bloco calculadora-de-proteina depois da janela de 30 minutos — "se o que conta é a proteína do dia, quanto é a sua?"
+- 08/12 — `/guias/academia-de-bairro-ou-rede/` — artigo novo: bloco constancia na pergunta "É perto do seu caminho?" — "o que derruba a minha rotina antes de assinar outra academia?"
+- 08/12 — `/musculacao/abdominal-bicicleta-como-fazer/` — artigo novo: bloco percentual-de-gordura em "perde barriga?" — "o número que conta é o percentual de gordura"

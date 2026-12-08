@@ -1,0 +1,288 @@
+---
+/**
+ * Abdominal bicicleta — como fazer, para que serve, músculos, erros e
+ * variações.
+ *
+ * Item 14 da pauta (docs/seo/pauta.md), pedido do Renato em 08/12/2026 ("pode
+ * criar os 3 próximos artigos"). Entrou no lugar do videogame (item 12, o
+ * artigo do site do Montinho já é citado pela visão de IA) e da prancha
+ * lateral (item 13, o site do Montinho publicou /blog/prancha-lateral). Escrito
+ * DEPOIS da pesquisa no SerpApi (celular, São Paulo, 08/12/2026): "abdominal
+ * bicicleta". Registro em docs/abdominal-bicicleta-como-fazer.md; JSON em
+ * docs/pesquisas/2026-12-08-abdominal-bicicleta-como-fazer/.
+ *
+ * Recorte: treino-de-abdomen = o quadro geral; prancha = anti-extensão; aqui =
+ * um exercício de flexão com rotação. Os dois são linkados.
+ * Fontes (08/12/2026, resumos no PubMed): Crommert 2021 (EMG do abdominal com
+ * rotação), Vispute 2011 (exercício abdominal e gordura da barriga).
+ * Fora: o estudo da ACE de 2001 que chama a bicicleta de "melhor abdominal"
+ * (acefitness.org bloqueado no ambiente; não foi lido).
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const relacionados = [
+  { url: '/musculacao/treino-de-abdomen/', titulo: 'Treino de abdômen', descricao: 'O que funciona de verdade e quanto treinar.', tipo: 'Musculação' },
+  { url: '/musculacao/prancha-abdominal-como-fazer/', titulo: 'Prancha abdominal: como fazer', descricao: 'O exercício parado que completa a bicicleta.', tipo: 'Musculação' },
+  { url: '/musculacao/treino-de-abdomen-avancado/', titulo: 'Treino de abdômen avançado', descricao: 'Carga e progressão para quando ficar fácil.', tipo: 'Musculação' },
+];
+
+const path = '/musculacao/abdominal-bicicleta-como-fazer';
+const atualizadoEm = '2026-12-08';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Musculação', url: '/musculacao/' },
+  { nome: 'Abdominal bicicleta', url: path },
+];
+
+const tituloFaq = 'Perguntas frequentes sobre o abdominal bicicleta';
+const faqs = [
+  {
+    pergunta: 'Para que serve o abdominal bicicleta?',
+    resposta:
+      'Para fortalecer o abdômen com dois movimentos ao mesmo tempo: dobrar o tronco, que trabalha o reto do abdome, e girar, que trabalha os oblíquos, nas laterais da cintura. As pernas no ar ainda exigem os músculos que dobram o quadril. Ele melhora a força e a resistência do abdômen; não queima a gordura da barriga.',
+  },
+  {
+    pergunta: 'Abdominal bicicleta trabalha qual parte do abdômen?',
+    resposta:
+      'O reto do abdome, o "tanquinho", trabalha para dobrar o tronco, e os oblíquos, nas laterais, trabalham na rotação. Num estudo de 2021 com eletrodos no músculo, o oblíquo interno trabalhou mais quando o tronco girava para o lado dele, e o externo quando girava para o lado oposto; o reto trabalhou igual para os dois lados. Por isso vale alternar os lados com o mesmo cuidado.',
+  },
+  {
+    pergunta: 'Abdominal bicicleta emagrece ou perde barriga?',
+    resposta:
+      'Sozinho, não. Num estudo de 2011, seis semanas de sete exercícios abdominais, cinco dias por semana, não reduziram a gordura da barriga nem a circunferência da cintura; só melhoraram a resistência do abdômen. Barriga menor vem de perder gordura no corpo todo, com alimentação, treino completo e tempo.',
+  },
+  {
+    pergunta: 'Quantas repetições de abdominal bicicleta fazer?',
+    resposta:
+      'Um começo comum é de 2 a 3 séries de 10 a 15 repetições de cada lado, devagar, duas ou três vezes por semana. Pare a série quando a lombar sair do chão ou o movimento virar pressa. Quando ficar fácil, faça mais devagar, segure a rotação um segundo ou passe para um exercício mais difícil.',
+  },
+  {
+    pergunta: 'Abdominal bicicleta em pé funciona?',
+    resposta:
+      'É uma versão mais leve, boa para quem não consegue deitar no chão ou está começando: em pé, você leva o joelho em direção ao cotovelo oposto. Como o tronco não trabalha contra a gravidade como no chão, o esforço do abdômen é menor. Serve como aquecimento ou adaptação.',
+  },
+  {
+    pergunta: 'Qual é o outro nome do abdominal bicicleta?',
+    resposta:
+      'Em inglês, ele é chamado de "bicycle crunch". Em português, também aparece como "bicicleta no ar". É o mesmo exercício: cotovelo em direção ao joelho oposto, com as pernas pedalando no ar.',
+  },
+  {
+    pergunta: 'O que trabalha mais o abdômen: bicicleta ou esteira?',
+    resposta:
+      'Se a pergunta é sobre pedalar ou correr, nenhum dos dois trabalha o abdômen de forma direta, e nenhum queima a gordura só da barriga. Os dois gastam calorias, o que ajuda a perder gordura no corpo todo. Para fortalecer o abdômen, o caminho são exercícios como o abdominal bicicleta e a prancha.',
+  },
+];
+
+/* 48 caracteres. */
+const title = 'Abdominal Bicicleta: Como Fazer e Para Que Serve';
+/* 150 caracteres. */
+const description =
+  'Abdominal bicicleta: como fazer passo a passo, músculos que trabalha, erros que forçam o pescoço e a lombar, versão para iniciante e se perde barriga.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Musculação</p>
+    <h1>Abdominal bicicleta: como fazer, para que serve e os erros comuns</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      O abdominal bicicleta é feito deitado de barriga para cima: você leva o
+      cotovelo em direção ao joelho oposto enquanto estica a outra perna, como
+      quem pedala no ar. Ele junta duas coisas — dobrar o tronco, que trabalha
+      o reto do abdome, e girar, que trabalha os oblíquos, nas laterais da
+      cintura. Feito devagar e com a lombar no chão, é um bom exercício de
+      abdômen; feito com pressa, vira um balanço de pernas que cansa o
+      pescoço.
+    </p>
+
+    <div class="prose">
+      <h2>Que músculos o abdominal bicicleta trabalha</h2>
+      <p>
+        <strong>Reto do abdome</strong>, o músculo da frente, que dobra o
+        tronco quando você tira os ombros do chão. <strong>Oblíquos
+        interno e externo</strong>, nas laterais, que fazem a rotação. Um
+        estudo de 2021 com eletrodos dentro do músculo mediu o abdominal com
+        rotação para os dois lados: o oblíquo interno trabalhou mais quando o
+        tronco girava para o lado dele, e o externo quando girava para o lado
+        oposto, enquanto o reto trabalhou igual nas duas direções. Na
+        bicicleta, como você alterna os lados, os dois oblíquos trabalham.
+      </p>
+      <p>
+        As pernas no ar ainda exigem os <strong>flexores do quadril</strong>,
+        os músculos da frente da coxa e do quadril que seguram e movem a
+        perna. É por isso que, quando o abdômen cansa, a lombar tende a sair
+        do chão: as pernas puxam a pelve.
+      </p>
+
+      <h2>Como fazer, passo a passo</h2>
+      <ol>
+        <li><strong>Deite</strong> de barriga para cima, com a lombar encostada no chão. Coloque as pontas dos dedos atrás das orelhas, com os cotovelos abertos.</li>
+        <li><strong>Tire as pernas do chão</strong>, com os joelhos dobrados mais ou menos a 90 graus, acima do quadril.</li>
+        <li><strong>Tire os ombros do chão</strong> contraindo o abdômen, sem puxar a cabeça com as mãos.</li>
+        <li><strong>Gire o tronco</strong> levando o ombro direito — e com ele o cotovelo — em direção ao joelho esquerdo, enquanto estica a perna direita para a frente.</li>
+        <li><strong>Troque o lado</strong> devagar: o ombro esquerdo vai em direção ao joelho direito, e a perna esquerda estica.</li>
+        <li><strong>Respire</strong> soltando o ar a cada rotação, sem prender a respiração.</li>
+      </ol>
+      <p>
+        Cada ida para um lado é uma repetição daquele lado. Um começo comum é
+        de 2 a 3 séries de 10 a 15 repetições de cada lado, duas ou três
+        vezes por semana. A série acaba quando a lombar sai do chão ou o
+        movimento vira pressa, e não quando você chega ao número.
+      </p>
+
+      <h2>Devagar ou rápido?</h2>
+      <p>
+        Devagar. Quando o ritmo acelera, quem faz o trabalho são as pernas, que
+        pedalam, e o tronco quase não gira — o abdômen descansa e o pescoço
+        trabalha. Conte uns dois segundos para cada lado e segure um instante
+        na rotação. Se ficar fácil assim, você está pronto para dificultar.
+      </p>
+
+      <h2>Os erros mais comuns</h2>
+      <p>
+        <strong>Puxar a cabeça com as mãos.</strong> As mãos só apoiam. Se
+        você sente o esforço no pescoço, solte os dedos e deixe um espaço de
+        um punho entre o queixo e o peito.
+      </p>
+      <p>
+        <strong>Girar só o cotovelo.</strong> O cotovelo encosta no joelho, mas
+        o ombro fica no chão: o braço trabalha e o abdômen não. Quem gira é o
+        ombro; o cotovelo vai junto.
+      </p>
+      <p>
+        <strong>Lombar fora do chão.</strong> Esticar a perna perto demais do
+        chão aumenta a alavanca e arqueia a lombar. Estique a perna mais para
+        cima, na altura que você controla.
+      </p>
+      <p>
+        <strong>Pressa.</strong> Vinte repetições rápidas valem menos do que
+        dez controladas. Quantidade só conta com o movimento certo.
+      </p>
+
+      <h2>Versões para iniciante e para avançar</h2>
+      <ul>
+        <li><strong>Para começar:</strong> faça com a perna esticada mais para o alto, apoie o pé no chão entre as repetições ou faça a versão em pé, levando o joelho até o cotovelo oposto.</li>
+        <li><strong>Para dificultar:</strong> faça mais devagar, segure dois segundos em cada rotação ou estique a perna mais perto do chão, sem deixar a lombar sair.</li>
+        <li><strong>Para combinar:</strong> o abdominal bicicleta trabalha a flexão com rotação. A <a href="/musculacao/prancha-abdominal-como-fazer/">prancha</a> trabalha outra função do abdômen, a de segurar a coluna parada, e os dois se completam num <a href="/musculacao/treino-de-abdomen/">treino de abdômen</a> bem montado.</li>
+      </ul>
+
+      <h2>O abdominal bicicleta perde barriga?</h2>
+      <p>
+        Não sozinho. Num estudo de 2011, 24 adultos sedentários foram
+        divididos em dois grupos, com a alimentação mantida igual; um deles
+        fez sete exercícios abdominais, cinco dias por semana, durante seis
+        semanas. No fim, o grupo dos abdominais não perdeu mais gordura da
+        barriga, nem peso, nem centímetros de cintura do que o outro; só
+        ganhou mais resistência no abdômen.
+      </p>
+      <p>
+        A barriga diminui quando você perde gordura no corpo todo, com déficit
+        calórico, treino completo e tempo. O abdominal bicicleta fortalece o
+        que está por baixo; o que aparece depende do percentual de gordura.
+      </p>
+
+      <FerramentaInline
+        id="percentual-de-gordura"
+        texto="Se o objetivo é ver o abdômen, o número que conta é o percentual de gordura, e não quantos abdominais você faz. A calculadora estima o seu a partir de medidas com fita, para acompanhar o que muda de verdade."
+        acao="Calcular o meu percentual de gordura"
+      />
+
+      <h2>Quem deve ter cuidado</h2>
+      <p>
+        Quem tem dor lombar ou no pescoço, hérnia de disco, está grávida ou
+        teve filho há pouco tempo deve conversar antes com o médico ou o
+        fisioterapeuta: a flexão com rotação e as pernas no ar podem não ser
+        o melhor começo, e existem exercícios de abdômen mais seguros para
+        cada caso. Se o exercício provocar dor — e não só cansaço —, pare.
+      </p>
+      <p>
+        E, como em todo exercício, ter alguém olhando ajuda: o ombro que não
+        gira, a lombar que sai do chão e o pescoço puxado são difíceis de
+        perceber em você mesmo. Um personal trainer corrige isso em poucas
+        repetições.
+      </p>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/29319600/" target="_blank" rel="noopener noreferrer">Crommert ME, Bjerkefors A, Tarassova O, Ekblom MM. Abdominal muscle activation during common modifications of the trunk curl-up exercise. Journal of Strength and Conditioning Research, 2021</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/21804427/" target="_blank" rel="noopener noreferrer">Vispute SS, Smith JD, LeCheminant JD, Hurley KS. The effect of abdominal exercise on abdominal fat. Journal of Strength and Conditioning Research, 2011</a></li>
+        <li>Conferidas em 08/12/2026.</li>
+      </ul>
+    </div>
+
+    <Faq faqs={faqs} titulo={tituloFaq} />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="hipertrofia" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .fontes {
+    font-size: var(--step--1);
+  }
+</style>
