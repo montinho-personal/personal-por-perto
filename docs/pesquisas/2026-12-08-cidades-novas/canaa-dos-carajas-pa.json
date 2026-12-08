@@ -1,0 +1,81 @@
+{
+ "busca": "personal trainer canaã dos carajás",
+ "data": "2026-12-08",
+ "aparelho": "mobile",
+ "local": "sem location (a lista do SerpApi não achou a cidade)",
+ "autocompletar": [
+  "personal trainer canaa dos carajas",
+  "personal fit canaã canaã dos carajás",
+  "personal trainer parauapebas",
+  "personal trainer canoinhas"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Quanto custa em média uma personal trainer?",
+  "O que não se deve fazer depois do treino?",
+  "Como o anatoly é tão forte?",
+  "Quem faz Educação Física pode ser personal trainer?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Personal Fit Canaã",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Fisioforma Academia",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Skyfit Academia - Unidade Canaã dos Carajás",
+   "tipo": "Academia"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Arielly Personal Trainer (@arypersonalfit)",
+   "endereco": "https://www.instagram.com/arypersonalfit/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "https://client.mfitpersonal.com.br/out/signup-link...",
+   "endereco": "https://client.mfitpersonal.com.br/out/signup-link/NTM0MjM1"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Personal Trainer em Folha 17, Quadra 05, Marabá - Loqal",
+   "endereco": "https://loqal.com.br/servicos/personal-trainer/pa/maraba/folha-17-quadra-05"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Juliana Dias | Personal Trainer | Consultoria on-line (@ju_diaspersonal)",
+   "endereco": "https://www.instagram.com/ju_diaspersonal/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Personal Trainer em Parque Nova Canaã, Campos dos Goytacazes | Loqal",
+   "endereco": "https://loqal.com.br/servicos/personal-trainer/rj/campos-dos-goytacazes/parque-nova-canaa"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Jak Rocha Personal (@jak_f_c_rocha_)",
+   "endereco": "https://www.instagram.com/jak_f_c_rocha_/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Sidnei Léo 🏋🏽 PERSONAL TRAINER (@sidneileopersonal)",
+   "endereco": "https://www.instagram.com/sidneileopersonal/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Personal Trainer em Cametá - PA: 24 opções perto de você - Loqal",
+   "endereco": "https://loqal.com.br/servicos/personal-trainer/pa/cameta"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Natanael Santana | Personal Trainer (@natanaelsantana_personal)",
+   "endereco": "https://www.instagram.com/natanaelsantana_personal/"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "busca": "personal trainer ibitinga",
+ "data": "2026-12-08",
+ "aparelho": "mobile",
+ "local": "Ibitinga,State of Sao Paulo,Brazil",
+ "autocompletar": [
+  "personal ibitinga",
+  "personal trainer ibiporã",
+  "personal trainer ibipora"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Quanto custa um personal 3 dias na semana?",
+  "O que não se deve fazer depois do treino?",
+  "Quem é a personal trainer mais famosa do Brasil?",
+  "Um personal trainer pode ter CNPJ?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Jorge Ricardo Personal Trainer",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Studio Nicolas Personal",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Amelia Balero - Personal Trainer - Ibitinga",
+   "tipo": "Personal Trainer para mulheres"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Brabospodcast",
+   "endereco": "https://www.facebook.com/brabospodcast/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Academia Amorim - Ibitinga (@academiaamorim_)",
+   "endereco": "https://www.instagram.com/academiaamorim_/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Segundou 😅 #funcionaltrainer🏋🏻‍♂️ in Ibitinga-SP Capital Nacional dos Bordados e dos Enxovais",
+   "endereco": "https://www.instagram.com/reel/CXI22uoAubo/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Studio Allison Lourenzo Rua bom jesus ,307 Ibitinga -SP Telefone/Whatsapp 16-99700-4220 in Ibitinga_SP",
+   "endereco": "https://www.instagram.com/reel/DQKt1-_kQU3/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Academia Doro's Gym | Ibitinga SP",
+   "endereco": "https://www.facebook.com/dorosgym/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Levantei todas as vezes que for preciso #amominhaprofissao in Ibitinga",
+   "endereco": "https://www.instagram.com/reel/DecgsERpwx0/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "▷ FUNcional Trainer | academias em Ibitinga - Local Treino",
+   "endereco": "https://localtreino.com/academias/ibitinga/funcional-trainer/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Um treino praticamente particular, com acompanhamento de perto! Na unidade ...",
+   "endereco": "https://www.instagram.com/reel/Dcl_x55R-Sw/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Suzart Personal (@suzartpersonal3) • Instagram photos and videos",
+   "endereco": "https://www.instagram.com/suzartpersonal3/"
+  }
+ ]
+}
