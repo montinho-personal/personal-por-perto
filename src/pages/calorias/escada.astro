@@ -67,6 +67,7 @@ import {
   O2_POR_KG_POR_METRO,
   PESO_PADRAO,
   RITMOS,
+  arredonda,
   arredondaKcal,
   deAndares,
   deTempo,
@@ -88,7 +89,7 @@ import {
 import { deTempo as caminhadaTempo, ritmo as ritmoCaminhada } from '../../lib/calorias/caminhada';
 
 const path = '/calorias/escada';
-const atualizadoEm = '2026-10-05';
+const atualizadoEm = '2026-12-08';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -118,7 +119,7 @@ const MOD = ritmoCaminhada('moderado');
 const kcalCaminhadaPorMin = caminhadaTempo(60, PESO_PADRAO, MOD.velocidade, 0, MOD.cadencia).kcal / 60;
 const MINUTOS_CAMINHADA = EX_10.kcalSubida / kcalCaminhadaPorMin;
 
-const n = (v: number, d = 1) => v.toLocaleString('pt-BR', { maximumFractionDigits: d });
+const n = (v: number, d = 1) => arredonda(v, d).toLocaleString('pt-BR', { maximumFractionDigits: d });
 
 /*
  * Por tempo — a forma como a busca pergunta. Prints de 05/10/2026: as

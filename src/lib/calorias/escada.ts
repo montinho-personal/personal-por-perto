@@ -395,14 +395,33 @@ export const simulacaoUmQuilo = (
 
 /* ───────────────────────── Formatação ───────────────────────── */
 
+/**
+ * Arredonda em `casas` decimais sem o tropeço do ponto flutuante: 0,1575
+ * (100 kg × 0,175 m × 0,009) é guardado como 0,15749999… e cairia para
+ * 0,157; no papel é 0,158 — o dobro exato dos 0,079 de 50 kg, como a página
+ * diz. toFixed(6) antes do Math.round resolve (auditoria de 08/12/2026).
+ */
+export const arredonda = (v: number, casas: number): number => {
+  if (casas < 0) {
+    const f = 10 ** -casas;
+    return Math.round(Number((v / f).toFixed(6))) * f;
+  }
+  const f = 10 ** casas;
+  return Math.round(Number((v * f).toFixed(6))) / f;
+};
+
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
   // Abaixo de 10 kcal, uma casa decimal — senão "subi 2 andares" devolveria
   // um zero redondo e a ferramenta pareceria quebrada.
-  if (k < 10) return Math.round(k * 10) / 10;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k < 10) return arredonda(k, 1);
+  if (k >= 1000) return arredonda(k, -1);
+  return arredonda(k, 0);
 }
+
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 08/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 
 export const formataKcal = (k: number): string =>
   arredondaKcal(k).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
@@ -436,7 +455,7 @@ export const formataDegraus = (d: number): string =>
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const ida = r.desceu ? 'subir e descer' : 'subir';
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, ${ida} ${formataAndares(r.andares)} ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${ida} ${formataAndares(r.andares)} ` +
     `(${formataDegraus(r.degraus)}, ${formataMetros(r.metros)} de altura) representa um gasto ` +
     `líquido estimado de aproximadamente ${formataKcal(r.kcalLiquida)} kcal.`
   );

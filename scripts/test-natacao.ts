@@ -381,6 +381,24 @@ console.log('\n[14] As duas páginas do cluster não podem discordar\n');
   ok(metCorrida(8) > metNado, 'correr a 8 km/h custa mais por minuto que crawl médio');
 }
 
+{
+  /*
+   * Auditoria de 08/12/2026 (três defeitos de texto, nenhum de conta).
+   * 1. Peso digitado com vírgula voltava arredondado na frase ("71 kg" para 70,5).
+   * 2. "costas em ritmo treino" — faltava o "de".
+   * 3. Distância digitada de 80 m voltava como "75 m" (arredondada de 25 em 25).
+   */
+  const f1 = fraseContexto(70.5, deTempo(60, 70.5, 'crawl', 'medio'));
+  ok(f1.includes('70,5 kg'), `peso digitado aparece como digitado: ${f1.slice(0, 40)}`);
+  const f2 = fraseContexto(70, deTempo(60, 70, 'costas', 'treino'));
+  ok(f2.includes('em ritmo de treino') && !f2.includes('ritmo treino'), `"em ritmo de treino": ${f2.slice(0, 70)}`);
+  const f3 = fraseContexto(70, deTempo(60, 70, 'peito', 'lazer'));
+  ok(f3.includes('em ritmo recreativo'), 'recreativo segue "em ritmo recreativo"');
+  ok(formataMetros(80) === '80 m', `80 m digitados voltam como 80 m (veio ${formataMetros(80)})`);
+  ok(formataMetros(685.8) === '675 m', 'distância calculada segue de 25 em 25 m');
+  ok(formataMetros(2742) === '2,74 km', 'acima de 1 km, em km com 2 casas');
+}
+
 /* ------------------------------------------------------------------ */
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);

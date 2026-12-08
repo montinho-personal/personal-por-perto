@@ -75,7 +75,7 @@ import {
 import { kcalPorKgPorKm as corridaPorKm, metCorrida } from '../../lib/calorias/corrida';
 
 const path = '/calorias/natacao';
-const atualizadoEm = '2026-10-05';
+const atualizadoEm = '2026-12-08';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -127,6 +127,8 @@ const CORRIDA_EQUIV = velocidadeEquivalente(B.met);
 const CUSTO_NADO_KM = (EX_1000.kcal / EX_1000.metros) * 1000;
 
 const n = (v: number, d = 1) => v.toLocaleString('pt-BR', { maximumFractionDigits: d });
+/* kJ por metro sempre com 2 casas: "0,90", e não "0,9" ao lado de "0,87" (auditoria de 08/12/2026). */
+const kj = (v: number) => v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 /*
  * Prints de 05/10/2026: o autocompletar de "quantas calorias gasta natação"
@@ -555,7 +557,7 @@ const schema = [
                   <td>{formataRitmo(l.ritmo)}</td>
                   <td>{n(l.banda.met)}</td>
                   <td>≈ {n(l.kcalPor100m)} kcal</td>
-                  <td>{n(l.kJPorMetro, 2)}</td>
+                  <td>{kj(l.kJPorMetro)}</td>
                 </tr>
               ))}
             </tbody>
@@ -689,8 +691,8 @@ const schema = [
         </p>
         <p>
           A conferência de que a tabela é sólida veio de fora dela. Convertendo as três faixas de
-          crawl para quilojoules por metro, saem {n(TAB_CUSTO[0].kJPorMetro, 2)},{' '}
-          {n(TAB_CUSTO[1].kJPorMetro, 2)} e {n(TAB_CUSTO[2].kJPorMetro, 2)} kJ/m. A medição de
+          crawl para quilojoules por metro, saem {kj(TAB_CUSTO[0].kJPorMetro)},{' '}
+          {kj(TAB_CUSTO[1].kJPorMetro)} e {kj(TAB_CUSTO[2].kJPorMetro)} kJ/m. A medição de
           Zamparo em nadadores de elite dá 0,70 kJ/m a 1,0 m/s. Nenhuma das faixas recreativas fica
           abaixo do elite, e a mais rápida converge para perto dele — que é exatamente o
           comportamento esperado. Se alguma tivesse ficado abaixo, a tabela estaria dizendo que

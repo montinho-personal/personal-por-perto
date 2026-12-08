@@ -27,6 +27,7 @@ import {
   O2_POR_KG_POR_METRO,
   PESO_PADRAO,
   RITMOS,
+  arredonda,
   arredondaKcal,
   cadenciaValida,
   deAndares,
@@ -273,6 +274,22 @@ console.log('\n[12] Tabelas\n');
   ok(tr[0].minutosDezAndares > tr[2].minutosDezAndares, 'e o tempo de 10 andares cai conforme o ritmo sobe');
   const trabalhos = RITMOS.map((r) => deAndares(10, PESO_PADRAO, 16, 0.175, r.cadencia).kcalSubida);
   ok(trabalhos.every((t) => perto(t, trabalhos[0], 0.0001)), 'mas o trabalho de 10 andares é idêntico nos três');
+}
+
+{
+  /*
+   * Auditoria de 08/12/2026.
+   * 1. Ponto flutuante: 100 kg × 0,175 m × 0,009 = 0,1575, guardado como
+   *    0,15749999…, saía "0,157" na tabela e na FAQ — o texto diz que é o
+   *    dobro exato dos 0,079 de 50 kg.
+   * 2. Peso digitado com vírgula voltava arredondado na frase ("71 kg").
+   */
+  ok(arredonda(kcalDeSubir(100, ESPELHO_PADRAO), 3) === 0.158, `100 kg: ${arredonda(kcalDeSubir(100, ESPELHO_PADRAO), 3)} kcal por degrau (esperado 0,158)`);
+  ok(arredonda(kcalDeSubir(100, ESPELHO_PADRAO), 3) === 2 * arredonda(kcalDeSubir(50, ESPELHO_PADRAO), 3), 'e é o dobro exato dos 50 kg');
+  ok(arredonda(1014.3, -1) === 1010 && arredonda(1015, -1) === 1020, 'arredonda de 10 em 10 acima de 1.000');
+  ok(arredondaKcal(17.64) === 18 && arredondaKcal(8.82) === 8.8, 'kcal inteiras acima de 10 e com 1 casa abaixo');
+  const fr = fraseContexto(70.5, deAndares(10, 70.5));
+  ok(fr.includes('70,5 kg'), `peso digitado aparece como digitado: ${fr.slice(0, 40)}`);
 }
 
 /* ------------------------------------------------------------------ */

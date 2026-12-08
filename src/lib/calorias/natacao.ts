@@ -600,8 +600,15 @@ export function formataTempo(min: number): string {
 export function formataMetros(m: number): string {
   if (!Number.isFinite(m) || m <= 0) return '—';
   if (m >= 1000) return `${(Math.round(m / 10) / 100).toLocaleString('pt-BR')} km`;
+  // Distância digitada em metros inteiros volta como foi digitada (80 m, e não
+  // 75 m). As calculadas (fração de metro) seguem de 25 em 25, como a piscina.
+  if (Number.isInteger(m)) return `${m} m`;
   return `${Math.round(m / 25) * 25} m`;
 }
+
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 08/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 
 /** Ritmo em segundos por 100 m vira "2min11" — como nadador fala. */
 export function formataRitmo(segPor100: number): string {
@@ -622,10 +629,12 @@ export const formataRitmoCurto = (segPor100: number): string => {
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const e = estilo(r.idEstilo);
   const b = banda(r.idEstilo, r.idBanda);
-  const nomeBanda = e.bandas.length > 1 ? ` em ritmo ${b.nome.toLowerCase()}` : '';
+  // "em ritmo de treino", e não "em ritmo treino" (auditoria de 08/12/2026).
+  const nomeBanda =
+    e.bandas.length > 1 ? ` em ritmo ${b.id === 'treino' ? 'de treino' : b.nome.toLowerCase()}` : '';
   if (r.cenario === 'piscina') {
     return (
-      `Para uma pessoa de ${Math.round(pesoKg)} kg, ${formataTempo(r.minutosPiscina)} de piscina ` +
+      `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutosPiscina)} de piscina ` +
       `nadando ${e.nomeCurto.toLowerCase()}${nomeBanda}, com ${Math.round(r.descanso)}% do tempo de ` +
       `borda, dão ${formataTempo(r.minutosNado)} de nado e um gasto estimado de aproximadamente ` +
       `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
@@ -633,7 +642,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   }
   const dist = r.metros > 0 ? `${formataMetros(r.metros)} de ` : '';
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, ${dist}${e.nomeCurto.toLowerCase()}${nomeBanda} ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${dist}${e.nomeCurto.toLowerCase()}${nomeBanda} ` +
     `durante ${formataTempo(r.minutosNado)} representa um gasto estimado de aproximadamente ` +
     `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
   );
