@@ -85,5 +85,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Touros', url: 'https://touros.rn.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-08',
 };

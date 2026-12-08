@@ -102,5 +102,5 @@ export const cidade: Cidade = {
       url: 'https://www.riograndedaserra.sp.gov.br/',
     },
   ],
-  atualizadoEm: '2026-06-29',
+  atualizadoEm: '2026-12-08',
 };

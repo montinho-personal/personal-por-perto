@@ -91,5 +91,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Piranhas', url: 'https://prefeitura.piranhas.al.gov.br/' },
     { nome: 'Iphan — Conjunto histórico de Piranhas', url: 'http://portal.iphan.gov.br/' },
   ],
-  atualizadoEm: '2026-08-05',
+  atualizadoEm: '2026-12-08',
 };

@@ -413,6 +413,17 @@ export const CIDADES_VIDEO_CANAL: string[] = [
   'novo-airao-am', 'novo-hamburgo-rs', 'oiapoque-ap', 'olimpia-sp', 'osorio-rs',
   'ouro-preto-mg', 'pacaraima-rr', 'pacatuba-ce', 'paco-do-lumiar-ma', 'palmares-pe',
   'palotina-pr', 'paraty-rj', 'parauapebas-pa', 'parobe-rs', 'passos-mg',
+  // leva 15 — 08/12/2026: as 50 seguintes sem vídeo (3 com impressão em 28 dias no GSC; as demais em ordem alfabética, incluindo as 3 cidades criadas hoje; leva 14 conferida no ar)
+  'toritama-pe', 'salinopolis-pa', 'touros-rn', 'campo-formoso-ba', 'canaa-dos-carajas-pa',
+  'ibitinga-sp', 'pato-branco-pr', 'paulinia-sp', 'paulino-neves-ma', 'pedreira-sp',
+  'pedreiras-ma', 'pedro-leopoldo-mg', 'penedo-al', 'penha-sc', 'peruibe-sp',
+  'petrolandia-pe', 'pinheiro-ma', 'pinheiro-machado-rs', 'piranhas-al', 'pirapora-mg',
+  'piraquara-pr', 'pires-do-rio-go', 'pombal-pb', 'pomerode-sc', 'ponte-nova-mg',
+  'porto-belo-sc', 'porto-de-pedras-al', 'porto-ferreira-sp', 'pouso-alegre-mg', 'praia-grande-sc',
+  'presidente-figueiredo-am', 'propria-se', 'quirinopolis-go', 'quixada-ce', 'quixeramobim-ce',
+  'rio-acima-mg', 'rio-de-contas-ba', 'rio-grande-da-serra-sp', 'rio-largo-al', 'rio-negro-pr',
+  'rio-paranaiba-mg', 'rio-pardo-rs', 'rolim-de-moura-ro', 'rorainopolis-rr', 'rosario-do-sul-rs',
+  'russas-ce', 'sabara-mg', 'santa-adelia-sp', 'santa-cruz-rn', 'santa-fe-do-sul-sp',
 ];
 
 /** O vídeo do canal de uma cidade, ou undefined se ela não está nas levas. */

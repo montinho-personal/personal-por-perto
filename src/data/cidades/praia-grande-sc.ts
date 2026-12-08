@@ -91,5 +91,5 @@ export const cidade: Cidade = {
     { nome: 'Portal de Turismo de Praia Grande', url: 'https://turismo.praiagrande.sc.gov.br/' },
     { nome: 'Capital dos Canyons', url: 'https://capitaldoscanyons.com/' },
   ],
-  atualizadoEm: '2026-08-04',
+  atualizadoEm: '2026-12-08',
 };

@@ -88,5 +88,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Paulino Neves', url: 'https://paulinoneves.ma.gov.br/' },
     { nome: 'Rota das Emoções', url: 'https://rotadasemocoes.com.br/' },
   ],
-  atualizadoEm: '2026-08-16',
+  atualizadoEm: '2026-12-08',
 };

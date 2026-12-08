@@ -110,5 +110,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Porto Ferreira', url: 'https://cidades.ibge.gov.br/brasil/sp/porto-ferreira/panorama' },
     { nome: 'Prefeitura de Porto Ferreira', url: 'https://www.portoferreira.sp.gov.br/' },
   ],
-  atualizadoEm: '2026-07-28',
+  atualizadoEm: '2026-12-08',
 };

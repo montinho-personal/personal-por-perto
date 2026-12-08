@@ -99,5 +99,5 @@ export const cidade: Cidade = {
     { nome: 'Câmara Municipal de Rio Paranaíba', url: 'https://camararioparanaiba.mg.gov.br/nossa-cidade.html' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-09-18',
+  atualizadoEm: '2026-12-08',
 };

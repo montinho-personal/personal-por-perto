@@ -108,5 +108,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Rio Pardo', url: 'https://cidades.ibge.gov.br/brasil/rs/rio-pardo/panorama' },
     { nome: 'Prefeitura de Rio Pardo', url: 'https://www.riopardo.rs.gov.br/' },
   ],
-  atualizadoEm: '2026-07-28',
+  atualizadoEm: '2026-12-08',
 };
