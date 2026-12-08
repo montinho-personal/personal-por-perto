@@ -1,0 +1,82 @@
+{
+ "busca": "personal trainer sao francisco niteroi",
+ "data": "2026-12-08",
+ "aparelho": "mobile",
+ "local": "Niteroi,State of Rio de Janeiro,Brazil",
+ "autocompletar": [
+  "personal trainer sao francisco do sul",
+  "personal trainer niterói",
+  "personal trainer são gonçalo rj",
+  "personal trainer são gonçalo",
+  "personal trainer sao goncalo"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Qual o valor de 1 hora de personal trainer?",
+  "Quanto custa uma sessão de personal trainer em Niterói?",
+  "Pode ir 2x por dia na academia?",
+  "Pode treinar 1 hora da manhã?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "nome": "Performance e Vida Personal Studio",
+   "tipo": "Personal trainer"
+  },
+  {
+   "nome": "Treino Personalizado na Praia",
+   "tipo": "Personal trainer"
+  },
+  {
+   "nome": "Mateus Marcelino - Personal trainer",
+   "tipo": "Academia"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "10 melhores personal trainers para Niterói, Rio de Janeiro - StarOfService",
+   "endereco": "https://www.starofservice.com.br/dir/rio-de-janeiro/rio-de-janeiro/niteroi/personal-training"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal Trainer em Ponta d'Areia, Niterói: perto de você | Loqal",
+   "endereco": "https://loqal.com.br/servicos/personal-trainer/rj/niteroi/ponta-d-areia"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Jimmy/Personal trainer (@gymmpersonaltrainer)",
+   "endereco": "https://www.instagram.com/gymmpersonaltrainer/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Treinamento Funcional na Praia de São Francisco Niterói. Evento top com o melhor time 💪🏾",
+   "endereco": "https://www.instagram.com/p/DBTwWnXxJ8_/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "*FELIPE MENDES* (@felipemendespersonal) · Niterói, RJ",
+   "endereco": "https://www.instagram.com/felipemendespersonal/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Preparadores Físicos em Niterói | Performance e Saúde - Cronoshare",
+   "endereco": "https://www.cronoshare.com.br/servicos/preparador-fisico/rio-de-janeiro/niteroi"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Champions Fighters",
+   "endereco": "https://keepo.io/championsfighters/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Studio Parallelo (@studioparallelo) · Niterói, RJ",
+   "endereco": "https://www.instagram.com/studioparallelo/reels/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Personal Trainer em Itaipu, Niterói: 35 opções perto de você | Loqal",
+   "endereco": "https://loqal.com.br/servicos/personal-trainer/rj/niteroi/itaipu"
+  }
+ ]
+}
