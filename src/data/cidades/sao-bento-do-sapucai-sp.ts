@@ -98,5 +98,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São Bento do Sapucaí', url: 'https://saobentodosapucai.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-09',
 };

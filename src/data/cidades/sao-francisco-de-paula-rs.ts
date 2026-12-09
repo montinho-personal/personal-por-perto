@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM São Francisco de Paula', url: 'https://www.atlasbrasil.org.br/perfil/municipio/431820' },
     { nome: 'Prefeitura de São Francisco de Paula', url: 'https://www.saofranciscodepaula.rs.gov.br/' },
   ],
-  atualizadoEm: '2026-06-29',
+  atualizadoEm: '2026-12-09',
 };

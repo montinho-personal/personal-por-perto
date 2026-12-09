@@ -84,5 +84,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Soure', url: 'https://soure.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-09',
 };

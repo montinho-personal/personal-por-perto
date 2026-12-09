@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São José dos Ausentes', url: 'https://www.saojosedosausentes.rs.gov.br/' },
     { nome: 'Prefeitura — Trilhas do município', url: 'https://www.saojosedosausentes.rs.gov.br/turismo/trilhas/' },
   ],
-  atualizadoEm: '2026-08-11',
+  atualizadoEm: '2026-12-09',
 };

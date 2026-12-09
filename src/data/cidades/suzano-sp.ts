@@ -121,5 +121,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Suzano', url: 'https://suzano.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-08-13',
+  atualizadoEm: '2026-12-09',
 };

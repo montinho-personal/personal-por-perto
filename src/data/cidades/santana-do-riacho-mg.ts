@@ -93,5 +93,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'ICMBio — Parque Nacional da Serra do Cipó', url: 'https://www.icmbio.gov.br/parnaserradocipo/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-09',
 };

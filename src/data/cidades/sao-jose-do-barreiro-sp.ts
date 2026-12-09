@@ -87,5 +87,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Prefeitura Municipal da Estância Turística de São José do Barreiro', url: 'https://saojosedobarreiro.sp.gov.br/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-09',
 };

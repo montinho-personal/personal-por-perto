@@ -120,7 +120,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São Bernardo do Campo', url: 'https://www.saobernardo.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-04',
+  atualizadoEm: '2026-12-09',
   capaArte: {
     src: '/capas-cidade/sao-bernardo-do-campo-sp.webp',
     w: 1200,

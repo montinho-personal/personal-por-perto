@@ -85,5 +85,5 @@ export const cidade: Cidade = {
     { nome: 'IPHAN — Parque Histórico Nacional das Missões', url: 'https://portal.iphan.gov.br/pagina/detalhes/766/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-03',
+  atualizadoEm: '2026-12-09',
 };

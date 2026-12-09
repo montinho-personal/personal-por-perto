@@ -424,6 +424,17 @@ export const CIDADES_VIDEO_CANAL: string[] = [
   'rio-acima-mg', 'rio-de-contas-ba', 'rio-grande-da-serra-sp', 'rio-largo-al', 'rio-negro-pr',
   'rio-paranaiba-mg', 'rio-pardo-rs', 'rolim-de-moura-ro', 'rorainopolis-rr', 'rosario-do-sul-rs',
   'russas-ce', 'sabara-mg', 'santa-adelia-sp', 'santa-cruz-rn', 'santa-fe-do-sul-sp',
+  // leva 16 — 09/12/2026: as 50 seguintes sem vídeo (nenhuma com impressão em 28 dias no GSC; ordem alfabética, incluindo as 3 cidades criadas hoje; leva 15 conferida no ar)
+  'campo-novo-do-parecis-mt', 'mairinque-sp', 'medianeira-pr', 'santa-isabel-sp', 'santa-luzia-ma',
+  'santa-maria-da-boa-vista-pe', 'santa-rita-do-sapucai-mg', 'santa-rosa-rs', 'santana-do-riacho-mg', 'santiago-rs',
+  'santo-amaro-ba', 'santo-amaro-do-maranhao-ma', 'santo-antonio-das-missoes-rs', 'santo-antonio-de-jesus-ba', 'sao-bento-do-sapucai-sp',
+  'sao-bento-do-una-pe', 'sao-bernardo-do-campo-sp', 'sao-caitano-pe', 'sao-desiderio-ba', 'sao-francisco-de-paula-rs',
+  'sao-francisco-do-sul-sc', 'sao-gabriel-do-oeste-ms', 'sao-goncalo-do-amarante-rn', 'sao-goncalo-do-sapucai-mg', 'sao-goncalo-rj',
+  'sao-gotardo-mg', 'sao-joao-da-boa-vista-sp', 'sao-joao-del-rei-mg', 'sao-joaquim-sc', 'sao-jose-do-barreiro-sp',
+  'sao-jose-dos-ausentes-rs', 'sao-lourenco-da-mata-pe', 'sao-lourenco-mg', 'sao-miguel-das-missoes-rs', 'sao-miguel-dos-milagres-al',
+  'sao-roque-de-minas-mg', 'sao-roque-sp', 'sao-sebastiao-do-paraiso-mg', 'sena-madureira-ac', 'senador-canedo-go',
+  'senhor-do-bonfim-ba', 'serra-negra-sp', 'silveiras-sp', 'simoes-filho-ba', 'socorro-sp',
+  'sombrio-sc', 'sorriso-mt', 'soure-pa', 'sousa-pb', 'suzano-sp',
 ];
 
 /** O vídeo do canal de uma cidade, ou undefined se ela não está nas levas. */

@@ -95,5 +95,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Rádio Santiago FM — Estimativa populacional', url: 'https://radiosantiago.com.br/geral/cidade/estimativa-populacional-de-santiago-passa-de-50-mil-habitantes/' },
   ],
-  atualizadoEm: '2026-08-27',
+  atualizadoEm: '2026-12-09',
 };

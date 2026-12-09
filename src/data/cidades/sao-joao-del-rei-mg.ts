@@ -114,5 +114,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São João del-Rei', url: 'https://www.saojoaodelrei.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-10-06',
+  atualizadoEm: '2026-12-09',
 };

@@ -80,5 +80,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Infosanbas — Santa Luzia (MA)', url: 'https://infosanbas.org.br/municipio/santa-luzia-ma/' },
   ],
-  atualizadoEm: '2026-06-29',
+  atualizadoEm: '2026-12-09',
 };

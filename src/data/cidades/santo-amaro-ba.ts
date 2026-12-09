@@ -90,5 +90,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Santo Amaro', url: 'https://www.santoamaro.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/292860' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-09',
 };

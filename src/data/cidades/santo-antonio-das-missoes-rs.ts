@@ -85,5 +85,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Santo Antônio das Missões', url: 'https://www.santoantoniodasmissoes.rs.gov.br/site' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-03',
+  atualizadoEm: '2026-12-09',
 };

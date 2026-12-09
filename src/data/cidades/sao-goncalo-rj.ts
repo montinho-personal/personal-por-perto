@@ -102,7 +102,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São Gonçalo', url: 'https://www.saogoncalo.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-27',
+  atualizadoEm: '2026-12-09',
   capaArte: {
     src: '/capas-cidade/sao-goncalo-rj.webp',
     w: 1200,

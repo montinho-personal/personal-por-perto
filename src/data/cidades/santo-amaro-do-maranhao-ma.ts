@@ -89,5 +89,5 @@ export const cidade: Cidade = {
     { nome: 'ICMBio — Parque Nacional dos Lençóis Maranhenses', url: 'https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses' },
     { nome: 'Prefeitura de Santo Amaro do Maranhão', url: 'https://santoamaro.ma.gov.br/' },
   ],
-  atualizadoEm: '2026-08-12',
+  atualizadoEm: '2026-12-09',
 };

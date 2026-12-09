@@ -95,5 +95,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Portal São Miguel dos Milagres — Rota Ecológica dos Milagres', url: 'https://portalsaomigueldosmilagres.com.br/rota-ecologica-dos-milagres-tudo-o-que-voce-precisa-saber/' },
   ],
-  atualizadoEm: '2026-07-02',
+  atualizadoEm: '2026-12-09',
 };

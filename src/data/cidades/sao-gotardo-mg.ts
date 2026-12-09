@@ -105,5 +105,5 @@ export const cidade: Cidade = {
       url: 'https://blog.verde.ag/pt/verde/nossa-historia-encontrando-a-solucao-para-superar-a-tempestade/',
     },
   ],
-  atualizadoEm: '2026-07-04',
+  atualizadoEm: '2026-12-09',
 };
