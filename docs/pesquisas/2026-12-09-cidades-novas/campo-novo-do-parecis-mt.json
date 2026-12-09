@@ -1,0 +1,95 @@
+{
+ "busca": "personal trainer campo novo do parecis",
+ "data": "2026-12-09",
+ "aparelho": "mobile",
+ "local": "Campo Novo do Parecis,State of Mato Grosso,Brazil",
+ "autocompletar": [
+  "personal campo novo do parecis",
+  "personal trainer campos novos",
+  "personal trainer no campo belo",
+  "personalize campo novo do parecis"
+ ],
+ "autocompletar_academia": [
+  "academia impacto campo novo do parecis",
+  "academia corpus campo novo do parecis",
+  "academia avante campo novo do parecis",
+  "academia gk campo novo do parecis",
+  "academia feminina campo novo do parecis",
+  "academia em campo novo do parecis mt",
+  "academia revanche campo novo do parecis",
+  "academia treck fit campo novo do parecis",
+  "track fit academia campo novo do parecis",
+  "academia boa forma campo novo do parecis",
+  "academia oficina do corpo campo novo do parecis"
+ ],
+ "pessoas_tambem_perguntam": [],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "texto": [
+   "GK Centro de Treinamento | Academia Feminina e Funcional foca em treinamento funcional e público feminino com atendimento noturno, enquanto Studio Liriane Campos e Equipe atua no formato de estúdio/academia pela manhã e Self Coaching, Consultoria e Treinamentos opera como consultoria e treinamentos.",
+   "Qual é o seu objetivo principal, a frequência semanal desejada e a preferência por treino presencial ou consultoria?"
+  ],
+  "fontes": []
+ },
+ "mapa": [
+  {
+   "titulo": "GK Centro de Treinamento | Academia Feminina e Funcional",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Studio Liriane Campos e Equipe",
+   "tipo": "Academia"
+  },
+  {
+   "titulo": "Self Coaching, Consultoria e Treinamentos",
+   "tipo": "Escritório da empresa"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Revanche Academia | Campo Novo do Parecis MT",
+   "endereco": "https://www.facebook.com/revancheacademia/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal Trainer (@personalfabriciolima) • Instagram photos and videos",
+   "endereco": "https://www.instagram.com/personalfabriciolima/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Parabéns Campo Novo do Parecis 🧡🤩",
+   "endereco": "https://www.instagram.com/p/DaX9_glG6ic/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "🔹️Agnaldo Personal Trainer (@agnaldo_personal) · Campo Verde, MT",
+   "endereco": "https://www.instagram.com/agnaldo_personal/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "‍♀️Djeanne Sapupo | PERSONAL TRAINER (@djeannepersonaltrainer)",
+   "endereco": "https://www.instagram.com/djeannepersonaltrainer/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Academia Personal Fitness (@personalfitness.studio) · Campo Verde, MT",
+   "endereco": "https://www.instagram.com/personalfitness.studio/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Lisiane da Silva Personal Trainer (@lisipersonaltrainer)",
+   "endereco": "https://www.facebook.com/lisipersonaltrainer/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Michael Evolution - Personal Trainer CREF MT-010929 (@treinadormichaeldamaceno)",
+   "endereco": "https://www.instagram.com/treinadormichaeldamaceno/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Alisson Personal Trainer (@alisonfernando_personal)",
+   "endereco": "https://www.instagram.com/alisonfernando_personal/"
+  }
+ ]
+}

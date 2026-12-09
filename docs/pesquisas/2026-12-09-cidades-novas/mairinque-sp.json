@@ -1,0 +1,97 @@
+{
+ "busca": "personal trainer mairinque",
+ "data": "2026-12-09",
+ "aparelho": "mobile",
+ "local": "Mairinque,State of Sao Paulo,Brazil",
+ "autocompletar": [
+  "personal trainer em mairinque sp",
+  "personal trainer mairiporã",
+  "personal trainer mairipora"
+ ],
+ "autocompletar_academia": [
+  "academia mairinque sp",
+  "academia mairinque centro",
+  "academia mairinque acqua",
+  "academia mairinque jardim vitoria",
+  "i9 academia mairinque",
+  "forma academia mairinque",
+  "acqua academia mairinque telefone",
+  "academia reforce mairinque",
+  "ct academia mairinque",
+  "academia granada mairinque",
+  "ellus academia mairinque",
+  "academia vital mairinque",
+  "academia casm mairinque",
+  "lotus academia mairinque",
+  "academia inove mairinque"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Pode ir 2x por dia na academia?",
+  "Quanto custa um personal trainer em Teresina?",
+  "Porque o anatoly é tão forte?",
+  "O que colocar na legenda de treino?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Personal Trainer Charles Ferreira",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Personal Trainer Kellvyn Silva",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Pamela Mello PERSONAL TRAINER",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Mário Benitez | Especialista em hipertrofia e emagrecimento (@mariobenitez_personal)",
+   "endereco": "https://www.instagram.com/mariobenitez_personal/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Mauricio Mendes (@treinador.mauricio) • Instagram photos and videos",
+   "endereco": "https://www.instagram.com/treinador.mauricio/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Maycon Torres | Personal Trainer (@maycontorrespersonal)",
+   "endereco": "https://www.instagram.com/maycontorrespersonal/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "PERSONAL TRAINER (@jeanmarinhoof) • Instagram photos and videos",
+   "endereco": "https://www.instagram.com/jeanmarinhoof/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Lifestyle Saudável | Personal Trainer | E um pouco de Humor (@naytreinadorafitness)",
+   "endereco": "https://www.instagram.com/naytreinadorafitness/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Academias em Mairinque",
+   "endereco": "https://www.mairinquefacil.com.br/guia/esporte/academias-165"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Murilo Menck | Personal trainer & Consultoria Esportiva (@personal_murilomenck)",
+   "endereco": "https://www.instagram.com/personal_murilomenck/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Ginástica em Mairinque",
+   "endereco": "https://www.mairinquefacil.com.br/guia/esporte/ginastica-1488"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Maria Soares - CREF 172334G/SP (@personalmariasoares)",
+   "endereco": "https://www.instagram.com/personalmariasoares/"
+  }
+ ]
+}
