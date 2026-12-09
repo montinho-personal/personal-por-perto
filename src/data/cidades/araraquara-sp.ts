@@ -96,12 +96,19 @@ export const cidade: Cidade = {
   conclusao:
     'Morada do Sol e polo do centro paulista, Araraquara une qualidade de vida, parques completos e tradição esportiva. Um personal trainer ajuda a aproveitar o Parque Pinheirinho com método, ajustando os horários ao calor ensolarado da cidade.',
 
-  vizinhas: ['sao-carlos-sp', 'ribeirao-preto-sp'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  // Vizinhas corrigidas em 09/12/2026: Ribeirão Preto é de outra região
+  // imediata e intermediária; Matão e Ibitinga são da mesma região imediata
+  // de Araraquara, e São Carlos da mesma intermediária (API do IBGE, nas fontes).
+  vizinhas: ['sao-carlos-sp', 'matao-sp', 'ibitinga-sp'],
 
   fontes: [
     { nome: 'IBGE Cidades — Araraquara', url: 'https://cidades.ibge.gov.br/brasil/sp/araraquara/panorama' },
+    { nome: 'IBGE — localidades: Araraquara', url: 'https://servicodados.ibge.gov.br/api/v1/localidades/municipios/3503208' },
     { nome: 'Prefeitura de Araraquara', url: 'https://www.araraquara.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-09',
 };
