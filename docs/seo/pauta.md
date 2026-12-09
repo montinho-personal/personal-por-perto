@@ -139,7 +139,7 @@ regras do `AGENTS.md`; título e descrição só como proposta.
 | ~~2026-07-10~~ | ~~`/emagrecimento/como-comecar-a-treinar-acima-do-peso/`~~ | ~~Como começar a treinar estando acima do peso~~ | → revisado em 05/12/2026 (`como-comecar-a-treinar-acima-do-peso`): H2 "em casa ou na academia" (OMS 2020), H2 e FAQ "Quem está acima do peso pode correr?" (Messier 2005), referências |
 | ~~2026-07-10~~ | ~~`/guias/personal-trainer-para-terceira-idade/`~~ | ~~Personal trainer para terceira idade: como escolher~~ | → revisado em 06/12/2026 (`personal-trainer-para-terceira-idade`): H2 "melhor treino para idosos" (diretriz mundial de quedas 2022), H2 "em casa" com links das cidades, 2 FAQs, referências |
 | ~~2026-07-10~~ | ~~`/musculacao/cardio-e-musculacao-no-mesmo-dia/`~~ | ~~Cardio e musculação no mesmo dia: como combinar~~ | ✅ revisado em 08/12/2026 (`docs/cardio-e-musculacao-no-mesmo-dia.md`); título e descrição aplicados em 08/12 (aprovados) |
-| 2026-07-10 | `/musculacao/descanso-entre-series/` | Quanto tempo descansar entre séries: calculadora e timer |  |
+| ~~2026-07-10~~ | ~~`/musculacao/descanso-entre-series/`~~ | ~~Quanto tempo descansar entre séries: calculadora e timer~~ | ✅ revisado em 09/12/2026 (`docs/calculadora-descanso.md`); título mantido |
 | 2026-07-10 | `/musculacao/treinar-ate-a-falha/` | Treinar até a falha funciona? |  |
 | 2026-07-11 | `/emagrecimento/recomposicao-corporal/` | Recomposição corporal: perder gordura e ganhar músculo ao mesmo tempo |  |
 | 2026-07-11 | `/guias/vale-a-pena-contratar-personal-trainer/` | Vale a pena contratar um personal trainer? |  |

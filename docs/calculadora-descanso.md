@@ -203,3 +203,32 @@ Funil no GA4: view → start → result → timer_started → timer_completed �
 next_set_feedback → segundo timer. A métrica que diz se virou produto é o
 **retorno em outro dia** (mesmo navegador com exercício salvo). Linha de
 base no Search Console: a URL não aparecia no export de 30/09.
+
+## Revisão da rotina diária — 09/12/2026
+
+Item da parte 4 da pauta. Pesquisa no SerpApi (celular, São Paulo), JSON em
+`docs/pesquisas/2026-12-09-descanso-entre-series/1.json`: "quanto tempo
+descansar entre séries" (página + visão de IA em duas etapas + autocompletar).
+
+**Formato:** Thiago Varella, Instagram (2), arvo.guru, Jornal Parole,
+L'Officiel, Boa Forma. Texto; a página não aparece no top 7 nesta busca.
+
+**Visão de IA:** "depende do objetivo, de 30 s a 5 min": força 2–5 min,
+hipertrofia 60–180 s, resistência 20–60 s, **iniciantes 1–2 min**, e
+compostos pedem mais que isoladores. Cita Saúde/Abril, Polar, Hipertrofia.org
+e Instagram. A primeira dobra da página já responde igual, em números do motor.
+
+| sinal | onde entrou / por que ficou fora |
+|---|---|
+| AC "para hipertrofia", "musculação", "na academia", "ganhar massa", "devo descansar", "entre uma série e outra" | já cobertos (título, H2 de hipertrofia, FAQ geral) |
+| AC "para emagrecer", "de abdominal", "de flexão" | já são FAQ |
+| AC "de panturrilha" | ✅ **FAQ nova**, com a faixa do motor (13–15 reps perto da falha) |
+| IA "iniciantes 1 a 2 min" | ✅ **FAQ nova** com o posicionamento da ACSM de 2009 (8–12 RM para iniciantes; 1–2 min na hipertrofia — conferido no resumo do PubMed) + faixas do motor "longe da falha"; ACSM 2009 entrou nas Referências |
+| PAA "3 ou 5 vezes na semana?" | ❌ cabe em página existente: `/musculacao/frequencia-de-treino/` |
+| PAA "pior inimigo da hipertrofia?" | ❌ não recomendo: pergunta de opinião, sem fonte |
+| PAA "método 12-3-3-30?" | ❌ cabe em `/emagrecimento/metodo-12-3-30/` (já é item pausado da parte 2) |
+| PAA "o que muda com 1 mês de musculação?" | ❌ vale um artigo? já existe pauta próxima (`/musculacao/treino-para-iniciantes/`); anotado como possível seção, não artigo |
+
+Título e descrição: **sem proposta** — a página já foi retitulada em 05/10
+com os prints do Google e o título responde à busca principal.
+`atualizadoEm` 2026-12-09.

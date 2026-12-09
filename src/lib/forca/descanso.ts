@@ -90,6 +90,14 @@ export const FONTES: Fonte[] = [
       'Possível vantagem de descansos longos para hipertrofia em pessoas treinadas, com a ressalva de que ainda havia poucos estudos comparáveis.',
   },
   {
+    id: 'acsm2009',
+    citacao:
+      'American College of Sports Medicine. Progression models in resistance training for healthy adults. Med Sci Sports Exerc. 2009;41(3):687-708.',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/19204579/',
+    achado:
+      'Posicionamento da ACSM: para iniciantes, cargas de 8 a 12 repetições máximas; para hipertrofia, 1 a 2 minutos de descanso; para força, 3 a 5 minutos nos exercícios pesados; para resistência, menos de 90 segundos.',
+  },
+  {
     id: 'alonso',
     citacao:
       'Alonso-Aubin DA, et al. Self-selected versus fixed rest intervals in the back squat. J Funct Morphol Kinesiol. 2024;9(4):200.',

@@ -73,7 +73,7 @@ import {
 } from '../../lib/forca/descanso';
 
 const path = '/musculacao/descanso-entre-series';
-const atualizadoEm = '2026-10-05';
+const atualizadoEm = '2026-12-09';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Musculação', url: '/musculacao/' },
@@ -126,6 +126,9 @@ const CURTO = de('resistencia', 'elevacao-lateral', '16-20', 'moderado');
 const FLEXAO = de('hipertrofia', 'flexao', '13-15', 'perto');
 const ABDOMINAL = de('hipertrofia', 'abdominal', '13-15', 'perto');
 const ABDOMINAL_RES = de('resistencia', 'abdominal', '20+', 'moderado');
+const PANTURRILHA = de('hipertrofia', 'panturrilha', '13-15', 'perto');
+const INICIANTE_COMPOSTO = de('hipertrofia', 'agachamento', '9-12', 'longe');
+const INICIANTE_ISOLADOR = de('hipertrofia', 'rosca-direta', '9-12', 'longe');
 
 const fonte = (id: string) => FONTES.find((f) => f.id === id)!;
 
@@ -183,6 +186,14 @@ const faqs = [
   {
     pergunta: 'Quanto descansar entre séries de flexão e de abdominal?',
     resposta: `Na flexão, que usa vários músculos, ${frase(FLEXAO)} com 13 a 15 repetições perto da falha. No abdominal, ${frase(ABDOMINAL)} para hipertrofia; feito como resistência, com mais de 20 repetições, ${frase(ABDOMINAL_RES)}.`,
+  },
+  {
+    pergunta: 'Quanto descansar entre séries de panturrilha?',
+    resposta: `Para hipertrofia, com 13 a 15 repetições perto da falha, ${frase(PANTURRILHA)}. A panturrilha é um isolador, e isoladores recuperam mais rápido que compostos — por isso a faixa fica abaixo da do agachamento.`,
+  },
+  {
+    pergunta: 'Quanto descansar entre séries sendo iniciante?',
+    resposta: `As mesmas faixas do objetivo, com menos pressa. O posicionamento do American College of Sports Medicine de 2009 recomenda para iniciantes cargas de 8 a 12 repetições máximas e, para hipertrofia, de 1 a 2 minutos de descanso. Com 9 a 12 repetições ainda longe da falha, a calculadora dá ${frase(INICIANTE_COMPOSTO)} no agachamento e ${frase(INICIANTE_ISOLADOR)} na rosca. Se a técnica piora na série seguinte, descanse mais.`,
   },
   {
     pergunta: 'Descansar demais atrapalha a hipertrofia?',
