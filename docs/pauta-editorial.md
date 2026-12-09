@@ -1098,3 +1098,23 @@ manipulada, dieta cetogênica, cardápio e dietas de choque. Detalhes em
 - **Não recomendo:** "personal mulher", nomes de studios e profissionais
   locais, "personal mais famosa do Brasil", "nome correto de personal",
   salário. Detalhes em `docs/revisao-cidades.md`.
+
+## Sazonais de fim de ano e verão (levantamento de 09/12/2026)
+
+Já no ar: festas de fim de ano (16/11), treino no Carnaval (25/11), São
+Silvestre 2026, álcool e emagrecimento, refeição livre, comer fora, voltar
+a treinar depois de parar, treinar no calor e no frio, treino na areia.
+
+Google Trends (BR, 5 anos, uma busca comparando os termos; média mensal,
+relativa): "academia janeiro" 35 (picos jan 49 e dez 41), "academia
+feriado" 12 (picos out/nov/abr), "projeto verão" 8 (picos jan 18, fev 17,
+dez 13), "treino viagem" 3, "dieta carnaval" 1.
+
+| # | candidato | sinais | publicar até | nota |
+|---|---|---|---|---|
+| S1 | Treinar de ressaca: pode, faz mal ou é melhor descansar? | AC com 11 variações ("faz mal", "ou descansar", "hipertrofia", "musculação de ressaca") | antes do Natal | liga com álcool e emagrecimento; ressalva de médico |
+| S2 | Começar a academia em janeiro sem desistir em fevereiro | Trends: maior volume do grupo, pico jan | fim de dezembro | liga com voltar a treinar e primeira semana de academia |
+| S3 | Projeto verão: o que dá para mudar até o verão/Carnaval | Trends jan–fev; AC "projeto verão academia/fitness/2027" | meados de dezembro | sem dieta de choque; números do quanto-tempo-para-perder-10kg |
+| — | Academia abre no Natal e Ano-Novo? | Trends "academia feriado" | — | **não recomendo**: horário de rede muda a cada ano, sem fonte estável |
+| — | Treino em viagem/férias | Trends baixo (3) | — | **cabe em página existente** (comer-fora-e-dieta e treino em casa) |
+| — | Dieta de Carnaval | Trends quase zero | — | **não recomendo**; treino no Carnaval já cobre |
