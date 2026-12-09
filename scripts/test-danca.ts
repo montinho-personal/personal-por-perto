@@ -220,6 +220,21 @@ console.log('\n[9] Tabelas\n');
   ok(tte.every((l) => l.kcal[0] < l.kcal[1] && l.kcal[1] < l.kcal[2]), 'em todo tempo, salão < aeróbica < Zumba');
 }
 
+{
+  /*
+   * Auditoria de 09/12/2026. Duas porcentagens da página dividiam pela base
+   * errada e escreviam "abaixo": "7 METs … 26% abaixo da medição" (certo: 20%,
+   * base 8,8) e "a categoria genérica fica 21% abaixo" (certo: 17%, base 8,8).
+   */
+  const z = metDanca('zumba');
+  const abaixo7 = Math.round(((z - 7) / z) * 100);
+  const abaixoGen = Math.round(((z - metDanca('aerobica')) / z) * 100);
+  ok(abaixo7 === 20, `"7 METs" fica ${abaixo7}% abaixo dos 8,8 medidos (esperado 20)`);
+  ok(abaixoGen === 17, `aeróbica geral fica ${abaixoGen}% abaixo da Zumba (esperado 17)`);
+  const fr = fraseContexto(70.5, deTempo(45, 70.5, 'zumba'));
+  ok(fr.includes('70,5 kg'), `peso digitado aparece como digitado: ${fr.slice(0, 40)}`);
+}
+
 /* ------------------------------------------------------------------ */
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);

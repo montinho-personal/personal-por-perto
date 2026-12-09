@@ -81,7 +81,7 @@ import {
 import { metCorrida } from '../../lib/calorias/corrida';
 
 const path = '/calorias/corda';
-const atualizadoEm = '2026-10-05';
+const atualizadoEm = '2026-12-09';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -172,7 +172,7 @@ const faqs = [
   },
   {
     pergunta: '100 pulos de corda queimam quantas calorias?',
-    resposta: `Cerca de ${formataKcal(EX_100.kcal)} kcal para ${PESO_PADRAO} kg, em pouco menos de um minuto. Dá uma ideia de escala: para os 7.700 kcal de um quilo de gordura seriam mais de ${n(UM_QUILO.pulos / 1000, 0)} mil pulos.`,
+    resposta: `Cerca de ${formataKcal(EX_100.kcal)} kcal para ${PESO_PADRAO} kg, em pouco menos de um minuto. Dá uma ideia de escala: para os 7.700 kcal de um quilo de gordura seriam mais de ${Math.floor(UM_QUILO.pulos / 1000)} mil pulos.`,
   },
   {
     pergunta: 'Quantos minutos de corda por dia para emagrecer?',

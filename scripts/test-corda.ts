@@ -332,6 +332,19 @@ console.log('\n[11] Tabelas\n');
   ok(tt[0].minutos === 1, 'começando em 1 minuto, que é o que muita gente consegue');
 }
 
+{
+  /*
+   * Auditoria de 09/12/2026.
+   * 1. A FAQ dizia "mais de 59 mil pulos" para 1 kg (58.596 pulos): arredondava
+   *    para cima uma frase com "mais de". Agora a página usa Math.floor.
+   * 2. Peso digitado com vírgula voltava arredondado na frase ("71 kg").
+   */
+  const quilo = simulacaoUmQuilo(PESO_PADRAO, 'moderado');
+  ok(Math.floor(quilo.pulos / 1000) === 58, `1 kg = ${Math.round(quilo.pulos)} pulos → "mais de 58 mil"`);
+  const fr = fraseContexto(70.5, deTempo(10, 70.5, 'moderado'));
+  ok(fr.includes('70,5 kg'), `peso digitado aparece como digitado: ${fr.slice(0, 40)}`);
+}
+
 /* ------------------------------------------------------------------ */
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);

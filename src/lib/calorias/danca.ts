@@ -384,18 +384,22 @@ export function formataTempo(min: number): string {
   return `${h}h${String(r).padStart(2, '0')}`;
 }
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 09/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const e = estilo(r.idEstilo);
   if (r.cenario === 'aula') {
     return (
-      `Para uma pessoa de ${Math.round(pesoKg)} kg, ${formataTempo(r.minutosAula)} de aula de ` +
+      `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutosAula)} de aula de ` +
       `${e.nome.toLowerCase()} com ${Math.round(r.dancando)}% do tempo dançando dão ` +
       `${formataTempo(r.minutosDancando)} de dança e um gasto estimado de aproximadamente ` +
       `${formataKcal(r.kcal)} kcal.`
     );
   }
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, ${formataTempo(r.minutosDancando)} de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutosDancando)} de ` +
     `${e.nome.toLowerCase()} representam um gasto estimado de aproximadamente ` +
     `${formataKcal(r.kcal)} kcal.`
   );

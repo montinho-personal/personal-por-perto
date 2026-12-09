@@ -19,6 +19,7 @@
  * Nada vai para a URL: peso é dado corporal.
  */
 import {
+  formataPeso,
   ANDARES_MAX,
   ANDARES_MIN,
   CADENCIA_MAX,
@@ -208,7 +209,7 @@ export function iniciarCalculadoraEscada(): void {
       set(
         '.ce-frase',
         `Para gastar aproximadamente ${formataKcal(res.kcalLiquida)} kcal líquidas com ` +
-          `${Math.round(pesoKg)} kg — ${formataDegraus(res.degraus)}, ${formataMetros(res.metros)} de ` +
+          `${formataPeso(pesoKg)} kg — ${formataDegraus(res.degraus)}, ${formataMetros(res.metros)} de ` +
           `altura, cerca de ${formataTempo(res.minutos)} de subida.`,
       );
     } else {

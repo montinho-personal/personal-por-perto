@@ -102,7 +102,7 @@ import {
 import { deSessao as musculacaoSessao } from '../../lib/calorias/musculacao';
 
 const path = '/calorias/danca';
-const atualizadoEm = '2026-10-06';
+const atualizadoEm = '2026-12-09';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -143,7 +143,14 @@ const POR_INTENSIDADE = [...ESTILOS].sort((a, b) => b.met - a.met);
 const ESTUDO = reproduzEstudo();
 const PESO_ESTUDO = pesoImplicitoDoEstudo();
 const INFLACAO_HORA = EX_ZUMBA_60.kcal / ESTUDO_ZUMBA.kcalPorAula;
-const SUBESTIMA_SETE = (metDanca('zumba') - 7) / 7;
+/*
+ * Quanto o "7 METs" fica abaixo da medição: a base da porcentagem é a medição
+ * (8,8), não o 7. A versão anterior dividia por 7 e escrevia "26% abaixo" —
+ * o certo é 20% (auditoria de 09/12/2026).
+ */
+const SUBESTIMA_SETE = (metDanca('zumba') - 7) / metDanca('zumba');
+/* Quanto a aeróbica geral (7,3) fica abaixo da Zumba (8,8): base na Zumba → 17%. */
+const GENERICA_ABAIXO = (metDanca('zumba') - metDanca('aerobica')) / metDanca('zumba');
 
 const n = (v: number, d = 1) => v.toLocaleString('pt-BR', { maximumFractionDigits: d });
 
@@ -469,7 +476,7 @@ aplicando isso aos ${ESTUDO_ZUMBA.minutosDaAula} min da aula medida
           Entre o mais barato e o mais caro há quase o dobro de diferença — dança de salão rápida
           contra Zumba. E note que a Zumba, a única linha que não vem do Compêndio, é também a mais
           alta: a categoria genérica que todo mundo usa no lugar dela fica{' '}
-          {n(((metDanca('zumba') - metDanca('aerobica')) / metDanca('aerobica')) * 100, 0)}% abaixo.
+          {n(GENERICA_ABAIXO * 100, 0)}% abaixo.
         </p>
         <p>{NOTA_METS_REPETIDOS}</p>
         <p>

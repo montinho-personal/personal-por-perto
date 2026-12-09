@@ -20,6 +20,7 @@
  * Nada vai para a URL: peso é dado corporal.
  */
 import {
+  formataPeso,
   CENARIOS_PISCINA,
   DESCANSO_MAX,
   ESTILOS,
@@ -250,7 +251,7 @@ export function iniciarCalculadoraNatacao(): void {
       set(
         '.cn-frase',
         `Para gastar aproximadamente ${arredondaKcal(res.kcal).toLocaleString('pt-BR')} kcal com ` +
-          `${Math.round(pesoKg)} kg de ${estilo(res.idEstilo).nomeCurto.toLowerCase()} — cerca de ` +
+          `${formataPeso(pesoKg)} kg de ${estilo(res.idEstilo).nomeCurto.toLowerCase()} — cerca de ` +
           `${formataTempo(res.minutosNado)} de nado.`,
       );
     } else {

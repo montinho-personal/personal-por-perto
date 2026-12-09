@@ -16,6 +16,7 @@
  * Nada vai para a URL: peso é dado corporal.
  */
 import {
+  formataPeso,
   CADENCIA_MAX,
   CADENCIA_MIN,
   FAIXAS,
@@ -201,7 +202,7 @@ export function iniciarCalculadoraCorda(): void {
       set('.cj-unidade', 'de corda');
       set(
         '.cj-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ritmo ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ritmo ` +
           `${faixa(res.idFaixa).nome.toLowerCase()} — ${formataPulos(res.pulos)}, sem parar.`,
       );
     } else {

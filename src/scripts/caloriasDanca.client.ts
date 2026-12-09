@@ -15,6 +15,7 @@
  * Nada vai para a URL: peso é dado corporal.
  */
 import {
+  formataPeso,
   DANCANDO_MAX,
   DANCANDO_MIN,
   ESTILOS,
@@ -178,7 +179,7 @@ export function iniciarCalculadoraDanca(): void {
       set('.cd-unidade', 'dançando');
       set(
         '.cd-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ` +
           `${estilo(res.idEstilo).nome.toLowerCase()} — de dança efetiva, sem contar o tempo de instrução.`,
       );
     } else {

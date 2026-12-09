@@ -486,18 +486,22 @@ export function formataTempo(min: number): string {
 export const formataPulos = (p: number): string =>
   !Number.isFinite(p) || p <= 0 ? '—' : `${Math.round(p).toLocaleString('pt-BR')} pulos`;
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 09/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const f = faixa(r.idFaixa);
   if (r.cenario === 'series') {
     return (
-      `Para uma pessoa de ${Math.round(pesoKg)} kg, ${r.series} séries de ${r.segundosPorSerie} ` +
+      `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${r.series} séries de ${r.segundosPorSerie} ` +
       `segundos em ritmo ${f.nome.toLowerCase()} dão ${formataTempo(r.minutos)} de corda — ` +
       `${formataPulos(r.pulos)} — e um gasto estimado de aproximadamente ` +
       `${formataKcal(r.kcal)} kcal. O descanso entre as séries não entra na conta.`
     );
   }
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, ${formataTempo(r.minutos)} de corda em ritmo ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutos)} de corda em ritmo ` +
     `${f.nome.toLowerCase()} — ${formataPulos(r.pulos)} — representam um gasto estimado de ` +
     `aproximadamente ${formataKcal(r.kcal)} kcal.`
   );
