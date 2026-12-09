@@ -1,0 +1,258 @@
+---
+/**
+ * Começar a academia agora ou em janeiro? E como não desistir em fevereiro.
+ *
+ * Sazonal S2 da pauta (docs/pauta-editorial.md, "Sazonais de fim de ano e
+ * verão"), pedido do Renato em 09/12/2026 ("Pode fazer!!! E já publicar").
+ * Escrito DEPOIS da pesquisa no SerpApi (celular, São Paulo, 09/12/2026):
+ * "começar academia em janeiro" + autocompletar de "começar academia" e
+ * "academia no ano novo". O 1º orgânico era um fórum perguntando "começar
+ * amanhã (20/12) ou esperar dia 6?" — daí o recorte "agora ou janeiro".
+ * Registro em docs/comecar-academia-agora-ou-em-janeiro.md.
+ *
+ * Recorte: como-nao-desistir-do-treino = constância em geral;
+ * treino-para-iniciantes = o treino; aqui = a decisão de data e as primeiras
+ * semanas do ano. Os dois são linkados, não repetidos.
+ * Fontes (09/12/2026, resumos no PubMed): Oscarsson 2020 (resoluções de Ano
+ * Novo, 1.066 pessoas: 55% mantiveram em 1 ano; metas de "fazer" 58,9% x
+ * "evitar" 47,1%; o grupo com algum apoio foi melhor), Bull 2020 (diretrizes
+ * da OMS: 150 a 300 min/semana e força 2x).
+ * Fora: "66 dias para criar um hábito" (Lally 2010) — o artigo não abriu no
+ * ambiente; o texto não dá número de dias. "63% desistem em 3 meses" (visão
+ * de IA sobre projeto verão) — sem estudo localizado.
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const relacionados = [
+  { url: '/guias/como-nao-desistir-do-treino/', titulo: 'Como não desistir do treino', descricao: 'O guia da constância, passo a passo.', tipo: 'Guias' },
+  { url: '/musculacao/treino-para-iniciantes/', titulo: 'Treino para iniciantes', descricao: 'O treino das primeiras semanas, explicado.', tipo: 'Musculação' },
+  { url: '/musculacao/academia-lotada-como-treinar/', titulo: 'Academia lotada: como treinar', descricao: 'Horários e trocas para não ficar na fila.', tipo: 'Musculação' },
+];
+
+const path = '/guias/comecar-academia-agora-ou-em-janeiro';
+const atualizadoEm = '2026-12-09';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Guias', url: '/guias/' },
+  { nome: 'Começar a academia agora ou em janeiro', url: path },
+];
+
+const tituloFaq = 'Perguntas frequentes sobre começar a academia no fim do ano';
+const faqs = [
+  {
+    pergunta: 'Vale a pena começar a academia em dezembro?',
+    resposta:
+      'Vale. As festas e as viagens vão atrapalhar alguns treinos, mas começar agora, com 2 ou 3 treinos leves por semana, faz você chegar a janeiro sabendo usar os aparelhos e com o corpo já adaptado. Quem espera o dia 2 começa junto com a academia mais cheia do ano.',
+  },
+  {
+    pergunta: 'Quantas vezes por semana treinar no começo?',
+    resposta:
+      'Duas ou três vezes por semana bastam no primeiro mês. A Organização Mundial da Saúde recomenda para adultos de 150 a 300 minutos de atividade moderada por semana, mais exercícios de força em pelo menos dois dias — dá para chegar lá aos poucos, somando caminhadas aos treinos.',
+  },
+  {
+    pergunta: 'Em quanto tempo a academia começa a fazer efeito?',
+    resposta:
+      'A disposição e o sono costumam melhorar nas primeiras semanas, e a força sobe rápido no começo. Mudança visível no espelho leva mais tempo, em geral alguns meses de treino regular e comida ajustada. O guia de quanto tempo para ver resultados detalha o que esperar em cada fase.',
+  },
+  {
+    pergunta: 'Quero começar a academia, mas tenho vergonha. O que fazer?',
+    resposta:
+      'Comece num horário mais vazio, peça ao professor uma apresentação dos aparelhos e leve um treino pronto no celular, para não ficar perdido. Quase todo mundo na academia já foi iniciante — e está ocupado demais com o próprio treino para reparar no seu.',
+  },
+  {
+    pergunta: 'Dá para começar a academia sozinho?',
+    resposta:
+      'Dá, desde que você comece com cargas leves e aprenda a execução antes de aumentar o peso. Uma orientação no começo — do professor da academia ou de um personal — encurta o caminho e evita erros que viram dor.',
+  },
+  {
+    pergunta: 'Quantos quilos dá para perder em 1 mês de academia?',
+    resposta:
+      'Depende mais da alimentação do que do treino, e varia muito de pessoa para pessoa. No primeiro mês, parte do que muda na balança é água; a perda de gordura sustentável costuma ser de algumas centenas de gramas por semana. O guia de quanto tempo leva para perder 10 kg mostra a conta.',
+  },
+];
+
+/* 54 caracteres. */
+const title = 'Começar a Academia Agora ou em Janeiro? E Não Desistir';
+/* 141 caracteres. */
+const description =
+  'Começar a academia agora ou esperar janeiro? O que diz o estudo das resoluções de Ano Novo e o plano das primeiras semanas para não desistir.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Guias</p>
+    <h1>Começar a academia agora ou em janeiro? E como não desistir em fevereiro</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      Se a vontade já existe, comece agora — devagar. Duas ou três idas por
+      semana em dezembro, com treinos leves, fazem você chegar a janeiro
+      sabendo usar os aparelhos, com o corpo adaptado e longe do pico de
+      matrículas. Esperar o calendário virar não aumenta a chance de dar
+      certo; o que aumenta é uma meta concreta, um plano pequeno e algum
+      apoio nas primeiras semanas.
+    </p>
+
+    <div class="prose">
+      <h2>Agora ou em janeiro: o que muda de verdade</h2>
+      <p>
+        Janeiro tem duas desvantagens práticas: a academia fica mais cheia
+        nas primeiras semanas do ano, e você começa tudo ao mesmo tempo —
+        treino, dieta, meta de leitura, meta de dinheiro. Dezembro tem as
+        festas e as viagens, que vão tirar alguns treinos da agenda. Mesmo
+        assim, começar antes ganha: os treinos que você fizer agora são o
+        período de adaptação, aquele em que a dor muscular é maior e a
+        técnica ainda está sendo aprendida. Em janeiro, você já passou dessa
+        fase.
+      </p>
+      <p>
+        Se a matrícula só cabe no orçamento depois das festas, dá para usar
+        dezembro do mesmo jeito: caminhadas, exercícios em casa e a escolha
+        da academia com calma, visitando no horário em que você vai treinar.
+      </p>
+
+      <h2>O que diz o maior estudo sobre resoluções de Ano Novo</h2>
+      <p>
+        Um experimento sueco de 2020 acompanhou 1.066 pessoas que fizeram
+        resoluções de Ano Novo. As mais comuns foram justamente saúde física,
+        perder peso e comer melhor. Depois de um ano, 55% das pessoas que
+        responderam se consideravam bem-sucedidas — mais do que a fama das
+        resoluções sugere.
+      </p>
+      <p>
+        Dois detalhes do estudo valem para quem vai começar a academia:
+      </p>
+      <ul>
+        <li><strong>Meta de fazer, não de evitar.</strong> Quem escreveu a resolução como algo a fazer ("treinar três vezes por semana") teve sucesso em 58,9% dos casos; quem escreveu como algo a evitar ("parar de ficar parado", "não comer doce") ficou em 47,1%.</li>
+        <li><strong>Um pouco de apoio ajuda.</strong> O grupo que recebeu algum acompanhamento ao longo do ano se saiu melhor do que o grupo sem apoio — e, curiosamente, melhor também do que o grupo com apoio intenso.</li>
+      </ul>
+
+      <h2>O plano das primeiras quatro semanas</h2>
+      <ul>
+        <li><strong>Semanas 1 e 2:</strong> 2 ou 3 treinos de corpo inteiro, 40 a 50 minutos, cargas leves. O objetivo é aprender os movimentos e sair da academia querendo voltar, não destruído.</li>
+        <li><strong>Semanas 3 e 4:</strong> mantenha a frequência e aumente um pouco a carga onde a execução já está boa. Some uma ou duas caminhadas na semana.</li>
+        <li><strong>Horário fixo:</strong> escolha os dias e a hora como se fossem compromisso de trabalho. Em janeiro, fuja do horário de pico (fim da tarde) se puder.</li>
+        <li><strong>Plano B:</strong> deixe pronto um treino de 20 minutos em casa para os dias de viagem ou de festa.</li>
+      </ul>
+      <p>
+        A Organização Mundial da Saúde recomenda para adultos de 150 a 300
+        minutos de atividade moderada por semana, mais exercícios de força em
+        pelo menos dois dias. Ninguém precisa começar nesse volume: o
+        primeiro mês é para construir o hábito, e o volume cresce depois.
+      </p>
+
+      <FerramentaInline
+        id="rotina"
+        texto="O plano só funciona se couber na sua semana real, com trabalho, filhos e festas. A ferramenta monta a divisão de treino a partir dos dias e do tempo que você tem de verdade."
+        acao="Montar o treino que cabe na minha rotina"
+      />
+
+      <h2>Por que tanta gente desiste em fevereiro</h2>
+      <p>
+        Os motivos se repetem: começar com treino demais e dor demais, metas
+        vagas ("entrar em forma"), esperar resultado no espelho em duas
+        semanas e não ter plano para os dias ruins. O Carnaval, em fevereiro,
+        é o primeiro grande teste — o guia de
+        <a href="/guias/treino-no-carnaval/">treino no Carnaval</a> mostra como
+        passar por ele sem zerar.
+      </p>
+      <p>
+        O que segura a rotina é o contrário: começar menor do que você
+        aguenta, medir o que você faz (treinos na semana), não só o que você
+        quer (quilos), e ter alguém acompanhando. O passo a passo está no guia
+        de <a href="/guias/como-nao-desistir-do-treino/">como não desistir do treino</a>,
+        e o treino das primeiras semanas, em
+        <a href="/musculacao/treino-para-iniciantes/">treino para iniciantes</a>.
+      </p>
+
+      <h2>Antes de começar: saúde</h2>
+      <p>
+        Quem tem doença do coração, pressão alta, diabetes, dor nas
+        articulações ou está há muitos anos parado deve conversar com o
+        médico antes de começar. Dor no peito, falta de ar fora do comum ou
+        tontura durante o treino são motivo para parar e procurar atendimento.
+      </p>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33296385/" target="_blank" rel="noopener noreferrer">Oscarsson M, Carlbring P, Andersson G, Rozental A. A large-scale experiment on New Year's resolutions: approach-oriented goals are more successful than avoidance-oriented goals. PLoS One, 2020</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" target="_blank" rel="noopener noreferrer">Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. British Journal of Sports Medicine, 2020</a></li>
+        <li>Conferidas em 09/12/2026.</li>
+      </ul>
+    </div>
+
+    <Faq faqs={faqs} titulo={tituloFaq} />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .fontes {
+    font-size: var(--step--1);
+  }
+</style>

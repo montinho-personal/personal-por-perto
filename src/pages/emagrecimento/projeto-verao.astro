@@ -1,0 +1,250 @@
+---
+/**
+ * Projeto verão: o que dá para mudar até o verão e o Carnaval.
+ *
+ * Sazonal S3 da pauta (docs/pauta-editorial.md, "Sazonais de fim de ano e
+ * verão"), pedido do Renato em 09/12/2026 ("Pode fazer!!! E já publicar").
+ * Escrito DEPOIS da pesquisa no SerpApi (celular, São Paulo, 09/12/2026):
+ * "projeto verão academia" + autocompletar de "projeto verão" + Google Trends
+ * (pico em janeiro e fevereiro). Registro em docs/projeto-verao.md.
+ *
+ * Recorte: quanto-tempo-para-perder-10kg = a conta do prazo; como-nao-
+ * engordar-nas-festas = dezembro à mesa; aqui = o plano de 8 a 10 semanas
+ * até o Carnaval (9/2/2027: terça de Carnaval, 47 dias antes da Páscoa de
+ * 28/3/2027). Os dois são linkados, não repetidos.
+ * Fontes (09/12/2026, resumos no PubMed): Garthe 2011 (perda lenta, 0,7% do
+ * peso por semana, ganhou massa magra; a rápida, 1,4%, não), Hall 2011 (o
+ * peso responde devagar à mudança de comida), Donnelly 2009 (ACSM: até 250
+ * min/semana dão perda modesta; mais com dieta).
+ * Sem dieta de choque nem "secar em 30 dias"; cardápio fica com o
+ * nutricionista.
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const relacionados = [
+  { url: '/emagrecimento/quanto-tempo-para-perder-10kg/', titulo: 'Quanto tempo para perder 10 kg', descricao: 'A conta do prazo, semana a semana.', tipo: 'Emagrecimento' },
+  { url: '/emagrecimento/como-nao-engordar-nas-festas-de-fim-de-ano/', titulo: 'Como não engordar nas festas', descricao: 'Quanto se engorda de verdade e a ceia sem culpa.', tipo: 'Emagrecimento' },
+  { url: '/guias/treino-no-carnaval/', titulo: 'Treino no Carnaval', descricao: 'Antes, durante e como voltar sem sofrer.', tipo: 'Guias' },
+];
+
+const path = '/emagrecimento/projeto-verao';
+const atualizadoEm = '2026-12-09';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Emagrecimento', url: '/emagrecimento/' },
+  { nome: 'Projeto verão', url: path },
+];
+
+const tituloFaq = 'Perguntas frequentes sobre o projeto verão';
+const faqs = [
+  {
+    pergunta: 'O que é projeto verão?',
+    resposta:
+      'É o nome popular para o esforço de perder gordura e ganhar definição nas semanas antes do verão e do Carnaval. Funciona quando vira um plano de 8 a 12 semanas com treino de força, um pouco mais de movimento no dia e um ajuste moderado na comida. Não funciona como dieta de choque de um mês.',
+  },
+  {
+    pergunta: 'Dá tempo de fazer projeto verão até o Carnaval de 2027?',
+    resposta:
+      'Dá para mudar bastante. A terça de Carnaval de 2027 é 9 de fevereiro; começando em meados de dezembro, são cerca de 8 semanas. No ritmo de meio quilo a um quilo por semana, isso dá de 4 a 8 kg na balança — parte disso água no começo — e uma diferença real na força e na disposição.',
+  },
+  {
+    pergunta: 'Quanto dá para perder em 30 dias?',
+    resposta:
+      'Com ajuste na alimentação e treino, algo entre 2 e 4 kg na balança é um ritmo razoável, e a primeira semana costuma tirar mais, porque sai água junto. Promessas de 10 kg em 30 dias pedem um déficit de comida que derruba o treino, tira músculo e quase sempre volta.',
+  },
+  {
+    pergunta: 'Qual o melhor treino para o projeto verão?',
+    resposta:
+      'Musculação de 3 a 4 vezes por semana, para manter e ganhar músculo enquanto a gordura cai, mais caminhada ou outro cardio nos outros dias. Para quem está começando, 2 a 3 treinos de corpo inteiro já fazem diferença. O cardio ajuda no gasto, mas sozinho, sem ajuste na comida, a perda costuma ser modesta.',
+  },
+  {
+    pergunta: 'Projeto verão funciona para ganhar massa?',
+    resposta:
+      'Em 8 semanas dá para ganhar força e um pouco de músculo, principalmente para quem está começando. Ganhar massa e perder gordura ao mesmo tempo é mais fácil para iniciantes e para quem tem mais gordura; para quem já treina há anos, o mais realista nessas semanas é perder gordura sem perder o músculo que já tem.',
+  },
+  {
+    pergunta: 'Preciso de nutricionista para o projeto verão?',
+    resposta:
+      'Ajuda muito, principalmente se você tem muito peso a perder, alguma doença ou já tentou várias dietas sem sucesso. O nutricionista ajusta o cardápio à sua rotina; o personal ajusta o treino. Remédio para emagrecer é decisão médica.',
+  },
+];
+
+/* 57 caracteres. */
+const title = 'Projeto Verão: O Que Dá para Mudar Até o Carnaval de 2027';
+/* 139 caracteres. */
+const description =
+  'Projeto verão sem dieta de choque: quanto dá para perder em 8 semanas até o Carnaval, o treino da academia e o plano de cada semana até lá.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Emagrecimento</p>
+    <h1>Projeto verão: o que dá para mudar até o verão e o Carnaval</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      Até o Carnaval de 2027, em 9 de fevereiro, são cerca de 8 semanas a
+      partir de meados de dezembro. Nesse prazo, perder de meio quilo a um
+      quilo por semana é realista — algo entre 4 e 8 kg na balança, parte
+      disso água — com musculação 3 ou 4 vezes por semana, mais movimento no
+      dia e um ajuste moderado na comida. Ir mais rápido que isso costuma
+      custar músculo, disposição e o resultado de março.
+    </p>
+
+    <div class="prose">
+      <h2>Quanto dá para mudar em 8 semanas</h2>
+      <p>
+        A regra mais aceita para perder peso sem perder desempenho é de meio
+        quilo a um quilo por semana. Um estudo de 2011 com atletas testou os
+        dois extremos: um grupo perdeu cerca de 0,7% do peso por semana, o
+        outro 1,4%. Os dois perderam a mesma porcentagem de peso no fim, mas
+        só o grupo mais lento <strong>ganhou</strong> massa magra (2,1%)
+        enquanto perdia gordura; o rápido ficou no zero a zero de músculo.
+        Para uma pessoa de 80 kg, o ritmo lento do estudo equivale a pouco
+        mais de meio quilo por semana.
+      </p>
+      <p>
+        Em 8 semanas, então: de 4 a 8 kg na balança é um bom resultado, e a
+        primeira semana costuma tirar mais, porque sai água junto com a
+        reserva de carboidrato. Na roupa e no espelho, a mudança aparece antes
+        do que na balança quando há musculação junto.
+      </p>
+      <p>
+        E por que não 10 kg em um mês? O corpo responde devagar à mudança na
+        comida: um trabalho de 2011 publicado na Lancet mostrou que o peso
+        leva muito tempo para se ajustar a uma nova ingestão, e que a velha
+        conta de "cortou X calorias, perde Y quilos por semana" superestima a
+        perda. A conta detalhada, semana a semana, está em
+        <a href="/emagrecimento/quanto-tempo-para-perder-10kg/">quanto tempo para perder 10 kg</a>.
+      </p>
+
+      <FerramentaInline
+        id="calculadora-de-emagrecimento"
+        texto="Quer saber o que 8 semanas significam para o seu peso e a sua rotina? A calculadora mostra o déficit e o prazo realista a partir dos seus números — e avisa quando a meta pede um ritmo que não vale a pena."
+        acao="Calcular o meu prazo até o Carnaval"
+      />
+
+      <h2>O treino do projeto verão</h2>
+      <ul>
+        <li><strong>Musculação, 3 a 4 vezes por semana:</strong> é o que segura o músculo enquanto a gordura cai — e músculo é o que dá a forma que o "projeto" procura. Iniciante: 2 a 3 treinos de corpo inteiro.</li>
+        <li><strong>Cardio nos outros dias:</strong> caminhada, bicicleta, corrida leve. Ajuda no gasto do dia sem roubar a recuperação.</li>
+        <li><strong>Mais passos no dia:</strong> o movimento fora da academia conta, e costuma ser o primeiro a cair quando a dieta aperta.</li>
+        <li><strong>Sono:</strong> dormir pouco aumenta a fome e piora o treino. Projeto verão com 5 horas de sono é projeto pela metade.</li>
+      </ul>
+      <p>
+        O Colégio Americano de Medicina do Esporte aponta que até 250 minutos
+        de atividade moderada por semana, sozinhos, dão uma perda de peso
+        modesta; a perda grande vem quando o exercício se soma a um ajuste na
+        alimentação. O treino é metade do projeto — a outra metade está no
+        prato, e o cardápio é com o nutricionista.
+      </p>
+
+      <h2>O plano semana a semana</h2>
+      <ul>
+        <li><strong>Dezembro (semanas 1 a 3):</strong> começar o treino, organizar as refeições do dia a dia e atravessar as festas sem "chutar o balde" — sem tentar compensar a ceia com jejum no dia seguinte. As festas estão em <a href="/emagrecimento/como-nao-engordar-nas-festas-de-fim-de-ano/">como não engordar no fim de ano</a>.</li>
+        <li><strong>Janeiro (semanas 4 a 7):</strong> as semanas que mais rendem. Rotina estável, cargas subindo, o déficit moderado mantido.</li>
+        <li><strong>Fevereiro (semana 8):</strong> manter, não apertar. A semana antes do Carnaval não é hora de cortar água nem fazer dieta de choque para "secar".</li>
+        <li><strong>Depois do Carnaval:</strong> o projeto continua. O que você construiu em 8 semanas é a base para o resto do ano — a volta da folia está no guia de <a href="/guias/treino-no-carnaval/">treino no Carnaval</a>.</li>
+      </ul>
+
+      <h2>O que evitar</h2>
+      <ul>
+        <li><strong>Dieta de choque:</strong> corta tanto que o treino cai, o músculo vai junto e o peso volta.</li>
+        <li><strong>Treino em dobro do nada:</strong> sair do zero para seis treinos pesados por semana termina em dor, lesão ou desistência na segunda semana.</li>
+        <li><strong>Diurético, laxante e remédio sem receita:</strong> tiram água, não gordura, e trazem risco. Remédio para emagrecer é decisão médica.</li>
+        <li><strong>Pesar todo dia e se desesperar:</strong> o peso oscila com água e sal. Olhe a média da semana e as medidas.</li>
+      </ul>
+
+      <h2>Antes de começar: saúde</h2>
+      <p>
+        Quem tem pressão alta, diabetes, doença do coração, dor nas
+        articulações ou histórico de transtorno alimentar deve conversar com o
+        médico antes de mudar treino e dieta. Tontura, dor no peito ou falta
+        de ar fora do comum durante o treino são motivo para parar e procurar
+        atendimento.
+      </p>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/21558571/" target="_blank" rel="noopener noreferrer">Garthe I, Raastad T, Refsnes PE, Koivisto A, Sundgot-Borgen J. Effect of two different weight-loss rates on body composition and strength and power-related performance in elite athletes. International Journal of Sport Nutrition and Exercise Metabolism, 2011</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/21872751/" target="_blank" rel="noopener noreferrer">Hall KD, Sacks G, Chandramohan D, et al. Quantification of the effect of energy imbalance on bodyweight. The Lancet, 2011</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/19127177/" target="_blank" rel="noopener noreferrer">Donnelly JE, Blair SN, Jakicic JM, et al. American College of Sports Medicine position stand: appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults. Medicine &amp; Science in Sports &amp; Exercise, 2009</a></li>
+        <li>Conferidas em 09/12/2026.</li>
+      </ul>
+    </div>
+
+    <Faq faqs={faqs} titulo={tituloFaq} />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="emagrecimento" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+  .fontes {
+    font-size: var(--step--1);
+  }
+</style>

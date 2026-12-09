@@ -1,0 +1,87 @@
+{
+ "busca": "treinar de ressaca",
+ "data": "2026-12-09",
+ "aparelho": "mobile",
+ "local": "Sao Paulo,State of Sao Paulo,Brazil",
+ "autocompletar": {
+  "treinar de ressaca": [
+   "treinar de ressaca faz mal",
+   "treinar de ressaca ou descansar",
+   "treinar de ressaca hipertrofia",
+   "treinar de ressaca pode",
+   "ir treinar de ressaca",
+   "treinar musculação de ressaca",
+   "devo treinar de ressaca",
+   "compensa treinar de ressaca",
+   "treinar jiu jitsu de ressaca",
+   "pode treinar musculação de ressaca",
+   "é bom ir treinar de ressaca"
+  ]
+ },
+ "pessoas_tambem_perguntam": [
+  "O que é o método 12-3-3-30?",
+  "O que acontece se eu treinar doente?",
+  "Quem faz academia qual cerveja pode tomar?",
+  "Qual o pior inimigo da hipertrofia?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "texto": [
+   "Treinar pesado de ressaca não é recomendado: piora a desidratação, sobrecarrega o coração e o fígado e não acelera a eliminação do álcool. Se você estiver com sintomas leves e quiser se mexer, priorize apenas atividades leves e foque na recuperação.",
+   "O que acontece no corpo",
+   "Desidratação maior: o álcool tem efeito diurético e o suor faz você perder ainda mais água e eletrólitos, aumentando o risco de tontura, queda de pressão, cãibras e desmaios.",
+   "Sobrecarga cardiovascular: com menos volume de líquidos, o coração precisa bater mais rápido para manter o esforço, elevando o risco de taquicardia e mal-estar.",
+   "Mito do \"suar o álcool\": o fígado metaboliza o álcool em um ritmo próprio; suar mais não \"limpa\" o organismo mais rápido.",
+   "Queda de rendimento e risco de lesão: sono ruim, cansaço, queda de energia e coordenação motora prejudicada reduzem o desempenho e aumentam a chance de se machucar.",
+   "Como agir no dia seguinte",
+   "Ressaca forte: evite treinar. Foque em descanso, hidratação (água, água de coco ou reposição de eletrólitos) e refeições leves, como frutas.",
+   "Ressaca leve: se estiver sem tontura, náusea ou dor forte, opte por algo suave — como caminhada leve, mobilidade ou alongamento — e evite musculação pesada, corrida intensa ou treinos de alta intensidade.",
+   "Sinais de alerta: procure atendimento médico se houver dor no peito, falta de ar, palpitação forte ou desmaio.",
+   "Para mais detalhes sobre os efeitos no organismo, veja o artigo do Portal Drauzio Varella.",
+   "Se quiser ajustar o dia de hoje, me diga quais sintomas você está sentindo e que tipo de treino você costuma fazer para eu te ajudar a decidir entre descansar ou fazer algo leve."
+  ],
+  "fontes": [
+   "Portal Drauzio Varella",
+   "CNN Brasil",
+   "Instagram",
+   "Droga Raia",
+   "ge",
+   "Terra",
+   "Instagram",
+   "Instagram",
+   "Instagram"
+  ]
+ },
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Ressaca: como praticar exercícios quando o corpo não responde? - Webrun | Corrida, saúde, qualidade de vida",
+   "endereco": "https://webrun.com.br/ressaca-como-praticar-exercicios-quando-o-corpo-nao-responde/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Treinar cura a ressaca do carnaval? Personal trainer responde - Sport Life",
+   "endereco": "https://sportlife.com.br/treinar-cura-a-ressaca-do-carnaval-personal-trainer-responde/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Ressaca? Exercícios podem ajudar a aliviar os sintomas; veja quais",
+   "endereco": "https://olhardigital.com.br/2023/01/09/medicina-e-saude/ressaca-exercicios-podem-ajudar-a-aliviar-os-sintomas-veja-quais/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Correr para curar ressaca ou curar a ressaca para correr? - Webrun | Corrida, saúde, qualidade de vida",
+   "endereco": "https://webrun.com.br/correr-para-curar-ressaca-ou-curar-ressaca-para-correr/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Mito ou verdade: treinar realmente cura a ressaca do Carnaval? - Capital Brasília",
+   "endereco": "https://capitalbrasilia.com.br/mito-ou-verdade-treinar-realmente-cura-a-ressaca-do-carnaval/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "O que acontece quando você treina de ressaca - Boa Forma - Assine Abril",
+   "endereco": "https://boaforma.abril.com.br/movimento/fitness/o-que-acontece-quando-voce-treina-de-ressaca/"
+  }
+ ]
+}

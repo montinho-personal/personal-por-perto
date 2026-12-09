@@ -1,0 +1,8 @@
+{
+ "engine": "google_trends",
+ "q": "academia feriado,treino viagem,projeto verão,academia janeiro,dieta carnaval",
+ "geo": "BR",
+ "date": "today 5-y",
+ "data": "2026-12-09",
+ "resumo": "médias mensais relativas: academia janeiro 35 (jan 49, dez 41); academia feriado 12 (out/nov/abr); projeto verão 8 (jan 18, fev 17, dez 13); treino viagem 3; dieta carnaval 1"
+}

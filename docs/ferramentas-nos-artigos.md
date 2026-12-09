@@ -241,3 +241,6 @@ A análise completa — dúvida de cada artigo, frase literal de cada encaixe e 
 - 08/12 — `/musculacao/o-que-fazer-depois-do-treino/` — artigo novo: bloco calculadora-de-proteina depois da janela de 30 minutos — "se o que conta é a proteína do dia, quanto é a sua?"
 - 08/12 — `/guias/academia-de-bairro-ou-rede/` — artigo novo: bloco constancia na pergunta "É perto do seu caminho?" — "o que derruba a minha rotina antes de assinar outra academia?"
 - 08/12 — `/musculacao/abdominal-bicicleta-como-fazer/` — artigo novo: bloco percentual-de-gordura em "perde barriga?" — "o número que conta é o percentual de gordura"
+- 09/12 — `/guias/treinar-de-ressaca/` — artigo novo: bloco caminhada depois de "o que dá para fazer" — "se o treino do dia vai ser uma caminhada leve, quanto ela gasta?"
+- 09/12 — `/guias/comecar-academia-agora-ou-em-janeiro/` — artigo novo: bloco rotina depois do plano das 4 semanas — "o plano só funciona se couber na sua semana real"
+- 09/12 — `/emagrecimento/projeto-verao/` — artigo novo: bloco calculadora-de-emagrecimento em "quanto dá para mudar em 8 semanas"
