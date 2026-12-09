@@ -65,11 +65,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta de academias é típica de cidade pequena: predominam academias de bairro com bom custo-benefício no Centro e nos bairros residenciais, além de estúdios menores e espaços de treino funcional. Muitos moradores de condomínios complementam a rotina com a estrutura de lazer e quadras do próprio condomínio, o que abre espaço para o personal que leva o treino até em casa.',
   academiasProximas: [
-    { nome: 'Academia Gaviões 24h', detalhe: 'unidades no Centro, com musculação 24 horas' },
-    { nome: 'Skyfit', detalhe: 'rede de baixo custo com unidade na cidade' },
-    { nome: 'Academia PHI', detalhe: 'estrutura ampla, com musculação, pilates e natação' },
-    { nome: 'CrossFit Saúde', detalhe: 'box com unidade em Vargem Grande Paulista' },
+    { nome: 'Academia Gaviões 24h' },
+    { nome: 'Skyfit', detalhe: 'na Rua José Manuel de Almeida, no Jardim Europa' },
+    { nome: 'Saúde Training Club VGP', detalhe: 'na Rodovia Bunjiro Nakao, no Jardim Margarida' },
   ],
+  academiasVerificadasEm: '2026-12-09',
 
   destaquesFitness: [
     'IDHM alto (0,770) e crescimento populacional acelerado entre 2010 e 2022.',
@@ -99,7 +99,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'O que muda entre treinar no Centro e nos condomínios da cidade?',
       resposta:
-        'No Centro e em bairros como Jardim Vitória, o comum é treinar em academia — a cidade tem opções com musculação 24 horas e boxes de treino funcional — com preços de cidade pequena. Nos condomínios, prevalece o atendimento domiciliar, com privacidade e agenda flexível. Nos dois casos, o clima ameno de cidade alta e as estradas rurais de Caucaia do Alto rendem caminhada, corrida e pedal ao ar livre boa parte do ano.',
+        'No Centro e em bairros como Jardim Vitória, o comum é treinar em academia — a cidade tem academias de rede, como Gaviões e Skyfit, e um centro de treinamento funcional — com preços de cidade pequena. Nos condomínios, prevalece o atendimento domiciliar, com privacidade e agenda flexível. Nos dois casos, o clima ameno de cidade alta e as estradas rurais de Caucaia do Alto rendem caminhada, corrida e pedal ao ar livre boa parte do ano.',
     },
     {
       pergunta: 'Quem tem dores ou limitações consegue treinar com acompanhamento na cidade?',
@@ -115,5 +115,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Vargem Grande Paulista', url: 'https://www.vargemgrandepaulista.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-07-14',
+  atualizadoEm: '2026-12-09',
 };

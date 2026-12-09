@@ -70,7 +70,15 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura esportiva mistura o uso das praças e vias do Centro para caminhada e corrida, as estradas rurais e a represa do rio Jaguari para o pedal, e provas de rua que aproximam a cidade do calendário de corridas da RM Campinas.',
   academias:
-    'A oferta é formada por academias locais de musculação e treino funcional, distribuídas pelos bairros centrais e residenciais, com porte compatível com uma cidade média inserida na RM Campinas.',
+    'Pelo Wellhub e pelo TotalPass, com o mesmo endereço, estão a Academia Physius, na Vila Nova; a King Academy, no Parque Residencial das Andorinhas; o Atlantis Centro de Treinamento, de cross training, no Jardim Chico Mendes; a Skyfit, na Rua Santa Gertrudes; e a Queens, academia feminina, na Rua André Madsen. A Smart Fit não tem unidade na cidade: a mais próxima fica em Paulínia.',
+  academiasProximas: [
+    { nome: 'Academia Physius', detalhe: 'na Rua Dr. Moacir do Amaral, na Vila Nova' },
+    { nome: 'King Academy', detalhe: 'na Avenida Nelson Alves Aranha, no Parque Residencial das Andorinhas' },
+    { nome: 'Atlantis Centro de Treinamento', detalhe: 'na Avenida da Saudade, no Jardim Chico Mendes' },
+    { nome: 'Skyfit Academia Cosmópolis', detalhe: 'na Rua Santa Gertrudes' },
+    { nome: 'Queens Academia Feminina', detalhe: 'na Rua André Madsen' },
+  ],
+  academiasVerificadasEm: '2026-12-09',
 
   destaquesFitness: [
     'Cidade da Usina Ester, com economia sucroalcooleira e forte ligação com a cana-de-açúcar.',
@@ -98,5 +106,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Cosmópolis', url: 'https://cosmopolis.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-27',
+  atualizadoEm: '2026-12-09',
 };

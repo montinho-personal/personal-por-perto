@@ -1406,3 +1406,30 @@ Lorena fica com 0 entradas (`academiasProximas: []`, verificada em 08/12): compl
 Texto corrido: "a Smart Fit (Betim Shopping e bairro Angola)" contava a mesma unidade duas vezes — a lista oficial de Betim tem uma só, no Betim Shopping, que fica no Angola → "a Smart Fit (no Betim Shopping, bairro Angola)". **Para voltar com a Pratique** (5 unidades no Wellhub: Centro, Chácara, Decamão, Jardim Alterosa, Senhora das Graças), basta abrir a página oficial da rede: liberar pratiquefitness.com.br no ambiente ou um print do Renato.
 
 Saldo da leva: 8 entradas → 1 mantida (detalhe corrigido), 7 removidas, 1 texto corrido corrigido. 54 cidades seguem na fila.
+
+### 09/12/2026 — leva 61 (rotina, Parte B: São João de Meriti e Vargem Grande Paulista)
+
+**São João de Meriti/RJ** — página mudou; **2 mantidas (1 detalhe corrigido, 1 detalhe completado), 1 removida**, texto corrido corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Vilar dos Teles — "na Av. Automóvel Clube" | **mantida**, detalhe completado: Av. Automóvel Clube, 2487, Vilar dos Teles, aberta → "na Av. Automóvel Clube, em Vilar dos Teles" | smartfit.com.br/academias/vilar-dos-teles |
+| Smart Fit Shopping Grande Rio — "na Rua Maria Soares Sendas, no Parque Barreto" | **mantida com detalhe corrigido**: a página oficial dá Rua Maria Soares Sendas, 111, **Venda Velha** → "na Rua Maria Soares Sendas, em Venda Velha" | smartfit.com.br/academias/shopping-grande-rio |
+| Life Fit São João de Meriti — "rede fluminense com duas unidades na cidade" | **removida**: só o Wellhub (Lifefit Centro e Lifefit Slim, ambas no Centro); sem TotalPass, e os sites da rede (lifefit.com.br) não abrem no ambiente — fonte única | wellhub.com/pt-br/search/rj/sao-joao-de-meriti/ |
+
+Texto corrido: "boa presença de redes, boxes de crossfit" (mercado), "redes consolidadas e boxes de crossfit em vários bairros" (academias e destaques) não tinham fonte → reescritos com as duas Smart Fit oficiais. **Para voltar com a Lifefit:** abrir o site da rede (liberar no ambiente ou print).
+
+**Vargem Grande Paulista/SP** — página mudou; **3 mantidas (2 detalhes corrigidos, 1 nome atualizado), 1 removida**, texto corrido corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academia Gaviões 24h — "unidades no Centro, com musculação 24 horas" | **mantida só com o nome**: há uma unidade só, no Jardim Helena Maria (R. Serra da Mantiqueira), e o endereço tem fonte única; o blog do TotalPass cita a unidade Vargem Grande sem endereço | Wellhub; totalpass.com/br/blog/?p=13975 |
+| Skyfit — "rede de baixo custo com unidade na cidade" | **mantida com detalhe corrigido**: R. José Manoel de Almeida, 791, Jardim Europa, nas duas fontes → "na Rua José Manuel de Almeida, no Jardim Europa" ("baixo custo" sem fonte, saiu) | Wellhub + totalpass.com/br/academias/skyfit-academia-vargem-grande-paulista/ |
+| Academia PHI — "estrutura ampla, com musculação, pilates e natação" | **removida**: não aparece no Wellhub, no TotalPass nem em outra fonte | — |
+| CrossFit Saúde — "box com unidade em Vargem Grande Paulista" | **mantida com nome atualizado**: o mesmo negócio (o endereço do TotalPass ainda é `crossfit-saude-vgp`) hoje se chama Saúde Training Club VGP, na Rod. Bunjiro Nakao, Jardim Margarida, nas duas fontes | Wellhub + totalpass.com/br/academias/crossfit-saude-vgp/ |
+
+Texto corrido: "opções com musculação 24 horas e boxes de treino funcional" → "academias de rede, como Gaviões e Skyfit, e um centro de treinamento funcional".
+
+Saldo da leva: 7 entradas → 5 mantidas (3 detalhes corrigidos, 1 completado, 1 nome atualizado), 2 removidas, 2 textos corridos corrigidos. 52 cidades seguem na fila.
+
+Parte A do dia: **Cosmópolis/SP** com 5 (Wellhub e TotalPass concordando): Academia Physius (R. Dr. Moacir do Amaral, Vila Nova), King Academy (Av. Nelson Alves Aranha, Parque Residencial das Andorinhas), Atlantis Centro de Treinamento (Av. da Saudade, Jardim Chico Mendes), Skyfit Academia Cosmópolis (Rua Santa Gertrudes — bairro diverge, entra sem bairro) e Queens Academia Feminina (R. André Madsen — bairro diverge, entra sem bairro). Recusadas: FX1 Training (o TotalPass a põe em Paulínia), Panobianco Cosmópolis e Rosamélia (só Wellhub; a Panobianco é exclusiva do Wellhub e o site da rede não abre aqui), Triax Gym, Aquarius, EstaçãoFit, Stética e CrossFit Cosmópolis (só Wellhub), Power Life e Bioplay (ficam em Americana). **Jaguariúna/SP** com 7: Oxfit (R. Thomaz Jasso, Jardim Dona Irma), Skyfit (R. Thomaz Jasso — bairro diverge, entra sem bairro), BLKOUT Gym (Praça Emílio Marconato, Chácara Primavera), Hossri Action (R. Itapema, Nova Jaguariúna), UnionX Force (R. Bruna Laurita Masotti de Almeida, Parque Florianópolis), Companhia do Corpo (R. Francisco Bodini Neto, Vila Jorge Zambom) e Tribos Gym (Av. Antônio Pinto Catão — número só no TotalPass, entra só a rua). Recusadas: Panobianco Jaguariúna, A4studioGym, Physio Wellness e Studio Emílio Marconato (só Wellhub); Up Fit (TotalPass sem endereço). Smart Fit não tem unidade nas duas cidades (a mais próxima é a de Paulínia, página oficial).

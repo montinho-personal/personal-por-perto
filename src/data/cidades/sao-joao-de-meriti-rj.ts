@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'Integrante da Baixada Fluminense, na Região Metropolitana do Rio e conurbada à capital, São João de Meriti tem uma das maiores densidades demográficas das Américas, o que lhe rende o apelido de "formigueiro das Américas". A economia é centrada em comércio e serviços, com polos como Vilar dos Teles, o Centro e o Shopping Grande Rio.',
 
   mercado:
-    'Há boa presença de redes, boxes de crossfit e oferta ativa de personal trainers, em um mercado de altíssima densidade populacional e perfil de classe média e popular.',
+    'Há academias de rede, como as duas unidades da Smart Fit, e oferta ativa de personal trainers, em um mercado de altíssima densidade populacional e perfil de classe média e popular.',
 
   bairrosNobres: ['Vilar dos Teles', 'Coelho da Rocha', 'Éden', 'Jardim Meriti'],
   bairrosPopulares: ['Tomazinho', 'Vila Rosali', 'Parque Araruama', 'Engenheiro Belford'],
@@ -68,17 +68,17 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'Há forte cultura de futebol e de corrida e caminhada de rua, com grande adesão popular e investimento público recente em complexos esportivos e vila olímpica.',
   academias:
-    'A oferta reúne redes consolidadas e boxes de crossfit em vários bairros, complementada por espaços públicos com academia ao ar livre e pista.',
+    'Pelo site oficial da rede, a Smart Fit tem duas unidades na cidade: em Vilar dos Teles e no Shopping Grande Rio, em Venda Velha. A oferta se completa com academias de bairro e espaços públicos com academia ao ar livre e pista.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Vilar dos Teles', detalhe: 'na Av. Automóvel Clube' },
-    { nome: 'Smart Fit Shopping Grande Rio', detalhe: 'na Rua Maria Soares Sendas, no Parque Barreto' },
-    { nome: 'Life Fit São João de Meriti', detalhe: 'rede fluminense com duas unidades na cidade' },
+    { nome: 'Smart Fit Vilar dos Teles', detalhe: 'na Av. Automóvel Clube, em Vilar dos Teles' },
+    { nome: 'Smart Fit Shopping Grande Rio', detalhe: 'na Rua Maria Soares Sendas, em Venda Velha' },
   ],
+  academiasVerificadasEm: '2026-12-09',
 
   destaquesFitness: [
     'Altíssima densidade populacional — enorme base potencial de alunos por km².',
-    'Redes consolidadas e boxes de crossfit em vários bairros.',
+    'Duas unidades da Smart Fit, em Vilar dos Teles e no Shopping Grande Rio.',
     'Espaços públicos com academia ao ar livre e pista (Vila Olímpica, Complexo Valter Pereira).',
     'Calendário de corridas de rua em expansão (10 Milhas Internacional como vitrine).',
   ],
@@ -102,7 +102,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São João de Meriti', url: 'https://www.meriti.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-09',
   capaArte: {
     src: '/capas-cidade/sao-joao-de-meriti-rj.webp',
     w: 1200,
