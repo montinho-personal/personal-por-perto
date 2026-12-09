@@ -160,7 +160,7 @@ export const VIDEO_FIXO_POR_PAGINA: Record<string, VideoMontinho> = {
  *     Santana de Parnaíba, Aldeia da Serra.
  *   22/10/2026 — leva 1: as 10 cidades com mais impressões em 28 dias no GSC.
  *   26/10/2026 — leva 2: as 20 seguintes. 29/10/2026 — leva 3: mais 20. 01/11/2026 — leva 4: mais 20.
- *   19/11/2026 — leva 9: mais 20, já com vídeo do canal (vídeo duplo liberado pelo Renato). 22/11/2026 — leva 10: mais 20. 25/11/2026 — leva 11: mais 20. 03/12/2026 — leva 12: mais 20. 06/12/2026 — leva 13: mais 20.
+ *   19/11/2026 — leva 9: mais 20, já com vídeo do canal (vídeo duplo liberado pelo Renato). 22/11/2026 — leva 10: mais 20. 25/11/2026 — leva 11: mais 20. 03/12/2026 — leva 12: mais 20. 06/12/2026 — leva 13: mais 20. 09/12/2026 — leva 14: mais 20.
  */
 export const VIDEO_APP_ID = 'DPAQDPVffCg';
 export const CIDADES_COM_VIDEO_APP = new Set<string>([
@@ -234,6 +234,11 @@ export const CIDADES_COM_VIDEO_APP = new Set<string>([
   'artur-nogueira-sp', 'uruguaiana-rs', 'acarau-ce', 'parintins-am', 'santos-dumont-mg',
   'bom-despacho-mg', 'ceara-mirim-rn', 'diadema-sp', 'montenegro-rs', 'sao-bento-do-sul-sc',
   'sidrolandia-ms', 'cameta-pa', 'castelo-es', 'ipojuca-pe', 'penapolis-sp',
+  // leva 14 — 09/12/2026: as 20 seguintes por impressões em 28 dias no GSC (leva 13 conferida no ar)
+  'braco-do-norte-sc', 'sao-caetano-do-sul-sp', 'rondonopolis-mt', 'santo-angelo-rs', 'paranagua-pr',
+  'teixeira-de-freitas-ba', 'ourinhos-sp', 'rio-do-sul-sc', 'trindade-go', 'altamira-pa',
+  'veranopolis-rs', 'floriano-pi', 'jales-sp', 'pedro-ii-pi', 'piripiri-pi',
+  'sao-simao-go', 'taboao-da-serra-sp', 'guanambi-ba', 'holambra-sp', 'icapui-ce',
 ]);
 
 /**

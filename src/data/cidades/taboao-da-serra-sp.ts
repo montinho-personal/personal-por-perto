@@ -137,5 +137,5 @@ export const cidade: Cidade = {
     w: 901,
     h: 1600,
   },
-  atualizadoEm: '2026-11-20',
+  atualizadoEm: '2026-12-09',
 };

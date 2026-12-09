@@ -109,5 +109,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Pedro II', url: 'https://cidades.ibge.gov.br/brasil/pi/pedro-ii/panorama' },
     { nome: 'Prefeitura de Pedro II', url: 'https://pedroii.pi.gov.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-09',
 };

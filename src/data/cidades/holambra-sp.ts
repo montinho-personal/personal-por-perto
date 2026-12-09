@@ -101,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Holambra', url: 'https://www.holambra.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-09',
 };
