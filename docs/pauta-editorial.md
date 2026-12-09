@@ -1112,9 +1112,21 @@ dez 13), "treino viagem" 3, "dieta carnaval" 1.
 
 | # | candidato | sinais | publicar até | nota |
 |---|---|---|---|---|
-| S1 | Treinar de ressaca: pode, faz mal ou é melhor descansar? | AC com 11 variações ("faz mal", "ou descansar", "hipertrofia", "musculação de ressaca") | antes do Natal | liga com álcool e emagrecimento; ressalva de médico |
-| S2 | Começar a academia em janeiro sem desistir em fevereiro | Trends: maior volume do grupo, pico jan | fim de dezembro | liga com voltar a treinar e primeira semana de academia |
-| S3 | Projeto verão: o que dá para mudar até o verão/Carnaval | Trends jan–fev; AC "projeto verão academia/fitness/2027" | meados de dezembro | sem dieta de choque; números do quanto-tempo-para-perder-10kg |
+| S1 | ✅ **publicado 09/12** (`/guias/treinar-de-ressaca/`) — Treinar de ressaca: pode, faz mal ou é melhor descansar? | AC com 11 variações ("faz mal", "ou descansar", "hipertrofia", "musculação de ressaca") | antes do Natal | liga com álcool e emagrecimento; ressalva de médico |
+| S2 | ✅ **publicado 09/12** (`/guias/comecar-academia-agora-ou-em-janeiro/`) — Começar a academia agora ou em janeiro | Trends: maior volume do grupo, pico jan | fim de dezembro | liga com voltar a treinar e primeira semana de academia |
+| S3 | ✅ **publicado 09/12** (`/emagrecimento/projeto-verao/`) — Projeto verão: o que dá para mudar até o verão/Carnaval | Trends jan–fev; AC "projeto verão academia/fitness/2027" | meados de dezembro | sem dieta de choque; números do quanto-tempo-para-perder-10kg |
 | — | Academia abre no Natal e Ano-Novo? | Trends "academia feriado" | — | **não recomendo**: horário de rede muda a cada ano, sem fonte estável |
 | — | Treino em viagem/férias | Trends baixo (3) | — | **cabe em página existente** (comer-fora-e-dieta e treino em casa) |
 | — | Dieta de Carnaval | Trends quase zero | — | **não recomendo**; treino no Carnaval já cobre |
+
+### Buscas que ficaram de fora nos sazonais (09/12)
+
+- **Vale um artigo:** "começar academia pode atrasar a menstruação" (AC) — treino e ciclo
+  menstrual; o site não cobre; pede fonte de ginecologia/medicina do esporte e ressalva
+  médica.
+- **Cabe em página existente:** PAA "O que acontece se eu treinar doente?" →
+  `treinar-doente-ou-gripado` (já existe); PAA "1 mês sem treinar" → `destreino` (já existe);
+  AC "começar academia depois dos 30/aos 40" → `musculacao-depois-dos-40`.
+- **Não recomendo:** "qual cerveja pode tomar" (marca), "academia X abre no ano novo"
+  (horário de rede), "projeto verão livro/Manu Macedo/meme" (outros sentidos), "novidades
+  fitness 2026" (sem fonte), "baixa imunidade" (sem fonte lida).
