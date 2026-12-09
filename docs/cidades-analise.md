@@ -287,3 +287,24 @@ Pesquisa no SerpApi (celular) em `docs/pesquisas/2026-12-08-cidades-novas/`. Fat
 - **Campo Formoso:** "cidade das esmeraldas", Toca da Boa Vista (maior caverna conhecida do Brasil, pela Prefeitura), 1ª Corrida das Esmeraldas com mais de 2 mil atletas. 1 academia em duas fontes.
 
 Variedade: mineração na Amazônia, cidade-feira do interior paulista e sertão baiano. Ler as três junto com as de outubro no relatório de fevereiro; se Campo Formoso não aparecer, o critério "academia com nome no autocompletar" sozinho não basta.
+
+## 09/12/2026 — três cidades de 40 a 60 mil, a pedido do Renato ("Quero seo local de cidade no estilo personal trainer em...")
+
+**Critério.** As cidades acima de 60 mil sem página são poucas e fracas (13 municípios). Desci para 40–60 mil no Sul, Sudeste e Centro-Oeste, com dois filtros: autocompletar de "personal trainer <cidade>" com a própria cidade e Prefeitura que abre no ambiente.
+
+| candidata | sinal no autocompletar | Prefeitura | resultado |
+|---|---|---|---|
+| Armação dos Búzios/RJ (40 mil) | "personal buzios", "personal studio buzios" | abre | **já existia** como `buzios-rj` (a checagem pelo slug "armacao-dos-buzios" não achou) |
+| **Mairinque/SP** (50 mil) | "personal trainer em mairinque sp"; Acqua, I9, Forma, Reforce, Ellus, Lotus, CT | abre | **criada** |
+| **Medianeira/PR** (54 mil) | "personal medianeira"; PAA de valor por hora e por mês | abre | **criada** (`metaFoco: 'preco'`) |
+| Cabreúva/SP (48 mil) | "personal em cabreuva" | 403 | fora (precisa de print) |
+| **Campo Novo do Parecis/MT** (46 mil) | "personal campo novo do parecis"; Impacto, Corpus, Avante, Treck Fit; visão de IA | abre | **criada** no lugar de Búzios |
+| Tremembé/SP, Guaramirim/SC | sinal fraco | 403 / não abre | fora |
+
+Pesquisa no SerpApi (celular, na cidade) em `docs/pesquisas/2026-12-09-cidades-novas/`. Fatos só de IBGE e Prefeitura, conferidos por amostra (população, uma academia no TotalPass e uma notícia de corrida em cada cidade); academias com Wellhub + TotalPass no mesmo endereço; clima sem números (INMET bloqueado). Capas automáticas no mesmo commit.
+
+- **Mairinque:** cidade da Sorocabana (estação de Dubugras, primeira arquitetura de concreto armado do país, em reforma), pista da Avenida Mitsuke, Mayrink Run (2 edições). 8 academias em duas fontes.
+- **Medianeira:** colonização gaúcha de 1949, sede da Frimesa, Circuito de Corridas de Rua (376 atletas na etapa de aniversário de 2026), escadaria de 234 degraus do Morro da Salete, Rota da Fé. Só 2 academias passaram no critério (as demais estão só no Wellhub).
+- **Campo Novo do Parecis:** cidade do agro no Chapadão do Parecis (408 mil ha de soja em 2025, IBGE), ciclovia da Rua Mutum, Corrida do Semeador, Salto Utiariti. 7 academias em duas fontes + Impacto só pelo nome. FAQ "presencial ou online" responde a pergunta que a visão de IA fez.
+
+Variedade: ferroviária na região de Sorocaba, agroindústria do oeste paranaense e agro do Mato Grosso. Ler junto com as de 08/12 no relatório de fevereiro.

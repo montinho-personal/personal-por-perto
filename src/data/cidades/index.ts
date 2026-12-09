@@ -1025,8 +1025,13 @@ import { cidade as cruzeiroSp } from './cruzeiro-sp';
 import { cidade as canaaDosCarajas } from './canaa-dos-carajas-pa';
 import { cidade as campoFormoso } from './campo-formoso-ba';
 import { cidade as ibitinga } from './ibitinga-sp';
+import { cidade as mairinque } from './mairinque-sp';
+import { cidade as medianeira } from './medianeira-pr';
+import { cidade as campoNovoDoParecis } from './campo-novo-do-parecis-mt';
 
 export const cidades: Cidade[] = [
+  // Bloco 49 (09/12/2026: 40 a 60 mil no S/SE/CO, com sinal de busca local e Prefeitura acessível)
+  mairinque, medianeira, campoNovoDoParecis,
   // Bloco 48 (08/12/2026: acima de 60 mil sem página, com sinal de busca local e Prefeitura acessível)
   canaaDosCarajas, ibitinga, campoFormoso,
   // Bloco 47 (26/10/2026: municípios acima de 60 mil sem página, vizinhos de capitais fortes no GSC)

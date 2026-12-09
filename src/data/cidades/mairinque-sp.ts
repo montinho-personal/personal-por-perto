@@ -88,8 +88,16 @@ export const cidade: Cidade = {
     'Mairinque fica a 70 km da capital, ligada pela Rodovia Raposo Tavares e servida também pela Castello Branco, segundo a Prefeitura. Faz parte da região imediata de Sorocaba, pelo IBGE, e tem divisa com Sorocaba, São Roque, Alumínio, Ibiúna e Itu.',
 
   corridas: [
-    'Mayrink Run — 5 km de corrida e 3 km de caminhada, com largada no estacionamento da Prefeitura; 1ª edição em 23/11/2025 e 2ª em 29/11/2026, com cerca de 400 participantes (Prefeitura)',
-    'Dona Catarina Run — 4 km na Rodovia Mário Covas, em 15/02/2026, com apoio da Prefeitura',
+    {
+      nome: 'Mayrink Run',
+      descricao:
+        '5 km de corrida e 3 km de caminhada, com largada no estacionamento da Prefeitura; 1ª edição em 23/11/2025 e 2ª em 29/11/2026, com cerca de 400 participantes, segundo a Prefeitura.',
+    },
+    {
+      nome: 'Dona Catarina Run',
+      descricao:
+        '4 km na Rodovia Mário Covas, em 15/02/2026, com apoio da Prefeitura.',
+    },
   ],
   culturaEsportiva:
     'A Secretaria de Esporte e Lazer oferece aulas gratuitas de Ritmos nos ginásios Chiquinho Bertolini e Octaviano Corsi, atletismo de 8 a 17 anos de segunda a sexta e a Caminhada da Melhor Idade toda terça. Em 2025, o Movimenta Mairinque reuniu as academias da cidade num encontro no ginásio.',
