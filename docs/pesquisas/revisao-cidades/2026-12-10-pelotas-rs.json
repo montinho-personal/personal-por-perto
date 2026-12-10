@@ -1,0 +1,84 @@
+{
+ "busca": "personal trainer pelotas",
+ "data": "2026-12-10",
+ "aparelho": "mobile",
+ "local": "Pelotas,State of Rio Grande do Sul,Brazil",
+ "autocompletar": [
+  "personal pelotas",
+  "personal fitness pelotas"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Quanto custa 1 mês de personal trainer?",
+  "Quanto custa um personal trainer em Pelotas?",
+  "Quanto custa personal 3x na semana?",
+  "É vantajoso pagar um personal trainer?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Personal trainer Pierre Tavares",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Personal William Martins - Treinamento e Condicionamento Físico",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Personal trainer Milena Van der laan",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academias em Rua Mário Reis, Pelotas, RS, 96090-430, Brasil",
+   "endereco": "https://wellhub.com/pt-br/search/rs/pelotas--padre-reus/musculacao/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Melhor personal trainer em Pelotas (Rio Grande do Sul) - PedeGás",
+   "endereco": "https://pedegas.com/orcamento/personal-treino/melhor/pelotas-rs"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Studio Gustavo Silva (@studio.gustavosilva) · Pelotas, RS",
+   "endereco": "https://www.instagram.com/studio.gustavosilva/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Personal trainer e aulas em Pelotas (RS) (página 2)",
+   "endereco": "https://www.99coach.com.br/cidade/pelotas-rs/pagina/2"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Personal trainer em Pelotas (Rio Grande do Sul) — treino domiciliar - PedeGás",
+   "endereco": "https://pedegas.com/orcamento/personal-treino/pelotas-rs"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Matheus Dias | Personal Trainer e Consultoria Online (@matheusdiastreinador)",
+   "endereco": "https://www.instagram.com/matheusdiastreinador/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Academia Dual GYM Treine com um Personal Trainer SÓ SEU",
+   "endereco": "https://acheioprofissional.com.br/profissional/academia-dual-gym-treine-com-um-personal-trainer-so-seu-5k9k"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Matheaus Votto Treinamento Funcional Personalizado em Pelotas | Loqal",
+   "endereco": "https://loqal.com.br/profissional/matheaus-votto-treinamento-funcional-personalizado-centro-9230a"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Personal Trainers em Pelotas, RS - no Cylex Busca Local",
+   "endereco": "https://www.cylex.com.br/pelotas/personal-trainers/"
+  },
+  {
+   "posicao": 10,
+   "titulo": "Academia Phisical | Pelotas RS",
+   "endereco": "https://www.facebook.com/phisicalpelotas/"
+  }
+ ]
+}

@@ -94,14 +94,21 @@ export const cidade: Cidade = {
   conclusao:
     'Cidade universitária e plana às margens da Lagoa dos Patos, Pelotas é convidativa para correr e pedalar. Um personal trainer ajuda a aproveitar o Parque Una e a orla do Laranjal com método — alternando o treino ao ar livre com a academia nos meses frios.',
 
-  vizinhas: ['porto-alegre-rs', 'caxias-do-sul-rs'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  // Vizinhas corrigidas em 10/12/2026: Porto Alegre (~250 km) e Caxias do Sul
+  // são de outras regiões; Rio Grande, Canguçu e São Lourenço do Sul são da
+  // mesma região imediata de Pelotas (API do IBGE, nas fontes).
+  vizinhas: ['rio-grande-rs', 'cangucu-rs', 'sao-lourenco-do-sul-rs'],
 
   fontes: [
+    { nome: 'IBGE — localidades: Pelotas', url: 'https://servicodados.ibge.gov.br/api/v1/localidades/municipios/4314407' },
     { nome: 'IBGE Cidades — Pelotas', url: 'https://cidades.ibge.gov.br/brasil/rs/pelotas/panorama' },
     { nome: 'Prefeitura de Pelotas', url: 'https://www.pelotas.com.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-10',
 
   capaArte: {
     src: '/capas-cidade/pelotas-rs.webp',
