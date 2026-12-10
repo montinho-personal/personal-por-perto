@@ -72,6 +72,7 @@ export const cidade: Cidade = {
   academiasProximas: [
     { nome: 'Smart Fit Campos dos Goytacazes', detalhe: 'na Rua Barão de Miracema, no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-10',
 
   destaquesFitness: [
     'Maior mercado consumidor do Norte Fluminense (mais de 480 mil habitantes).',

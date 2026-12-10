@@ -1433,3 +1433,23 @@ Texto corrido: "opções com musculação 24 horas e boxes de treino funcional" 
 Saldo da leva: 7 entradas → 5 mantidas (3 detalhes corrigidos, 1 completado, 1 nome atualizado), 2 removidas, 2 textos corridos corrigidos. 52 cidades seguem na fila.
 
 Parte A do dia: **Cosmópolis/SP** com 5 (Wellhub e TotalPass concordando): Academia Physius (R. Dr. Moacir do Amaral, Vila Nova), King Academy (Av. Nelson Alves Aranha, Parque Residencial das Andorinhas), Atlantis Centro de Treinamento (Av. da Saudade, Jardim Chico Mendes), Skyfit Academia Cosmópolis (Rua Santa Gertrudes — bairro diverge, entra sem bairro) e Queens Academia Feminina (R. André Madsen — bairro diverge, entra sem bairro). Recusadas: FX1 Training (o TotalPass a põe em Paulínia), Panobianco Cosmópolis e Rosamélia (só Wellhub; a Panobianco é exclusiva do Wellhub e o site da rede não abre aqui), Triax Gym, Aquarius, EstaçãoFit, Stética e CrossFit Cosmópolis (só Wellhub), Power Life e Bioplay (ficam em Americana). **Jaguariúna/SP** com 7: Oxfit (R. Thomaz Jasso, Jardim Dona Irma), Skyfit (R. Thomaz Jasso — bairro diverge, entra sem bairro), BLKOUT Gym (Praça Emílio Marconato, Chácara Primavera), Hossri Action (R. Itapema, Nova Jaguariúna), UnionX Force (R. Bruna Laurita Masotti de Almeida, Parque Florianópolis), Companhia do Corpo (R. Francisco Bodini Neto, Vila Jorge Zambom) e Tribos Gym (Av. Antônio Pinto Catão — número só no TotalPass, entra só a rua). Recusadas: Panobianco Jaguariúna, A4studioGym, Physio Wellness e Studio Emílio Marconato (só Wellhub); Up Fit (TotalPass sem endereço). Smart Fit não tem unidade nas duas cidades (a mais próxima é a de Paulínia, página oficial).
+
+### 10/12/2026 — leva 62 (rotina, Parte B: Campos dos Goytacazes e Altos)
+
+**Campos dos Goytacazes/RJ** — tudo confirmado; página sem mudança visível (`atualizadoEm` mantido).
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Campos dos Goytacazes — "na Rua Barão de Miracema, no Centro" | **mantida**: Rua Barão de Miracema, 287, Centro, aberta | smartfit.com.br/academias/campos-dos-goytacazes |
+
+**Altos/PI** — página mudou; **3 entradas removidas, 0 mantidas**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro — "musculação e funcional com horários de quem trabalha em Teresina" | **removida**: não é academia com nome | — |
+| Praças e avenidas centrais — "o circuito de caminhada do fim de tarde" | **removida**: não é academia (espaço público; os parques já estão na página) | — |
+| Quadras públicas dos bairros — "esporte comunitário e treino ao ar livre" | **removida**: não é academia com nome | — |
+
+Altos fica com 0 entradas (`academiasProximas: []`, verificada em 10/12): completar com academias conferidas é tarefa à parte. Texto corrido sem menção a academia com nome (nada a ajustar).
+
+Saldo da leva: 4 entradas → 1 mantida, 3 removidas (descrições genéricas). 50 cidades seguem na fila.

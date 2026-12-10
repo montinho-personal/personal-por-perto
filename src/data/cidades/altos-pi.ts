@@ -59,11 +59,8 @@ export const cidade: Cidade = {
     'Altos respira futebol — o Jacarezão colocou a cidade no mapa esportivo do Nordeste — e essa paixão transborda para o esporte comunitário nas quadras e campos de bairro. A caminhada nas avenidas ao entardecer e a musculação no Centro completam a cena ativa da cidade.',
   academias:
     'A oferta se concentra em academias de musculação do Centro, com bom custo-benefício, atendendo quem treina antes ou depois do expediente na capital.',
-  academiasProximas: [
-    { nome: 'Academias do Centro', detalhe: 'musculação e funcional com horários de quem trabalha em Teresina' },
-    { nome: 'Praças e avenidas centrais', detalhe: 'o circuito de caminhada do fim de tarde' },
-    { nome: 'Quadras públicas dos bairros', detalhe: 'esporte comunitário e treino ao ar livre' },
-  ],
+  academiasProximas: [],
+  academiasVerificadasEm: '2026-12-10',
 
   destaquesFitness: [
     'Grande Teresina: treino perto de casa para quem trabalha na capital.',
@@ -108,5 +105,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Altos', url: 'https://cidades.ibge.gov.br/brasil/pi/altos/panorama' },
     { nome: 'Prefeitura de Altos', url: 'https://altos.pi.gov.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-10',
 };
