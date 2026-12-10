@@ -46,4 +46,4 @@ aparece como a aplicação à prescrição. O link de Grgic passou do ScienceDir
 - PROPOSTA: "Treinar Até a Falha: É Bom, Faz Mal ou Dá Mais Hipertrofia?" (59)
 - MOTIVO: o autocompletar repete "é bom", "faz mal" e "hipertrofia"; o título atual é curto e não traz nenhum desses termos. A página não tem impressões, então não há título que ranqueie a proteger.
 - Descrição ATUAL: "Falha muscular, repetições em reserva (RIR) e séries efetivas: o que meta-análises indicam…" (175 caracteres, acima do limite de 160 — já aparece como aviso no `audit:metadados`)
-- Descrição PROPOSTA: "Treinar até a falha é bom ou faz mal? O que 15 estudos dizem sobre falha e hipertrofia, quando a carga leve muda tudo e como usar as repetições em reserva." (154)
+- Descrição PROPOSTA: "Treinar até a falha é bom ou faz mal? O que 15 estudos dizem sobre falha e hipertrofia, quando a carga leve muda tudo e como usar as repetições em reserva." (155)
