@@ -27,7 +27,10 @@
  * E É A PRIMEIRA PÁGINA EM QUE A RESPOSTA HONESTA É "POUCO"
  *
  * A escada inteira do yoga vai de 2,3 a 4,0 METs. Uma hora de hatha para 70
- * kg dá 184 kcal, e dois quintos disso é o metabolismo de repouso. A página
+ * kg dá 169 kcal, e quase metade disso (43%) é o metabolismo de repouso.
+ * (Até 10/12/2026 o hatha usava 2,5 METs, da edição de 2011: 184 kcal e
+ * dois quintos. A auditoria abriu o Compêndio 2024, que dá 2,3, e o Renato
+ * decidiu adotar.) A página
  * não esconde isso nem pede desculpas: yoga e pilates treinam mobilidade,
  * core e equilíbrio. Caloria não é o produto deles.
  */
@@ -83,7 +86,7 @@ import { ESTUDO_ZUMBA } from '../../lib/calorias/danca';
 import { metRua } from '../../lib/calorias/bicicleta';
 
 const path = '/calorias/yoga-e-pilates';
-const atualizadoEm = '2026-09-23';
+const atualizadoEm = '2026-12-10';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -158,7 +161,7 @@ const description =
 const faqs = [
   {
     pergunta: 'Uma hora de yoga queima quantas calorias?',
-    resposta: `Cerca de ${formataKcal(EX_HATHA.kcal)} kcal para ${PESO_PADRAO} kg em hatha — e dois quintos disso é o metabolismo de repouso, que aconteceria de qualquer forma. Os estilos mais ativos chegam a ${formataKcal(EX_POWER.kcal)} kcal no power yoga. É bem menos do que circula por aí, e a página mostra de onde vem cada número.`,
+    resposta: `Cerca de ${formataKcal(EX_HATHA.kcal)} kcal para ${PESO_PADRAO} kg em hatha — e quase metade disso é o metabolismo de repouso, que aconteceria de qualquer forma. Os estilos mais ativos chegam a ${formataKcal(EX_POWER.kcal)} kcal no power yoga. É bem menos do que circula por aí, e a página mostra de onde vem cada número.`,
   },
   {
     pergunta: 'Hot yoga queima mais calorias por causa do calor?',
@@ -171,7 +174,7 @@ const faqs = [
   },
   {
     pergunta: 'Pilates queima quantas calorias em 1 hora?',
-    resposta: `Cerca de ${formataKcal(EX_PILATES.kcal)} kcal para ${PESO_PADRAO} kg. O Compêndio mede pilates geral em ${n(metYoga('pilates'))} METs, sem separar solo de aparelho nem nível — e esse valor é o mesmo do hot yoga, o que dá uma boa noção de escala. Circula um número de ${PUBLICADO_PILATES} kcal por hora, calculado para ${PESO_PUBLICADO_PILATES} kg em aula avançada: ele implicaria ${n(MET_PILATES_PUBLICADO)} METs, mais que o dobro do pilates geral. Aula avançada gasta mais que a média, mas como o Compêndio não separa níveis, não há como conferir esse número contra a tabela.`,
+    resposta: `Cerca de ${formataKcal(EX_PILATES.kcal)} kcal para ${PESO_PADRAO} kg. O Compêndio mede pilates geral em ${n(metYoga('pilates'))} METs, um pouco abaixo do hot yoga (${n(metYoga('hot'))}), e dá ao pilates tradicional de solo um código próprio, mais leve, de 1,8 METs; não separa níveis. Circula um número de ${PUBLICADO_PILATES} kcal por hora, calculado para ${PESO_PUBLICADO_PILATES} kg em aula avançada: ele implicaria ${n(MET_PILATES_PUBLICADO)} METs, mais que o dobro do pilates geral. Aula avançada gasta mais que a média, mas como o Compêndio não separa níveis, não há como conferir esse número contra a tabela.`,
   },
   {
     pergunta: 'Qual estilo de yoga gasta mais calorias?',
@@ -231,7 +234,7 @@ const schema = [
       <h1>Quantas calorias yoga e pilates gastam?</h1>
       <p class="cy-hero-lead">
         Uma hora de hatha gasta cerca de <strong>{formataKcal(EX_HATHA.kcal)} kcal</strong> para{' '}
-        {PESO_PADRAO} kg — e <strong>dois quintos disso é só estar vivo</strong>. Se o seu relógio
+        {PESO_PADRAO} kg — e <strong>quase metade disso é só estar vivo</strong>. Se o seu relógio
         mostrou muito mais numa aula de hot yoga, veja o que a medição direta encontrou.
       </p>
       <p class="cy-micro">Grátis · sem cadastro · a conta acontece no seu navegador</p>
@@ -458,16 +461,18 @@ const schema = [
         </p>
         <p class="cy-formula">{`sala normal
   ${ESTUDO_CALOR.kcalSalaNormal} ÷ (3,5 × ${n(PESO_ESTUDO)} ÷ 200) ÷ ${MINUTOS_ESTUDO} = ${n(ESTUDO.metImplicado, 2)} METs
-  a tabela para hatha: ${n(ESTUDO.metDaTabela)} METs    diferença: ${n(ESTUDO.erro * 100, 1)}%
+  a tabela para hatha: ${n(ESTUDO.metDaTabela)} METs    a tabela fica ${n(Math.abs(ESTUDO.desvio) * 100, 0)}% abaixo
 
 sala quente
   ${ESTUDO_CALOR.kcalSalaQuente} ÷ (3,5 × ${n(PESO_ESTUDO)} ÷ 200) ÷ ${MINUTOS_ESTUDO} = ${n(CALOR.metImplicado, 2)} METs
   a tabela para hot yoga: ${n(CALOR.metDaTabela)} METs    a tabela fica ${n(CALOR.desvio * 100, 0)}% acima`}</p>
         <p>
-          Na sala normal, fecha: a medição direta e a tabela chegam ao mesmo lugar, e as duas dizem
-          que yoga é atividade de intensidade baixa. Na sala quente, a tabela fica acima do que foi
-          medido — o que quer dizer que o número de hot yoga desta calculadora, se erra, erra
-          <strong>para mais</strong>. Nenhum dos dois desvios favorece a tese da página.
+          Na sala normal, quase fecha: a tabela fica {n(Math.abs(ESTUDO.desvio) * 100, 0)}% abaixo
+          da medição direta — o número de hatha desta calculadora, se erra, erra um pouco
+          <strong>para menos</strong>, e isso precisa ser dito numa página que defende que yoga gasta
+          pouco. As duas, de todo modo, dizem que é atividade de intensidade baixa. Na sala quente,
+          a tabela fica acima do que foi medido — o número de hot yoga, se erra, erra
+          <strong>para mais</strong>.
         </p>
         <p class="cy-ressalva">
           Uma correção que esta seção já recebeu: a primeira versão usava 65 kg como peso dos
@@ -508,10 +513,10 @@ sala quente
           fino.
         </p>
         <p class="cy-ressalva">
-          Note que pilates e hot yoga têm o mesmo valor ({n(metYoga('pilates'))} METs). Não é erro:
-          são códigos diferentes do Compêndio que chegaram ao mesmo valor. E serve de referência
-          útil de escala — se você já fez as duas coisas, sabe que elas cansam de formas diferentes,
-          e ainda assim custam o mesmo em caloria.
+          Pilates geral fica em {n(metYoga('pilates'))} METs, logo abaixo do hot yoga
+          ({n(metYoga('hot'))}). E o Compêndio dá ao pilates tradicional de solo um código próprio
+          (02103), mais leve ainda: 1,8 METs. Se a sua aula é de solo e tranquila, o número real
+          tende a ficar abaixo do que a calculadora mostra para pilates geral.
         </p>
 
         <h2>O que a internet publica, e o que isso implicaria</h2>
@@ -618,10 +623,11 @@ sala quente
         <h2>Limitações desta estimativa</h2>
         <p>{NOTA_ESTIMATIVA}</p>
         <p>
-          Há uma limitação de fonte que vale declarar. Uma das referências que consultamos reporta
-          {' '}2,3 METs para o hatha em vez dos {n(metYoga('hatha'))} que usamos, e não foi possível
-          resolver a divergência na fonte primária. A diferença é de 8% e não muda nenhuma conclusão
-          desta página — mas é o tipo de coisa que preferimos dizer a esconder.
+          Uma correção que esta página recebeu em 10/12/2026: hatha e pilates usavam os valores da
+          edição de 2011 do Compêndio (2,5 e 3,0 METs), embora a página citasse a de 2024. Na
+          auditoria abrimos a fonte, que dá {n(metYoga('hatha'))} para hatha e{' '}
+          {n(metYoga('pilates'))} para pilates geral, e os números passaram a ser esses: uma hora de
+          hatha para {PESO_PADRAO} kg caiu de 184 para {formataKcal(EX_HATHA.kcal)} kcal.
         </p>
         <p>{NOTA_SEGURANCA}</p>
 

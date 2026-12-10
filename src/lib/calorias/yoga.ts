@@ -72,7 +72,7 @@ export const FONTE_COMPENDIO: Fonte = {
   rotuloCurto: 'Compêndio de Atividades Físicas (2024)',
   url: 'https://pacompendium.com/conditioning-exercise/',
   resumo:
-    'mede yoga geral em 2,3 METs (código 02175), hatha em 2,5 (02150), vinyasa em 2,7 (02185), hot yoga em 3,0 (02155), Surya Namaskar em 3,5 (02180), power yoga em 4,0 (02160) e pilates geral em 3,0 (02105).',
+    'mede yoga geral em 2,3 METs (código 02175), hatha também em 2,3 (02150), vinyasa em 2,7 (02185), pilates geral em 2,8 (02105), hot yoga em 3,0 (02155), Surya Namaskar em 3,5 (02180) e power yoga em 4,0 (02160). O pilates tradicional de solo tem código próprio, mais leve: 1,8 (02103).',
 };
 
 /*
@@ -193,7 +193,10 @@ export interface Estilo {
 }
 
 /**
- * Valores do Compêndio 2024, copiados e não ajustados. A escada inteira vai
+ * Valores do Compêndio 2024, copiados e não ajustados. Até 10/12/2026, hatha
+ * e pilates usavam os da edição de 2011 (2,5 e 3,0); a auditoria abriu a
+ * fonte (pacompendium.com/conditioning-exercise/), que dá 2,3 e 2,8, e o
+ * Renato decidiu adotá-los. A escada inteira vai
  * de 2,3 a 4,0 METs — e é isso que a página precisa mostrar: a distância
  * entre o yoga mais leve e o mais forte é menor que a distância entre
  * caminhar devagar e caminhar rápido.
@@ -212,7 +215,7 @@ export const ESTILOS: Estilo[] = [
     id: 'hatha',
     nome: 'Hatha yoga',
     nomeCurto: 'Hatha',
-    met: 2.5,
+    met: 2.3,
     codigo: '02150',
     comoReconhecer: 'Posturas mantidas por vários ciclos de respiração, com pausa entre elas.',
     noCalor: false,
@@ -227,6 +230,15 @@ export const ESTILOS: Estilo[] = [
     noCalor: false,
   },
   {
+    id: 'pilates',
+    nome: 'Pilates',
+    nomeCurto: 'Pilates',
+    met: 2.8,
+    codigo: '02105',
+    comoReconhecer: 'Pilates geral. O Compêndio dá código próprio, mais leve, ao pilates tradicional de solo (1,8 METs).',
+    noCalor: false,
+  },
+  {
     id: 'hot',
     nome: 'Hot yoga',
     nomeCurto: 'Hot yoga',
@@ -234,15 +246,6 @@ export const ESTILOS: Estilo[] = [
     codigo: '02155',
     comoReconhecer: 'A mesma prática em sala aquecida. Suar muito mais não significa gastar muito mais.',
     noCalor: true,
-  },
-  {
-    id: 'pilates',
-    nome: 'Pilates',
-    nomeCurto: 'Pilates',
-    met: 3.0,
-    codigo: '02105',
-    comoReconhecer: 'Pilates geral, de solo ou aparelho. O Compêndio não separa os dois.',
-    noCalor: false,
   },
   {
     id: 'surya',
@@ -369,9 +372,10 @@ export const simulacaoUmQuilo = (pesoKg: number, idEstilo = 'hatha'): Resultado 
  *
  * Eles mediram 151 kcal por sessão em sala normal, numa sequência de Bikram
  * de uma hora — posturas mantidas, o perfil do hatha. Com o peso
- * médio dos participantes, isso implica um MET que tem que cair perto dos
- * 2,5 do hatha. Se não caísse, a tabela ou a leitura do estudo estariam
- * erradas.
+ * médio dos participantes, isso implica 2,41 METs, que tem que cair perto dos
+ * 2,3 do hatha. Cai: a tabela fica cerca de 5% abaixo da medição — se erra
+ * no hatha, erra para menos, e a página diz isso (desde 10/12/2026, quando o
+ * hatha passou de 2,5 — 4% acima da medição — para o 2,3 do Compêndio 2024).
  *
  * O PESO É O DO ARTIGO: 59,6 kg (14 mulheres e 2 homens). A primeira versão
  * usava 65 kg, que não está no artigo; dava 2,2 METs, comparava com o yoga
@@ -572,7 +576,7 @@ export const NOTA_NAO_E_O_PONTO =
   'Yoga e pilates não são ferramentas de gasto calórico, e isso não é crítica. O que eles treinam é mobilidade, força de core, equilíbrio e controle respiratório — e, para muita gente, são uma atividade que dá vontade de repetir, o que conta mais a longo prazo do que a intensidade de uma sessão. Escolher yoga pela caloria é escolher a ferramenta certa pelo motivo errado.';
 
 export const NOTA_BRUTO =
-  'O número é bruto: inclui o que você gastaria parado no mesmo tempo. E aqui essa parcela é enorme, porque a intensidade é baixa — numa hora de hatha, exatamente dois quintos do total são o metabolismo de repouso, que aconteceria de qualquer forma. É o que acontece quando a atividade vale 2,5 METs: um deles é estar vivo.';
+  'O número é bruto: inclui o que você gastaria parado no mesmo tempo. E aqui essa parcela é enorme, porque a intensidade é baixa — numa hora de hatha, quase metade do total (43%) é o metabolismo de repouso, que aconteceria de qualquer forma. É o que acontece quando a atividade vale 2,3 METs: um deles é estar vivo.';
 
 export const NOTA_ESTIMATIVA =
   'É uma estimativa, e nesta atividade a variação é grande por um motivo específico: o Compêndio mede categorias amplas, mas duas aulas com o mesmo nome podem ser práticas bem diferentes. Uma aula de hatha com sustentação longa de posturas de força custa mais que uma de relaxamento com o mesmo nome.';

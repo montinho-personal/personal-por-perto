@@ -67,8 +67,10 @@ console.log('\n[1] A CONFERÊNCIA CENTRAL: a tabela reproduz a medição direta?
   console.log(`     ${ESTUDO_CALOR.kcalSalaNormal} kcal em ${MINUTOS_ESTUDO} min com ${PESO_ESTUDO} kg implicam ${r.metImplicado.toFixed(2)} METs`);
   console.log(`     a tabela do Compêndio dá ${r.metDaTabela} METs para hatha`);
   ok(r.erro < 0.08, `a medição direta e a tabela concordam com menos de 8% de diferença (${(r.erro * 100).toFixed(1)}%)`);
-  ok(r.metImplicado > metYoga('geral') && r.metImplicado < metYoga('hatha'),
-    `o MET implicado cai entre o yoga geral e o hatha (${r.metImplicado.toFixed(2)})`);
+  // Desde 10/12/2026 o hatha vale 2,3 (Compêndio 2024): a medição (2,41) fica
+  // logo acima da tabela, e a página declara que no hatha a tabela erra para menos.
+  ok(r.metImplicado > metYoga('hatha') && r.metImplicado < metYoga('vinyasa'),
+    `o MET implicado cai entre o hatha e o vinyasa (${r.metImplicado.toFixed(2)})`);
   ok(r.metImplicado < metYoga('power'), 'e bem abaixo do topo da escada');
 
   /*
@@ -90,7 +92,7 @@ console.log('\n[1] A CONFERÊNCIA CENTRAL: a tabela reproduz a medição direta?
   const c = reproduzCalor();
   console.log(`     sala quente: ${ESTUDO_CALOR.kcalSalaQuente} kcal implicam ${c.metImplicado.toFixed(2)} METs; a tabela dá ${c.metDaTabela} para hot yoga`);
   ok(c.desvio > 0, `a tabela de hot yoga fica acima da medição no calor (+${(c.desvio * 100).toFixed(0)}%)`);
-  ok(r.desvio > 0, `e a de hatha também fica acima da sala normal (+${(r.desvio * 100).toFixed(1)}%) — nenhum desvio favorece a tese`);
+  ok(r.desvio < 0 && r.desvio > -0.06, `a de hatha fica um pouco ABAIXO da sala normal (${(r.desvio * 100).toFixed(1)}%) — a página tem de declarar isso`);
 }
 
 /* ------------------------------------------------------------------ */
@@ -122,7 +124,7 @@ console.log('\n[2] O CALOR NÃO AUMENTA O GASTO\n');
   const hot = metYoga('hot');
   const hatha = metYoga('hatha');
   ok(hot > hatha, 'na tabela, hot yoga fica acima do hatha');
-  ok(hot / hatha < 1.3, `mas só ${((hot / hatha - 1) * 100).toFixed(0)}% acima — não o dobro que se publica`);
+  ok(hot / hatha < 1.35, `mas só ${((hot / hatha - 1) * 100).toFixed(0)}% acima — não o dobro que se publica`);
 
   // O Bikram de 90 min da Colorado State, para escala.
   const bikramMulher = ESTUDO_BIKRAM.kcalMulheres / ESTUDO_BIKRAM.minutos;
@@ -179,9 +181,10 @@ console.log('\n[5] Os números de referência da página\n');
 {
   const hatha60 = deTempo(60, PESO_PADRAO, 'hatha');
   console.log(`     1 hora de hatha / 70 kg: ${formataKcal(hatha60.kcal)} kcal bruto, ${formataKcal(hatha60.kcalLiquida)} líquido`);
-  ok(arredondaKcal(hatha60.kcal) === 184, '1 hora de hatha a 70 kg dá 184 kcal');
+  ok(arredondaKcal(hatha60.kcal) === 169, '1 hora de hatha a 70 kg dá 169 kcal (2,3 METs, Compêndio 2024)');
+  ok(metYoga('hatha') === 2.3 && metYoga('pilates') === 2.8, 'hatha 2,3 e pilates 2,8, como no site do Compêndio 2024');
   ok(arredondaKcal(deTempo(60, PESO_PADRAO, 'hot').kcal) === 221, '1 hora de hot yoga dá 221 kcal');
-  ok(arredondaKcal(deTempo(60, PESO_PADRAO, 'pilates').kcal) === 221, 'pilates dá o mesmo que hot yoga — os dois valem 3,0 METs');
+  ok(arredondaKcal(deTempo(60, PESO_PADRAO, 'pilates').kcal) === 206, 'pilates dá 206 kcal — abaixo do hot yoga (2,8 contra 3,0 METs)');
   ok(arredondaKcal(deTempo(60, PESO_PADRAO, 'vinyasa').kcal) === 198, 'vinyasa dá 198 kcal, contra os 550 que se publica');
 
   /*
@@ -195,14 +198,14 @@ console.log('\n[5] Os números de referência da página\n');
 
   // O repouso é parcela enorme aqui, e a página afirma "mais de 40%".
   /*
-   * A fração é EXATA, não aproximada: repouso vale 1 MET e o hatha vale 2,5,
-   * então o repouso é 1/2,5 do total. A página dizia "mais de 40%"; são 40%
-   * cravados, e dizer "dois quintos" é mais honesto que arredondar para cima.
+   * A fração é EXATA, não aproximada: repouso vale 1 MET e o hatha vale 2,3
+   * (Compêndio 2024, desde 10/12/2026), então o repouso é 1/2,3 do total —
+   * 43%, "quase metade". Com o 2,5 antigo eram dois quintos cravados.
    */
   const fracaoRepouso = (hatha60.kcal - hatha60.kcalLiquida) / hatha60.kcal;
   console.log(`     repouso é ${(fracaoRepouso * 100).toFixed(1)}% do total numa hora de hatha`);
   ok(perto(fracaoRepouso, 1 / metYoga('hatha'), 0.0001), 'o repouso é exatamente 1 MET dividido pelo MET da atividade');
-  ok(perto(fracaoRepouso, 0.4, 0.0001), 'o que no hatha dá exatamente dois quintos do total');
+  ok(perto(fracaoRepouso, 1 / 2.3, 0.0001) && fracaoRepouso > 0.43 && fracaoRepouso < 0.44, 'o que no hatha dá 43% do total — quase metade');
 }
 
 /* ------------------------------------------------------------------ */
@@ -289,7 +292,7 @@ console.log('\n[9] Formatação e frases\n');
   console.log(`     ${frEmpate}`);
   ok(frEmpate.includes('praticamente o mesmo'), 'no empate a frase não inventa diferença');
   ok(textoDiferenca(empate).includes('batem'), 'e a linha de detalhe também');
-  ok(textoDiferenca(acima) === 'o aparelho mostrou 2,2× mais', 'acima: a linha traz o multiplicador');
+  ok(textoDiferenca(acima) === 'o aparelho mostrou 2,4× mais', 'acima: a linha traz o multiplicador');
   /*
    * A margem de empate tem que ser estreita o bastante para 2,2× cair fora
    * dela, e larga o bastante para 1,02× não virar "o aparelho inflou".
