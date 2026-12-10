@@ -100,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Telêmaco Borba', url: 'https://www.telemacoborba.pr.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/4127106' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-10',
 };

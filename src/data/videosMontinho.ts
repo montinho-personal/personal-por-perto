@@ -440,6 +440,14 @@ export const CIDADES_VIDEO_CANAL: string[] = [
   'sao-roque-de-minas-mg', 'sao-roque-sp', 'sao-sebastiao-do-paraiso-mg', 'sena-madureira-ac', 'senador-canedo-go',
   'senhor-do-bonfim-ba', 'serra-negra-sp', 'silveiras-sp', 'simoes-filho-ba', 'socorro-sp',
   'sombrio-sc', 'sorriso-mt', 'soure-pa', 'sousa-pb', 'suzano-sp',
+  // leva 17 — 10/12/2026: as 34 últimas sem vídeo (nenhuma com impressão em 28 dias no GSC; ordem alfabética; leva 16 conferida no ar). Com esta leva, todas as cidades têm vídeo.
+  'tabatinga-am', 'tangara-da-serra-mt', 'tatui-sp', 'telemaco-borba-pr', 'tibau-do-sul-rn',
+  'tiete-sp', 'timbo-sc', 'timon-ma', 'timoteo-mg', 'tome-acu-pa',
+  'tres-marias-mg', 'tres-rios-rj', 'treze-tilias-sc', 'triunfo-pe', 'uba-mg',
+  'ubatuba-sp', 'uiramuta-rr', 'unai-mg', 'uniao-da-vitoria-pr', 'urussanga-sc',
+  'vacaria-rs', 'vale-de-sao-domingos-mt', 'vale-real-rs', 'valenca-rj', 'vargem-grande-paulista-sp',
+  'varzea-paulista-sp', 'venancio-aires-rs', 'venda-nova-do-imigrante-es', 'vera-cruz-rs', 'vila-velha-es',
+  'vilhena-ro', 'vitoria-de-santo-antao-pe', 'wenceslau-braz-mg', 'xangri-la-rs',
 ];
 
 /** O vídeo do canal de uma cidade, ou undefined se ela não está nas levas. */

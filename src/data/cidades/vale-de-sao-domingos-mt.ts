@@ -83,5 +83,5 @@ export const cidade: Cidade = {
     { nome: 'Descubra Mato Grosso — Região Turística Vale do Guaporé', url: 'https://descubramatogrosso.com.br/regioes/vale-do-guapore/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/5108352' },
   ],
-  atualizadoEm: '2026-07-05',
+  atualizadoEm: '2026-12-10',
 };

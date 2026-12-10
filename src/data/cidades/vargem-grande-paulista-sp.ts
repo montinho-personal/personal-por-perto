@@ -115,5 +115,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Vargem Grande Paulista', url: 'https://www.vargemgrandepaulista.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-10',
 };

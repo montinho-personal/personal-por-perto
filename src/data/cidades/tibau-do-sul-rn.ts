@@ -116,5 +116,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas do Desenvolvimento Humano no Brasil — Tibau do Sul', url: 'https://atlasbrasil.org.br/2013/pt/perfil_m/tibau-do-sul_rn' },
     { nome: 'Prefeitura Municipal de Tibau do Sul — Turismo e Lazer', url: 'https://tibaudosul.rn.gov.br/o-municipio/turismo-e-lazer/' },
   ],
-  atualizadoEm: '2026-11-21',
+  atualizadoEm: '2026-12-10',
 };

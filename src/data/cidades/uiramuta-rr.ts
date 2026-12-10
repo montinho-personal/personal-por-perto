@@ -88,5 +88,5 @@ export const cidade: Cidade = {
     { nome: 'ICMBio — Parque Nacional do Monte Roraima', url: 'https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/amazonia/lista-de-ucs/parna-do-monte-roraima' },
     { nome: 'Portal Amazônia — Uiramutã', url: 'https://portalamazonia.com/turismo/conheca-uiramuta-o-municipio-com-maior-proporcao-de-indigenas-do-pais/' },
   ],
-  atualizadoEm: '2026-08-12',
+  atualizadoEm: '2026-12-10',
 };
