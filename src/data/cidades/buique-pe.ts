@@ -65,7 +65,11 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'O futebol amador domina o fim de semana, e o turismo de aventura trouxe caminhada, trilha e escalada para a rotina de uma parcela crescente da população. A musculação avançou junto com a chegada de academias ao centro.',
   academias:
-    'A oferta formal é pequena e concentrada na área central, com espaços compactos de musculação — o que abre espaço para o atendimento personalizado e para o treino em casa.',
+    'A oferta formal é pequena e concentrada na área central: pelo Wellhub e pelo TotalPass, com o mesmo endereço, está a Ágil Fitness, no Centro. Não há Smart Fit na cidade nem em Arcoverde; a unidade aberta mais próxima da rede fica em Caruaru. O espaço é grande para o atendimento personalizado e para o treino em casa.',
+  academiasProximas: [
+    { nome: 'Ágil Fitness Buíque', detalhe: 'na Tancredo de Almeida Neves, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-10',
 
   destaquesFitness: [
     'Parque Nacional do Catimbau, com 62.297 hectares e trilhas de dificuldade variada.',
@@ -93,5 +97,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Buíque — Parque Nacional do Catimbau', url: 'https://buique.pe.gov.br/parque-nacional-do-catimbau/' },
     { nome: 'ICMBio — Parque Nacional do Catimbau', url: 'https://www.gov.br/icmbio/' },
   ],
-  atualizadoEm: '2026-11-23',
+  atualizadoEm: '2026-12-10',
 };

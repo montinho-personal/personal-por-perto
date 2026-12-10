@@ -70,7 +70,15 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura esportiva de Extrema é moldada pela Serra da Mantiqueira: trilhas, cachoeiras e estradas rurais puxam corredores e ciclistas para fora dos ambientes fechados, enquanto o poder aquisitivo elevado da população sustenta academias, estúdios e a organização de provas de corrida de rua e de montanha ao longo do ano.',
   academias:
-    'A oferta inclui academias de rede, como Evoque e Sport Academia, além de estúdios e academias locais — casos de Academia R4, FIT Strong House 24h, CTPróFit e Studio LF Fitness —, refletindo um mercado fitness proporcionalmente mais robusto do que o de outras cidades mineiras de tamanho parecido.',
+    'Pelo Wellhub e pelo TotalPass, com o mesmo endereço, estão a Evoque, na Avenida Vereador José Ferreira; a Extrema Fitness, na Avenida Alcebíades Gilli; a Fit Strong House, na Rua Alexandre Bertolotti; o CT Pro-Fit, na Rua João Mendes; e o Espaço São Judas, com musculação, natação e pilates, na Rua São Judas Tadeu. A Smart Fit não tem unidade na cidade: a mais próxima fica em Bragança Paulista (SP).',
+  academiasProximas: [
+    { nome: 'Evoque Academia Extrema', detalhe: 'na Avenida Vereador José Ferreira' },
+    { nome: 'Extrema Fitness', detalhe: 'na Avenida Alcebíades Gilli' },
+    { nome: 'Academia Fit Strong House', detalhe: 'na Rua Alexandre Bertolotti' },
+    { nome: 'CT Pro-Fit', detalhe: 'na Rua João Mendes' },
+    { nome: 'Espaço São Judas', detalhe: 'na Rua São Judas Tadeu' },
+  ],
+  academiasVerificadasEm: '2026-12-10',
 
   destaquesFitness: [
     'Maior PIB per capita de Minas Gerais e 10º maior do Brasil em 2023, puxado pelo polo logístico da rodovia Fernão Dias.',
@@ -98,5 +106,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
     { nome: 'Prefeitura de Extrema', url: 'https://www.extrema.mg.gov.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-10',
 };
