@@ -37,7 +37,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/treinar-ate-a-falha';
-const atualizadoEm = '2026-08-01';
+const atualizadoEm = '2026-12-10';
 const capa = '/capas-conteudo/treinar-ate-a-falha.webp';
 const capaAlt =
   'Arte com atleta no limite da última repetição no supino com halter de 30 kg, marcador 12/12, capa do artigo Treinar até a falha funciona — Personal por Perto';
@@ -67,6 +67,16 @@ const faqs = [
     pergunta: 'Quando faz sentido usar a falha no treino?',
     resposta:
       'Contextos comuns na prática: exercícios isoladores e em máquinas (onde a falha é mais segura), últimas séries de um exercício e praticantes avançados que precisam calibrar a própria percepção de esforço. Em compostos pesados com barra livre, a falha aumenta o risco técnico e o custo de recuperação, e costuma ser evitada.',
+  },
+  {
+    pergunta: 'Treinar até a falha diminui a testosterona?',
+    resposta:
+      'Não há evidência de que treinar até a falha derrube a testosterona a ponto de atrapalhar o resultado. Num estudo de 2006, com 42 homens ativos durante 11 semanas, o grupo que parou antes da falha teve aumento da testosterona em repouso e queda do cortisol, enquanto o grupo da falha teve queda do IGF-1 em repouso — mas os ganhos de força e potência foram parecidos nos dois. É mais um sinal de que falhar em tudo cansa mais, não de que seja preciso evitar a falha. Alteração hormonal de verdade é assunto para o médico.',
+  },
+  {
+    pergunta: 'Treinar até a falha é bom para hipertrofia?',
+    resposta:
+      'É uma ferramenta, não uma obrigação. Para ganhar massa, o que mais importa é terminar as séries perto da falha: uma meta-regressão de 2024 mostrou que o crescimento muscular aumenta conforme a série termina mais perto da falha, enquanto a força pouco muda. Falhar de vez, em comparação a parar com 1 ou 2 repetições sobrando, acrescenta pouco — exceto com carga leve, em que ir até o fim faz diferença.',
   },
   {
     pergunta: 'Treinar até a falha é perigoso para iniciantes?',
@@ -109,12 +119,13 @@ const schema = [
     </figure>
 
     <p class="lead">
-      "Se não falhou, não treinou" é uma das frases mais repetidas da academia — e uma
-      das mais imprecisas. Em resumo: o que a pesquisa costuma indicar é que
-      <strong>treinar perto da falha</strong> (com poucas repetições em reserva) produz
-      ganhos comparáveis a treinar até a falha completa, com menos fadiga e menor custo
-      de recuperação. Abaixo, o que é falha de verdade, o que é RIR e quando cada
-      abordagem tem lugar.
+      Treinar até a falha é levar a série até não conseguir fazer mais uma repetição com
+      boa técnica. Funciona, mas não é obrigatório: numa meta-análise de 15 estudos,
+      falhar ou parar um pouco antes deu ganhos parecidos de força e de massa muscular.
+      Para hipertrofia, o que conta é chegar <strong>perto</strong> da falha — 1 a 3
+      repetições de reserva —, com menos fadiga e menor custo de recuperação. A exceção
+      é a carga leve: com séries longas, a falha passa a fazer diferença. Abaixo, o que é
+      falha de verdade, o que é RIR e quando cada abordagem tem lugar.
     </p>
 
     <div class="prose">
@@ -125,7 +136,8 @@ const schema = [
         repetição e não consegue completá-la com técnica adequada. Não
         é "começou a arder", nem "ficou pesado": é a incapacidade real
         de concluir o movimento na fase de subida (concêntrica), mesmo
-        com esforço máximo.
+        com esforço máximo. Em inglês, nos estudos, o termo é
+        <em>training to failure</em>.
       </p>
 
       <p>
@@ -148,7 +160,10 @@ const schema = [
       <p>
         A escala foi formalizada na literatura a partir de uma
         adaptação da escala de percepção de esforço proposta por
-        Zourdos e colegas (<a
+        Zourdos e colegas, em 2016 (<a
+        href="https://pubmed.ncbi.nlm.nih.gov/26049792/"
+        target="_blank" rel="noopener">resumo no PubMed</a>), e
+        aplicada à prescrição por Helms e colegas no mesmo ano (<a
         href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4961270/"
         target="_blank" rel="noopener">artigo disponível no PMC</a>),
         e virou ferramenta padrão de prescrição: em vez de mandar "3
@@ -167,26 +182,33 @@ const schema = [
       </p>
 
       <p>
-        A ressalva honesta: estimar RIR é uma habilidade — iniciantes
-        costumam subestimar quantas repetições ainda conseguiriam
-        fazer, e a precisão melhora com experiência e com séries
-        ocasionais levadas até a falha para calibrar.
+        A ressalva honesta: estimar RIR é uma habilidade, e a gente
+        erra. Uma <a href="https://pubmed.ncbi.nlm.nih.gov/34542869/" target="_blank" rel="noopener">meta-análise de 2022</a>, com 12 estudos e 414
+        participantes, mostrou que as pessoas <strong>subestimam</strong>
+        em quase uma repetição, em média, quantas ainda conseguiriam
+        fazer — ou seja, param achando que estão mais perto da falha do
+        que estão. O palpite melhora perto do fim da série e em séries
+        de até 12 repetições, e fica bem pior em séries longas. Séries
+        ocasionais levadas até a falha, num exercício seguro, ajudam a
+        calibrar.
       </p>
 
       <h2>O que as meta-análises indicam</h2>
       <p>
         A comparação direta já foi feita muitas vezes. Uma revisão sistemática com
-        meta-análise de Grgic, Schoenfeld e colegas
-        (<a href="https://www.sciencedirect.com/science/article/pii/S2095254621000077" target="_blank" rel="noopener">publicada no Journal of Sport and Health Science</a>)
+        meta-análise de Grgic, Schoenfeld e colegas, com 15 estudos
+        (<a href="https://pubmed.ncbi.nlm.nih.gov/33497853/" target="_blank" rel="noopener">publicada no Journal of Sport and Health Science em 2022</a>),
         não encontrou diferença significativa entre treinar até a falha e não treinar até
-        a falha, nem para força nem para hipertrofia — com uma nuance: em subanálises com
-        praticantes treinados, houve sinal de algum benefício da falha para hipertrofia.
+        a falha, nem para força nem para hipertrofia. Duas nuances: em praticantes
+        treinados, houve um pequeno benefício da falha para hipertrofia; e, quando o volume
+        não era igualado entre os grupos, parar antes da falha deu <strong>mais</strong>
+        força.
       </p>
       <p>
         Trabalhos mais recentes refinaram a pergunta. Uma série de
         meta-regressões sobre a relação dose-resposta entre
         proximidade da falha e ganhos (<a
-        href="https://link.springer.com/article/10.1007/s40279-024-02069-2"
+        href="https://pubmed.ncbi.nlm.nih.gov/38970765/"
         target="_blank" rel="noopener">Robinson et al., 2024, Sports
         Medicine</a>) sugere que, para <strong>hipertrofia</strong>,
         treinar mais perto da falha tende a gerar mais crescimento —
@@ -209,6 +231,24 @@ const schema = [
         recuperação é grande. Quem falha em tudo, o treino inteiro, paga caro nas séries
         e sessões seguintes.
       </div>
+
+      <h2>Com carga leve, a falha pesa mais</h2>
+      <p>
+        A resposta muda com o peso. Num <a href="https://pubmed.ncbi.nlm.nih.gov/31895290/" target="_blank" rel="noopener">estudo brasileiro de 2022</a>, da USP, homens
+        sem experiência treinaram cadeira extensora por 8 semanas, com o mesmo volume
+        total, em quatro combinações: carga alta ou baixa, até a falha ou não. Com
+        <strong>carga alta</strong> (80% do máximo), falhar não trouxe ganho extra de
+        massa muscular. Com <strong>carga baixa</strong> (30% do máximo, séries de cerca
+        de 34 repetições até a falha), ir até o fim fez diferença: a condição que parou
+        antes, com umas 20 repetições por série, não teve aumento significativo da
+        coxa (2,8%, contra 7,7% a 8,1% nas outras três).
+      </p>
+      <p>
+        Na prática: se o treino usa carga leve e muitas repetições — elástico, treino
+        em casa, máquina leve —, a falha ou algo muito perto dela é o que garante o
+        estímulo. Com carga moderada ou alta, parar a 1 ou 2 repetições do fim já
+        basta. E a força cresce mais com carga alta nos dois casos.
+      </p>
 
       <h2>Por que a falha custa caro</h2>
       <p>
@@ -288,6 +328,18 @@ const schema = [
         envolvida, a avaliação com um profissional de saúde vem antes
         de qualquer estratégia de intensidade.
       </p>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/33497853/" target="_blank" rel="noopener noreferrer">Grgic J, Schoenfeld BJ, Orazem J, Sabol F. Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: a systematic review and meta-analysis. Journal of Sport and Health Science, 2022</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/38970765/" target="_blank" rel="noopener noreferrer">Robinson ZP, Pelland JC, Remmert JF, et al. Exploring the dose-response relationship between estimated resistance training proximity to failure, strength gain, and muscle hypertrophy. Sports Medicine, 2024</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/31895290/" target="_blank" rel="noopener noreferrer">Lasevicius T, Schoenfeld BJ, Silva-Batista C, et al. Muscle failure promotes greater muscle hypertrophy in low-load but not in high-load resistance training. Journal of Strength and Conditioning Research, 2022</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/34542869/" target="_blank" rel="noopener noreferrer">Halperin I, Malleron T, Har-Nir I, et al. Accuracy in predicting repetitions to task failure in resistance exercise: a scoping review and exploratory meta-analysis. Sports Medicine, 2022</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/16410373/" target="_blank" rel="noopener noreferrer">Izquierdo M, Ibañez J, González-Badillo JJ, et al. Differential effects of strength training leading to failure versus not to failure on hormonal responses, strength, and muscle power gains. Journal of Applied Physiology, 2006</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/26049792/" target="_blank" rel="noopener noreferrer">Zourdos MC, Klemp A, Dolan C, et al. Novel resistance training-specific rating of perceived exertion scale measuring repetitions in reserve. Journal of Strength and Conditioning Research, 2016</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4961270/" target="_blank" rel="noopener noreferrer">Helms ER, Cronin J, Storey A, Zourdos MC. Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training. Strength and Conditioning Journal, 2016</a></li>
+        <li>Conferidas em 10/12/2026.</li>
+      </ul>
     </div>
 
     <VideoYouTube
@@ -316,6 +368,9 @@ const schema = [
 </Base>
 
 <style>
+  .fontes {
+    font-size: var(--step--1);
+  }
   .guide-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
