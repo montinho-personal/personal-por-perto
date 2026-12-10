@@ -422,6 +422,10 @@ export function arredondaKcal(k: number): number {
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 10/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(min);
@@ -478,7 +482,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   const e = estilo(r.idEstilo);
   if (r.cenario === 'relogio') {
     const abertura =
-      `O seu relógio marcou ${formataKcal(r.kcalRelogio)} kcal. Para ${Math.round(pesoKg)} kg em ` +
+      `O seu relógio marcou ${formataKcal(r.kcalRelogio)} kcal. Para ${formataPeso(pesoKg)} kg em ` +
       `${formataTempo(r.minutos)} de ${e.nome.toLowerCase()}, a estimativa a partir de medição de ` +
       `consumo de oxigênio é de aproximadamente ${formataKcal(r.kcal)} kcal`;
     const vezes = r.razaoRelogio.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
@@ -507,7 +511,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
    * qualquer valor, em vez de exigir um plural condicional.
    */
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ` +
     `${formataTempo(r.minutos)} de ${e.nome.toLowerCase()} é de aproximadamente ` +
     `${formataKcal(r.kcal)} kcal.`
   );

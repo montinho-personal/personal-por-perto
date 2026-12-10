@@ -419,6 +419,10 @@ export function arredondaKcal(k: number): number {
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 10/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(min);
@@ -446,19 +450,19 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
     if (r.fracao >= 1) {
       return (
         `Com ${r.presentes} pessoas para ${vagas(r.idFormato)} vagas ${f.emFormato}, ` +
-        `ninguém fica de fora. Para ${Math.round(pesoKg)} kg, o gasto estimado de ` +
+        `ninguém fica de fora. Para ${formataPeso(pesoKg)} kg, o gasto estimado de ` +
         `${formataTempo(r.minutosEmCampo)} de ${nv} é de aproximadamente ${formataKcal(r.kcal)} kcal.`
       );
     }
     return (
       `Com ${r.presentes} pessoas para ${vagas(r.idFormato)} vagas, cada um joga em média ` +
       `${formataPct(r.fracao)} do tempo: ${formataTempo(r.minutosEmCampo)} em campo, de ` +
-      `${formataTempo(r.minutosLocal)} no local. Para ${Math.round(pesoKg)} kg, o gasto estimado é ` +
+      `${formataTempo(r.minutosLocal)} no local. Para ${formataPeso(pesoKg)} kg, o gasto estimado é ` +
       `de aproximadamente ${formataKcal(r.kcal)} kcal.`
     );
   }
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ` +
     `${formataTempo(r.minutosEmCampo)} de ${nv} é de aproximadamente ${formataKcal(r.kcal)} kcal.`
   );
 }

@@ -38,6 +38,7 @@ import {
   dePelada,
   deTempo,
   formataKcal,
+  formataPeso,
   formataMet,
   formataPct,
   formataTempo,
@@ -189,7 +190,7 @@ export function iniciarCalculadoraFutebol(): void {
       set('.cf-unidade', 'em campo');
       set(
         '.cf-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ` +
           `${nivel(res.idNivel).nome.toLowerCase()} — em campo, sem contar o tempo no time de fora.`,
       );
     } else {

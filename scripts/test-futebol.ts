@@ -10,6 +10,7 @@
  * Uso: npm run test:futebol
  */
 import {
+  formataPeso,
   ESTUDO_FORMATOS,
   ESTUDO_FUTSAL,
   FONTE_BEATO,
@@ -206,6 +207,16 @@ console.log('\n[10] Tabelas\n');
   ok(tr.length === FORMATOS.length * 3, 'a tabela do rodízio cobre 3 lotações por formato');
   ok(tr.filter((l) => l.presentes === l.formato.porTime * 2).every((l) => l.fracao === 1), 'campo cheio sem time de fora: fração 1');
   ok(tr.filter((l) => l.presentes === l.formato.porTime * 4).every((l) => l.fracao === 0.5), 'com dois times de fora: metade');
+}
+
+/* ------------------------------------------------------------------ */
+console.log('\n[peso] Peso como foi digitado (auditoria de 10/12/2026)\n');
+{
+  for (const r of [dePelada(120, 70.5, 'society', 21), dePelada(60, 70.5, 'campo', 18), deTempo(60, 70.5)]) {
+    const f = fraseContexto(70.5, r);
+    ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  }
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
 
 /* ------------------------------------------------------------------ */

@@ -40,6 +40,7 @@ import {
   deTempo,
   estilo,
   formataKcal,
+  formataPeso,
   formataTempo,
   fraseContexto,
   kcalValida,
@@ -182,7 +183,7 @@ export function iniciarCalculadoraYoga(): void {
       set('.cy-unidade', 'de prática');
       set(
         '.cy-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ` +
           `${estilo(res.idEstilo).nome.toLowerCase()}. Se o número parecer alto, é porque é: a ` +
           `intensidade aqui é baixa, e o tempo tem que compensar.`,
       );

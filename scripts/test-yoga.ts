@@ -9,6 +9,7 @@
  * Uso: npm run test:yoga
  */
 import {
+  formataPeso,
   ESTILOS,
   ESTUDO_BIKRAM,
   ESTUDO_CALOR,
@@ -305,6 +306,14 @@ console.log('\n[9] Formatação e frases\n');
   ok(!/hora de .* representam/.test(ft) && !/min de .* representa\b/.test(ft),
     'e não tem erro de concordância com o tempo');
   ok(!ft.includes('NaN') && !fr.includes('NaN'), 'sem NaN em nenhuma');
+}
+
+/* ------------------------------------------------------------------ */
+console.log('\n[9b] Peso como foi digitado (auditoria de 10/12/2026)\n');
+{
+  const fr = fraseContexto(70.5, deRelogio(400, 60, 70.5, 'hot'));
+  ok(fr.includes('70,5 kg') && !fr.includes('71 kg'), `70,5 kg aparece como digitado: ${fr.slice(0, 60)}`);
+  ok(formataPeso(80) === '80' && formataPeso(70.25) === '70,3', 'inteiro sem vírgula, uma casa no máximo');
 }
 
 /* ------------------------------------------------------------------ */
