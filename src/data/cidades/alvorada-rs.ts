@@ -84,6 +84,9 @@ export const cidade: Cidade = {
   conclusao:
     'Cidade dormitório grande e densa da Região Metropolitana de Porto Alegre, Alvorada tem mercado fitness popular, movido por academias de bairro e por uma demanda forte de atendimento em casa. Um personal trainer ajuda quem enfrenta longas jornadas até a capital a manter a rotina de treino perto de casa, com método e horários flexíveis.',
 
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
   vizinhas: ['porto-alegre-rs', 'viamao-rs', 'gravatai-rs', 'cachoeirinha-rs'],
 
   capaArte: {
@@ -98,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Alvorada', url: 'https://www.alvorada.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-22',
+  atualizadoEm: '2026-12-11',
 };
