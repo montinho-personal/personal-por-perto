@@ -438,6 +438,10 @@ export function arredondaKcal(k: number): number {
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 11/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(min);
@@ -484,13 +488,13 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
         ? ` O intervalo, ${formataTempo(r.minutosDescanso)} no total, entra como repouso.`
         : '';
     return (
-      `Para ${Math.round(pesoKg)} kg, ${formataRounds(r.rounds, r.duracao)} de ${at}: ` +
+      `Para ${formataPeso(pesoKg)} kg, ${formataRounds(r.rounds, r.duracao)} de ${at}: ` +
       `${formataTempo(r.minutosAtivos)} de esforço e um gasto estimado de ` +
       `aproximadamente ${formataKcal(r.kcal)} kcal.${intervalo}`
     );
   }
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ` +
     `${formataTempo(r.minutosAtivos)} de ${at} é de aproximadamente ${formataKcal(r.kcal)} kcal.`
   );
 }

@@ -40,6 +40,7 @@ import {
   descansoValido,
   duracaoValida,
   formataKcal,
+  formataPeso,
   formataMet,
   formataRounds,
   formataTempo,
@@ -182,7 +183,7 @@ export function iniciarCalculadoraLutas(): void {
       set('.cl-unidade', 'de esforço');
       set(
         '.cl-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ` +
           `${nomeNaFrase(res.idAtividade)}: cerca de ${formataRounds(rounds, DURACAO_PADRAO)}, ` +
           `sem contar o intervalo.`,
       );

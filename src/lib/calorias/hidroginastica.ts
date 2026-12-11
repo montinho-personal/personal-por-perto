@@ -316,6 +316,10 @@ export function arredondaKcal(k: number): number {
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 11/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(min);
@@ -358,13 +362,13 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   const t = tipo(r.idTipo).naFrase;
   if (r.cenario === 'semana') {
     return (
-      `Para ${Math.round(pesoKg)} kg, ${formataAulas(r.aulas)} de ${formataTempo(r.minutos)} por ` +
+      `Para ${formataPeso(pesoKg)} kg, ${formataAulas(r.aulas)} de ${formataTempo(r.minutos)} por ` +
       `semana, ${r.aulas === 1 ? 'estimada' : 'estimadas'} como ${t}: aproximadamente ${formataKcal(r.kcal)} kcal na semana e ` +
       `${formataKcal(r.kcalMes)} kcal no mês.`
     );
   }
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ` +
     `${formataTempo(r.minutos)} de ${t} é de aproximadamente ${formataKcal(r.kcal)} kcal.`
   );
 }

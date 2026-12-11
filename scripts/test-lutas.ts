@@ -10,6 +10,7 @@
  * Uso: npm run test:lutas
  */
 import {
+  formataPeso,
   ATIVIDADES,
   DESCANSO_MAX,
   DESCANSO_MIN,
@@ -212,6 +213,16 @@ console.log('\n[10] Tabelas\n');
   ok(tp.every((l, i) => i === 0 || l.saco > tp[i - 1].saco), 'e o gasto sobe com o peso');
   ok(arredondaKcal(tp.find((l) => l.peso === 70)!.saco) === arredondaKcal(deRounds(6, 3, 1, 70, 'saco').kcal),
     'a linha de 70 kg é a mesma conta da calculadora');
+}
+
+/* ------------------------------------------------------------------ */
+console.log('\n[peso] Peso como foi digitado (auditoria de 11/12/2026)\n');
+{
+  for (const r of [deRounds(6, 3, 5, 70.5, 'saco'), deTempo(30, 70.5, 'ringue')]) {
+    const f = fraseContexto(70.5, r);
+    ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  }
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
 
 /* ------------------------------------------------------------------ */

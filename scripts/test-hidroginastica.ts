@@ -10,6 +10,7 @@
  * Uso: npm run test:hidroginastica
  */
 import {
+  formataPeso,
   AULAS_MAX,
   AULAS_MIN,
   ESTUDO_AULA,
@@ -167,6 +168,16 @@ console.log('\n[9] Tabelas\n');
   ok(tp.every((l, i) => i === 0 || l.medida > tp[i - 1].medida), 'e o gasto sobe com o peso');
   const tt = tabelaTipos(PESO_PADRAO);
   ok(tt.length === TIPOS.length && tt.every((l) => perto(l.hora, (l.aula * 60) / 50, 1e-9)), 'a tabela por tipo tem aula e hora coerentes');
+}
+
+/* ------------------------------------------------------------------ */
+console.log('\n[peso] Peso como foi digitado (auditoria de 11/12/2026)\n');
+{
+  for (const r of [deAula(50, 70.5, 'medida'), deSemana(2, 50, 70.5, 'alta')]) {
+    const f = fraseContexto(70.5, r);
+    ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  }
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
 
 /* ------------------------------------------------------------------ */

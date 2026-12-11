@@ -37,6 +37,7 @@ import {
   formataAulas,
   formataEmAulas,
   formataKcal,
+  formataPeso,
   formataMet,
   formataTempo,
   fraseContexto,
@@ -168,7 +169,7 @@ export function iniciarCalculadoraHidroginastica(): void {
       set('.ch-unidade', 'de aula');
       set(
         '.ch-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ` +
           `${tipo(res.idTipo).naFrase}: o equivalente a ${formataEmAulas(res.minutos)}.`,
       );
     } else {
