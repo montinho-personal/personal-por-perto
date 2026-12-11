@@ -1455,3 +1455,22 @@ Altos fica com 0 entradas (`academiasProximas: []`, verificada em 10/12): comple
 Saldo da leva: 4 entradas → 1 mantida, 3 removidas (descrições genéricas). 50 cidades seguem na fila.
 
 Parte A do dia: **Extrema/MG** com 5 (Wellhub e TotalPass com a mesma rua e número; bairro só no TotalPass, por isso entram sem bairro): Evoque Academia Extrema (Av. Vereador José Ferreira), Extrema Fitness (Av. Alcebíades Gilli), Academia Fit Strong House (R. Alexandre Bertolotti), CT Pro-Fit (R. João Mendes) e Espaço São Judas (R. São Judas Tadeu). O texto corrido citava Sport Academia, Academia R4 e Studio LF Fitness, que não passaram (só Wellhub ou não achadas) — reescrito com a lista conferida. Recusadas: Speed's Gym (endereços diferentes), CTProfit Morbidelli (endereço confuso no TotalPass), Arena Beach (bairro diverge; não é academia), Panobianco Extrema (só Wellhub; site da rede bloqueado), Sport Academia, G2 Fitness, CT Porto MT e Trinity (só Wellhub); estúdios de funcional, luta e dança ficaram fora por não serem academias. Smart Fit não tem unidade (a mais próxima é a de Bragança Paulista/SP, página oficial). **Buíque/PE** com 1: Ágil Fitness Buíque (Tancredo de Almeida Neves, 379, Centro — "rua" no Wellhub e "avenida" no TotalPass, entra sem o tipo). Smart Fit de Garanhuns em pré-venda (não conta); a aberta mais próxima é a de Caruaru.
+
+### 11/12/2026 — leva 63 (rotina, Parte B: Sumaré e São José)
+
+**Sumaré/SP** — página mudou; **1 mantida (detalhe ajustado), 1 removida**.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Sumaré — "na Praça da República, no Centro" | **removida**: a página oficial da rede para Sumaré (smartfit.com.br/academias/sumare) só lista unidades de cidades vizinhas (Paulínia, Hortolândia, Campinas, Americana, Santa Bárbara d'Oeste); o Wellhub também não tem Smart Fit em Sumaré | smartfit.com.br/academias/sumare; wellhub.com/pt-br/search/sp/sumare/ |
+| Bluefit Sumaré — "na Praça Manoel de Vasconcelos, também no Centro" | **mantida**, detalhe ajustado ("também" saiu com a remoção da Smart Fit): página oficial da unidade (bluefit.com.br/unidade/sumare) e Wellhub ativo, com horário, na Praça Manoel de Vasconcelos, Centro (número 580 no site da rede e 568 no Wellhub — fica sem número) | bluefit.com.br/unidade/sumare; Wellhub |
+
+Texto corrido sem menção às redes (nada a ajustar).
+
+**São José/SC** — tudo confirmado; página sem mudança visível (`atualizadoEm` mantido).
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Shopping Itaguaçu — "na Rua Gerôncio Thives, em Barreiros" | **mantida**: Rua Gerôncio Thives, 1079, Barreiros, São José/SC, aberta | smartfit.com.br/academias/shopping-itaguacu |
+
+Saldo da leva: 3 entradas → 2 mantidas (1 detalhe ajustado), 1 removida. 48 cidades seguem na fila.

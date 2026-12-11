@@ -76,9 +76,9 @@ export const cidade: Cidade = {
     'A oferta reúne academias de bairro e estúdios em expansão, complementada por espaços verdes públicos como o Horto e o Parque da Floresta.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Sumaré', detalhe: 'na Praça da República, no Centro' },
-    { nome: 'Bluefit Sumaré', detalhe: 'na Praça Manoel de Vasconcelos, também no Centro' },
+    { nome: 'Bluefit Sumaré', detalhe: 'na Praça Manoel de Vasconcelos, no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-11',
 
   destaquesFitness: [
     'Mercado de academias acessível e em expansão, junto ao crescimento populacional.',
@@ -133,5 +133,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Sumaré', url: 'https://www.sumare.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-21',
+  atualizadoEm: '2026-12-11',
 };

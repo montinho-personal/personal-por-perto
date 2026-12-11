@@ -77,6 +77,7 @@ export const cidade: Cidade = {
   academiasProximas: [
     { nome: 'Smart Fit Shopping Itaguaçu', detalhe: 'na Rua Gerôncio Thives, em Barreiros' },
   ],
+  academiasVerificadasEm: '2026-12-11',
 
   destaquesFitness: [
     'Beira-Mar de São José: pista de 2,5 km, ciclovia e academia ao ar livre.',
