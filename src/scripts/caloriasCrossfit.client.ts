@@ -29,6 +29,7 @@ import {
   deKcal,
   deWod,
   formataKcal,
+  formataPeso,
   formataTempo,
   fraseContexto,
   kcalValida,
@@ -131,7 +132,7 @@ export function iniciarCalculadoraCrossfit(): void {
     if (modo === 'meta') {
       set('.cx-numero', formataTempo(res.minutosWod));
       set('.cx-unidade', 'de WOD');
-      set('.cx-frase', `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg, em WOD na intensidade medida no Cindy — sem contar aquecimento e técnica.`);
+      set('.cx-frase', `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg, em WOD na intensidade medida no Cindy — sem contar aquecimento e técnica.`);
     } else {
       set('.cx-numero', `≈ ${formataKcal(res.kcal)}`);
       set('.cx-unidade', 'kcal');

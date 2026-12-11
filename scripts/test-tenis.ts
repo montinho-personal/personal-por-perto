@@ -11,6 +11,7 @@
  * Uso: npm run test:tenis
  */
 import {
+  formataPeso,
   ESTUDO_PARTIDA,
   FONTE_COMPENDIO,
   FONTE_SELIGER,
@@ -133,6 +134,14 @@ console.log('\n[6] Frases e tabela\n');
   const t = tabelaPorPeso();
   ok(t.length === 7 && t.every((l) => l.simples > l.geral && l.geral > l.duplasMax && l.duplasMax > l.duplasMin), 'por peso: simples > geral > duplas (topo) > duplas (piso)');
   ok(modalidade('xyz').id === 'simples', 'modalidade desconhecida cai em simples');
+}
+
+/* ------------------------------------------------------------------ */
+console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
+{
+  const f = fraseContexto(70.5, deTempo(60, 70.5));
+  ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
 
 /* ------------------------------------------------------------------ */

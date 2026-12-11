@@ -23,6 +23,7 @@ import {
   deKcal,
   deTempo,
   formataKcal,
+  formataPeso,
   formataMet,
   formataTempo,
   fraseContexto,
@@ -133,7 +134,7 @@ export function iniciarCalculadoraVolei(): void {
     if (modo === 'meta') {
       set('.cv-numero', formataTempo(res.minutos));
       set('.cv-unidade', 'de jogo');
-      set('.cv-frase', `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${Math.round(pesoKg)} kg em ${m.naFrase}.`);
+      set('.cv-frase', `Para gastar aproximadamente ${formataKcal(res.kcal)} kcal com ${formataPeso(pesoKg)} kg em ${m.naFrase}.`);
     } else {
       set('.cv-numero', `≈ ${formataKcal(res.kcal)}`);
       set('.cv-unidade', 'kcal');

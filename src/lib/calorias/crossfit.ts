@@ -259,6 +259,10 @@ export function arredondaKcal(k: number): number {
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 11/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(min);
@@ -276,13 +280,13 @@ export const formataMet = (m: number): string =>
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   if (r.cenario === 'aula' && r.minutosFora > 0) {
     return (
-      `Para ${Math.round(pesoKg)} kg, uma aula de ${formataTempo(r.minutosAula)} com ` +
+      `Para ${formataPeso(pesoKg)} kg, uma aula de ${formataTempo(r.minutosAula)} com ` +
       `${formataTempo(r.minutosWod)} de WOD: aproximadamente ${formataKcal(r.kcal)} kcal. ` +
       `O WOD responde por ${formataKcal(r.kcalWod)} delas; o resto da aula entra como repouso.`
     );
   }
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ${formataTempo(r.minutosWod)} de WOD ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ${formataTempo(r.minutosWod)} de WOD ` +
     `na intensidade medida no Cindy é de aproximadamente ${formataKcal(r.kcal)} kcal.`
   );
 }

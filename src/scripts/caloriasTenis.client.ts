@@ -31,6 +31,7 @@ import {
   formataFaixaMet,
   formataFaixaTempo,
   formataKcal,
+  formataPeso,
   fraseContexto,
   kcalValida,
   minutosValidos,
@@ -146,7 +147,7 @@ export function iniciarCalculadoraTenis(): void {
       set('.ct-unidade', 'de quadra');
       set(
         '.ct-frase',
-        `Para gastar aproximadamente ${formataKcal(res.kcalMin)} kcal com ${Math.round(pesoKg)} kg em ` +
+        `Para gastar aproximadamente ${formataKcal(res.kcalMin)} kcal com ${formataPeso(pesoKg)} kg em ` +
           `${m.naFrase}, contando as pausas entre pontos.`,
       );
     } else {

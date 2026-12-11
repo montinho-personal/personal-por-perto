@@ -103,6 +103,9 @@ As de 30 a 35 são questionários, não contas: na passada 2 confere-se a lógic
 de pontuação (toda combinação de respostas leva a um resultado, e o resultado
 é o que as regras escritas dizem).
 
+
+**Correção em lote de 11/12/2026 (antes das auditorias):** o mesmo defeito de formatação achado em 9 calculadoras — peso 70,5 kg voltando como "71 kg" nas frases — foi corrigido de uma vez nas 5 que ainda faltavam auditar (tênis, vôlei, basquete, crossfit e pingue-pongue), com caso novo em cada `test:<ferramenta>`. É defeito, não revisão de conteúdo: nenhum número de página mudou e `atualizadoEm` não sobe. As auditorias dessas 5 seguem na fila normal.
+
 ## Auditadas
 
 | data | ferramenta | navegador e botões | contas (casos conferidos) | celular | corrigido | pendente |

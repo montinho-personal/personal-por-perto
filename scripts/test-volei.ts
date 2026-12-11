@@ -9,6 +9,7 @@
  * Uso: npm run test:volei
  */
 import {
+  formataPeso,
   FONTE_COMPENDIO,
   KCAL_MIN,
   MINUTOS_MAX,
@@ -101,3 +102,11 @@ if (falhas.length) {
   process.exit(1);
 }
 console.log('\n✓ Motor do vôlei: tudo certo.\n');
+
+/* ------------------------------------------------------------------ */
+console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
+{
+  const f = fraseContexto(70.5, deTempo(60, 70.5));
+  ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
+}

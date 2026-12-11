@@ -28,6 +28,7 @@ import {
   formataFaixaMet,
   formataFaixaTempo,
   formataKcal,
+  formataPeso,
   formataTempo,
   fraseContexto,
   kcalValida,
@@ -137,7 +138,7 @@ export function iniciarCalculadoraBasquete(): void {
     if (modo === 'meta') {
       set('.bq-numero', formataFaixaTempo(res.minutosMin, res.minutosMax));
       set('.bq-unidade', 'em quadra');
-      set('.bq-frase', `Para gastar aproximadamente ${formataKcal(res.kcalMin)} kcal com ${Math.round(pesoKg)} kg em ${m.naFrase}.`);
+      set('.bq-frase', `Para gastar aproximadamente ${formataKcal(res.kcalMin)} kcal com ${formataPeso(pesoKg)} kg em ${m.naFrase}.`);
     } else {
       set('.bq-numero', `≈ ${formataFaixaKcal(res.kcalMin, res.kcalMax)}`);
       set('.bq-unidade', 'kcal');

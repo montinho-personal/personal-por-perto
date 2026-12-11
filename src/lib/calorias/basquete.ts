@@ -277,6 +277,10 @@ export function arredondaKcal(k: number): number {
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 11/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(min);
@@ -315,7 +319,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
         ? ': a linha aparece com dois valores nas fontes, e a conta mostra os dois.'
         : '.';
   return (
-    `Para uma pessoa de ${Math.round(pesoKg)} kg, o gasto estimado de ${formataTempo(r.minutosMin)} de ` +
+    `Para uma pessoa de ${formataPeso(pesoKg)} kg, o gasto estimado de ${formataTempo(r.minutosMin)} de ` +
     `${m.naFrase} é de aproximadamente ${formataFaixaKcal(r.kcalMin, r.kcalMax)} kcal${final}`
   );
 }

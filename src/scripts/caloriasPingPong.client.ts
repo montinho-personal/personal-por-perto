@@ -27,6 +27,7 @@ import {
   formataFaixaMet,
   formataFaixaTempo,
   formataKcal,
+  formataPeso,
   formataTempo,
   fraseContexto,
   kcalValida,
@@ -136,7 +137,7 @@ export function iniciarCalculadoraPingPong(): void {
     if (modo === 'meta') {
       set('.pp-numero', formataFaixaTempo(res.minutosMin, res.minutosMax));
       set('.pp-unidade', 'na mesa');
-      set('.pp-frase', `Para gastar aproximadamente ${formataKcal(res.kcalMin)} kcal com ${Math.round(pesoKg)} kg em ${m.naFrase}.`);
+      set('.pp-frase', `Para gastar aproximadamente ${formataKcal(res.kcalMin)} kcal com ${formataPeso(pesoKg)} kg em ${m.naFrase}.`);
     } else {
       set('.pp-numero', `≈ ${formataFaixaKcal(res.kcalMin, res.kcalMax)}`);
       set('.pp-unidade', 'kcal');

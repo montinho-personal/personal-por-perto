@@ -8,6 +8,7 @@
  * Uso: npm run test:basquete
  */
 import {
+  formataPeso,
   ESTUDO_JOGO,
   FONTES,
   MODALIDADES,
@@ -104,5 +105,14 @@ ok(SEM_CONFERENCIA.length === 4, 'quatro coisas declaradas como fora');
 ok(FONTES.length === 3, 'três fontes');
 ok(NOTA_SEGURANCA.includes('médico ou fisioterapeuta'), 'segurança manda para médico ou fisioterapeuta');
 
+/* ------------------------------------------------------------------ */
+console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
+{
+  const f = fraseContexto(70.5, deTempo(60, 70.5));
+  ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
+}
+
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
 process.exit(falhas ? 1 : 0);
+
