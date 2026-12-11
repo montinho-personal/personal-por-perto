@@ -56,7 +56,14 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura esportiva de Nova Venécia mistura a rotina de academias e boxes no Centro com a vocação para atividades ao ar livre em meio às pedras e trilhas da região. Caminhada e corrida ganham espaço sobretudo nos horários mais frescos, quando o calor cede.',
   academias:
-    'A cidade reúne academias e estúdios que atendem também moradores dos municípios do entorno, complementados pelo treino domiciliar com personal trainer, opção valorizada nos dias mais quentes.',
+    'A cidade reúne academias e estúdios que atendem também moradores dos municípios do entorno. Pelo Wellhub e pelo TotalPass, com o mesmo endereço, estão a Spartan Sports, na Rua Amazonas, no Beira Rio; a Status Fitness, na Avenida Vitória, no Centro; o T-Moov, na Rua Alfa 2, no São Cristóvão; e o Iza Fitness Studio, na Avenida Belo Horizonte. A Smart Fit mais próxima fica em Linhares. O treino domiciliar com personal completa a oferta, opção valorizada nos dias mais quentes.',
+  academiasProximas: [
+    { nome: 'Spartan Sports', detalhe: 'na Rua Amazonas, no Beira Rio' },
+    { nome: 'Status Fitness', detalhe: 'na Avenida Vitória, no Centro' },
+    { nome: 'T-Moov Estúdio de Treinamento Integrado', detalhe: 'na Rua Alfa 2, no São Cristóvão' },
+    { nome: 'Iza Fitness Studio', detalhe: 'na Avenida Belo Horizonte' },
+  ],
+  academiasVerificadasEm: '2026-12-11',
 
   destaquesFitness: [
     'Pedra do Elefante e Pedra da Caveira como cenário para trilhas e atividade ao ar livre.',
@@ -84,5 +91,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Nova Venécia', url: 'https://www.novavenecia.es.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-16',
+  atualizadoEm: '2026-12-11',
 };

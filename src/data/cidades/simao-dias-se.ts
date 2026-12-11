@@ -66,6 +66,7 @@ export const cidade: Cidade = {
     'O corpo simão-diense se move primeiro no trabalho: lavoura de milho, lida com o gado, jornada em pé. Em cima disso vem o futebol amador, paixão do interior sergipano, a caminhada no centro ao entardecer e os meses de ensaio de quadrilha junina, que exigem fôlego de verdade e quase ninguém trata como treino — mas é.',
   academias:
     'A oferta formal é pequena e concentrada no centro, com musculação e funcional de custo acessível; fora da sede, o treino acontece em casa, ao ar livre ou a distância.',
+  academiasVerificadasEm: '2026-12-11',
 
   destaquesFitness: [
     'Público de trabalho físico pesado, em que o treino serve para organizar carga, não para somar cansaço.',
