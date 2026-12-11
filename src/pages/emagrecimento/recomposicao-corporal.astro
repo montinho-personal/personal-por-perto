@@ -41,7 +41,7 @@ const relacionados = [
 ];
 
 const path = '/emagrecimento/recomposicao-corporal';
-const atualizadoEm = '2026-10-15';
+const atualizadoEm = '2026-12-11';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Emagrecimento', url: '/emagrecimento/' },
@@ -68,6 +68,21 @@ const faqs = [
     pergunta: 'Quanto de proteína preciso comer para recompor o corpo?',
     resposta:
       'A recomposição depende de uma ingestão de proteína adequada para dar ao corpo o "material" de construção muscular enquanto a gordura diminui, mas não existe um número único que sirva para todo mundo. A quantidade certa varia com peso, composição corporal, nível de treino e rotina — por isso este texto não prescreve gramas. Definir isso é trabalho de um nutricionista.',
+  },
+  {
+    pergunta: 'Recomposição corporal funciona para mulheres?',
+    resposta:
+      'Funciona — os estudos de recomposição não são só com homens. Num estudo de 2018 com 17 mulheres jovens que já treinavam, oito semanas de musculação com proteína alta aumentaram a massa livre de gordura em 2,1 kg e reduziram a gordura em 1,1 kg, ao mesmo tempo; o grupo com proteína baixa ganhou só 0,6 kg de massa magra e não teve queda significativa de gordura. A quantidade de proteína de cada pessoa é com o nutricionista; o recado do estudo é que treino e proteína juntos permitem as duas mudanças.',
+  },
+  {
+    pergunta: 'Recomposição corporal funciona para quem é falso magro?',
+    resposta:
+      '"Falso magro" é o nome popular de quem tem peso normal, mas pouco músculo e gordura proporcionalmente alta. É um dos perfis em que a recomposição tende a funcionar bem, porque costuma ser alguém que ainda não treina força — e iniciantes estão entre os que mais respondem, segundo a revisão de Barakat e colegas (2020). Como o peso já é normal, o caminho costuma ser treino de força consistente com comida perto da manutenção, sem dieta agressiva, e a balança pode quase não mudar enquanto as medidas mudam.',
+  },
+  {
+    pergunta: 'Bioimpedância ou adipômetro: qual mede melhor a recomposição?',
+    resposta:
+      'Nenhum dos dois é perfeito, e o que mais importa é repetir sempre o mesmo método, nas mesmas condições, para comparar com você mesmo. A bioimpedância varia muito com a hidratação; o adipômetro depende da mão de quem mede. O que cada exame mede e como fazer do jeito certo está no guia de bioimpedância deste portal.',
   },
   {
     pergunta: 'Por que meu peso não muda se estou "recompondo"?',
@@ -134,7 +149,8 @@ const schema = [
       <p>
         Recomposição corporal é o processo em que o corpo perde
         gordura e ganha massa muscular ao mesmo tempo, em vez de fazer
-        uma coisa de cada vez. O senso comum de que isso seria
+        uma coisa de cada vez — em inglês, nos estudos, <em>body
+        recomposition</em>. O senso comum de que isso seria
         impossível vem da lógica energética: como construir tecido
         novo (músculo) exigiria energia sobrando, e queimar gordura
         exigiria energia faltando, os dois objetivos pareceriam se
@@ -310,6 +326,14 @@ const schema = [
           de que o músculo está respondendo.
         </li>
       </ul>
+      <p>
+        Se a dúvida é se a gordura está saindo mesmo sem a balança ajudar, os
+        sinais que aparecem antes do número estão no guia de <a
+        href="/emagrecimento/sinais-de-que-esta-emagrecendo/">sinais de que você
+        está emagrecendo</a>. E para medir a composição em si, o guia de <a
+        href="/emagrecimento/bioimpedancia/">bioimpedância</a> explica o que esse
+        exame mede bem e onde ele erra.
+      </p>
 
       <h2>Expectativa de tempo: uma conversa honesta</h2>
       <p>
@@ -361,6 +385,13 @@ const schema = [
         e a
         <a href={sbme.url} target="_blank" rel="noopener">{sbme.nome}</a>.
       </div>
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href="https://journals.lww.com/nsca-scj/fulltext/2020/10000/body_recomposition__can_trained_individuals_build.3.aspx" target="_blank" rel="noopener noreferrer">Barakat C, et al. Body recomposition: can trained individuals build muscle and lose fat at the same time? Strength and Conditioning Journal, 2020</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/29405780/" target="_blank" rel="noopener noreferrer">Campbell BI, Aguilar D, Conlin L, et al. Effects of high versus low protein intake on body composition and maximal strength in aspiring female physique athletes engaging in an 8-week resistance training program. International Journal of Sport Nutrition and Exercise Metabolism, 2018</a></li>
+        <li>Conferidas em 11/12/2026.</li>
+      </ul>
     </div>
 
     <VideoYouTube
@@ -390,6 +421,9 @@ const schema = [
 </Base>
 
 <style>
+  .fontes {
+    font-size: var(--step--1);
+  }
   .guide-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
