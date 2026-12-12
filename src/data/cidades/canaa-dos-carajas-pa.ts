@@ -152,5 +152,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Canaã dos Carajás — Parque Linear Zulmira Arrais da Silva', url: 'https://www.canaadoscarajas.pa.gov.br/novo/prefeitura-inaugura-parque-linear-novo-espaco-de-lazer-canaense/' },
     { nome: 'Prefeitura de Canaã dos Carajás — Corrida da Mulher 2026', url: 'https://www.canaadoscarajas.pa.gov.br/novo/corrida-da-mulher-reune-800-participantes-e-celebra-o-protagonismo-feminino-em-canaa-dos-carajas/' },
   ],
-  atualizadoEm: '2026-12-08',
+  atualizadoEm: '2026-12-12',
 };

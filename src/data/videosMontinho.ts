@@ -160,7 +160,7 @@ export const VIDEO_FIXO_POR_PAGINA: Record<string, VideoMontinho> = {
  *     Santana de Parnaíba, Aldeia da Serra.
  *   22/10/2026 — leva 1: as 10 cidades com mais impressões em 28 dias no GSC.
  *   26/10/2026 — leva 2: as 20 seguintes. 29/10/2026 — leva 3: mais 20. 01/11/2026 — leva 4: mais 20.
- *   19/11/2026 — leva 9: mais 20, já com vídeo do canal (vídeo duplo liberado pelo Renato). 22/11/2026 — leva 10: mais 20. 25/11/2026 — leva 11: mais 20. 03/12/2026 — leva 12: mais 20. 06/12/2026 — leva 13: mais 20. 09/12/2026 — leva 14: mais 20.
+ *   19/11/2026 — leva 9: mais 20, já com vídeo do canal (vídeo duplo liberado pelo Renato). 22/11/2026 — leva 10: mais 20. 25/11/2026 — leva 11: mais 20. 03/12/2026 — leva 12: mais 20. 06/12/2026 — leva 13: mais 20. 09/12/2026 — leva 14: mais 20. 12/12/2026 — leva 15: mais 20.
  */
 export const VIDEO_APP_ID = 'DPAQDPVffCg';
 export const CIDADES_COM_VIDEO_APP = new Set<string>([
@@ -239,6 +239,11 @@ export const CIDADES_COM_VIDEO_APP = new Set<string>([
   'teixeira-de-freitas-ba', 'ourinhos-sp', 'rio-do-sul-sc', 'trindade-go', 'altamira-pa',
   'veranopolis-rs', 'floriano-pi', 'jales-sp', 'pedro-ii-pi', 'piripiri-pi',
   'sao-simao-go', 'taboao-da-serra-sp', 'guanambi-ba', 'holambra-sp', 'icapui-ce',
+  // leva 15 — 12/12/2026: as 20 seguintes por impressões em 28 dias no GSC (leva 14 conferida no ar)
+  'francisco-beltrao-pr', 'santana-ap', 'jaru-ro', 'valparaiso-de-goias-go', 'iguatu-ce',
+  'valenca-ba', 'canaa-dos-carajas-pa', 'coxim-ms', 'arcoverde-pe', 'caico-rn',
+  'eldorado-do-sul-rs', 'garopaba-sc', 'mage-rj', 'pesqueira-pe', 'santa-cruz-do-rio-pardo-sp',
+  'sao-cristovao-se', 'sarzedo-mg', 'cambara-do-sul-rs', 'itajai-sc', 'luis-eduardo-magalhaes-ba',
 ]);
 
 /**

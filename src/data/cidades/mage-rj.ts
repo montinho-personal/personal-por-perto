@@ -96,5 +96,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Magé', url: 'https://mage.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM Magé', url: 'https://www.atlasbrasil.org.br/perfil/municipio/330250' },
   ],
-  atualizadoEm: '2026-11-16',
+  atualizadoEm: '2026-12-12',
 };
