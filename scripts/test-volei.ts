@@ -96,13 +96,6 @@ console.log('\n[4] Validação, frases e tabela\n');
   ok(t.length === 7 && t.every((l) => l.praia > l.competitivo && l.competitivo > l.recreativo), 'por peso: praia > competitivo > lazer');
 }
 
-if (falhas.length) {
-  console.log(`\n✗ ${falhas.length} falha(s):`);
-  falhas.forEach((f) => console.log('   - ' + f));
-  process.exit(1);
-}
-console.log('\n✓ Motor do vôlei: tudo certo.\n');
-
 /* ------------------------------------------------------------------ */
 console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
 {
@@ -110,3 +103,10 @@ console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
   ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
   ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
+
+if (falhas.length) {
+  console.log(`\n✗ ${falhas.length} falha(s):`);
+  falhas.forEach((f) => console.log('   - ' + f));
+  process.exit(1);
+}
+console.log('\n✓ Motor do vôlei: tudo certo.\n');

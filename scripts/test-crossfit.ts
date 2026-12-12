@@ -109,13 +109,6 @@ console.log('\n[5] Frases e tabelas\n');
   ok(tabelaPorPeso().every((l) => l.aula60 > l.wod20), 'a aula de 60 sempre passa o WOD de 20 sozinho');
 }
 
-if (falhas.length) {
-  console.log(`\n✗ ${falhas.length} falha(s):`);
-  falhas.forEach((f) => console.log('   - ' + f));
-  process.exit(1);
-}
-console.log('\n✓ Motor do crossfit: tudo certo.\n');
-
 /* ------------------------------------------------------------------ */
 console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
 {
@@ -123,3 +116,10 @@ console.log('\n[peso] Peso como foi digitado (correção de 11/12/2026)\n');
   ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
   ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
+
+if (falhas.length) {
+  console.log(`\n✗ ${falhas.length} falha(s):`);
+  falhas.forEach((f) => console.log('   - ' + f));
+  process.exit(1);
+}
+console.log('\n✓ Motor do crossfit: tudo certo.\n');
