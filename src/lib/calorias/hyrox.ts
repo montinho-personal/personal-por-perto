@@ -309,10 +309,14 @@ export const formataMet = (m: number): string =>
 
 export const formataPct = (p: number): string => `${Math.round(p)}%`;
 
+/** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 13/12/2026). */
+export const formataPeso = (kg: number): string =>
+  kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 /* Frases sem verbo concordando com o tempo. */
 export function fraseContexto(r: Resultado): string {
   return (
-    `Para uma pessoa de ${Math.round(r.pesoKg)} kg, prova em ${formataTempo(r.tempoFinal)} com pace de ` +
+    `Para uma pessoa de ${formataPeso(r.pesoKg)} kg, prova em ${formataTempo(r.tempoFinal)} com pace de ` +
     `${formataPace(r.pace)} por km: aproximadamente ${formataKcal(r.kcal)} kcal — ${formataKcal(r.kcalCorrida)} ` +
     `na corrida e ${formataKcal(r.kcalEstacoes)} nas estações.`
   );

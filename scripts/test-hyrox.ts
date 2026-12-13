@@ -9,6 +9,7 @@
  * Uso: npm run test:hyrox
  */
 import {
+  formataPeso,
   CENARIOS,
   CIRCUITO,
   ESQUI,
@@ -159,6 +160,14 @@ ok(tabelaCenarios(70).length === CENARIOS.length, 'três cenários, todos coeren
   const t = tabelaPorPeso();
   ok(t.every((l, i) => i === 0 || l.total > t[i - 1].total), 'por peso: cresce com o peso');
   ok(t.every((l) => perto(l.total, l.corrida + l.estacoes, 1e-9)), 'por peso: total = corrida + estações');
+}
+
+console.log('\n[peso] Peso como foi digitado (auditoria de 13/12/2026)\n');
+{
+  const r = deProva(90, 6, 70.5);
+  const f = 'kcal' in r ? fraseContexto(r) : '';
+  ok(f.includes('70,5 kg') && !f.includes('71 kg'), `70,5 kg aparece como digitado: ${f.slice(0, 50)}`);
+  ok(formataPeso(80) === '80', 'peso inteiro sem vírgula');
 }
 
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
