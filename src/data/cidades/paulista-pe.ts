@@ -72,8 +72,9 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Janga', detalhe: 'na Av. João Fonseca de Albuquerque, no Janga' },
-    { nome: 'Selfit Paulista', detalhe: 'no Paulista North Way Shopping, na PE-15' },
+    { nome: 'Selfit Northway', detalhe: 'na Rodovia PE-15, no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-13',
 
   destaquesFitness: [
     'Orla do Janga com calçadão e ciclofaixa — ideal para corrida e funcional outdoor.',
@@ -101,7 +102,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Paulista', url: 'https://www.paulista.pe.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-17',
+  atualizadoEm: '2026-12-13',
 
   capaArte: {
     src: '/capas-cidade/paulista-pe.webp',

@@ -1476,3 +1476,48 @@ Texto corrido sem menção às redes (nada a ajustar).
 Saldo da leva: 3 entradas → 2 mantidas (1 detalhe ajustado), 1 removida. 48 cidades seguem na fila.
 
 Parte A do dia: **Nova Venécia/ES** com 4 (Wellhub e TotalPass com o mesmo endereço, CEP 29830-000): Spartan Sports (R. Amazonas, Beira Rio), Status Fitness (Av. Vitória, Centro), T-Moov Estúdio de Treinamento Integrado (R. Alfa 2, São Cristóvão) e Iza Fitness Studio (Av. Belo Horizonte — bairro Centro no Wellhub e Filomena no TotalPass, entra sem bairro). Recusadas: Impactus Crosstraining (mesmo número, ruas e bairros diferentes nas duas fontes) e Binow Studio (só Wellhub). Smart Fit não tem unidade (a aberta mais próxima é a de Linhares, página oficial). **Simão Dias/SE**: nenhuma academia passou — as 4 do Wellhub na busca da cidade ficam em Paripiranga/BA, e nenhuma das 227 de SE no TotalPass é de Simão Dias; a cidade fica sem lista (`academiasVerificadasEm` registrado, página sem mudança visível). Smart Fit aberta mais próxima: CentroSul Lagarto.
+
+### 13/12/2026 — leva 64 (rotina, Parte B: Paulista/PE e Parnamirim/RN)
+
+**Paulista/PE**: a página mudou. **2 mantidas** (1 com nome e detalhe corrigidos).
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Janga, "na Av. João Fonseca de Albuquerque, no Janga" | **mantida**. A página oficial dá Av. João Fonseca de Albuquerque, 1949, Janga, Paulista/PE, e a unidade está aberta. | smartfit.com.br/academias/paulista-pe (unidade `janga`) |
+| Selfit Paulista, "no Paulista North Way Shopping, na PE-15" | **mantida, com o nome corrigido para "Selfit Northway"**. "Selfit Paulista" era ambíguo, porque a rede também tem a unidade Paulista Centro. O detalhe ficou "na Rodovia PE-15, no Centro": a página oficial dá Rodovia PE-15, km 16,5, Centro, e não cita shopping. | selfitacademias.com.br/academias/pernambuco/paulista/northway |
+
+Não há menção às redes em texto corrido.
+
+**Parnamirim/RN**: a página mudou. **4 mantidas** (3 detalhes corrigidos, 1 nome corrigido).
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Parnamirim Centro, "na Av. Brigadeiro Everaldo Breves" | **mantida**. Av. Brigadeiro Everaldo Breves, 780, Centro, aberta. | smartfit.com.br/academias/parnamirim (`parnamirim-centro`) |
+| Smart Fit Av. Ayrton Senna, "na Av. Ayrton Senna" | **mantida**, com o bairro acrescentado. Av. Ayrton Senna, 3700, Nova Parnamirim, aberta. | idem (`av-ayrton-senna`) |
+| Smart Fit Cidade Atacadão Parnamirim, "junto ao Atacadão" | **mantida, detalhe corrigido**. "Atacadão" é outra rede, e a fonte só sustenta o endereço: Av. Doutor Mário Negócio, 601, Vale do Sol, aberta. | idem (`cidade-atacadao-parnamirim`) |
+| Selfit Parnamirim, "na Nova Parnamirim" | **mantida, com o nome corrigido para "Selfit Nova Parnamirim"**. A rede tem três unidades nesse bairro (Nova Parnamirim, Nova Parnamirim II e Abel Cabral) e mais a Coophab. Ficou a unidade que leva o nome do bairro: R. Anibal Brandão, 334. | selfitacademias.com.br/academias/rio-grande-do-norte/parnamirim/nova-parnamirim (sitemap oficial) |
+
+Não há menção às redes em texto corrido.
+
+Saldo da leva: 6 entradas, todas mantidas. 4 foram corrigidas (2 nomes ambíguos e 2 detalhes) e nenhuma foi removida. 46 cidades seguem na fila.
+
+Parte A do dia:
+
+- **Torres/RS**, com 3. O critério foi o mesmo endereço no Wellhub e no TotalPass, com CEP 95560-000:
+  - CrossFit Torres: R. Amazonas, 320.
+  - Red Lion Cross Training: R. Joaquim Pôrto, 982.
+  - Prime Fit Torres: Av. José Bonifácio, Centro. O número é 741 no Wellhub e 793 no TotalPass, então entra sem número.
+- Recusadas em Torres:
+  - Academia Kona: ruas diferentes nas duas fontes (Egídio Michaelsen × Kalil Sehbe).
+  - Panobianco Torres: só aparece no Wellhub, e o site da rede não abriu a página da unidade (404).
+  - Sublime Fitness: só aparece no TotalPass.
+  - Kirra, Yep, Topfitness, Evolution e Saúde e Movimento: só aparecem no Wellhub.
+  - A Smart Fit não tem unidade na cidade; as mais próximas abertas ficam em Novo Hamburgo e Gravataí.
+- **Currais Novos/RN**, com 3. O critério foi o mesmo endereço no Wellhub e no TotalPass, com CEP 59380-000:
+  - Noova Store Fitness: R. José Carlos Ferreira, 230, Manoel Salustino.
+  - Cross Experience: R. Abílio Chacon, 349, JK.
+  - Academia Top Gym: Av. Dr. Sílvio Bezerra de Melo. O número é 460 no Wellhub e 461 no TotalPass, então entra sem número.
+- Recusadas em Currais Novos:
+  - EmesFit: endereços diferentes (Av. Sílvio Bezerra de Melo, 190 × R. Tomaz Silveira, 52).
+  - FORTFIT: só aparece no Wellhub.
+  - A Smart Fit não tem unidade na cidade.

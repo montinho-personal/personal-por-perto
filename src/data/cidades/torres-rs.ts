@@ -69,6 +69,12 @@ export const cidade: Cidade = {
     'A cultura esportiva é fortemente ligada à praia e à sazonalidade do verão: corrida e caminhada na orla, ciclismo no calçadão, beach tennis, vôlei de praia e futevôlei. As falésias e trilhas do Parque da Guarita ampliam as opções ao ar livre, e o Festival Internacional de Balonismo reforça a vocação da cidade para atividades a céu aberto.',
   academias:
     'A cidade conta com academias e estúdios voltados a moradores fixos e veranistas, com oferta que se intensifica na temporada. Para quem prefere o ar livre, a orla da Praia Grande e as trilhas das falésias são o complemento natural ao treino de musculação e funcional.',
+  academiasProximas: [
+    { nome: 'Prime Fit Torres', detalhe: 'na Av. José Bonifácio, no Centro' },
+    { nome: 'CrossFit Torres', detalhe: 'na Rua Amazonas' },
+    { nome: 'Red Lion Cross Training', detalhe: 'na Rua Joaquim Pôrto' },
+  ],
+  academiasVerificadasEm: '2026-12-13',
 
   destaquesFitness: [
     'Único trecho de falésias do litoral gaúcho, no Parque Estadual da Guarita, com trilhas e mirantes.',
@@ -96,5 +102,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Torres', url: 'https://torres.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-24',
+  atualizadoEm: '2026-12-13',
 };

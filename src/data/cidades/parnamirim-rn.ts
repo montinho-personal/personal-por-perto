@@ -71,10 +71,11 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Parnamirim Centro', detalhe: 'na Av. Brigadeiro Everaldo Breves' },
-    { nome: 'Smart Fit Av. Ayrton Senna', detalhe: 'na Av. Ayrton Senna' },
-    { nome: 'Smart Fit Cidade Atacadão Parnamirim', detalhe: 'junto ao Atacadão' },
-    { nome: 'Selfit Parnamirim', detalhe: 'na Nova Parnamirim' },
+    { nome: 'Smart Fit Av. Ayrton Senna', detalhe: 'na Av. Ayrton Senna, em Nova Parnamirim' },
+    { nome: 'Smart Fit Cidade Atacadão Parnamirim', detalhe: 'na Av. Doutor Mário Negócio, no Vale do Sol' },
+    { nome: 'Selfit Nova Parnamirim', detalhe: 'na Rua Anibal Brandão, em Nova Parnamirim' },
   ],
+  academiasVerificadasEm: '2026-12-13',
 
   destaquesFitness: [
     'Orlas de Pirangi e Cotovelo como academias a céu aberto.',
@@ -126,5 +127,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Parnamirim', url: 'https://www.parnamirim.rn.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-23',
+  atualizadoEm: '2026-12-13',
 };

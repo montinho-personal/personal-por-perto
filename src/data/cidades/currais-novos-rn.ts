@@ -79,6 +79,12 @@ export const cidade: Cidade = {
     'A cultura esportiva de Currais Novos é fortemente marcada pelo ecoturismo e pelos esportes de aventura — trilha, escalada e rapel em pontos como o Pico do Totoró e os Cânions dos Apertados —, somados a uma cena de corrida e caminhada que cresce com eventos como o Circuito Mandacaru e o Pé na Trilha. O futebol amador e o ciclismo também têm público, e as festas tradicionais da "Capital do Doce" reúnem a comunidade ao longo do ano.',
   academias:
     'A rede de academias de musculação e estúdios de funcional da cidade, somada ao acesso fácil às serras, açudes e geossítios do entorno, dá boa cobertura a quem treina, atendendo também a moradores de municípios próximos que buscam estrutura na cidade-polo.',
+  academiasProximas: [
+    { nome: 'Academia Top Gym', detalhe: 'na Av. Dr. Sílvio Bezerra de Melo' },
+    { nome: 'Noova Store Fitness', detalhe: 'na Rua José Carlos Ferreira, no Manoel Salustino' },
+    { nome: 'Cross Experience Currais Novos', detalhe: 'na Rua Abílio Chacon, no bairro JK' },
+  ],
+  academiasVerificadasEm: '2026-12-13',
 
   destaquesFitness: [
     'Pico do Totoró e Cânions dos Apertados: esportes de aventura e trilha em meio à Caatinga do Seridó.',
@@ -106,5 +112,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Currais Novos', url: 'https://curraisnovos.rn.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-13',
 };
