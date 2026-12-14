@@ -1521,3 +1521,37 @@ Parte A do dia:
   - EmesFit: endereços diferentes (Av. Sílvio Bezerra de Melo, 190 × R. Tomaz Silveira, 52).
   - FORTFIT: só aparece no Wellhub.
   - A Smart Fit não tem unidade na cidade.
+
+### 14/12/2026 — leva 65 (rotina, Parte B: Olinda e Suzano)
+
+**Olinda/PE**: a página mudou. **3 mantidas**: 1 com nome corrigido e 2 com detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Patteo Olinda Shopping, "na Rua Carmelita Muniz de Araújo, em Casa Caiada" | **mantida**. O detalhe ganha o nome completo da rua: Rua Carmelita Soares Muniz de Araújo, 225, Casa Caiada. A unidade está aberta. | smartfit.com.br/academias/olinda (`patteo-olinda-shopping`) |
+| Smart Fit Mix Mateus Peixinhos | **mantida com o nome corrigido para "Smart Fit Novo Atacarejo Peixinhos"**, que é o nome oficial da unidade. O endereço é o mesmo: Av. Presidente Kennedy, 3092, Santa Tereza. A unidade está aberta. | idem (`novo-atacarejo-peixinhos`) |
+| Selfit Casa Caiada, "na Av. Carlos de Lima Cavalcante" | **mantida**. O detalhe passa a usar a grafia oficial, Av. Gov. Carlos de Lima Cavalcante. | selfitacademias.com.br/academias/pernambuco/olinda/casa-caiada (sitemap oficial) |
+
+O texto corrido da página não menciona as redes.
+
+**Suzano/SP**: a página mudou. **3 mantidas**, 1 com detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades no Suzano Shopping e no Docelar Supermercado" | **mantida**. A unidade `suzano` fica na R. Sete de Setembro, 555, e a página oficial a descreve como "Suzano Shopping / Em frente ao Poupatempo". A unidade `suzano-docelar-supermercado` fica na Av. Jaguari, 72. As duas estão abertas. | smartfit.com.br/academias/suzano-sp |
+| Bluefit Suzano Centro, "na Rua José Correia Gonçalves, Vila São Jorge" | **mantida**. Endereço oficial: R. José Correia Gonçalves, 57, Vila São Jorge, CEP 08675-130. | bluefit.com.br/unidade/suzano-centro |
+| Skyfit Suzano, "unidade da rede de baixo custo na cidade" | **mantida, com o detalhe corrigido para "na Av. Francisco Marengo"**. O trecho "de baixo custo" saiu porque nenhuma fonte o sustenta. Três fontes dão o mesmo número, 1925, e o mesmo CEP, 08696-665: a página oficial da rede (lida pelo resumo da busca, porque o site não abre aqui), o Wellhub e o TotalPass. O bairro diverge entre elas (Jardim Revista ou Dona Benta), por isso entra sem bairro. | skyfitacademia.com/unidade/suzano-sp; Wellhub; TotalPass |
+
+O texto corrido fala em "unidades de rede de baixo custo no Centro e no Suzano Shopping". A frase é genérica, foi revista em 09/12 e não contradiz a lista, então ficou como estava.
+
+Saldo da leva: 6 entradas, todas mantidas, sendo 1 com nome corrigido e 3 com detalhe corrigido. 44 cidades seguem na fila.
+
+Parte A do dia:
+
+- **Paranaíba/MS** ficou com 4 academias. Todas aparecem no Wellhub e no TotalPass com a mesma rua, CEP 79500-000:
+  - Academia Boa Forma, na R. Comendador Garcia, 115, Centro. É a única com o número igual nas duas fontes.
+  - Academia Corpo Livre, na R. Ana Gomes. As fontes dão 1260 e 1270 e bairros diferentes, então entra só a rua.
+  - VitaCore, na Av. Major Francisco Faustino Dias, 440. O bairro diverge (Jardim América ou Centro), então entra só a rua.
+  - Body Culture, na Av. Coronel Augusto Correia da Costa. O bairro diverge entre as fontes.
+- **Recusada em Paranaíba:** Life Gym, que aparece só no Wellhub (listada duas vezes). Box Hangar 67, CT Xucrute, CTS Paranaíba e OM Studio Yoga também têm só uma fonte. A Smart Fit não tem unidade na cidade.
+- **Bonito/MS** ficou sem lista. A Macro Fit do Wellhub e a MacroFit do TotalPass ficam em **Bonito/BA**, uma armadilha de UF. O Estúdio de Lutas Dragon Fight tem só o TotalPass. A Smart Fit aberta mais próxima fica em Campo Grande. A data de verificação foi registrada, e a página não tem mudança visível.

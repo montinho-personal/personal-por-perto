@@ -67,8 +67,9 @@ export const cidade: Cidade = {
   academiasProximas: [
     { nome: 'Smart Fit', detalhe: 'unidades no Suzano Shopping e no Docelar Supermercado' },
     { nome: 'Bluefit Suzano Centro', detalhe: 'na Rua José Correia Gonçalves, Vila São Jorge' },
-    { nome: 'Skyfit Suzano', detalhe: 'unidade da rede de baixo custo na cidade' },
+    { nome: 'Skyfit Suzano', detalhe: 'na Av. Francisco Marengo' },
   ],
+  academiasVerificadasEm: '2026-12-14',
 
   destaquesFitness: [
     'Parque Max Feffer como principal polo de caminhada e corrida ao ar livre.',
@@ -121,5 +122,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Suzano', url: 'https://suzano.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-14',
 };

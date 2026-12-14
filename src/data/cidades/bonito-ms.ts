@@ -69,6 +69,7 @@ export const cidade: Cidade = {
     'A cultura esportiva de Bonito é indissociável da natureza: trilha, corrida de aventura, flutuação e atividades ao ar livre fazem parte da rotina de moradores e visitantes, reforçadas por um calendário de turismo esportivo em crescimento.',
   academias:
     'A oferta reúne academias de bairro e estúdios de funcional voltados ao público local e a profissionais do turismo, complementada pelo treino ao ar livre nos balneários e trilhas.',
+  academiasVerificadasEm: '2026-12-14',
 
   destaquesFitness: [
     'Capital brasileira do ecoturismo, com trilhas e natureza preservada para treino ao ar livre.',

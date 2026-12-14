@@ -64,6 +64,13 @@ export const cidade: Cidade = {
     'A cultura esportiva de Paranaíba combina o futebol e as atividades de lazer no Balneário Municipal com uma procura crescente por corrida de rua e treino funcional, impulsionada pelo público jovem dos campi da UEMS e da UFMS.',
   academias:
     'A oferta reúne academias de bairro e estúdios de treino funcional e musculação, distribuídos pelo Centro e pelos bairros residenciais, atendendo também a demanda universitária.',
+  academiasProximas: [
+    { nome: 'Academia Boa Forma', detalhe: 'na Rua Comendador Garcia, no Centro' },
+    { nome: 'Academia Corpo Livre', detalhe: 'na Rua Ana Gomes' },
+    { nome: 'VitaCore', detalhe: 'na Av. Major Francisco Faustino Dias' },
+    { nome: 'Body Culture', detalhe: 'na Av. Coronel Augusto Correia da Costa' },
+  ],
+  academiasVerificadasEm: '2026-12-14',
 
   destaquesFitness: [
     'Polo do Bolsão sul-mato-grossense, com economia de pecuária e grãos e público regional.',
@@ -91,5 +98,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Paranaíba', url: 'https://www.paranaiba.ms.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-17',
+  atualizadoEm: '2026-12-14',
 };
