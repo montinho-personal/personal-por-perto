@@ -234,7 +234,15 @@ export function tempoPeloPace(paceS: number | null, estacoesS: number | null, co
     return { ok: false, motivo: 'pace', mensagem: 'Informe um pace entre 2:30 e 15:00 por km.' };
   if (!estacoesValidas(estacoesS))
     return { ok: false, motivo: 'estacoes', mensagem: 'Informe o tempo das estações entre 8 minutos e 2 horas.' };
-  return montaPlano(paceS * KM_CORRIDA + estacoesS, estacoesS, comQueda);
+  const tempoFinal = paceS * KM_CORRIDA + estacoesS;
+  // Mesmo piso do modo meta: abaixo de 45 min, a conta não ganha número.
+  if (!metaValida(tempoFinal))
+    return {
+      ok: false,
+      motivo: 'meta',
+      mensagem: 'Com esse pace e essas estações, a prova fecharia fora da faixa de 45 minutos a 4 horas que a calculadora cobre. Confira o pace e as estações.',
+    };
+  return montaPlano(tempoFinal, estacoesS, comQueda);
 }
 
 /* ───────────────────────── Leitura ───────────────────────── */

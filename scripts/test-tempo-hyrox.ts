@@ -108,6 +108,12 @@ console.log('\nO que não fecha não ganha número');
   const e = tempoPeloPace(100, 30 * 60);
   ok(!e.ok && e.motivo === 'pace', 'pace abaixo de 2:30: recusado');
   ok(!paceParaMeta(null, 1800).ok && !tempoPeloPace(NaN, 1800).ok, 'vazio e NaN recusados');
+  // Auditoria 14/12/2026: no modo pace, 3:00/km com as estações da proporção fechava em 41 min,
+  // abaixo do piso de 45 min que o modo meta recusa.
+  const f = tempoPeloPace(180, estacoesPeloPace(180));
+  ok(!f.ok && f.motivo === 'meta', 'pace 3:00 pela proporção (41 min): recusado como no modo meta');
+  ok(tempoPeloPace(270, estacoesPeloPace(270)).ok, 'pace 4:30 pela proporção (1 h): aceito');
+  ok(paceParaMeta(80 * 60, 33 * 60).ok && formataPace(plano(paceParaMeta(80 * 60, 33 * 60)).pace) === '5:53', 'meio segundo arredonda para cima (5:52,5 → 5:53), como na tabela');
 }
 
 console.log('\nTexto e analytics');
