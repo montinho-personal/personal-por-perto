@@ -74,6 +74,7 @@ export const cidade: Cidade = {
     { nome: 'Smart Fit Juazeiro do Norte', detalhe: 'na Av. Padre Cícero, no Triângulo' },
     { nome: 'Selfit Juazeiro do Norte', detalhe: 'também na Av. Padre Cícero, no Antônio Vieira' },
   ],
+  academiasVerificadasEm: '2026-12-15',
 
   destaquesFitness: [
     'Colina do Horto como desafio natural de subida e trekking.',

@@ -55,6 +55,7 @@ export const cidade: Cidade = {
     'O futebol amador é o centro da vida esportiva local, com destaque para o Itapaci Esporte Clube, e o convívio em clubes sociais como a AABB de Itapaci, que reúne piscinas e espaço de lazer para famílias. A caminhada informal pelas ruas do Setor Central completa a rotina de quem busca atividade física fora de academia.',
   academias:
     'A oferta de estruturas de treino é pequena, formada por academias de musculação e treino funcional de porte familiar no Setor Central, compatível com um município de pouco mais de vinte mil habitantes.',
+  academiasVerificadasEm: '2026-12-15',
 
   destaquesFitness: [
     'Origem no povoado de Água Fria (1935), depois Floresta, até virar Itapaci — "pedra bonita" em tupi — em 1939.',

@@ -64,6 +64,7 @@ export const cidade: Cidade = {
     'A cultura esportiva combina o uso da orla do rio Tocantins e das praças para caminhada e corrida, a tradição do futebol e a movimentação ligada ao campus universitário, com provas de rua marcando o calendário em datas comemorativas.',
   academias:
     'A oferta é formada principalmente por academias locais de musculação e treino funcional, distribuídas pelos setores centrais e residenciais, com porte compatível com uma cidade pequena do interior do Norte.',
+  academiasVerificadasEm: '2026-12-15',
 
   destaquesFitness: [
     'Cidade às margens do rio Tocantins, com orla usada para caminhada e corrida ao ar livre.',

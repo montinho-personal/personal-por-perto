@@ -1555,3 +1555,33 @@ Parte A do dia:
   - Body Culture, na Av. Coronel Augusto Correia da Costa. O bairro diverge entre as fontes.
 - **Recusada em Paranaíba:** Life Gym, que aparece só no Wellhub (listada duas vezes). Box Hangar 67, CT Xucrute, CTS Paranaíba e OM Studio Yoga também têm só uma fonte. A Smart Fit não tem unidade na cidade.
 - **Bonito/MS** ficou sem lista. A Macro Fit do Wellhub e a MacroFit do TotalPass ficam em **Bonito/BA**, uma armadilha de UF. O Estúdio de Lutas Dragon Fight tem só o TotalPass. A Smart Fit aberta mais próxima fica em Campo Grande. A data de verificação foi registrada, e a página não tem mudança visível.
+
+### 15/12/2026 — leva 66 (rotina, Parte B: Juazeiro do Norte e Caruaru)
+
+**Juazeiro do Norte/CE**: as 2 entradas se confirmaram. A página não teve mudança visível e `atualizadoEm` foi mantido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Juazeiro do Norte, "na Av. Padre Cícero, no Triângulo" | **mantida**: Av. Padre Cícero, 2241, Triângulo, CE; unidade aberta | smartfit.com.br/academias/juazeiro-do-norte-ce |
+| Selfit Juazeiro do Norte, "também na Av. Padre Cícero, no Antônio Vieira" | **mantida**: Av. Padre Cícero, 2470, Antônio Vieira, CEP 63022-010 | selfitacademias.com.br/academias/ceara/juazeiro-do-norte/juazeiro-do-norte |
+
+**Caruaru/PE**: a página mudou. As 5 entradas foram mantidas: 1 com nome corrigido e 3 com detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Caruaru, "na Rua Adjar da Silva Casé, em Indianópolis" | **mantida**; unidade aberta | smartfit.com.br/academias/caruaru-pe |
+| Smart Fit Shopping Difusora, "unidade da rede dentro do shopping" | **mantida**, com o detalhe trocado pelo endereço oficial: R. Padre Antônio Tomaz, 444, Maurício de Nassau; unidade aberta | idem |
+| Selfit Maurício de Nassau, "na Av. Oswaldo Cruz" | **mantida**, com o nome corrigido para **"Selfit Caruaru"**, que é o nome oficial da unidade. Endereço: Av. Oswaldo Cruz, 217, Empresarial Maurício de Nassau Trade Center, CEP 55012-040 | selfitacademias.com.br/academias/pernambuco/caruaru/selfit-caruaru |
+| Selfit Indianópolis, "na Av. José Rodrigues de Jesus" | **mantida**: nº 120, Indianópolis | selfitacademias.com.br/academias/pernambuco/caruaru/indianopolis |
+| Skyfit Caruaru, "unidade da rede na cidade" | **mantida**, com o detalhe trocado pelo endereço: Av. Leão Dourado, 2599, Caiuca, CEP 55036-000, igual no Wellhub e no TotalPass | Wellhub; TotalPass |
+
+O texto corrido fala em "grandes redes (Smart Fit, Skyfit)", e as duas estão confirmadas. A frase não contradiz a lista e ficou como estava.
+
+Saldo da leva: 7 entradas, todas mantidas, com 1 nome e 3 detalhes corrigidos e nenhuma removida. 42 cidades seguem na fila.
+
+Parte A do dia: **Tocantinópolis/TO** e **Itapaci/GO** ficaram sem lista.
+
+- **Tocantinópolis/TO:** o Wellhub não tem nenhuma academia na cidade, e o TotalPass não trouxe nenhuma unidade de lá. O site da prefeitura só fala de um projeto de zumba, que não é academia. A Smart Fit aberta mais próxima fica em Imperatriz/MA.
+- **Itapaci/GO:** o Wellhub lista ClubFitness Academia, CouthFit Itapaci e Furia Academia, mas o TotalPass não tem nenhuma unidade na cidade. Com uma fonte só, ninguém entrou.
+
+Nas duas, a data de verificação foi registrada e a página não teve mudança visível.

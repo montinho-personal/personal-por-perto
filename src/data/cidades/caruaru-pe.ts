@@ -72,11 +72,12 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Caruaru', detalhe: 'na Rua Adjar da Silva Casé, em Indianópolis' },
-    { nome: 'Smart Fit Shopping Difusora', detalhe: 'unidade da rede dentro do shopping' },
-    { nome: 'Selfit Maurício de Nassau', detalhe: 'na Av. Oswaldo Cruz' },
+    { nome: 'Smart Fit Shopping Difusora', detalhe: 'na Rua Padre Antônio Tomaz, no Maurício de Nassau' },
+    { nome: 'Selfit Caruaru', detalhe: 'na Av. Oswaldo Cruz, no Empresarial Maurício de Nassau Trade Center' },
     { nome: 'Selfit Indianópolis', detalhe: 'na Av. José Rodrigues de Jesus' },
-    { nome: 'Skyfit Caruaru', detalhe: 'unidade da rede na cidade' },
+    { nome: 'Skyfit Caruaru', detalhe: 'na Av. Leão Dourado, no Caiuca' },
   ],
+  academiasVerificadasEm: '2026-12-15',
 
   destaquesFitness: [
     'Via Parque (cerca de 7 km): principal infraestrutura de treino ao ar livre da cidade.',
@@ -104,7 +105,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Caruaru', url: 'https://www.caruaru.pe.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-21',
+  atualizadoEm: '2026-12-15',
   capaArte: {
     src: '/capas-cidade/caruaru-pe.webp',
     w: 1200,
