@@ -93,12 +93,15 @@ export const cidade: Cidade = {
   conclusao:
     'Capital do Mármore e Granito e polo do sul capixaba, Cachoeiro de Itapemirim tem orla movimentada e o Parque do Itabira. Um personal trainer ajuda a aproveitar a Beira-Rio com método, ajustando horários e hidratação ao calor da região.',
 
-  vizinhas: ['vitoria-es', 'vila-velha-es', 'cariacica-es'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['castelo-es', 'itapemirim-es', 'marataizes-es'],
 
   fontes: [
     { nome: 'IBGE Cidades — Cachoeiro de Itapemirim', url: 'https://cidades.ibge.gov.br/brasil/es/cachoeiro-de-itapemirim/panorama' },
     { nome: 'Prefeitura de Cachoeiro de Itapemirim', url: 'https://www.cachoeiro.es.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-10',
+  atualizadoEm: '2026-12-15',
 };
