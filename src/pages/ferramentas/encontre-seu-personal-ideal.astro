@@ -24,7 +24,7 @@ import { rotas } from '../../lib/links';
 import { regiaoPresencial } from '../../data/atendimentoPresencial';
 
 const path = '/ferramentas/encontre-seu-personal-ideal';
-const atualizadoEm = '2026-08-27';
+const atualizadoEm = '2026-12-15';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -231,24 +231,24 @@ const schema = [
       <h2 id="metodologia">Como calculamos seu resultado</h2>
       <p>
         A ferramenta não sorteia respostas nem usa inteligência artificial para
-        inventar texto. Ela cruza nove fatores com pesos definidos por nós — e o
-        resultado mostra, em "Entenda minha recomendação", quais das suas
-        respostas mais pesaram no cálculo:
+        inventar texto. Ela faz nove perguntas; sete delas somam pontos, com pesos
+        definidos por nós — e o resultado mostra, em "Entenda minha recomendação",
+        quais das suas respostas mais pesaram no cálculo:
       </p>
       <ul class="check-list">
-        <li><strong>Objetivo</strong> — para onde você quer ir.</li>
+        <li><strong>Objetivo</strong> — para onde você quer ir. Não pesa na escolha do formato; muda as orientações e as leituras indicadas no resultado.</li>
         <li><strong>Experiência</strong> — o quanto você já executa sozinho com segurança.</li>
         <li><strong>Disponibilidade real</strong> — dias que você sustenta em uma semana comum.</li>
         <li><strong>Tempo por sessão</strong> — o que cabe de fato em cada treino.</li>
         <li><strong>Local de treino</strong> — o equipamento disponível muda a prescrição.</li>
-        <li><strong>Maior dificuldade</strong> — o fator de maior peso, porque é o seu gargalo real.</li>
-        <li><strong>O que você espera do profissional</strong> — presença, planejamento, correção ou cobrança.</li>
-        <li><strong>Limitações a considerar</strong> — sem perguntar qual: a resposta só ajusta a orientação e reforça a ressalva profissional.</li>
-        <li><strong>Localização</strong> — determina se o presencial é viável de verdade.</li>
+        <li><strong>Maior dificuldade</strong> — um dos dois fatores de maior peso, porque é o seu gargalo real.</li>
+        <li><strong>O que você espera do profissional</strong> — o outro fator de maior peso (até duas respostas): presença, planejamento, correção ou cobrança.</li>
+        <li><strong>Limitações a considerar</strong> — sem perguntar qual: um "sim" soma um pouco para a supervisão de execução e acrescenta a ressalva de procurar médico ou fisioterapeuta.</li>
+        <li><strong>Localização</strong> — não pesa na escolha do formato; diz se o atendimento presencial do Montinho chega à sua cidade.</li>
       </ul>
       <p>
-        Cada resposta soma pontos para dois lados: demanda por presença e
-        demanda por planejamento. Quando um lado predomina com folga, a
+        As respostas que pontuam somam para um lado, ou para os dois: demanda
+        por presença e demanda por planejamento. Quando um lado predomina com folga, a
         recomendação é presencial ou online. Quando os dois pontuam alto, ou
         quando ficam próximos, o resultado é híbrido — porque seria desonesto
         forçar uma escolha binária em quem tem demanda dupla.
@@ -805,6 +805,7 @@ const schema = [
       text-decoration: underline;
       cursor: pointer;
       padding: 0.4rem 0;
+      min-height: 44px;
     }
     .pm-aviso {
       margin-top: var(--sp-5);

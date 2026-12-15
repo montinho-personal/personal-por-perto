@@ -361,6 +361,28 @@ assert(
 const l = resultados[10].res;
 assert(l.plano.length === 3 && l.influencias.length === 3, 'Persona L: resultado incompleto na contradição');
 
+// 14. Auditoria 15/12/2026 — fronteira da margem. Margem exatamente 1,5 com um
+// lado abaixo de 4,5 não é híbrido (a regra é "margem < 1,5"): P 4,5 × O 3.
+{
+  const fr = personalMatchEngine({
+    objetivo: 'emagrecer', experiencia: 'algumTempo', dias: '3', tempo: '45a60', local: 'academia',
+    dificuldade: 'recomecando', espera: ['execucao'], limitacao: 'nao',
+  } as MatchRespostas);
+  assert(fr.modelo === 'presencial', `Margem 1,5 com O < 4,5 deveria dar presencial, deu ${fr.modelo}`);
+  // Os dois lados ≥ 4,5 viram híbrido mesmo com margem 1,5 (P 6 × O 7,5).
+  const hb = personalMatchEngine({
+    objetivo: 'emagrecer', experiencia: 'algumTempo', dias: '4', tempo: '60a90', local: 'academia',
+    dificuldade: 'progressao', espera: ['presenca', 'montarTreino'], limitacao: 'sim',
+  } as MatchRespostas);
+  assert(hb.modelo === 'hibrido', `P 6 × O 7,5 deveria dar híbrido, deu ${hb.modelo}`);
+  // Objetivo não pesa no formato.
+  const obj = (objetivo: string) => personalMatchEngine({
+    objetivo, experiencia: 'nunca', dias: '3', tempo: '45a60', local: 'academia',
+    dificuldade: 'naoSeiSeCerto', espera: ['presenca'], limitacao: 'nao',
+  } as MatchRespostas).modelo;
+  assert(obj('emagrecer') === obj('massa') && obj('massa') === obj('desempenho'), 'O objetivo não deveria mudar o formato');
+}
+
 console.log('\n' + '='.repeat(72));
 console.log(`Arquétipos distintos nas ${resultados.length} personas: ${perfisDistintos.size}`);
 console.log(
