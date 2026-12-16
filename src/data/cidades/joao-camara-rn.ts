@@ -67,8 +67,9 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Calçadões e praças do Centro', detalhe: 'estrutura pública usada para caminhada e treino funcional' },
-    { nome: 'Academias locais', detalhe: 'musculação com bom custo-benefício no Centro' },
+    { nome: 'Academias locais', detalhe: 'musculação e treino funcional no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-16',
 
   destaquesFitness: [
     'Referência nacional em energia eólica, com dezenas de parques e centenas de aerogeradores no município.',
@@ -114,5 +115,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de João Câmara', url: 'https://www.joaocamara.rn.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-04',
+  atualizadoEm: '2026-12-16',
 };

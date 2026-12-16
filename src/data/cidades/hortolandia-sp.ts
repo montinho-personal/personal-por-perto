@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'Cidade jovem, Hortolândia aposta em parques socioambientais e academias ao ar livre como lazer gratuito, com cultura esportiva em consolidação ligada às corridas apoiadas pela prefeitura.',
   academias:
     'A oferta é voltada a academias de bairro e treino acessível, complementada por uma rede ampla de parques socioambientais gratuitos com academias ao ar livre.',
+  academiasProximas: [
+    { nome: 'Smart Fit Hortolândia', detalhe: 'na Rua José Camilo de Camargo, no Remanso Campineiro' },
+  ],
+  academiasVerificadasEm: '2026-12-16',
 
   destaquesFitness: [
     'Demanda crescente puxada pela expansão populacional e pelos empregos industriais e de tecnologia.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Hortolândia', url: 'https://www.hortolandia.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-16',
 };

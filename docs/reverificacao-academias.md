@@ -1585,3 +1585,28 @@ Parte A do dia: **Tocantinópolis/TO** e **Itapaci/GO** ficaram sem lista.
 - **Itapaci/GO:** o Wellhub lista ClubFitness Academia, CouthFit Itapaci e Furia Academia, mas o TotalPass não tem nenhuma unidade na cidade. Com uma fonte só, ninguém entrou.
 
 Nas duas, a data de verificação foi registrada e a página não teve mudança visível.
+
+### 16/12/2026 — leva 67 (rotina, Parte B: João Câmara e Juazeiro)
+
+**João Câmara/RN**: a página mudou. Nenhuma das 2 entradas é nome de academia: ficam como descrição genérica, no padrão da leva 2. Uma delas teve o detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Calçadões e praças do Centro | genérica (espaço público), mantida como descrição | — |
+| Academias locais, "musculação com bom custo-benefício no Centro" | genérica. **O detalhe foi corrigido**: "bom custo-benefício" saiu porque nenhuma fonte sustenta. Ficou "musculação e treino funcional no Centro", em linha com o texto do campo `academias` | — |
+
+A cidade continua sem nenhuma academia com nome confirmado. Completar a lista é tarefa à parte, pela Parte A, se a cidade entrar nessa fila.
+
+**Juazeiro/BA**: a página mudou. 1 entrada mantida, com o detalhe acrescentado.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Juazeiro (sem detalhe) | **mantida, com o endereço oficial acrescentado**: Av. Adolfo Viana, 62, Centro, Juazeiro/**BA**, CEP 48903-580. A unidade está aberta. Conferi a UF: Juazeiro do Norte/CE é outra unidade | smartfit.com.br/academias/juazeiro-ba |
+
+Saldo da leva: 3 entradas. Juazeiro tem 1 mantida, com detalhe acrescentado. João Câmara tem 2 genéricas, 1 delas com detalhe corrigido. Nenhuma foi removida. Restam 40 cidades na fila.
+
+Parte A do dia:
+
+- **Hortolândia/SP** ficou com 1 academia: Smart Fit Hortolândia, na R. José Camilo de Camargo, 05, Loteamento Remanso Campineiro. A unidade está aberta e a fonte é a página oficial (smartfit.com.br/academias/hortolandia-sp). A Bluefit não tem página de unidade em Hortolândia (404).
+- **Magé/RJ** ficou com 1 academia: Smart Fit Magé, na R. Doutor Siqueira, 110, Centro. A unidade está aberta e a fonte é a página oficial (smartfit.com.br/academias/mage-rj).
+- As independentes das duas cidades ficam para outra checagem: hoje entrou só a página oficial.

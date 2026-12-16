@@ -71,8 +71,9 @@ export const cidade: Cidade = {
     'A oferta reúne redes e academias de musculação no centro e nos bairros de classe média, complementada pela orla do São Francisco e pelo Parque da Lagoa de Calu.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Juazeiro' },
+    { nome: 'Smart Fit Juazeiro', detalhe: 'na Av. Adolfo Viana, no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-16',
 
   destaquesFitness: [
     'Orla do São Francisco (Oeste e Leste) como academia a céu aberto.',
@@ -107,5 +108,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Juazeiro', url: 'https://www.juazeiro.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-16',
 };

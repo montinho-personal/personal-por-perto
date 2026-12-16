@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'A vida esportiva de Magé combina futebol e esporte de bairro com atividades ao ar livre ligadas à natureza, como caminhadas nos manguezais e trilhas no entorno da Serra dos Órgãos. O futebol tem raízes históricas, com o tradicional campo de Pau Grande.',
   academias:
     'A oferta é formada principalmente por academias de bairro distribuídas pelos distritos, complementadas por personal trainers que atendem em domicílio e em espaços ao ar livre, como praças e a orla da baía.',
+  academiasProximas: [
+    { nome: 'Smart Fit Magé', detalhe: 'na Rua Doutor Siqueira, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-16',
 
   destaquesFitness: [
     'Manguezais da APA de Guapimirim: caminhada, observação de aves e passeios guiados.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Magé', url: 'https://mage.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM Magé', url: 'https://www.atlasbrasil.org.br/perfil/municipio/330250' },
   ],
-  atualizadoEm: '2026-12-12',
+  atualizadoEm: '2026-12-16',
 };
