@@ -1,0 +1,86 @@
+{
+ "busca": "personal trainer volta redonda",
+ "data": "2026-12-16",
+ "aparelho": "mobile",
+ "local": "Volta Redonda,State of Rio de Janeiro,Brazil",
+ "autocompletar": {
+  "personal trainer volta redonda": [
+   "personal volta redonda",
+   "personal trainer vr"
+  ]
+ },
+ "pessoas_tambem_perguntam": [
+  "Qual o valor de 1 hora de personal trainer?",
+  "Qual é o treino que mais emagrece?",
+  "Quanto custa o personal trainer por mês?",
+  "O que não se deve fazer depois do treino?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": null,
+ "mapa": [
+  {
+   "titulo": "Studio Personal Fitness - Treinamento Personalizado",
+   "tipo": "Sala de fitness"
+  },
+  {
+   "titulo": "Jéssica Duarte Personal - Personal Trainer Volta Redonda",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "J Júnior Personal Trainer em Volta Redonda",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Personal trainer em Volta Redonda (Rio de Janeiro) - 12 profissionais a partir de R$53/h",
+   "link": "https://www.superprof.com.br/aulas/personal-trainer/volta-redonda-rio-de-janeiro/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Team Rodrigo Viana | Personal (@teamrodrigovianaoficial) · Volta Redonda, RJ",
+   "link": "https://www.instagram.com/teamrodrigovianaoficial/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Academias em Volta Redonda, Rio de Janeiro, RJ, Brasil",
+   "link": "https://wellhub.com/pt-br/search/rj/volta-redonda--retiro/treino-de-combate/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "10 melhores personal trainers para Volta Redonda, Vale do Paraíba Fluminense",
+   "link": "https://www.starofservice.com.br/dir/rio-de-janeiro/vale-do-paraiba-fluminense/volta-redonda/personal-training"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Michele - personal trainer em Volta Redonda (Rio de Janeiro) - R$ 40/h - 0 avaliações",
+   "link": "https://www.superprof.com.br/professora-educacao-fisica-licenciada-bacharelada-especialista-pilates-treinamento-forca-localizada.html"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Personal Fitness (@personalfitness19) · Volta Redonda, RJ",
+   "link": "https://www.instagram.com/personalfitness19/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Os 20 Melhores Personal Trainers Volta Redonda - RJ",
+   "link": "https://pontodesaude.com.br/personal-trainer/volta-redonda-rj/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Bianca Guimarães Studio Personal | Volta Redonda RJ",
+   "link": "https://www.facebook.com/BGStudioPersonal/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Estúdio de Personal Best Training - Volta Redonda",
+   "link": "https://wellhub.com/pt-br/search/partners/estudio-de-personal-best-training-volta-redonda/"
+  },
+  {
+   "posicao": 10,
+   "titulo": "Studio de Personal Felipe Cruz | Fitness in Volta Redonda - PlaySport",
+   "link": "https://playsport.com/studiodepersonalfelipecruz_ag_a4b18f8d"
+  }
+ ]
+}

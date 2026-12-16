@@ -99,7 +99,10 @@ export const cidade: Cidade = {
   conclusao:
     'Polo industrial do Sul Fluminense, Volta Redonda transformou a orla do Paraíba em um excelente espaço de treino. Um personal trainer ajuda a aproveitar a Beira-Rio e a Ilha São João com método, encaixando o treino na rotina e mirando resultados consistentes.',
 
-  vizinhas: ['barra-mansa-rj', 'resende-rj'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['barra-mansa-rj', 'barra-do-pirai-rj', 'resende-rj'],
 
   faqsExtra: [
     {
@@ -130,5 +133,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Volta Redonda', url: 'https://www.voltaredonda.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-22',
+  atualizadoEm: '2026-12-16',
 };
