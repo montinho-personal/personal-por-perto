@@ -97,6 +97,9 @@ Desde 18/11/2026 (pedido do Renato), a rotina diária aplica **2 itens desta lis
 | ~~"Qual horário o músculo cresce?"~~ | ~~FAQ em `/musculacao/hipertrofia-como-funciona/`~~ | ✅ 23/11/2026: FAQ + frase no H2 de recuperação, MacDougall 1995 e Lamon 2021 |
 | ~~"Como funciona o processo de emagrecimento"~~ | ~~FAQ em `/emagrecimento/deficit-calorico-como-funciona/`~~ — feito em 18/11 na revisão da página | busca de 17/11 (`docs/sinais-de-que-esta-emagrecendo.md`) |
 | ~~Peso estagnado com dieta e musculação (recomposição)~~ | ~~`plato-de-emagrecimento`~~ — feito em 16/11 | |
+| "Quanto de proteína por dia para 70 kg?" | FAQ em `/ferramentas/calculadora-de-proteina/`, com o número da própria calculadora e a faixa que a página já cita | PAA da rotina mensal de visão de IA, 16/12/2026 (`docs/seo/visao-de-ia.md`) |
+| "Como chegar a 100 g (ou 200 g) de proteína por dia?" | FAQ curta em `/ferramentas/calculadora-de-proteina/` (exemplo de dia com alimentos e gramas de proteína; fonte: tabela oficial de composição, TACO ou USDA) | idem |
+| "O personal virtual é bom?" | FAQ curta em `/guias/personal-online-funciona/` (o que o formato entrega e o que não entrega; sem citar marca) | PAA da rotina mensal, 16/12/2026 |
 
 ## 3. Materiais para baixar
 
