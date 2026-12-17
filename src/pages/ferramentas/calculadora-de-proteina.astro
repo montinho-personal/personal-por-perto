@@ -43,6 +43,7 @@ import WhatsAppCta from '../../components/WhatsAppCta.astro';
 import RelatedArticles from '../../components/RelatedArticles.astro';
 import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
 import { formatDateLong } from '../../lib/slug';
+import { ALIMENTOS } from '../../lib/nutricao/alimentos';
 import { site } from '../../data/site';
 import {
   ALTURA_PADRAO,
@@ -71,7 +72,7 @@ import {
 } from '../../lib/nutricao/proteina';
 
 const path = '/ferramentas/calculadora-de-proteina';
-const atualizadoEm = '2026-11-28';
+const atualizadoEm = '2026-12-17';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -107,6 +108,25 @@ const g75 = (id: string) => {
   const r = proteina(P75, ALTURA_PADRAO, id);
   return formataFaixaGramas(r.gramasMin, r.gramasMax);
 };
+/* "Quanto de proteína por dia 70 kg?" — PAA da rotina mensal (16/12/2026). */
+const g70 = (id: string) => {
+  const r = proteina(PESO_PADRAO, ALTURA_PADRAO, id);
+  return formataFaixaGramas(r.gramasMin, r.gramasMax);
+};
+/* "Como chegar a 100 g de proteína por dia?" — dia de exemplo com a tabela TACO do site. */
+const DIA_100 = [
+  { id: 'frango', qtd: 1 },
+  { id: 'patinho', qtd: 1 },
+  { id: 'ovo', qtd: 2 },
+  { id: 'iogurte', qtd: 1 },
+  { id: 'mozarela', qtd: 1 },
+].map(({ id, qtd }) => {
+  const a = ALIMENTOS.find((x) => x.id === id)!;
+  return { a, qtd, g: (a.g100 * a.porcao.gramas * qtd) / 100 };
+});
+const total100 = Math.round(DIA_100.reduce((s, x) => s + x.g, 0));
+const frase100 = DIA_100.map((x) => `${x.qtd > 1 ? `${x.qtd} × ` : ''}${x.a.nome.toLowerCase()} (${x.a.porcao.rotulo}) ≈ ${Math.round(x.g)} g`).join('; ');
+const peso200 = (gkg: number) => Math.round(200 / gkg);
 
 /* 55 caracteres. "Diária" é a primeira sugestão do Google para "calculadora de proteína" (30/09). */
 const title = 'Calculadora de Proteína Diária: Quantos Gramas por Dia?';
@@ -126,6 +146,14 @@ const faqs = [
   {
     pergunta: 'Eu tenho 75 kg. Quanta proteína devo comer por dia?',
     resposta: `Com ${P75} kg: ${PERFIS_TABELA.map((p) => `${g75(p.id)} g ${QUANDO[p.id]}`).join(', ')}.`,
+  },
+  {
+    pergunta: 'Quanto de proteína por dia para 70 kg?',
+    resposta: `Com ${PESO_PADRAO} kg: ${PERFIS_TABELA.map((p) => `${g70(p.id)} g ${QUANDO[p.id]}`).join(', ')}. É o exemplo que a calculadora mostra ao abrir.`,
+  },
+  {
+    pergunta: 'Como chegar a 100 g (ou 200 g) de proteína por dia?',
+    resposta: `Um dia com cerca de ${total100} g, pela tabela brasileira de composição de alimentos (TACO): ${frase100}. Divididos em quatro refeições, ficam perto de 25 g cada. Já 200 g por dia só cabem na faixa de quem treina para ganhar músculo (1,6 a 2,2 g/kg) a partir de cerca de ${peso200(2.2)} kg; para quem pesa menos, só se justifica em dieta de definição de quem já treina. A tabela de proteína nos alimentos tem outras trocas.`,
   },
   {
     pergunta: 'Quantos gramas de proteína devo comer por kg?',

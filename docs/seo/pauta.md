@@ -97,8 +97,8 @@ Desde 18/11/2026 (pedido do Renato), a rotina diária aplica **2 itens desta lis
 | ~~"Qual horário o músculo cresce?"~~ | ~~FAQ em `/musculacao/hipertrofia-como-funciona/`~~ | ✅ 23/11/2026: FAQ + frase no H2 de recuperação, MacDougall 1995 e Lamon 2021 |
 | ~~"Como funciona o processo de emagrecimento"~~ | ~~FAQ em `/emagrecimento/deficit-calorico-como-funciona/`~~ — feito em 18/11 na revisão da página | busca de 17/11 (`docs/sinais-de-que-esta-emagrecendo.md`) |
 | ~~Peso estagnado com dieta e musculação (recomposição)~~ | ~~`plato-de-emagrecimento`~~ — feito em 16/11 | |
-| "Quanto de proteína por dia para 70 kg?" | FAQ em `/ferramentas/calculadora-de-proteina/`, com o número da própria calculadora e a faixa que a página já cita | PAA da rotina mensal de visão de IA, 16/12/2026 (`docs/seo/visao-de-ia.md`) |
-| "Como chegar a 100 g (ou 200 g) de proteína por dia?" | FAQ curta em `/ferramentas/calculadora-de-proteina/` (exemplo de dia com alimentos e gramas de proteína; fonte: tabela oficial de composição, TACO ou USDA) | idem |
+| ~~"Quanto de proteína por dia para 70 kg?"~~ | ~~FAQ em `/ferramentas/calculadora-de-proteina/`~~ | ✅ 17/12/2026: FAQ com as faixas do próprio motor para 70 kg (peso padrão da calculadora) |
+| ~~"Como chegar a 100 g (ou 200 g) de proteína por dia?"~~ | ~~FAQ em `/ferramentas/calculadora-de-proteina/`~~ | ✅ 17/12/2026: FAQ com dia de exemplo de ~101 g calculado da tabela TACO do site (`src/lib/nutricao/alimentos.ts`); 200 g situados na faixa de 1,6 a 2,2 g/kg (a partir de ~91 kg) |
 | "O personal virtual é bom?" | FAQ curta em `/guias/personal-online-funciona/` (o que o formato entrega e o que não entrega; sem citar marca) | PAA da rotina mensal, 16/12/2026 |
 
 ## 3. Materiais para baixar
@@ -150,7 +150,7 @@ regras do `AGENTS.md`; título e descrição só como proposta.
 | ~~2026-07-11~~ | ~~`/musculacao/dor-muscular-pos-treino/`~~ | ~~Dor muscular pós-treino: posso treinar mesmo assim?~~ | ✅ revisado em 14/12/2026 (`dor-muscular-pos-treino`): FAQs quanto dura, compressa quente ou fria (Wang 2021, Cochrane 2012) e remédio (Lilja 2018, com ressalva do médico), parágrafo em "O que ajuda"; título só proposto |
 | ~~2026-07-11~~ | ~~`/musculacao/quanto-tempo-para-ver-resultados/`~~ | ~~Quanto tempo demora para ver resultados na musculação?~~ | ✅ revisado em 15/12/2026 (`quanto-tempo-para-ver-resultados`): FAQs "está fazendo efeito?", mulheres (Roberts 2020), pernas/glúteos/braços (Ogasawara 2012) e frequência (OMS), item de frequência em "O que acelera"; descrição só proposta |
 | ~~2026-07-15~~ | ~~`/humor-fitness/frases-de-academia-engracadas/`~~ | ~~Frases de academia engraçadas para legenda e status~~ | ✅ revisado em 16/12/2026 (`frases-de-academia-engracadas`): H2 frases curtas para story/status e frases com a amiga, FAQs story e "motivacional da zueira" (52 frases); descrição só proposta |
-| 2026-07-15 | `/humor-fitness/meme-de-leg-day/` | Meme de leg day: por que o treino de perna rende tanta piada |  |
+| ~~2026-07-15~~ | ~~`/humor-fitness/meme-de-leg-day/`~~ | ~~Meme de leg day: por que o treino de perna rende tanta piada~~ | ✅ revisado em 17/12/2026 (`meme-de-leg-day`): FAQ duplicada ("dói mais que braço") trocada por "leg day ou legday / tradução", link para `treino-de-pernas`; título mantido |
 | 2026-07-15 | `/humor-fitness/memes-de-academia/` | Memes de academia: os melhores para mandar no grupo de treino |  |
 | 2026-07-15 | `/humor-fitness/memes-de-dieta/` | Memes de dieta: rindo para não chorar no cutting |  |
 | 2026-07-15 | `/humor-fitness/perfis-de-memes-fitness/` | Perfis de memes fitness para seguir no Instagram |  |
