@@ -65,6 +65,7 @@ export const cidade: Cidade = {
     { nome: 'Academias locais', detalhe: 'musculação e funcional no Centro' },
     { nome: 'Praças e avenidas centrais', detalhe: 'percursos tradicionais de caminhada' },
   ],
+  academiasVerificadasEm: '2026-12-17',
 
   destaquesFitness: [
     'Sede mundial da Stara, fabricante de máquinas agrícolas de grande porte exportadas a mais de 35 países.',

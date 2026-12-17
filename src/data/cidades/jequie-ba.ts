@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'Jequié tem corrida de rua em ascensão, com provas anuais ligadas ao aniversário da cidade e às festas tradicionais, partindo da Catedral de Santo Antônio. O calor exige adaptação, mas a cultura esportiva é ativa, com forte participação do público universitário da UESB.',
   academias:
     'A oferta de academias acompanha o porte de polo regional e o público universitário, com unidades concentradas no centro e nos bairros mais estruturados, complementadas pelo atendimento domiciliar nos horários de calor.',
+  academiasProximas: [
+    { nome: 'Smart Fit Jequié', detalhe: 'na Av. César Borges, no São Judas Tadeu' },
+  ],
+  academiasVerificadasEm: '2026-12-17',
 
   destaquesFitness: [
     'Polo regional de saúde e educação do sudoeste baiano, com público da UESB.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Jequié', url: 'https://www.jequie.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-17',
+  atualizadoEm: '2026-12-17',
 };

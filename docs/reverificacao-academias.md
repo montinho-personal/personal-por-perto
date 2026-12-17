@@ -1610,3 +1610,30 @@ Parte A do dia:
 - **Hortolândia/SP** ficou com 1 academia: Smart Fit Hortolândia, na R. José Camilo de Camargo, 05, Loteamento Remanso Campineiro. A unidade está aberta e a fonte é a página oficial (smartfit.com.br/academias/hortolandia-sp). A Bluefit não tem página de unidade em Hortolândia (404).
 - **Magé/RJ** ficou com 1 academia: Smart Fit Magé, na R. Doutor Siqueira, 110, Centro. A unidade está aberta e a fonte é a página oficial (smartfit.com.br/academias/mage-rj).
 - As independentes das duas cidades ficam para outra checagem: hoje entrou só a página oficial.
+
+### 17/12/2026 — leva 68 (rotina, Parte B: Não-Me-Toque e Macaé)
+
+**Não-Me-Toque/RS**: as 2 entradas são genéricas (descrevem a oferta, não nomeiam academia) e ficam como descrição, no padrão da leva 2. A página não mudou e `atualizadoEm` foi mantido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias locais, "musculação e funcional no Centro" | genérica, mantida como descrição | — |
+| Praças e avenidas centrais, "percursos tradicionais de caminhada" | genérica (espaço público), mantida como descrição | — |
+
+Não-Me-Toque segue sem nenhuma academia com nome confirmado.
+
+**Macaé/RJ**: a página mudou. A entrada foi mantida e ganhou detalhe.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Dom Atacadista Macaé (sem detalhe) | **mantida, com o endereço oficial acrescentado**: RJ-106, 2885, Barra de Macaé, Macaé/**RJ**, CEP 27961-214. A unidade está aberta. A UF foi conferida, porque Maceió/AL tem nome parecido | smartfit.com.br/academias/macae-rj |
+
+Saldo da leva: 3 entradas. Nenhuma removida, 1 detalhe acrescentado e 2 genéricas. 38 cidades seguem na fila.
+
+**5º dia seguido da Parte B sem remoção (levas 64 a 68).** A regra da rotina manda propor ao Renato subir para 3 cidades por dia. A proposta vai na resposta de 17/12.
+
+Parte A do dia (fonte: página oficial da Smart Fit; as unidades estão abertas):
+
+- **Jequié/BA**, 1 academia: Smart Fit Jequié, na Av. César Borges, 1270, São Judas Tadeu, CEP 45203-834.
+- **Paranaguá/PR**, 1 academia: Smart Fit Paranaguá, na R. Desembargador Hugo Simas, 216, Centro Histórico, CEP 83203-250.
+- As academias independentes das duas cidades ficam para outra checagem.

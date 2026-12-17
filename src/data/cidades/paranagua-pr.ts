@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'Cidade portuária com forte adesão a corridas de rua (a Corrida do Porto está consolidada no calendário do litoral), com a orla e o centro histórico como cenário de eventos.',
   academias:
     'A oferta reúne redes e academias locais, com a orla e a baía funcionando como ponto gratuito de caminhada e treino funcional.',
+  academiasProximas: [
+    { nome: 'Smart Fit Paranaguá', detalhe: 'na Rua Desembargador Hugo Simas, no Centro Histórico' },
+  ],
+  academiasVerificadasEm: '2026-12-17',
 
   destaquesFitness: [
     'Orla e baía como point gratuito de caminhada e treino funcional ao ar livre.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Paranaguá', url: 'https://www.paranagua.pr.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-17',
 };

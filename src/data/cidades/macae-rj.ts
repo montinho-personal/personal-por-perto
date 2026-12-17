@@ -70,8 +70,9 @@ export const cidade: Cidade = {
     'A oferta reúne academias e estúdios voltados a um público de alta renda, complementada pela orla equipada com aparelhos de ginástica e ciclovia.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Dom Atacadista Macaé' },
+    { nome: 'Smart Fit Dom Atacadista Macaé', detalhe: 'na RJ-106, na Barra de Macaé' },
   ],
+  academiasVerificadasEm: '2026-12-17',
 
   destaquesFitness: [
     'Público de alta renda do setor de petróleo.',
@@ -123,5 +124,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Macaé', url: 'https://macae.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-17',
 };
