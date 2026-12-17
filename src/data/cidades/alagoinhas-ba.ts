@@ -77,14 +77,17 @@ export const cidade: Cidade = {
   conclusao:
     'Capital da cerveja na Bahia e polo de educação e serviços do nordeste baiano, Alagoinhas combina vida urbana ativa com equipamentos públicos para treinar e uma cena de corrida em ascensão. Um personal trainer ajuda a aproveitar tudo isso com método — seja em academia, ao ar livre ou no atendimento domiciliar — respeitando o clima quente e o seu objetivo.',
 
-  vizinhas: ['salvador-ba', 'feira-de-santana-ba', 'camacari-ba'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['salvador-ba', 'camacari-ba', 'mata-de-sao-joao-ba'],
 
   fontes: [
     { nome: 'IBGE Cidades — Alagoinhas', url: 'https://cidades.ibge.gov.br/brasil/ba/alagoinhas/panorama' },
     { nome: 'Prefeitura de Alagoinhas', url: 'https://www.alagoinhas.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-17',
   capaArte: {
     src: '/capas-cidade/alagoinhas-ba.webp',
     w: 1200,
