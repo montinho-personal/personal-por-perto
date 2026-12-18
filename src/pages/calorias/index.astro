@@ -92,7 +92,7 @@ const RANKING = [
   { nome: 'Futebol', intensidade: '1 hora em campo, sem disputa', url: '/calorias/futebol/', kcal: futebolPorTempo(UMA_HORA, PESO_PADRAO, 'casual').kcal },
   { nome: 'Vôlei de praia', intensidade: 'jogo na areia', url: '/calorias/volei/', kcal: voleiPorTempo(UMA_HORA, PESO_PADRAO, 'praia').kcal },
   { nome: 'CrossFit', intensidade: 'aula de 1 hora com 20 min de WOD', url: '/calorias/crossfit/', kcal: crossfitPorAula(UMA_HORA, 20, PESO_PADRAO).kcal },
-  { nome: 'Saco de pancada', intensidade: 'treino leve e contínuo', url: '/calorias/lutas/', kcal: lutaPorTempo(UMA_HORA, PESO_PADRAO, 'saco').kcal },
+  { nome: 'Saco de pancada', intensidade: 'ritmo livre, com pausas entre sequências', url: '/calorias/lutas/', kcal: lutaPorTempo(UMA_HORA, PESO_PADRAO, 'saco').kcal },
   { nome: 'Hidroginástica', intensidade: 'aula', url: '/calorias/hidroginastica/', kcal: hidroPorAula(UMA_HORA, PESO_PADRAO, 'medida').kcal },
   { nome: 'Caminhada', intensidade: 'ritmo moderado (5 km/h)', url: '/calorias/caminhada/', kcal: deTempo(UMA_HORA, PESO_PADRAO, MOD.velocidade, 0, MOD.cadencia).kcal },
   { nome: 'Pingue-pongue', intensidade: 'jogo de lazer', url: '/calorias/ping-pong/', kcal: pingPongPorTempo(UMA_HORA, PESO_PADRAO, 'jogo').kcalMin },
@@ -191,10 +191,11 @@ const schema = [
         <h2>Quais esportes queimam mais calorias</h2>
         <p>
           Comparando 1 hora de cada atividade para uma pessoa de {PESO_PADRAO} kg, na intensidade
-          que cada calculadora usa como padrão, as que mais gastam são as que mantêm o corpo
-          inteiro em movimento sem pausa — pular corda e correr lideram. O que tem pausa embutida
-          desce na lista: a aula de CrossFit inteira (com aquecimento e técnica, não só o WOD), o
-          pingue-pongue de lazer e a musculação, com descanso entre as séries.
+          que cada calculadora usa como padrão, o que decide é a intensidade média da hora
+          inteira — pular corda e correr lideram porque mantêm o esforço alto o tempo todo.
+          Pausas longas puxam essa média para baixo, como na aula de CrossFit inteira (com
+          aquecimento e técnica, não só o WOD) e na musculação, com descanso entre as séries; e
+          atividades contínuas, mas leves, como a caminhada, também ficam no fim da lista.
         </p>
         <div class="tabela-wrap">
           <table>

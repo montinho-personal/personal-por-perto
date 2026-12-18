@@ -370,6 +370,23 @@ assert(
 );
 
 console.log('\n' + '='.repeat(80));
+// Auditoria 18/12/2026: leitura parcial. Com 4 de 9 aspectos avaliáveis (os demais "não sei"),
+// a nota sai das respostas que existem e o aviso de leitura parcial aparece junto dela.
+{
+  const parcial = avaliarAcompanhamento({
+    tipoServico: 'presencialGrupo', avaliacaoInicial: ['naoLembro'], personalizacao: 'naoSei', rotinaFit: 'sim',
+    progressao: 'metodoClaro', monitoramento: 'naoSei', execucao: 'naoSeiDizer', metas: 'sim', explicacao: 'sim',
+    ajustes: 'entendoGeralmente', comunicacao: 'sim', adaptabilidade: 'nuncaPrecisei', plateau: 'conversamos',
+  } as ScoreRespostas);
+  assert(parcial.score === 100 && !!parcial.ressalvaCobertura, 'leitura parcial (4 de 9): nota 100 com o aviso de leitura parcial');
+  const cheio = avaliarAcompanhamento({
+    tipoServico: 'online', avaliacaoInicial: ['objetivo', 'rotina'], personalizacao: 'algumasGenericas', rotinaFit: 'asVezes',
+    progressao: 'sempreParecido', monitoramento: 'raramente', execucao: 'onlineSemCorrecao', metas: 'maisOuMenos',
+    explicacao: 'asVezes', ajustes: 'mudaSemExplicacao', comunicacao: 'depende', adaptabilidade: 'dificilmente', plateau: 'quaseNadaMuda',
+  } as ScoreRespostas);
+  assert(cheio.score === 34 && !cheio.ressalvaCobertura, 'online com execução 1,5 e estagnação −18: nota 34 (conferida à mão)');
+}
+
 if (falhas.length) {
   console.error(`FALHAS (${falhas.length}):`);
   falhas.forEach((f) => console.error('  ✗ ' + f));

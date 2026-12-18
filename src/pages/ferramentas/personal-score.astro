@@ -21,7 +21,7 @@ import { montinho } from '../../data/montinho';
 import { rotas } from '../../lib/links';
 
 const path = '/ferramentas/personal-score';
-const atualizadoEm = '2026-09-30';
+const atualizadoEm = '2026-12-18';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -271,9 +271,10 @@ const schema = [
       <p>
         Quando você responde "não sei" ou "não lembro", o aspecto fica marcado
         como <strong>sem informação suficiente</strong> e sai da conta — ele
-        nunca vira zero. Se sobrar pouca informação, o resultado diz
-        explicitamente que a leitura é parcial, em vez de exibir um número com
-        precisão que não tem. As regras são determinísticas: as mesmas
+        nunca vira zero. Se sobrar pouca informação — menos da metade dos
+        aspectos do seu modelo —, a nota aparece junto de um aviso explícito de
+        que a leitura é parcial, para que o número não pareça mais preciso do
+        que é. As regras são determinísticas: as mesmas
         respostas produzem sempre o mesmo resultado.
       </p>
       <p>
