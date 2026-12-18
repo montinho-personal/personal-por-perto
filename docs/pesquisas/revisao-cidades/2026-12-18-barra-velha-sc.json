@@ -1,0 +1,88 @@
+{
+ "busca": "personal trainer barra velha",
+ "data": "2026-12-18",
+ "aparelho": "mobile",
+ "local": "Barra Velha,State of Santa Catarina,Brazil",
+ "autocompletar": {
+  "personal trainer barra velha": [
+   "personal barra velha",
+   "personal trainer velha",
+   "personal trainer barra mansa"
+  ]
+ },
+ "pessoas_tambem_perguntam": [
+  "Qual o valor de 1 hora de personal trainer?",
+  "Quanto custa o personal trainer por mês?",
+  "Pode treinar 1 hora da manhã?",
+  "Pode ir 2x por dia na academia?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "texto": [
+   "Personal Trainer - Alex Body Coach",
+   "Qual é o seu objetivo de treino, a região ou bairro de preferência em Barra Velha e os horários desejados?"
+  ],
+  "fontes": []
+ },
+ "mapa": [
+  {
+   "titulo": "Personal Trainer - Alex Body Coach",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Studio João Henrique Personal Trainer",
+   "tipo": "Personal trainer"
+  },
+  {
+   "titulo": "Studio Z - Personal Trainer Barra Velha",
+   "tipo": "Centro de treinamento"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Academia Barra Thai Fitness | Barra Velha SC",
+   "link": "https://www.facebook.com/barrathai/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Planeta Corpo Academias | Barra Velha SC",
+   "link": "https://www.facebook.com/p/Planeta-Corpo-Academias-100033418193378/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Fim de semana Maluco com pessoas “normais”. 👽👽 🫶🚀❤️ in Praia do Tabuleiro - Barra Velha SC",
+   "link": "https://www.instagram.com/p/DgV-ZDJHUZX/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Parceria com atletas de Barra velha",
+   "link": "https://www.instagram.com/p/CsJ-8MaAlnY/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "MIS FITNESS | Fitness & Lifestyle (@misfitnessoficial) · Barra Velha, SC",
+   "link": "https://www.instagram.com/misfitnessoficial/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "fitness Ly (@_fitness_ly) · Barra Velha, SC",
+   "link": "https://www.instagram.com/_fitness_ly/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Academia em Barra Velha, SC — 19 empresas - Perfill",
+   "link": "https://www.perfill.com.br/onde/academia/barra-velha-sc"
+  },
+  {
+   "posicao": 8,
+   "titulo": "▷ Funcional Barra Velha - Julie Rafaela Personal",
+   "link": "https://www.cylex.com.br/barra-velha/funcional-barra-velha---julie-rafaela-personal-13264078.html"
+  },
+  {
+   "posicao": 9,
+   "titulo": "N𝐞𝐫𝐢𝐞𝐥𝐚 Borba Coelho | Treino Funcional e Pilates (@neriela_borbacoelho)",
+   "link": "https://www.instagram.com/neriela_borbacoelho/"
+  }
+ ]
+}

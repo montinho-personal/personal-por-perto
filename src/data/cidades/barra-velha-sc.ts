@@ -89,12 +89,15 @@ export const cidade: Cidade = {
   conclusao:
     'Cidade litorânea, turística e marcada pela sazonalidade do verão, Barra Velha pede um treino que aproveite as praias e a orla e que se ajuste ao calor e à umidade da alta temporada. Um personal trainer ajuda a organizar a rotina, escolher os melhores horários e manter a constância durante todo o ano, dentro e fora da temporada.',
 
-  vizinhas: ['penha-sc', 'navegantes-sc'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['balneario-picarras-sc', 'penha-sc', 'navegantes-sc'],
 
   fontes: [
     { nome: 'IBGE Cidades — Barra Velha', url: 'https://cidades.ibge.gov.br/brasil/sc/barra-velha/panorama' },
     { nome: 'Prefeitura de Barra Velha', url: 'https://www.barravelha.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-18',
 };
