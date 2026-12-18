@@ -77,8 +77,9 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Petrópolis', detalhe: 'na Rua do Imperador, no Centro' },
-    { nome: 'Körper Pátio Petrópolis', detalhe: 'na Rua Marechal Deodoro, dentro do Pátio Petrópolis Shopping' },
+    { nome: 'Körper', detalhe: 'rede local; uma das unidades fica na Rua Bernardo Proença, em Itamarati' },
   ],
+  academiasVerificadasEm: '2026-12-18',
 
   destaquesFitness: [
     'Clima serrano frio que favorece corrida, trilhas e treino de resistência.',
@@ -130,5 +131,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Petrópolis', url: 'https://www.petropolis.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-06',
+  atualizadoEm: '2026-12-18',
 };

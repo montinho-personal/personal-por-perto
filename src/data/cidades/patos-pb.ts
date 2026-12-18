@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'A corrida de rua tem público fiel em Patos, apesar do calor, e a cidade funciona como referência esportiva para os municípios do Sertão. Caminhada e corrida nos horários mais frescos fazem parte da rotina de quem treina ao ar livre.',
   academias:
     'A oferta reúne redes, academias de bairro e estúdios, concentrados nas áreas comerciais e nos bairros de classe média, sustentados pelo público universitário e pelos trabalhadores do comércio e dos serviços.',
+  academiasProximas: [
+    { nome: 'Bluefit Patos', detalhe: 'na Rua Horácio Nóbrega, na Bela Vista' },
+  ],
+  academiasVerificadasEm: '2026-12-18',
 
   destaquesFitness: [
     'Polo regional do Sertão da Paraíba, com mercado fitness que atende toda a microrregião.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Patos', url: 'https://patos.pb.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-18',
 };

@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'O calendário de corridas se concentra no meio do ano; o clima frio e os parques tornam a corrida e a caminhada hábitos fortes, e o turismo de inverno (FIG) também movimenta o esporte ao ar livre.',
   academias:
     'A oferta reúne academias e estúdios, com público estudantil e de classe média, complementada pelo Parque Euclides Dourado e pelo Pau Pombo.',
+  academiasProximas: [
+    { nome: 'Selfit Garanhuns', detalhe: 'na Av. Júlio Brasileiro, em Heliópolis' },
+  ],
+  academiasVerificadasEm: '2026-12-18',
 
   destaquesFitness: [
     'Parque Euclides Dourado: pista de cooper, academia e quadras — principal hub de treino.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Garanhuns', url: 'https://www.garanhuns.pe.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-18',
 };

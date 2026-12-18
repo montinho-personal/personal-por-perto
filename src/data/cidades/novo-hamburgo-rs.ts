@@ -71,9 +71,10 @@ export const cidade: Cidade = {
     'A oferta reúne academias e estúdios consolidados, com bom poder de compra metropolitano, complementada pelo Parcão e pelas margens do Rio dos Sinos.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Novo Hamburgo', detalhe: 'na Rua Primeiro de Março, no Centro' },
-    { nome: 'Smart Fit Stok Center Novo Hamburgo' },
+    { nome: 'Smart Fit Novo Hamburgo', detalhe: 'na Av. Primeiro de Março, no Centro' },
+    { nome: 'Smart Fit Stok Center Novo Hamburgo', detalhe: 'também na Av. Primeiro de Março, no bairro Liberdade' },
   ],
+  academiasVerificadasEm: '2026-12-18',
 
   destaquesFitness: [
     'Parcão como referência de treino ao ar livre (trilhas e academia pública).',
@@ -108,5 +109,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Novo Hamburgo', url: 'https://www.novohamburgo.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-06',
+  atualizadoEm: '2026-12-18',
 };

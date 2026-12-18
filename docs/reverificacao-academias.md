@@ -1637,3 +1637,29 @@ Parte A do dia (fonte: página oficial da Smart Fit; as unidades estão abertas)
 - **Jequié/BA**, 1 academia: Smart Fit Jequié, na Av. César Borges, 1270, São Judas Tadeu, CEP 45203-834.
 - **Paranaguá/PR**, 1 academia: Smart Fit Paranaguá, na R. Desembargador Hugo Simas, 216, Centro Histórico, CEP 83203-250.
 - As academias independentes das duas cidades ficam para outra checagem.
+
+### 18/12/2026 — leva 69 (rotina, Parte B: Novo Hamburgo e Petrópolis)
+
+**Novo Hamburgo/RS**: a página mudou. 2 entradas mantidas, ambas com detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Novo Hamburgo, "na Rua Primeiro de Março, no Centro" | **mantida, detalhe corrigido**. A fonte oficial diz *Avenida* Primeiro de Março, nº 555, Centro. A unidade está aberta | smartfit.com.br/academias/novo-hamburgo-rs |
+| Smart Fit Stok Center Novo Hamburgo (sem detalhe) | **mantida, endereço acrescentado**: Av. Primeiro de Março, 5151, Liberdade. A unidade está aberta | idem |
+
+**Petrópolis/RJ**: a página mudou. 2 entradas mantidas; uma delas teve nome e detalhe reduzidos ao que as fontes sustentam.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Petrópolis, "na Rua do Imperador, no Centro" | **mantida**. Endereço oficial: R. do Imperador, 1085, Centro. A unidade está aberta. A unidade Itamarati aparece como fechada (pré-venda) e não entra | smartfit.com.br/academias/petropolis-rj |
+| Körper Pátio Petrópolis, "na Rua Marechal Deodoro, dentro do Pátio Petrópolis Shopping" | **mantida como "Körper", com detalhe reduzido**. A rede existe na cidade: o Wellhub lista 5 unidades, entre elas a Körper Centro, na R. Mal. Deodoro, 181. Mas "dentro do Pátio Petrópolis" não se sustenta: o calendário esportivo da prefeitura dá o Pátio no nº 153, e a Körper Centro só aparece no Wellhub. O detalhe ficou na unidade confirmada em duas fontes: Körper Itamarati, na R. Bernardo Proença (nº 156 no Wellhub, 154 no TotalPass, por isso sem número) | Wellhub; TotalPass (korper-academia) |
+
+No texto corrido da página não há menção às redes.
+
+Saldo da leva: 4 entradas → 4 mantidas, 3 com detalhe corrigido e 1 com o nome reduzido; nenhuma removida. 36 cidades seguem na fila.
+
+Parte A do dia (fontes: páginas oficiais das redes):
+- **Garanhuns/PE**, 1 academia: Selfit Garanhuns, na Av. Júlio Brasileiro, Heliópolis (selfitacademias.com.br, unidade `garanhuns`). Recusas:
+  - Smart Fit Garanhuns: a página oficial marca a unidade como **não aberta**, e pré-venda não entra.
+  - As cerca de 20 independentes do Wellhub ficam para outra checagem, porque precisam de segunda fonte.
+- **Patos/PB**, 1 academia: Bluefit Patos, na R. Horácio Nóbrega, 199, Bela Vista (bluefit.com.br/unidade/patos). A Smart Fit não tem unidade na cidade.
