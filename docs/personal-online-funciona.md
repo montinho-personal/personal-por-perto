@@ -36,3 +36,7 @@ Sem número novo; nenhuma fonte acrescentada. atualizadoEm 19/11.
 Mantidos: o título atual ("Personal trainer online vale a pena? Como
 funciona e valores", 60) já cobre "vale a pena", "como funciona" e "valor"
 do autocompletar. Sem proposta.
+
+## Parte 2 da pauta, 18/12/2026
+
+FAQ "O personal virtual é bom?": se há um profissional por trás, vale a régua do personal online; se é só um aplicativo com treino pronto, é outra coisa. A FAQ traz os números do ensaio de Gavanda e colegas (JSCR 2025, PMID 40728831, resumo conferido em 18/12): presença de 81% com aplicativo, 88% com personal presencial e 52% com PDF, e ganho de força em todos os grupos. Origem: PAA da rotina mensal de visão de IA (16/12).
