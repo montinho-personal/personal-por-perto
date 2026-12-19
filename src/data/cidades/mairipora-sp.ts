@@ -69,6 +69,12 @@ export const cidade: Cidade = {
     'A cidade é orientada à vida ao ar livre, com cultura de trail running, trekking e ciclismo aproveitando a Serra da Cantareira e o entorno da represa, alinhada ao posicionamento de turismo de natureza e bem-estar.',
   academias:
     'A oferta reúne academias e estúdios no Centro e nos bairros mais adensados, com nicho voltado aos condomínios da serra, complementada pelas trilhas e pelas áreas verdes para treino outdoor.',
+  academiasProximas: [
+    { nome: 'Happy Fit Academia', detalhe: 'na Rua Ipiranga, no Centro' },
+    { nome: '7K Fitness', detalhe: 'na Alameda Tibiriçá' },
+    { nome: 'Pro Fitness', detalhe: 'na Rua Ari da Silva' },
+  ],
+  academiasVerificadasEm: '2026-12-19',
 
   destaquesFitness: [
     'Serra da Cantareira e Pico do Olho d’Água — trail running e condicionamento de montanha.',
@@ -96,5 +102,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Mairiporã', url: 'https://www.mairipora.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/3528502' },
   ],
-  atualizadoEm: '2026-11-16',
+  atualizadoEm: '2026-12-19',
 };

@@ -1663,3 +1663,37 @@ Parte A do dia (fontes: páginas oficiais das redes):
   - Smart Fit Garanhuns: a página oficial marca a unidade como **não aberta**, e pré-venda não entra.
   - As cerca de 20 independentes do Wellhub ficam para outra checagem, porque precisam de segunda fonte.
 - **Patos/PB**, 1 academia: Bluefit Patos, na R. Horácio Nóbrega, 199, Bela Vista (bluefit.com.br/unidade/patos). A Smart Fit não tem unidade na cidade.
+
+### 19/12/2026 — leva 70 (rotina, Parte B: Governador Valadares e Imperatriz)
+
+**Governador Valadares/MG**: a página mudou. 2 entradas mantidas; 1 com o detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit GV Shopping, "na Rua 7 de Setembro, no Centro" | **mantida**. Endereço oficial: R. Sete de Setembro, 3500, Centro. A unidade está aberta | smartfit.com.br/academias/gv-shopping |
+| Smart Fit Esplanadinha, "no bairro Esplanadinha" | **mantida, detalhe corrigido**: o nome da unidade é Esplanadinha, mas o endereço oficial é R. Israel Pinheiro, 1128, bairro São Pedro. A unidade está aberta | smartfit.com.br/academias/esplanadinha |
+
+**Imperatriz/MA**: a lista não mudou. 2 entradas mantidas; `atualizadoEm` não sobe.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Imperatriz, "no Imperial Shopping, na BR-010" | **mantida**. Endereço oficial: Rodovia BR-010, Jardim São Luís; a ficha da unidade cita o Imperial Shopping. A unidade está aberta | smartfit.com.br/academias/imperatriz |
+| Smart Fit Centro Imperatriz, "no Centro" | **mantida**. Endereço oficial: R. Rui Barbosa, s/nº, Centro. A unidade está aberta | smartfit.com.br/academias/centro-imperatriz |
+
+No texto corrido das duas páginas não há menção às unidades.
+
+Saldo da leva: 4 entradas → 4 mantidas, 1 com detalhe corrigido; nenhuma removida. 34 cidades seguem na fila. Sétimo dia seguido sem remoção.
+
+Parte A do dia:
+- **Mairiporã/SP**, 3 academias. Nenhuma rede com página oficial na cidade (Smart Fit não tem unidade; a página da Panobianco não abre). Cada nome tem duas fontes independentes, Wellhub e TotalPass, com o mesmo endereço e a UF SP:
+  - Happy Fit Academia, R. Ipiranga, 371, Centro (CEP 07600-252 nas duas).
+  - 7K Fitness, Alameda Tibiriçá, 1133. O bairro diverge (Vila Ipanema × Centro), então entra só a rua.
+  - Pro Fitness, R. Ari da Silva, 67. Os nomes variam ("Profitness Mairiporã" × "Academia Pro Fitness") e o bairro diverge (Terra Preta × Centro), então entra só a rua.
+  - Recusas:
+    - Panobianco Terra Preta: só o Wellhub, e o site oficial não abre.
+    - Lonewar Gym, Academia Alpha, GT Fitness, Esquadrão F e demais: uma fonte só.
+    - Casa Domina: é estúdio de pilates.
+- **Cascavel/CE**, 0 academias (data de verificação gravada).
+  - Engenharia do Corpo, R. Francisco Galdino de Souza, 2319, Centro: só o Wellhub. A busca devolveu as unidades homônimas de Cascavel/PR.
+  - Arena Multisports: só o TotalPass, e é arena esportiva.
+  - Fica para nova checagem quando houver segunda fonte.

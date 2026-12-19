@@ -69,6 +69,7 @@ export const cidade: Cidade = {
     'A cultura esportiva mistura o uso da orla da Caponga e das praias do litoral leste para caminhada e corrida, a tradição pesqueira das jangadas e provas de rua que reúnem a comunidade — tudo moldado pelo clima quente e ventoso do litoral cearense.',
   academias:
     'A oferta é formada principalmente por academias locais de musculação e treino funcional, distribuídas pela sede e por pontos dos distritos litorâneos, com porte compatível com uma cidade média da região metropolitana.',
+  academiasVerificadasEm: '2026-12-19',
 
   destaquesFitness: [
     'Litoral leste cearense, com a Caponga e Águas Belas como espaços de caminhada e corrida ao ar livre.',

@@ -74,6 +74,7 @@ export const cidade: Cidade = {
     { nome: 'Smart Fit Imperatriz', detalhe: 'no Imperial Shopping, na BR-010' },
     { nome: 'Smart Fit Centro Imperatriz', detalhe: 'no Centro' },
   ],
+  academiasVerificadasEm: '2026-12-19',
 
   destaquesFitness: [
     'Orla do Tocantins como principal ponto de treino ao ar livre.',

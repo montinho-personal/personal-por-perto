@@ -72,8 +72,9 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit GV Shopping', detalhe: 'na Rua 7 de Setembro, no Centro' },
-    { nome: 'Smart Fit Esplanadinha', detalhe: 'no bairro Esplanadinha' },
+    { nome: 'Smart Fit Esplanadinha', detalhe: 'na Rua Israel Pinheiro, no bairro São Pedro' },
   ],
+  academiasVerificadasEm: '2026-12-19',
 
   destaquesFitness: [
     'Capital do voo livre — esporte de aventura no DNA da cidade.',
@@ -125,5 +126,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Governador Valadares', url: 'https://www.valadares.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-19',
 };
