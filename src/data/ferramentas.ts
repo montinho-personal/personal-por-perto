@@ -478,7 +478,7 @@ const CALORIAS: Array<Omit<FerramentaCatalogo, 'categoria' | 'acao' | 'tempo'> &
     nomeCurto: 'Natação',
     resumo: 'Por estilo, distância ou tempo de piscina — descontando a borda, que é o erro da categoria.',
     pergunta: 'Quantas calorias a natação gasta?',
-    aliases: ['nadar', 'nado', 'piscina', 'crawl', 'costas', 'peito', 'borboleta'],
+    aliases: ['nadar', 'nadando', 'nado', 'piscina', 'crawl', 'costas', 'peito', 'borboleta'],
     tags: ['piscina', 'estilo'],
     relacionadas: ['hidroginastica', 'corrida'],
     publicadoEm: '2026-09-06',

@@ -84,6 +84,8 @@ const casos: Array<[string, string]> = [
   ['personal online vale a pena', 'presencial-ou-online'],
   ['contratar personal online', 'presencial-ou-online'],
   ['calorias correndo', 'corrida'],
+  ['quanto queimo nadando', 'natacao'],
+  ['calorias nadando', 'natacao'],
   ['quantas calorias gastei no boxe', 'lutas'],
   ['calorias tênis de mesa', 'ping-pong'],
   ['quanto gasta jogar ping pong', 'ping-pong'],
