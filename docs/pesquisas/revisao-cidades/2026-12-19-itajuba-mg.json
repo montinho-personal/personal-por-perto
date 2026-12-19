@@ -1,0 +1,87 @@
+{
+ "busca": "personal trainer itajubá",
+ "data": "2026-12-19",
+ "aparelho": "mobile",
+ "local": "Itajuba,State of Minas Gerais,Brazil",
+ "autocompletar": [
+  "personal trainer itajuba mg",
+  "personal itajubá"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Qual o valor de 1 hora de personal trainer?",
+  "O personal trainer se encaixa no perfil de quê?",
+  "Onde posso fazer um teste ergométrico em Itajubá?",
+  "Como se divulgar como personal trainer?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "blocos": [
+   "Alysson Rafael Personal Trainer atende no período noturno, enquanto Adílio Santana Personal Trainer se destaca pelo foco em adaptação individual de treinos e Higor Bonturre - Personal Trainer Itajubá combina acompanhamento presencial com consultoria online voltada a emagrecimento, hipertrofia e condicionamento físico.",
+   "Qual é o seu principal objetivo de treino e você prefere atendimento presencial, em estúdio ou domicílio , ou consultoria online?"
+  ],
+  "fontes": [
+   "Google"
+  ]
+ },
+ "mapa": [
+  {
+   "nome": "Alysson Rafael Personal Trainer",
+   "tipo": "Personal trainer"
+  },
+  {
+   "nome": "Adílio Santana Personal Trainer",
+   "tipo": "Personal trainer"
+  },
+  {
+   "nome": "Higor Bonturre - Personal Trainer Itajubá",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Life + - Morro Chic",
+   "link": "https://wellhub.com/pt-br/search/partners/life-morro-chic/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "studio3itajuba (@studio3treinamento) · Itajubá, MG",
+   "link": "https://www.instagram.com/studio3treinamento/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Clinica Fitness Ltda em Itajubá: avaliações e WhatsApp | Loqal",
+   "link": "https://loqal.com.br/profissional/clinica-fitness-ltda-itajuba-a9f09"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Daniela Aparecida de Jesus - Itajubá",
+   "link": "https://wellhub.com/pt-br/search/partners/daniela-aparecida-de-jesus-varginha-itajuba/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Juninho Personal (@juninhopersonal.itajuba)",
+   "link": "https://www.instagram.com/juninhopersonal.itajuba/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Camila Oliveira Pilates – Academia em Itajubá/MG",
+   "link": "https://academia.wtennis.com.br/academia/camila-oliveira-pilates-itajuba-mg/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Ester Oliveira Pilates – Academia em Itajubá/MG",
+   "link": "https://academia.wtennis.com.br/academia/ester-oliveira-pilates-itajuba-mg/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Box — Personal Trainer em Itajubá, MG",
+   "link": "https://acheioprofissional.com.br/profissional/box-5yy2"
+  },
+  {
+   "posicao": 9,
+   "titulo": "MATEUS LORENA | Personal trainer (@mateuslorenapersonal)",
+   "link": "https://www.instagram.com/mateuslorenapersonal/"
+  }
+ ]
+}

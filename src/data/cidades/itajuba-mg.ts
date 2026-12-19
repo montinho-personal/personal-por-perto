@@ -94,7 +94,10 @@ export const cidade: Cidade = {
   conclusao:
     'Polo tecnológico e universitário do sul de Minas, Itajubá une a UNIFEI, clima ameno de altitude e o Parque da Cidade. Um personal trainer encontra aqui um público jovem e qualificado, ideal para treino presencial e online, num cenário propício ao outdoor.',
 
-  vizinhas: ['pouso-alegre-mg', 'varginha-mg'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['wenceslau-braz-mg', 'delfim-moreira-mg', 'pouso-alegre-mg'],
 
   capaArte: {
     src: '/capas-cidade/itajuba-mg.webp',
@@ -109,5 +112,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Itajubá', url: 'https://www.itajuba.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-19',
 };
