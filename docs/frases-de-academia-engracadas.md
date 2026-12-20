@@ -26,3 +26,7 @@ O artigo passou de cerca de 40 para 52 frases. Seguem valendo as regras de humor
 - **Descrição atual:** "Mais de 40 frases…"
 - **Proposta:** "Mais de 50 frases de academia engraçadas para legenda, story e status: leg day, dieta, motivação irônica, frases curtas e para treinar com a amiga." (149)
 - **Motivo:** o número mudou e entram "story" e "amiga", que vêm do autocompletar.
+
+## Para a próxima revisão (anotado em 20/12/2026)
+
+- AC "memes de aniversário fitness" (busca de 20/12, `docs/perfis-de-memes-fitness.md`): cabe aqui uma seção curta "Frases de aniversário para quem treina" (parabéns para a amiga da academia, para o personal, para o parceiro de treino), com frases próprias.
