@@ -1,0 +1,94 @@
+{
+ "busca": "personal trainer itaboraí",
+ "data": "2026-12-20",
+ "aparelho": "mobile",
+ "local": "Itaborai,State of Rio de Janeiro,Brazil",
+ "autocompletar": [
+  "personal itaboraí"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Quanto custa 1 mês de personal trainer?",
+  "Quanto custa um personal 2x na semana?",
+  "Qual o valor de um personal trainer por hora?",
+  "Quais serviços são oferecidos pela Lifefit Itaboraí?"
+ ],
+ "outras_pesquisas": [
+  "Lifefit Itaboraí",
+  "Academia em Itaboraí Centro",
+  "Avaliações sobre Lifefit Itaboraí",
+  "Stronger Itaboraí",
+  "Academia Itaboraí",
+  "Lifefit itaboraí mensalidade"
+ ],
+ "visao_de_ia": {
+  "blocos": [
+   "312 Personal Studio",
+   "Quer comparar valores de aulas e pacotes mensais, filtrar por objetivo como emagrecimento ou hipertrofia ou definir preferência de bairro e formato presencial ou online?"
+  ],
+  "fontes": [
+   "Gurupass",
+   "www.personalporperto.com.br"
+  ]
+ },
+ "mapa": [
+  {
+   "nome": "312 Personal Studio",
+   "tipo": "Sala de fitness"
+  },
+  {
+   "nome": "CrisFitness Personal Trainer",
+   "tipo": "Personal trainer"
+  },
+  {
+   "nome": "Studio Saúde e Vida \"Adriana Fernandes\"",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Carolina Leal | PERSONAL TRAINER (@tiacaroleal) • Instagram photos and videos",
+   "link": "https://www.instagram.com/tiacaroleal/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal trainer em Itaboraí - 11 profissionais a partir de R$66/h",
+   "link": "https://www.superprof.com.br/aulas/personal-trainer/itaborai/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "312 Personal Studio - Centro - Itaboraí",
+   "link": "https://www.gurupass.com.br/detalhes-da-academia/312-personal-studio/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Thiago - personal trainer em Itaboraí - R$ 50/h - 0 avaliações",
+   "link": "https://www.superprof.com.br/professor-educacao-fisica-atuacao-treinamento-funcional-personal-treiner-alongamento.html"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Academia Smart Fit - RJ - Itaboraí Itaborai",
+   "link": "https://www.smartfit.com.br/academias/itaborai"
+  },
+  {
+   "posicao": 6,
+   "titulo": "10 Melhores Personais Trainers em Itaborai",
+   "link": "https://www.getninjas.com.br/aulas/bem-estar/personal-trainer/rj/itaborai"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Unidade Itaboraí",
+   "link": "https://redelifefit.com.br/unidades/itaborai"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Personal Trainer em Itaboraí (RJ): quanto custa a aula - Personalpor Perto",
+   "link": "https://www.personalporperto.com.br/personal-trainer/itaborai-rj/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Academia Better Life - Itaboraí",
+   "link": "https://wellhub.com/pt-br/search/partners/academia-better-life-b0ad2f26-e1d0-43b9-91bb-c330142d0d3c/"
+  }
+ ]
+}

@@ -95,6 +95,9 @@ export const cidade: Cidade = {
   conclusao:
     'Polo do gás natural na região leste do Rio, Itaboraí vive uma virada econômica que aquece o mercado de alunos. Um personal trainer ajuda a aproveitar a rede pública de Academias da Saúde com método, ajustando horários e hidratação ao calor da baixada.',
 
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true, duasVezes: true },
+
   vizinhas: ['sao-goncalo-rj', 'niteroi-rj', 'rio-de-janeiro-rj'],
 
   fontes: [
@@ -103,5 +106,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
   academiasVerificadasEm: '2026-10-16',
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-20',
 };
