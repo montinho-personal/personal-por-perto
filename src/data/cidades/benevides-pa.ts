@@ -69,6 +69,7 @@ export const cidade: Cidade = {
     'A cultura esportiva mistura o futebol de várzea e comunitário, a caminhada e a corrida nas vias urbanas e o lazer junto aos igarapés e balneários da região — tudo marcado pelo clima quente e úmido da Amazônia e pela integração com a vida esportiva da Grande Belém.',
   academias:
     'A oferta é formada principalmente por academias de musculação e treino funcional distribuídas pelo Centro e pelos bairros residenciais, com porte compatível com uma cidade em crescimento dentro da região metropolitana.',
+  academiasVerificadasEm: '2026-12-20',
 
   destaquesFitness: [
     'Cidade em expansão na Região Metropolitana de Belém, integrada à capital pela BR-316 e pelo BRT Metropolitano.',

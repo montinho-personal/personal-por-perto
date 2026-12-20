@@ -71,9 +71,10 @@ export const cidade: Cidade = {
     'A oferta é formada principalmente por academias de musculação e treino funcional distribuídas pela sede e pelos distritos de Polvilho e Jordanésia, com estúdios menores atendendo os bairros residenciais e condomínios da cidade.',
   academiasProximas: [
     { nome: 'Smart Fit', detalhe: 'unidade na Av. Tenente Marques, no bairro dos Ipês (Polvilho)' },
-    { nome: 'Skyfit', detalhe: 'unidade da rede de baixo custo em Polvilho' },
+    { nome: 'Skyfit', detalhe: 'na Rua Waldemar Meira, no Guaturinho' },
     { nome: 'Power Live Academia', detalhe: 'na Av. Jordano Mendes, em Jordanésia' },
   ],
+  academiasVerificadasEm: '2026-12-20',
 
   destaquesFitness: [
     'Cidade da Região Metropolitana de São Paulo, a cerca de 30 km da capital.',
@@ -127,5 +128,5 @@ export const cidade: Cidade = {
     w: 901,
     h: 1600,
   },
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-20',
 };

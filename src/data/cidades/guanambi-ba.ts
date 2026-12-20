@@ -71,10 +71,11 @@ export const cidade: Cidade = {
     'A oferta de academias acompanha o crescimento da classe média, o público universitário e a economia ligada a comércio, saúde e energia eólica.',
 
   academiasProximas: [
-    { nome: 'Equipamentos do Parque da Cidade', detalhe: 'academia ao ar livre gratuita, junto à pista de caminhada' },
-    { nome: 'Academias de bairro do Centro', detalhe: 'musculação e funcional com bom custo-benefício' },
-    { nome: 'Estrutura do Estádio Municipal', detalhe: 'pista usada para corrida e treinos orientados' },
+    { nome: 'Parque da Cidade', detalhe: 'espaço público para caminhada ao ar livre' },
+    { nome: 'Academias de bairro do Centro', detalhe: 'musculação e treino funcional no Centro' },
+    { nome: 'Estádio Municipal', detalhe: 'estrutura esportiva municipal' },
   ],
+  academiasVerificadasEm: '2026-12-20',
 
   destaquesFitness: [
     'Polo regional de saúde e serviços do sudoeste baiano.',
@@ -99,7 +100,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde o personal costuma atender em Guanambi?',
       resposta:
-        'Os pontos fortes são o Parque da Cidade — com pista de caminhada e academia ao ar livre gratuita —, as academias de musculação do Centro, o entorno do Estádio Municipal para treinos de corrida e o atendimento em casa, formato que cresce entre quem prefere privacidade. Como as distâncias são curtas, o deslocamento entre bairros não costuma pesar na agenda.',
+        'Os pontos fortes são o Parque da Cidade, para caminhada ao ar livre, as academias de musculação do Centro, a estrutura do Estádio Municipal e o atendimento em casa, formato que cresce entre quem prefere privacidade. Como as distâncias são curtas, o deslocamento entre bairros não costuma pesar na agenda.',
     },
     {
       pergunta: 'Como treinar no calor do sertão de Guanambi?',
@@ -120,5 +121,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Guanambi', url: 'https://www.guanambi.ba.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-20',
 };

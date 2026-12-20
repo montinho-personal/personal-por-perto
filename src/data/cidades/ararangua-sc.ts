@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'A vida esportiva gira em torno da orla do rio Araranguá e, sobretudo, do Morro dos Conventos, que vira palco de trail runs, corridas rústicas e provas de MTB. O público universitário da UFSC e o turismo de verão reforçam a cultura de atividade física ao ar livre.',
   academias:
     'A oferta reúne academias, estúdios e assessorias de corrida concentrados no Centro e nos bairros mais estruturados, sustentados pelo papel de polo regional e bem complementados pelos espaços ao ar livre da orla e da praia.',
+  academiasProximas: [
+    { nome: 'Academia AD3', detalhe: 'no bairro Urussanguinha' },
+  ],
+  academiasVerificadasEm: '2026-12-20',
 
   destaquesFitness: [
     'Polo regional do extremo sul de SC, com demanda que vem também das cidades vizinhas.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Araranguá', url: 'https://ararangua.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-24',
+  atualizadoEm: '2026-12-20',
 };

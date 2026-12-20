@@ -1697,3 +1697,37 @@ Parte A do dia:
   - Engenharia do Corpo, R. Francisco Galdino de Souza, 2319, Centro: só o Wellhub. A busca devolveu as unidades homônimas de Cascavel/PR.
   - Arena Multisports: só o TotalPass, e é arena esportiva.
   - Fica para nova checagem quando houver segunda fonte.
+
+### 20/12/2026 — leva 71 (rotina, Parte B: Cajamar e Guanambi)
+
+**Cajamar/SP**: a página mudou. As 3 entradas foram mantidas, e 1 teve o detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "na Av. Tenente Marques, no bairro dos Ipês (Polvilho)" | **mantida**. Endereço oficial: Av. Tenente Marques, 5700, Ipês (Polvilho). A unidade está aberta | smartfit.com.br/academias/cajamar |
+| Skyfit, "unidade da rede de baixo custo em Polvilho" | **mantida, detalhe corrigido**: as duas fontes dão o mesmo endereço, R. Waldemar Meira, 305, no Guaturinho, e nenhuma sustenta "em Polvilho" nem "baixo custo" | Wellhub + TotalPass |
+| Power Live Academia, "na Av. Jordano Mendes, em Jordanésia" | **mantida**: as duas fontes dão Av. Jordano Mendes, 736, em Jordanésia | Wellhub + TotalPass |
+
+**Guanambi/BA**: a página mudou. Nenhuma das 3 entradas é nome de academia, então ficam como descrição genérica, no padrão da leva 2. As 3 tiveram o detalhe reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Equipamentos do Parque da Cidade, "academia ao ar livre gratuita, junto à pista de caminhada" | genérica. **Reduzida** a "Parque da Cidade, espaço público para caminhada ao ar livre". A busca acha o parque (Av. Pref. José Neves Teixeira), mas nenhuma fonte descreve academia ao ar livre nem pista | — |
+| Academias de bairro do Centro, "musculação e funcional com bom custo-benefício" | genérica. **Detalhe corrigido**: sai "bom custo-benefício", que nenhuma fonte sustenta | — |
+| Estrutura do Estádio Municipal, "pista usada para corrida e treinos orientados" | genérica. **Reduzida** a "Estádio Municipal, estrutura esportiva municipal": nenhuma fonte fala de pista nem de treino orientado | — |
+
+O texto corrido (`ondeTreinar`) repetia a academia ao ar livre e os "treinos de corrida" no estádio. Ajustei para não contradizer a lista. A cidade continua sem academia com nome confirmado; completar a lista é tarefa à parte.
+
+Saldo da leva: 6 entradas. 3 mantidas em Cajamar, 1 delas com detalhe corrigido; 3 genéricas em Guanambi com detalhe reduzido. Nenhuma removida. Restam 32 cidades na fila. É o oitavo dia seguido sem remoção.
+
+Parte A do dia:
+- **Araranguá/SC**, 1 academia: Academia AD3, só com o bairro Urussanguinha. Fontes:
+  - Wellhub: R. Isabel Flôres Hube, 123, Urussanguinha.
+  - Site oficial da rede: o endereço da unidade, `academiaad3.com.br/unidade/ararangua-urussanguinha/`, apareceu na busca. A página não abre no ambiente (403), então não contornei.
+  - Pela busca, o número da rua diverge entre fontes (123 × 154). Por isso entra só o bairro.
+  - Recusas:
+    - Panobianco Araranguá, Feat Up e Box Bravus: só o Wellhub.
+    - AD3 Cidade Alta: só o Wellhub.
+- **Benevides/PA**, 0 academias (data gravada).
+  - Academia Body Health (Av. Visconde de Maracaju, 82): só o TotalPass.
+  - Elite Box e LF Crosstraining: só o Wellhub, e são boxes de cross.
