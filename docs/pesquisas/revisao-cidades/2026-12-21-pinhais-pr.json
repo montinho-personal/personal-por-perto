@@ -1,0 +1,88 @@
+{
+ "busca": "personal trainer pinhais",
+ "data": "2026-12-21",
+ "aparelho": "mobile",
+ "local": "Pinhais,State of Parana,Brazil",
+ "autocompletar": [
+  "personal trainer sao jose dos pinhais",
+  "personal pinhais",
+  "personal trainer pinheirinho"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Quanto custa 1 mês de personal trainer?",
+  "O que não se deve fazer depois do treino?",
+  "Quanto custa personal 3x na semana?",
+  "Pode ir 2x por dia na academia?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "blocos": [
+   "Personal a domicilio Roop Treinamento oferece atendimento domiciliar dedicado, enquanto Studio Personal Fit - Treinamento Funcional e Pilates",
+   "Deseja comparar faixas de preço, filtrar por modalidade, ou verificar disponibilidade para o seu objetivo?"
+  ],
+  "fontes": [
+   "Superprof Brasil"
+  ]
+ },
+ "mapa": [
+  {
+   "nome": "Studio Personal Fit - Treinamento Funcional e Pilates",
+   "tipo": "Academia"
+  },
+  {
+   "nome": "BPM Training Studio",
+   "tipo": "Academia"
+  },
+  {
+   "nome": "Personal a domicilio Roop Treinamento",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Personal trainer em Pinhais - 10 profissionais a partir de R$69/h",
+   "link": "https://www.superprof.com.br/aulas/personal-trainer/pinhais/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal Trainer em Pinhais: em Casa ou na Academia | Renan Koiti",
+   "link": "https://renantreinador.com.br/personal-presencial-pinhais/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "BPM Training Studio | Treinamento Personalizado em Pinhais-PR",
+   "link": "https://bpmtrainingstudio.com.br/"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Personal Trainer em Pinhais | Resultados e Motivação - Cronoshare",
+   "link": "https://www.cronoshare.com.br/servicos/personal-trainer/parana/pinhais"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Academia Smart Fit - PR - Pinhais",
+   "link": "https://www.smartfit.com.br/academias/pinhais"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Personal trainer em São José dos Pinhais - 28 profissionais a partir de R$85/h",
+   "link": "https://www.superprof.com.br/aulas/personal-trainer/sao-jose-dos-pinhais/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Personal Trainer em Centro, São José dos Pinhais - N2Pro",
+   "link": "https://n2pro.com.br/personal-trainer/sao-jose-dos-pinhais/sjp-centro"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Academias em Pinhais, Paraná, PR, Brasil",
+   "link": "https://wellhub.com/pt-br/search/pr/pinhais--emiliano-perneta/personal-trainer---levantamento-de-peso/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "Pro Treine Estúdio de Treinamento Personalizado | São José dos Pinhais",
+   "link": "https://protreine.com/"
+  }
+ ]
+}

@@ -70,6 +70,8 @@ export const cidade: Cidade = {
 
   conclusao:
     'Menor município do Paraná em área, mas denso e colado a Curitiba, Pinhais oferece um cenário favorável para quem busca personal trainer: deslocamentos curtos, boa oferta de academias no Centro e nos bairros, o Parque das Águas como referência de treino ao ar livre e fácil acesso às opções da capital. Para o aluno, isso significa flexibilidade entre treino em academia, ao ar livre ou em casa — tudo a poucos minutos.',
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
   vizinhas: ['curitiba-pr', 'sao-jose-dos-pinhais-pr', 'araucaria-pr'],
 
   capaArte: {
@@ -83,5 +85,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Pinhais', url: 'https://cidades.ibge.gov.br/brasil/pr/pinhais/panorama' },
     { nome: 'Prefeitura de Pinhais', url: 'https://pinhais.atende.net/cidadao/pagina/caracteristicas-do-municipio' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
-  ], atualizadoEm: '2026-11-07',
+  ], atualizadoEm: '2026-12-21',
 };
