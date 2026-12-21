@@ -17,7 +17,7 @@ export const cidade: Cidade = {
     'Polo histórico da indústria calçadista do Vale do Sinos — pioneira na exportação de calçados do Brasil, em 1968, e berço da feira que originou a FENAC —, Campo Bom guarda um recorde que interessa a quem treina: a primeira ciclovia da América Latina, iniciada em 1977 para os trabalhadores das fábricas irem de bicicleta ao trabalho. Hoje a malha soma cerca de 21 km e é o cartão-postal da cidade, ao lado da herança germânica e do ritmo industrial que segue forte.',
 
   mercado:
-    'O mercado de personal trainer em Campo Bom gira em torno de dois eixos: os horários de turno da indústria calçadista — que criam demanda por treino cedo da manhã e pós-expediente — e a cultura da bicicleta, única no país, que faz do treino ao ar livre um hábito de gerações. As academias do Centro e dos bairros completam a estrutura, e o Parcão (Parque Municipal da Integração Arno Kunz) é o ponto de encontro de quem treina.',
+    'O mercado de personal trainer em Campo Bom gira em torno de dois eixos: os horários de turno da indústria calçadista — que criam demanda por treino cedo da manhã e pós-expediente — e a cultura da bicicleta, única no país, que faz do treino ao ar livre um hábito de gerações. As academias do Centro e dos bairros completam a estrutura.',
 
   bairrosNobres: ['Centro', 'Celeste', 'Operário', 'Vila Rica'],
   bairrosPopulares: ['Metzler', 'Santa Lúcia', 'Barrinha', 'Quatro Colônias'],
@@ -27,11 +27,6 @@ export const cidade: Cidade = {
       nome: 'Ciclovia pioneira (21 km)',
       descricao:
         'A primeira ciclovia da América Latina, iniciada em 1977: anel de 6 km no centro com ramificações para os bairros, somando cerca de 21 km — usada para pedal, corrida e caminhada diariamente.',
-    },
-    {
-      nome: 'Parque Municipal da Integração Arno Kunz (Parcão)',
-      descricao:
-        'A referência de lazer e bem-estar da cidade, integrada à ciclovia, com área verde e estrutura para treino ao ar livre.',
     },
     {
       nome: 'Margens do Rio dos Sinos',
@@ -58,18 +53,17 @@ export const cidade: Cidade = {
     },
   ],
   culturaEsportiva:
-    'Poucas cidades brasileiras têm a relação de Campo Bom com a bicicleta: pedalar é cultura de gerações, do operário que ia de bike à fábrica ao ciclista esportivo de hoje. Essa herança, somada ao Parcão e às academias, cria um ambiente onde o treino ao ar livre é parte natural da rotina.',
+    'Poucas cidades brasileiras têm a relação de Campo Bom com a bicicleta: pedalar é cultura de gerações, do operário que ia de bike à fábrica ao ciclista esportivo de hoje. Essa herança, somada às academias, cria um ambiente onde o treino ao ar livre é parte natural da rotina.',
   academias:
     'A oferta reúne academias de musculação e funcional no Centro e nos bairros, com horários que atendem os turnos da indústria calçadista.',
   academiasProximas: [
-    { nome: 'Academias do Centro e bairros', detalhe: 'musculação e funcional com horários de turno industrial' },
-    { nome: 'Ciclovia pioneira', detalhe: 'cerca de 21 km de malha para pedal, corrida e caminhada' },
-    { nome: 'Parcão (Parque Arno Kunz)', detalhe: 'área verde de referência integrada à ciclovia' },
+    { nome: 'Academias do Centro e bairros', detalhe: 'musculação e treino funcional no Centro e nos bairros' },
+    { nome: 'Ciclovia de Campo Bom', detalhe: 'malha usada para pedal, corrida e caminhada' },
   ],
+  academiasVerificadasEm: '2026-12-21',
 
   destaquesFitness: [
     'Primeira ciclovia da América Latina (1977), hoje com cerca de 21 km.',
-    'Parcão como referência de lazer e treino ao ar livre do Vale do Sinos.',
     'Cultura da bicicleta enraizada em gerações de campo-bonenses.',
     'Horários de turno da indústria calçadista moldam a agenda de treino.',
   ],
@@ -84,13 +78,13 @@ export const cidade: Cidade = {
   },
 
   conclusao:
-    'Campo Bom prova há quase cinquenta anos que infraestrutura muda hábito: a ciclovia pioneira transformou a bicicleta em cultura, e o Parcão mantém a cidade em movimento. Um personal trainer aproveita essa base rara — pedal, corrida e força combinados — e encaixa o treino nos turnos da indústria, onde a constância decide o resultado.',
+    'Campo Bom prova há quase cinquenta anos que infraestrutura muda hábito: a ciclovia pioneira transformou a bicicleta em cultura. Um personal trainer aproveita essa base rara — pedal, corrida e força combinados — e encaixa o treino nos turnos da indústria, onde a constância decide o resultado.',
 
   faqsExtra: [
     {
       pergunta: 'Onde o personal costuma atender em Campo Bom?',
       resposta:
-        'Nas academias do Centro e dos bairros — acostumadas aos horários de turno da indústria calçadista —, no Parcão (Parque Arno Kunz), na ciclovia de 21 km que corta a cidade e em casa. A malha cicloviária integrada permite montar treinos que combinam deslocamento e exercício: não é raro o aluno ir pedalando para a própria sessão.',
+        'Nas academias do Centro e dos bairros — acostumadas aos horários de turno da indústria calçadista —, na ciclovia de 21 km que corta a cidade e em casa. A malha cicloviária integrada permite montar treinos que combinam deslocamento e exercício: não é raro o aluno ir pedalando para a própria sessão.',
     },
     {
       pergunta: 'Dá para usar a ciclovia pioneira como treino de verdade?',
@@ -100,7 +94,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Há acompanhamento em Campo Bom para quem sente dores ou tem limitações?',
       resposta:
-        'Há. O Montinho Personal, destacado pelo portal, tem cursos voltados ao treinamento de pessoas com dores e limitações musculoesqueléticas, além da vivência prática de mais de 20 anos de musculação. Para Campo Bom, o formato é o acompanhamento online: treino adaptado à estrutura disponível (academia, casa, o Parcão ou a ciclovia), vídeos de execução e ajustes contínuos. O trabalho é progressivo e sem promessa de cura — quadros clínicos pedem também médico ou fisioterapeuta.',
+        'Há. O Montinho Personal, destacado pelo portal, tem cursos voltados ao treinamento de pessoas com dores e limitações musculoesqueléticas, além da vivência prática de mais de 20 anos de musculação. Para Campo Bom, o formato é o acompanhamento online: treino adaptado à estrutura disponível (academia, casa ou a ciclovia), vídeos de execução e ajustes contínuos. O trabalho é progressivo e sem promessa de cura — quadros clínicos pedem também médico ou fisioterapeuta.',
     },
   ],
 
@@ -110,5 +104,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Campo Bom', url: 'https://cidades.ibge.gov.br/brasil/rs/campo-bom/panorama' },
     { nome: 'Prefeitura de Campo Bom', url: 'https://www.campobom.rs.gov.br/' },
   ],
-  atualizadoEm: '2026-11-16',
+  atualizadoEm: '2026-12-21',
 };

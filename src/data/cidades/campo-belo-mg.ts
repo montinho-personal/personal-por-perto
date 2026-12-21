@@ -64,6 +64,12 @@ export const cidade: Cidade = {
     'A cultura esportiva se apoia no uso das praças centrais para caminhada e lazer, nas academias de bairro e em provas de corrida de rua que movimentam a comunidade local, num ambiente de cidade média do interior mineiro.',
   academias:
     'A oferta é formada principalmente por academias locais de musculação e treino funcional, distribuídas pelo Centro e pelos bairros residenciais, com porte compatível com uma cidade-polo de comércio e serviços do interior de Minas.',
+  academiasProximas: [
+    { nome: 'Biofit Academia', detalhe: 'na Rua Cardosão, no Centro' },
+    { nome: 'A+ Fit Academia', detalhe: 'na Rua Artur Bernardes' },
+    { nome: 'Bio Tech Prime', detalhe: 'na Rua Inconfidentes' },
+  ],
+  academiasVerificadasEm: '2026-12-21',
 
   destaquesFitness: [
     'Cidade-polo de comércio e serviços do Centro-Oeste/Sul de Minas, com mercado fitness em crescimento.',
@@ -91,5 +97,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Campo Belo', url: 'https://www.campobelo.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-21',
 };

@@ -61,10 +61,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias de musculação do Centro, com bom custo-benefício, complementadas pelo cenário natural da serra.',
   academiasProximas: [
-    { nome: 'Academias do Centro', detalhe: 'musculação e funcional no coração da cidade histórica' },
-    { nome: 'Morro do Gritador', detalhe: 'subidas e mirante para treino de resistência' },
-    { nome: 'Trilhas da Serra dos Matões', detalhe: 'treino outdoor com o clima ameno da altitude' },
+    { nome: 'Academias do Centro', detalhe: 'musculação e treino funcional no Centro' },
+    { nome: 'Morro do Gritador', detalhe: 'mirante na Serra dos Matões' },
+    { nome: 'Trilhas da Serra dos Matões', detalhe: 'trilhas pela serra, para treino ao ar livre' },
   ],
+  academiasVerificadasEm: '2026-12-21',
 
   destaquesFitness: [
     'Clima de serra raro no Nordeste: treino ao ar livre o dia todo, quase o ano todo.',
@@ -109,5 +110,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Pedro II', url: 'https://cidades.ibge.gov.br/brasil/pi/pedro-ii/panorama' },
     { nome: 'Prefeitura de Pedro II', url: 'https://pedroii.pi.gov.br/' },
   ],
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-21',
 };

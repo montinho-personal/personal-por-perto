@@ -1731,3 +1731,43 @@ Parte A do dia:
 - **Benevides/PA**, 0 academias (data gravada).
   - Academia Body Health (Av. Visconde de Maracaju, 82): só o TotalPass.
   - Elite Box e LF Crosstraining: só o Wellhub, e são boxes de cross.
+
+### 21/12/2026 — leva 72 (rotina, Parte B: Campo Bom e Pedro II)
+
+**Campo Bom/RS**: a página mudou. As 3 entradas eram genéricas, sem nome de academia: 1 foi removida e 2 ficaram com o detalhe reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro e bairros, "musculação e funcional com horários de turno industrial" | genérica. **Detalhe corrigido** para "musculação e treino funcional no Centro e nos bairros": nenhuma fonte liga as academias ao turno da indústria | — |
+| Ciclovia pioneira, "cerca de 21 km de malha para pedal, corrida e caminhada" | genérica. **Reduzida** a "Ciclovia de Campo Bom, malha usada para pedal, corrida e caminhada". Os 21 km e o pioneirismo de 1977 só apareceram num resumo de busca de uma reportagem de 2013 (IHU/Unisinos), que não abri | — |
+| Parcão (Parque Arno Kunz), "área verde de referência integrada à ciclovia" | **removida**. Nenhuma fonte achada com o nome "Parque Municipal da Integração Arno Kunz" nem "Parcão" em Campo Bom. A busca só traz o Parcão de Novo Hamburgo, Canoas, Taquara e outros | — |
+
+O Parcão também saiu do texto corrido da página, para não contradizer a lista: dos parques, da cultura esportiva, dos destaques, da conclusão e de duas FAQs. **Fica para a próxima revisão da cidade:** "primeira ciclovia da América Latina", "21 km" e "anel de 6 km" seguem em outros campos, sustentados só pela reportagem de 2013, e a reportagem fala em anel de 7,2 km. A cidade segue sem academia com nome confirmado.
+
+**Pedro II/PI**: a página mudou. As 3 entradas são genéricas e ficaram com o detalhe reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro, "musculação e funcional no coração da cidade histórica" | genérica. **Detalhe corrigido** para "musculação e treino funcional no Centro" | — |
+| Morro do Gritador, "subidas e mirante para treino de resistência" | mantido como "mirante na Serra dos Matões". O mirante aparece em roteiros de turismo, e o Desafio Serra dos Matões larga e chega ali | busca (vários roteiros) |
+| Trilhas da Serra dos Matões, "treino outdoor com o clima ameno da altitude" | mantidas como "trilhas pela serra, para treino ao ar livre". Sai "clima ameno da altitude" da lista. O dado continua em outros campos e fica para a revisão da cidade | busca |
+
+Saldo da leva: 6 entradas, todas genéricas. 5 mantidas com o detalhe reduzido e 1 removida (Parcão de Campo Bom, sem fonte). Restam 30 cidades na fila.
+
+Parte A do dia (cada nome com duas fontes independentes, Wellhub e TotalPass, com o mesmo endereço e a UF conferida):
+- **Campo Belo/MG**, 3 academias:
+  - Biofit Academia, R. Cardosão, 115, Centro.
+  - A+ Fit Academia, R. Artur Bernardes, 68. O bairro está em só uma das fontes, então entra só a rua.
+  - Bio Tech Prime, R. Inconfidentes, 240. Idem.
+  - Atenção à homônima: a "Bio Ritmo Campo Belo" que aparece no TotalPass é do bairro Campo Belo, em São Paulo, e não entrou.
+  - Recusadas:
+    - Espaço e Saúde Forlife: é espaço multimodal, e só uma fonte dá o número.
+    - CBCrossfit, Arena Combate e as outras: só o Wellhub.
+- **Artur Nogueira/SP**, 3 academias:
+  - Skyfit Artur Nogueira, R. João Bombo, 348, Parque Industrial Itamaraty.
+  - Corpo Informa, R. Francisco Cabrino, 598, Centro.
+  - RN Sport, no Jardim Arrivabene (nº 1079). A grafia da rua diverge entre as fontes (José Bervint × José Bervinde), então entra só o bairro.
+  - Recusadas:
+    - Panobianco: só o Wellhub.
+    - Treine Mais: o nome varia entre as fontes ("Academia Treine" × "Treine Mais"), e o Wellhub dá dois endereços.
+    - Mar Fit: o endereço diverge entre as fontes.

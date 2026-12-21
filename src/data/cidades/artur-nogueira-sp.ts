@@ -69,6 +69,12 @@ export const cidade: Cidade = {
     'A cultura esportiva gira em torno das lagoas e praças, com destaque para a Lagoa dos Pássaros como espaço de caminhada, corrida e patinação, além de eventos como campeonatos de pesca e corridas de rua que reúnem a comunidade ao ar livre.',
   academias:
     'A oferta é formada principalmente por academias de musculação e treino funcional distribuídas pelo centro e pelos bairros residenciais, com porte compatível com uma cidade média da Região Metropolitana de Campinas.',
+  academiasProximas: [
+    { nome: 'Skyfit Artur Nogueira', detalhe: 'na Rua João Bombo, no Parque Industrial Itamaraty' },
+    { nome: 'Corpo Informa', detalhe: 'na Rua Francisco Cabrino, no Centro' },
+    { nome: 'RN Sport', detalhe: 'no Jardim Arrivabene' },
+  ],
+  academiasVerificadasEm: '2026-12-21',
 
   destaquesFitness: [
     'Lagoa dos Pássaros: pista de caminhada e corrida, aparelhos de exercício e quadras no centro da cidade.',
@@ -96,5 +102,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Artur Nogueira', url: 'https://arturnogueira.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-06',
+  atualizadoEm: '2026-12-21',
 };
