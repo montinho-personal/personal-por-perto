@@ -364,8 +364,16 @@ export function proteina(pesoKg: number, alturaCm: number, idPerfil = 'forca', r
 /** Gramas por dia arredondados de 5 em 5: precisão de grama seria fingimento. */
 export function arredondaGramas(g: number): number {
   if (!Number.isFinite(g) || g <= 0) return 0;
-  return Math.round(g / 5) * 5;
+  return arredondaInteiro(g / 5) * 5;
 }
+
+/**
+ * Arredonda para o inteiro mais próximo, com o meio para cima, a partir de 6
+ * casas: 175 kg × 2,3 g/kg dá 402,4999… em ponto flutuante e cairia para 400;
+ * a conta no papel dá 402,5, que vai para 405. O mesmo vale por refeição
+ * (100 kg × 2,3 ÷ 4 = 57,5 → 58).
+ */
+export const arredondaInteiro = (x: number): number => Math.round(Number(x.toFixed(6)));
 
 export const formataGramas = (g: number): string => arredondaGramas(g).toLocaleString('pt-BR');
 
@@ -373,8 +381,11 @@ export const formataFaixaGramas = (min: number, max: number): string =>
   arredondaGramas(min) === arredondaGramas(max) ? formataGramas(min) : `${formataGramas(min)} a ${formataGramas(max)}`;
 
 /** Por refeição, de grama em grama — os números são pequenos. */
+/** Peso como a pessoa digitou: 70,5 kg não vira 71 kg na frase. */
+export const formataPeso = (kg: number): string => kg.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+
 export const formataFaixaRefeicao = (min: number, max: number): string =>
-  Math.round(min) === Math.round(max) ? `${Math.round(min)}` : `${Math.round(min)} a ${Math.round(max)}`;
+  arredondaInteiro(min) === arredondaInteiro(max) ? `${arredondaInteiro(min)}` : `${arredondaInteiro(min)} a ${arredondaInteiro(max)}`;
 
 export const formataGkg = (v: number): string => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
@@ -387,8 +398,8 @@ export function fraseContexto(r: Resultado): string {
   const p = perfil(r.idPerfil);
   const g = formataFaixaGramas(r.gramasMin, r.gramasMax);
   const base = r.usaPesoSaudavel
-    ? `Com ${Math.round(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a conta usa ${Math.round(r.pesoConta)} kg — o peso de IMC 25 para a sua altura, porque a diretriz avisa que o peso atual superestima a necessidade — e a referência é ${g} g de proteína por dia, ${formataFaixaGkg(r)} g por kg.`
-    : `Com ${Math.round(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a referência é ${g} g de proteína por dia — ${formataFaixaGkg(r)} g por kg.`;
+    ? `Com ${formataPeso(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a conta usa ${Math.round(r.pesoConta)} kg — o peso de IMC 25 para a sua altura, porque a diretriz avisa que o peso atual superestima a necessidade — e a referência é ${g} g de proteína por dia, ${formataFaixaGkg(r)} g por kg.`
+    : `Com ${formataPeso(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a referência é ${g} g de proteína por dia — ${formataFaixaGkg(r)} g por kg.`;
   return `${base} Fonte: ${p.fonte}.`;
 }
 

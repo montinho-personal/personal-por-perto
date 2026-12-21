@@ -126,5 +126,17 @@ ok(formataEntrada(100) === '100' && formataEntrada(100.5) === '100,5', 'o 1RM di
   ok(formataFaixaKg(q.min, q.max) === '52 a 65', '40 kg × 15: 52 a 65 kg (texto de limitações)');
 }
 
+// Auditoria de 21/12/2026: com final ,5 a carga caía para baixo por erro de ponto
+// flutuante (42,5 × 12 pela Epley = 59,4999… → 59; 50 × 6 pela O'Conner = 57,4999… → 57).
+{
+  const e = estimar(42.5, 12);
+  const epley = e.porFormula.find((p) => p.id === 'epley')!;
+  ok(arredondaCarga(epley.rm) === 60, `42,5 kg × 12 pela Epley: 59,5 vira 60 (${arredondaCarga(epley.rm)})`);
+  const o = estimar(50, 6).porFormula.find((p) => p.id === 'oconner')!;
+  ok(arredondaCarga(o.rm) === 58, `50 kg × 6 pela O'Conner: 57,5 vira 58 (${arredondaCarga(o.rm)})`);
+  const pq = estimar(15, 12).porFormula.find((p) => p.id === 'epley')!;
+  ok(arredondaCarga(pq.rm) === 21, `15 kg × 12 pela Epley: 21 (${arredondaCarga(pq.rm)})`);
+}
+
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
 process.exit(falhas ? 1 : 0);

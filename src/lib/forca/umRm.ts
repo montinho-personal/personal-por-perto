@@ -319,7 +319,10 @@ export const tabela = (rm: number, rir = 0): CargaAlvo[] => REPS_TABELA.map((r) 
  */
 export function arredondaCarga(kg: number): number {
   if (!Number.isFinite(kg) || kg <= 0) return 0;
-  return kg < 20 ? Math.round(kg * 2) / 2 : Math.round(kg);
+  // toFixed(6) antes de arredondar: 42,5 × (1 + 12 ÷ 30) dá 59,4999… em ponto
+  // flutuante e cairia para 59; a conta no papel dá 59,5, que vai para 60.
+  const r = (x: number) => Math.round(Number(x.toFixed(6)));
+  return kg < 20 ? r(kg * 2) / 2 : r(kg);
 }
 
 export const formataKg = (kg: number): string =>

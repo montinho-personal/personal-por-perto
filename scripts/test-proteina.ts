@@ -17,6 +17,7 @@ import {
   arredondaGramas,
   formataFaixaGkg,
   formataFaixaGramas,
+  formataFaixaRefeicao,
   fraseContexto,
   imc,
   parseAltura,
@@ -111,6 +112,18 @@ ok(FONTES.length === 12, 'doze referências');
 {
   const ref = FONTES.map((x) => x.resumo).join(" ");
   ok(!ref.includes('não de peso atual') && ref.includes('não há consenso'), 'referência do GLP-1 diz o que a fonte diz (sem consenso sobre o peso)');
+}
+
+// Auditoria de 21/12/2026: 175 kg × 2,3 g/kg = 402,5 g caía para 400 por erro de ponto
+// flutuante (402,4999…); por refeição, 100 kg × 2,3 ÷ 4 = 57,5 caía para 57.
+{
+  const r = proteina(175, 175, 'definicao', 4);
+  ok(formataFaixaGramas(r.gramasMin, r.gramasMax).startsWith('405'), `175 kg em definição: 402,5 g vira 405 (${formataFaixaGramas(r.gramasMin, r.gramasMax)})`);
+  const r2 = proteina(100, 180, 'definicao', 4);
+  ok(formataFaixaRefeicao(r2.porRefeicaoMin, r2.porRefeicaoMax).startsWith('58'), `100 kg em definição, 4 refeições: 57,5 g vira 58 (${formataFaixaRefeicao(r2.porRefeicaoMin, r2.porRefeicaoMax)})`);
+  const r3 = proteina(45, 160, 'definicao', 3);
+  ok(formataFaixaRefeicao(r3.porRefeicaoMin, r3.porRefeicaoMax).startsWith('35'), `45 kg em definição, 3 refeições: 34,5 g vira 35`);
+  ok(fraseContexto(proteina(70.5, 170, 'forca')).includes('70,5 kg'), 'peso 70,5 kg fica 70,5 kg na frase (não 71)');
 }
 
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
