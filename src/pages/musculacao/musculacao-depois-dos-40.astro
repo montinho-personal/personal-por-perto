@@ -41,7 +41,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/musculacao-depois-dos-40';
-const atualizadoEm = '2026-08-01';
+const atualizadoEm = '2026-12-22';
 const capa = '/capas-conteudo/musculacao-depois-dos-40.webp';
 const capaAlt =
   'Capa do artigo Musculação depois dos 40: homem grisalho sentado no banco de treino com halteres aos pés, ao lado do quadro com força, mobilidade e recuperação — Personal por Perto';
@@ -55,12 +55,12 @@ const faqs = [
   {
     pergunta: 'Dá para ganhar massa muscular depois dos 40?',
     resposta:
-      'Dá — e a ciência é inequívoca nisso. O músculo responde a treino de força em qualquer idade: estudos com pessoas de 40, 60 e até 80+ anos mostram ganhos reais de massa e força quando o treino é progressivo e a proteína é adequada. O que muda com a idade é o contexto (recuperação um pouco mais lenta, articulações com mais história, rotina mais cheia), não a capacidade de adaptação. Quem começa aos 40 costuma se surpreender: os primeiros meses rendem os mesmos "ganhos de iniciante" de qualquer idade.',
+      'Dá — e a ciência é inequívoca nisso. O músculo responde a treino de força em qualquer idade: uma metanálise de 49 estudos, com 1.328 pessoas de 50 anos ou mais, achou ganho de massa magra com o treino de força, maior nos programas com mais volume, e sugere que começar mais cedo rende mais (Peterson e colegas, 2011). O que muda com a idade é o contexto (recuperação um pouco mais lenta, articulações com mais história, rotina mais cheia), não a capacidade de adaptação. Quem começa aos 40 costuma se surpreender: os primeiros meses rendem os mesmos "ganhos de iniciante" de qualquer idade.',
   },
   {
     pergunta: 'O que é sarcopenia e por que devo me importar já aos 40?',
     resposta:
-      'Sarcopenia é a perda progressiva de massa e força muscular com a idade. O processo começa silencioso por volta dos 30-40 anos (estimativas apontam perda de 3% a 8% de massa por década, acelerando depois dos 60) e é o principal caminho para a fragilidade lá na frente. A boa notícia: o treino de força é o antídoto mais eficaz conhecido — freia e até reverte parte dessa perda. Os 40 são o momento perfeito de começar, porque você constrói reserva muscular para as décadas seguintes.',
+      'Sarcopenia é a perda progressiva de massa e força muscular com a idade. O processo começa silencioso e acelera com a idade, e é o principal caminho para a fragilidade lá na frente — o guia de sarcopenia do site explica as fases e o que os estudos mediram. A boa notícia: o treino de força é o antídoto mais eficaz conhecido — freia e até reverte parte dessa perda. Os 40 são o momento perfeito de começar, porque você constrói reserva muscular para as décadas seguintes.',
   },
   {
     pergunta: 'Preciso treinar diferente de alguém de 25 anos?',
@@ -76,6 +76,21 @@ const faqs = [
     pergunta: 'Depois dos 40 vale mais a pena ter acompanhamento profissional?',
     resposta:
       'O retorno do acompanhamento cresce com a idade, por três razões: o custo do erro é maior (uma lesão aos 45 sai mais cara em tempo e recuperação que aos 25), o contexto individual pesa mais (histórico de dores, exames, medicações — sempre com aval médico quando houver condição de saúde) e o tempo é mais escasso, então cada sessão precisa render. Um bom profissional entrega exatamente isso: o máximo de resultado pelo tempo disponível, com o mínimo de risco. Para quem prefere autonomia, o formato online é um meio-termo eficiente.',
+  },
+  {
+    pergunta: 'Qual a melhor atividade física depois dos 40?',
+    resposta:
+      'A combinação, não uma só. A diretriz da Organização Mundial da Saúde (2020) pede, para adultos de qualquer idade, de 150 a 300 minutos por semana de atividade aeróbica moderada (ou 75 a 150 de vigorosa) e fortalecimento muscular em pelo menos 2 dias. A musculação cobre a parte da força com a vantagem de deixar a carga subir de forma controlada; caminhada, corrida, bicicleta ou natação cobrem a aeróbica. Pilates, funcional e outras modalidades contam quando o esforço é real e progride com o tempo. A melhor é a que você mantém.',
+  },
+  {
+    pergunta: 'Quantas vezes por semana fazer musculação depois dos 40?',
+    resposta:
+      'O mínimo da diretriz da OMS é 2 dias por semana de fortalecimento muscular. Para quem começa ou volta depois de anos parado, 2 a 3 sessões de corpo inteiro é o ponto de partida mais usado: dá tempo de recuperar entre um treino e outro e já cumpre a recomendação. Com o corpo adaptado, dá para subir para 3 ou 4, dividindo os grupos musculares.',
+  },
+  {
+    pergunta: 'Dá para perder barriga depois dos 40?',
+    resposta:
+      'Dá, e a musculação ajuda porque segura o músculo enquanto o peso desce. Mas quem decide a gordura da barriga é o conjunto: déficit calórico, sono, constância e, nas mulheres, as mudanças da menopausa. O passo a passo está no guia de emagrecer depois dos 40.',
   },
 ];
 
@@ -133,7 +148,11 @@ const schema = [
         80+ anos mostram o mesmo fenômeno: submetido a esforço
         progressivo, <strong>o músculo se adapta e cresce</strong> —
         em ritmo comparável ao de gente décadas mais nova,
-        especialmente nos primeiros meses.
+        especialmente nos primeiros meses. Uma metanálise de 49
+        estudos com pessoas de 50 anos ou mais (<a
+        href="https://pubmed.ncbi.nlm.nih.gov/20543750/" target="_blank"
+        rel="noopener">Peterson e colegas, 2011</a>) achou ganho de massa
+        magra com o treino de força, maior nos programas com mais volume.
       </p>
 
       <p>
@@ -145,7 +164,7 @@ const schema = [
         decrescente, conforme os anos passam.
       </p>
       <p>
-        O motivo da ênfase tem nome: <strong>sarcopenia</strong>, a perda
+        O motivo da ênfase tem nome: <strong><a href="/musculacao/sarcopenia/">sarcopenia</a></strong>, a perda
         gradual de massa e força muscular que começa silenciosa por volta dos
         30-40 e acelera depois dos 60. Ela é o caminho da fragilidade — e o
         treino de força é o antídoto mais eficaz que a ciência conhece. Cada
@@ -180,6 +199,12 @@ const schema = [
           cada refeição proteica (a chamada resistência anabólica), o que se
           compensa com ingestão adequada distribuída no dia — tema para
           alinhar com nutricionista.
+        </li>
+        <li>
+          <strong>Nas mulheres, a menopausa:</strong> a queda do estrogênio
+          mexe com músculo, osso e gordura abdominal ao mesmo tempo, e o
+          treino de força passa a ser a ferramenta principal. O tema tem
+          guia próprio: <a href="/musculacao/musculacao-na-menopausa/">musculação na menopausa</a>.
         </li>
       </ul>
 
