@@ -295,17 +295,24 @@ export function tabelaPace(): { pace: number; tempos: number[] }[] {
 
 /* ───────────────────────── Formatação ───────────────────────── */
 
+/**
+ * Segundo inteiro mais próximo, com o meio para cima, a partir de 6 casas:
+ * 4,4 km em 13:01 dá 781 ÷ 4,4 = 177,4999… em ponto flutuante e cairia para
+ * 2:57; a conta no papel dá 177,5, que vai para 2:58.
+ */
+const segundoInteiro = (seg: number): number => Math.round(Number(seg.toFixed(6)));
+
 /** Segundos por km → "5:30". Arredonda o total, nunca "5:60". */
 export function formataPace(seg: number): string {
   if (!Number.isFinite(seg) || seg <= 0) return '—';
-  const t = Math.round(seg);
+  const t = segundoInteiro(seg);
   return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
 }
 
 /** Segundos → "27:30" ou "1:45:00". Com `semZero`, "0:45" vira "45 s" (trechos de pista). */
 export function formataTempo(seg: number): string {
   if (!Number.isFinite(seg) || seg < 0) return '—';
-  const t = Math.round(seg);
+  const t = segundoInteiro(seg);
   const h = Math.floor(t / 3600);
   const m = Math.floor((t % 3600) / 60);
   const s = t % 60;
@@ -319,7 +326,7 @@ export const formataDiferenca = (seg: number): string => `${seg < 0 ? '−' : ''
 /** Por extenso, para frases e leitor de tela: "27 min 30 s", "1 h 45 min", "4 h". */
 export function formataTempoExtenso(seg: number): string {
   if (!Number.isFinite(seg) || seg < 0) return '—';
-  const t = Math.round(seg);
+  const t = segundoInteiro(seg);
   const h = Math.floor(t / 3600);
   const m = Math.floor((t % 3600) / 60);
   const s = t % 60;

@@ -473,7 +473,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   if (r.onde === 'ergometrica') {
     return (
       `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutos)} de bicicleta ` +
-      `ergométrica a ${Math.round(r.watts)} W representam um gasto estimado de aproximadamente ` +
+      `ergométrica a ${Math.round(r.watts)} W: gasto estimado de aproximadamente ` +
       `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
     );
   }

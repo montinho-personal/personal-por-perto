@@ -236,5 +236,13 @@ console.log('\nCasos da auditoria');
   ok(formataPace(paceParaFicarAbaixo(10, 3600)) === '5:59', '10 km abaixo de 1 hora: 5:59 (6:00 cravado empata)');
 }
 
+// Auditoria de 22/12/2026: pace com final ,5 s caía para baixo por erro de ponto
+// flutuante (4,4 km em 13:01 = 177,4999… → 2:57; no papel, 177,5 → 2:58).
+{
+  ok(formataPace(paceDe(4.4, 781)) === '2:58', `4,4 km em 13:01: pace 2:58 (${formataPace(paceDe(4.4, 781))})`);
+  ok(formataPace(paceDe(19.6, 4851)) === '4:08', `19,6 km em 1:20:51: pace 4:08 (${formataPace(paceDe(19.6, 4851))})`);
+  ok(formataTempo(177.49999999999997) === '2:58' && formataTempoExtenso(177.49999999999997) === '2 min 58 s', 'tempo também arredonda o meio para cima');
+}
+
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ Motor do pace: tudo certo.\n');
 process.exit(falhas ? 1 : 0);

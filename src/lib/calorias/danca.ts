@@ -400,7 +400,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   }
   return (
     `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutosDancando)} de ` +
-    `${e.nome.toLowerCase()} representam um gasto estimado de aproximadamente ` +
+    `${e.nome.toLowerCase()}: gasto estimado de aproximadamente ` +
     `${formataKcal(r.kcal)} kcal.`
   );
 }

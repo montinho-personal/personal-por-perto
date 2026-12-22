@@ -404,21 +404,28 @@ export const kcalPorKgPorKm = (velocidadeKmH: number, inclinacaoPct: number): nu
  * número de quatro casas é ruído puro. Abaixo disso o inteiro fica, e a
  * página assume a responsabilidade de escrever "aproximadamente" ao lado.
  */
+/**
+ * Inteiro mais próximo, com o meio para cima, a partir de 6 casas: 3 METs ×
+ * 3,5 × 43 kg ÷ 200 × 200 min dá 451,4999… em ponto flutuante e cairia para
+ * 451; a conta no papel dá 451,5, que vai para 452.
+ */
+const arred = (x: number): number => Math.round(Number(x.toFixed(6)));
+
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return arred(k / 10) * 10;
+  return arred(k);
 }
 
 export function arredondaPassos(p: number): number {
-  if (p >= 10000) return Math.round(p / 500) * 500;
-  if (p >= 1000) return Math.round(p / 100) * 100;
-  return Math.round(p / 10) * 10;
+  if (p >= 10000) return arred(p / 500) * 500;
+  if (p >= 1000) return arred(p / 100) * 100;
+  return arred(p / 10) * 10;
 }
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = arred(min);
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -428,8 +435,8 @@ export function formataTempo(min: number): string {
 
 export function formataKm(km: number): string {
   if (!Number.isFinite(km) || km <= 0) return '—';
-  if (km < 1) return `${Math.round(km * 1000)} m`;
-  return `${(Math.round(km * 10) / 10).toLocaleString('pt-BR')} km`;
+  if (km < 1) return `${arred(km * 1000)} m`;
+  return `${(arred(km * 10) / 10).toLocaleString('pt-BR')} km`;
 }
 
 export const formataVelocidade = (v: number): string =>
@@ -447,7 +454,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   const onde = r.inclinacao > 0 ? ` com ${r.inclinacao.toLocaleString('pt-BR')}% de inclinação` : '';
   return (
     `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutos)} de caminhada a ` +
-    `${formataVelocidade(r.velocidade)}${onde} representam um gasto estimado de aproximadamente ` +
+    `${formataVelocidade(r.velocidade)}${onde}: gasto estimado de aproximadamente ` +
     `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal — cerca de ${formataKm(r.km)} e ` +
     `${arredondaPassos(r.passos).toLocaleString('pt-BR')} passos.`
   );

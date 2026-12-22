@@ -228,6 +228,16 @@ console.log('\n[11] A simulação de 1 kg é simulação, e o número dela é ab
   ok(Math.abs(metNoPlano(4.8) - 3.64) < 0.01, '4,8 km/h interpolado: 3,64 METs (o texto da metodologia diz 3,6)');
 }
 
+// Auditoria de 22/12/2026: kcal com final ,5 caía para baixo por erro de ponto
+// flutuante (3 METs, 43 kg, 200 min = 451,4999… → 451; no papel, 451,5 → 452).
+{
+  const r = deTempo(200, 43, 4, 0, 106);
+  ok(arredondaKcal(r.kcal) === 452, `43 kg, 200 min a 4 km/h: 451,5 kcal vira 452 (${arredondaKcal(r.kcal)})`);
+  const r2 = deTempo(240, 77.5, 4, 0, 106);
+  ok(arredondaKcal(r2.kcal) === 977, `77,5 kg, 240 min a 4 km/h: 976,5 vira 977 (${arredondaKcal(r2.kcal)})`);
+  ok(!/representam|representa\b/.test(fraseContexto(90, deTempo(60, 90, 6, 10, 125))), 'frase sem verbo concordando com o tempo ("1 hora ... representam")');
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log(`   - ${f}`));
