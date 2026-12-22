@@ -94,12 +94,15 @@ export const cidade: Cidade = {
   conclusao:
     'Polo regional do centro-sul mineiro com clima de altitude, relevo desafiador e uma cena de corrida em crescimento, Conselheiro Lafaiete oferece bom terreno para treinar com método. Um personal trainer ajuda a aproveitar as academias da cidade e os espaços ao ar livre do centro com segurança e constância, seja no atendimento em academia ou domiciliar.',
 
-  vizinhas: ['belo-horizonte-mg', 'ouro-preto-mg', 'betim-mg'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['congonhas-mg', 'ouro-branco-mg', 'barbacena-mg'],
 
   fontes: [
     { nome: 'IBGE Cidades — Conselheiro Lafaiete', url: 'https://cidades.ibge.gov.br/brasil/mg/conselheiro-lafaiete/panorama' },
     { nome: 'Atlas Brasil — IDHM Conselheiro Lafaiete', url: 'https://www.atlasbrasil.org.br/perfil/municipio/311830' },
     { nome: 'Prefeitura de Conselheiro Lafaiete', url: 'https://conselheirolafaiete.mg.gov.br/' },
   ],
-  atualizadoEm: '2026-11-01',
+  atualizadoEm: '2026-12-22',
 };
