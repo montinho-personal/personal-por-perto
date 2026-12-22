@@ -33,11 +33,6 @@ export const cidade: Cidade = {
       descricao:
         'O principal endereço esportivo público de Alegrete, com estrutura para corrida, futebol de areia e vôlei — ponto de encontro de quem treina ao ar livre.',
     },
-    {
-      nome: 'Orla do Rio Ibirapuitã',
-      descricao:
-        'O rio que corta a cidade rende percursos planos de caminhada e corrida, com a Ponte Borges de Medeiros como cartão-postal.',
-    },
   ],
 
   clima:
@@ -52,7 +47,7 @@ export const cidade: Cidade = {
     {
       nome: 'Rústicas e provas do calendário da Fronteira',
       descricao:
-        'Alegrete mantém tradição de corridas rústicas e provas locais ao longo do ano, com percursos que aproveitam os parques e a orla do Ibirapuitã.',
+        'Alegrete mantém tradição de corridas rústicas e provas locais ao longo do ano, com percursos que aproveitam os parques da cidade.',
     },
   ],
   culturaEsportiva:
@@ -60,10 +55,10 @@ export const cidade: Cidade = {
   academias:
     'A oferta se concentra em academias de musculação e funcional no Centro e nos bairros maiores, com preços acessíveis e ambiente de cidade onde todo mundo se conhece — o que facilita a adesão de quem começa.',
   academiasProximas: [
-    { nome: 'Academias do Centro', detalhe: 'musculação e funcional com bom custo-benefício' },
-    { nome: 'Estrutura do Parque Nehyta Ramos', detalhe: 'espaço público para corrida e esportes de areia' },
-    { nome: 'Orla do Ibirapuitã', detalhe: 'percurso plano e gratuito para caminhada e corrida' },
+    { nome: 'Academias do Centro', detalhe: 'musculação e treino funcional no Centro' },
+    { nome: 'Parque Nehyta Ramos', detalhe: 'espaço público para caminhada e corrida' },
   ],
+  academiasVerificadasEm: '2026-12-22',
 
   destaquesFitness: [
     'Maior município do RS em área: forte demanda por acompanhamento online na zona rural.',
@@ -88,7 +83,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde o personal costuma atender em Alegrete?',
       resposta:
-        'Nas academias de musculação do Centro, no Parque Nehyta Ramos — a principal estrutura esportiva pública da cidade —, na orla do Rio Ibirapuitã para treinos de corrida e caminhada, e em casa. Pela extensão do município, maior do estado em área, quem mora na zona rural ou passa a semana na lida costuma optar pelo acompanhamento online, com treino adaptado à estrutura disponível.',
+        'Nas academias de musculação do Centro, no Parque Nehyta Ramos — a principal estrutura esportiva pública da cidade —, e em casa. Pela extensão do município, maior do estado em área, quem mora na zona rural ou passa a semana na lida costuma optar pelo acompanhamento online, com treino adaptado à estrutura disponível.',
     },
     {
       pergunta: 'Como treinar nos extremos de clima da Fronteira Oeste?',
@@ -108,5 +103,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Alegrete', url: 'https://cidades.ibge.gov.br/brasil/rs/alegrete/panorama' },
     { nome: 'Prefeitura de Alegrete', url: 'https://www.alegrete.rs.gov.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-22',
 };

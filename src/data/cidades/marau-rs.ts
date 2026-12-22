@@ -64,6 +64,10 @@ export const cidade: Cidade = {
     'A cultura esportiva de Marau combina o crescimento da corrida de rua, puxado pela Associação Marauense de Corredores, com o rodeio crioulo e o futebol amador, tradicionais no calendário do Parque Municipal Lauro Ricieri Bortolon. A cidade também é reconhecida por indicadores de limpeza urbana e organização do espaço público, o que favorece o uso das ruas e praças para caminhada e corrida no dia a dia.',
   academias:
     'A oferta de academias e estúdios acompanha o porte industrial da cidade, com musculação, treino funcional e pilates concentrados no Centro e em bairros como Girardi e São Cristóvão, complementados por personal trainers que atendem em domicílio e em espaços parceiros.',
+  academiasProximas: [
+    { nome: '26 Fit', detalhe: 'na Av. Júlio Borella' },
+  ],
+  academiasVerificadasEm: '2026-12-22',
 
   destaquesFitness: [
     'Um dos maiores polos avícolas do Brasil, com unidade de abate e industrialização da BRF (ex-Perdigão) e forte agroindústria familiar.',
@@ -91,5 +95,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Marau', url: 'https://www.pmmarau.com.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-21',
+  atualizadoEm: '2026-12-22',
 };

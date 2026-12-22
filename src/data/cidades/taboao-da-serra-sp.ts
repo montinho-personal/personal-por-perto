@@ -71,17 +71,17 @@ export const cidade: Cidade = {
     'A oferta é de altíssimo volume, com muitas academias de bairro e estúdios, complementada por parques com academia ao ar livre e pistas de cooper.',
   academiasProximas: [
     { nome: 'Smart Fit', detalhe: 'unidades no Shopping Taboão, no Largo do Taboão e no Taboão Outlet' },
-    { nome: 'Bluefit Taboão da Serra', detalhe: 'unidade da rede de baixo custo na cidade' },
     {
       nome: 'Academias ao ar livre municipais',
-      detalhe: 'gratuitas, nos parques das Hortênsias, Francisco Rizzo e Linear Ponte Alta',
+      detalhe: 'equipamentos gratuitos em parques da cidade',
     },
   ],
+  academiasVerificadasEm: '2026-12-22',
 
   destaquesFitness: [
     'Mercado de altíssimo volume, pela maior densidade demográfica do país.',
     'Cena consolidada de corrida de rua (Taboão da Serra Run e provas temáticas).',
-    'Parques com academia ao ar livre e pistas de cooper (Hortênsias e Rizzo).',
+    'Parques municipais para caminhada e treino ao ar livre (Hortênsias e Rizzo).',
     'Relevo de morros e proximidade da capital, que ampliam opções de treino e clientela.',
   ],
 
@@ -101,7 +101,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde dá para treinar com personal em Taboão da Serra?',
       resposta:
-        'A cidade oferece três frentes: as academias — incluindo unidades de rede como as do Shopping Taboão e do Largo do Taboão —, o atendimento em casa (a densidade altíssima torna os deslocamentos do profissional muito curtos) e os parques públicos: Hortênsias, Francisco Rizzo e Linear Ponte Alta têm pista de cooper e equipamentos de ginástica gratuitos. O relevo de morros ainda permite treinos de subida sem sair do bairro.',
+        'A cidade oferece três frentes: as academias — incluindo unidades de rede como as do Shopping Taboão e do Largo do Taboão —, o atendimento em casa (a densidade altíssima torna os deslocamentos do profissional muito curtos) e os parques públicos, como Hortênsias, Francisco Rizzo e Linear Ponte Alta. O relevo de morros ainda permite treinos de subida sem sair do bairro.',
     },
     {
       pergunta: 'Como o personal encaixa o treino na rotina de quem trabalha na capital?',
@@ -137,5 +137,5 @@ export const cidade: Cidade = {
     w: 901,
     h: 1600,
   },
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-22',
 };

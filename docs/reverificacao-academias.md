@@ -1771,3 +1771,41 @@ Parte A do dia (cada nome com duas fontes independentes, Wellhub e TotalPass, co
     - Panobianco: só o Wellhub.
     - Treine Mais: o nome varia entre as fontes ("Academia Treine" × "Treine Mais"), e o Wellhub dá dois endereços.
     - Mar Fit: o endereço diverge entre as fontes.
+
+### 22/12/2026 — leva 73 (rotina, Parte B: Taboão da Serra e Alegrete)
+
+**Taboão da Serra/SP**: a página mudou. 1 entrada mantida, 1 removida e 1 genérica reduzida.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades no Shopping Taboão, no Largo do Taboão e no Taboão Outlet" | **mantida**. As 3 unidades estão no site oficial e abertas: Rod. Régis Bittencourt, 2643; Praça Nicola Vivilechio, 103; Av. Vida Nova, 28. A rede tem ainda uma quarta unidade, na Estrada Kizaemon Takeuti, que não foi acrescentada (Parte B não acrescenta) | smartfit.com.br/academias/taboao-da-serra-sp |
+| Bluefit Taboão da Serra, "unidade da rede de baixo custo na cidade" | **removida**. Nenhuma unidade em Taboão da Serra no site da Bluefit (`/unidade/taboao-da-serra` dá 404) nem no Wellhub; a Bluefit mais próxima no Wellhub fica em São Paulo (Portal do Morumbi, Saúde) | bluefit.com.br, Wellhub |
+| Academias ao ar livre municipais, "gratuitas, nos parques das Hortênsias, Francisco Rizzo e Linear Ponte Alta" | genérica, **detalhe reduzido** a "equipamentos gratuitos em parques da cidade". A imprensa local (Gazeta SP) mostra academia ao ar livre no Parque São Joaquim; nenhuma fonte achada para os três parques citados | busca |
+
+O texto corrido (`ondeTreinar` e um destaque) dizia que os três parques têm pista e equipamentos de ginástica, e foi reduzido. O campo `parques` ainda descreve o Francisco Rizzo com academia: **fica para a revisão da cidade**.
+
+**Alegrete/RS**: a página mudou. 1 entrada removida e 2 genéricas reduzidas.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro, "musculação e funcional com bom custo-benefício" | genérica. **Detalhe corrigido**: sai "bom custo-benefício" | — |
+| Estrutura do Parque Nehyta Ramos, "espaço público para corrida e esportes de areia" | mantida como "Parque Nehyta Ramos, espaço público para caminhada e corrida". O parque aparece no Komoot e em legenda de foto; "esportes de areia" não tem fonte | busca |
+| Orla do Ibirapuitã, "percurso plano e gratuito para caminhada e corrida" | **removida**. Nenhuma fonte achada para uma orla de caminhada no Rio Ibirapuitã; a busca só traz o bairro e a reserva biológica | busca |
+
+A orla também saiu do texto, para não contradizer a lista: do campo `parques`, da cultura de corrida e do `ondeTreinar`. O "futebol de areia e vôlei" do Parque Nehyta Ramos continua no campo `parques`: **fica para a revisão da cidade**. Alegrete segue sem academia com nome confirmado.
+
+Saldo da leva: 6 entradas. 1 mantida, 3 genéricas com o detalhe reduzido e 2 removidas (Bluefit Taboão e orla do Ibirapuitã, sem fonte). Restam 28 cidades na fila.
+
+Parte A do dia:
+- **Guaxupé/MG**, 3 academias. Cada uma tem duas fontes, Wellhub e TotalPass, com o mesmo endereço e UF MG.
+  - Skyfit Guaxupé, Av. Conde Ribeiro do Valle, 825, Centro.
+  - Guaxufitness Academia, R. Dona Delfina, 50. O bairro diverge (Parque Imigrantes × Angola), então entra só a rua.
+  - Comunidade Fitness Wolf, R. Dr. Jeremias Zerbini, 120.
+  - Recusas:
+    - Panobianco, Academia Vip, Maximus e Olimpo's Gym: só o Wellhub.
+    - "Pulsação Fitness": a busca a ligou a Guaxupé, mas a unidade é de Betim.
+- **Marau/RS**, 1 academia: 26 Fit, na Av. Júlio Borella. O número diverge entre as fontes (Wellhub 1919, TotalPass 1903), assim como o bairro (Centro × São Cristóvão), então entra só a rua.
+  - Recusas:
+    - CT Gabriel Coelho 2: a página do TotalPass abre sem endereço.
+    - Box Marau / Protein Box: o endereço é o mesmo (R. Gilda Fialho, 361), mas o nome muda entre as fontes.
+    - Baze e os estúdios de pilates: só o Wellhub.

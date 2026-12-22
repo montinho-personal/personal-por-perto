@@ -69,6 +69,12 @@ export const cidade: Cidade = {
     'A cultura esportiva guaxupeana combina o uso do Parque da Mogiana e da Vila Olímpica para caminhada, corrida e modalidades coletivas, com corridas de rua que percorrem os bairros. O clima ameno de altitude é um aliado de quem treina ao ar livre ao longo do ano.',
   academias:
     'A oferta é formada principalmente por academias locais de musculação e treino funcional, distribuídas pelo Centro e pelos bairros residenciais, com porte compatível com uma cidade média do interior de Minas.',
+  academiasProximas: [
+    { nome: 'Skyfit Guaxupé', detalhe: 'na Av. Conde Ribeiro do Valle, no Centro' },
+    { nome: 'Guaxufitness Academia', detalhe: 'na Rua Dona Delfina' },
+    { nome: 'Comunidade Fitness Wolf', detalhe: 'na Rua Doutor Jeremias Zerbini' },
+  ],
+  academiasVerificadasEm: '2026-12-22',
 
   destaquesFitness: [
     'Capital Nacional do Café e sede da Cooxupé, a maior cooperativa de café do país.',
@@ -96,5 +102,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Guaxupé', url: 'https://www.guaxupe.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-04',
+  atualizadoEm: '2026-12-22',
 };
