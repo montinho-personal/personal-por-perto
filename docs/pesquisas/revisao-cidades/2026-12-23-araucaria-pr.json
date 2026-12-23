@@ -1,0 +1,88 @@
+{
+ "busca": "personal trainer araucária",
+ "data": "2026-12-23",
+ "aparelho": "mobile",
+ "local": "Araucaria,State of Parana,Brazil",
+ "autocompletar": [
+  "personal trainer araucaria",
+  "personal araucaria"
+ ],
+ "pessoas_tambem_perguntam": [
+  "Quanto custa 1 mês de personal trainer?",
+  "Quanto custa personal 3x na semana?",
+  "O que não se deve fazer depois do treino?",
+  "É vantajoso pagar um personal trainer?"
+ ],
+ "outras_pesquisas": [],
+ "visao_de_ia": {
+  "blocos": [
+   "Life Personal Studio funciona como estúdio de personal trainer no Centro, enquanto MOVE PERSONAL STUDIO atua como academia na mesma região, somando-se a profissionais avulsos em Araucária com média de R$ 72/h e atendimento presencial ou online.",
+   "Deseja comparar preços e pacotes, agendar uma aula experimental ou filtrar por especialidade de treino?"
+  ],
+  "fontes": [
+   "Superprof Brasil"
+  ]
+ },
+ "mapa": [
+  {
+   "nome": "MOVE PERSONAL STUDIO",
+   "tipo": "Academia"
+  },
+  {
+   "nome": "Life Personal Studio",
+   "tipo": "Personal trainer"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Personal trainer em Araucária - 6 profissionais a partir de R$72/h",
+   "link": "https://www.superprof.com.br/aulas/personal-trainer/araucaria-parana/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal Fitness (@personalfitnessaraucaria) • Instagram photos and videos",
+   "link": "https://www.instagram.com/personalfitnessaraucaria/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Personal Trainer em Araucária | Resultados e Motivação - Cronoshare",
+   "link": "https://www.cronoshare.com.br/servicos/personal-trainer/parana/araucaria"
+  },
+  {
+   "posicao": 4,
+   "titulo": "10 melhores personal trainers para Araucária, Curitiba - StarOfService",
+   "link": "https://www.starofservice.com.br/dir/parana/curitiba/araucaria/personal-training"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Personal Trainer em Araucária (PR): preços e onde treinar - Personalpor Perto",
+   "link": "https://www.personalporperto.com.br/personal-trainer/araucaria-pr/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Mariana - personal trainer em Araucária - R$ 45/h - 0 avaliações",
+   "link": "https://www.superprof.com.br/bacharel-educacao-fisica-credenciada-para-dar-aulas-alongamento-musculacao.html"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Move | Studio Personal (@_move.studio) • Instagram photos and videos",
+   "link": "https://www.instagram.com/_move.studio/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Academias em Araucária, Paraná, PR, Brasil",
+   "link": "https://wellhub.com/pt-br/search/pr/araucaria--iguacu/personal-trainer---pilates/"
+  },
+  {
+   "posicao": 9,
+   "titulo": "10 Melhores Personais Trainers em Araucaria",
+   "link": "https://www.getninjas.com.br/aulas/bem-estar/personal-trainer/pr/araucaria"
+  },
+  {
+   "posicao": 10,
+   "titulo": "Correção De Execução De Exercícios em Araucária/PR — Personal Trainer - Robozin.Pro",
+   "link": "https://www.robozin.pro/especialidades/personal-trainer/pr/araucaria/correcao-de-execucao-de-exercicios"
+  }
+ ]
+}

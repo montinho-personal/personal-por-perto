@@ -94,12 +94,15 @@ export const cidade: Cidade = {
   conclusao:
     'Polo petroquímico de alta renda na Grande Curitiba, Araucária tem no Parque Cachoeira seu centro de treino ao ar livre. Um personal trainer ajuda a aproveitá-lo com método, equilibrando outdoor e indoor conforme o frio do planalto.',
 
-  vizinhas: ['curitiba-pr', 'sao-jose-dos-pinhais-pr'],
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  vizinhas: ['curitiba-pr', 'fazenda-rio-grande-pr', 'sao-jose-dos-pinhais-pr'],
 
   fontes: [
     { nome: 'IBGE Cidades — Araucária', url: 'https://cidades.ibge.gov.br/brasil/pr/araucaria/panorama' },
     { nome: 'Prefeitura de Araucária', url: 'https://www.araucaria.pr.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-23',
 };
