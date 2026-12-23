@@ -192,7 +192,7 @@ export function parsePace(bruto: string): number | null {
 /** De volta para "5:30". Segundos arredondados, nunca com decimal escondido. */
 export function formataPace(paceMin: number): string {
   if (!Number.isFinite(paceMin) || paceMin <= 0) return '—';
-  const total = Math.round(paceMin * 60);
+  const total = Math.round(Number((paceMin * 60).toFixed(6)));
   const m = Math.floor(total / 60);
   const s = total % 60;
   return `${m}:${String(s).padStart(2, '0')}`;
@@ -293,15 +293,21 @@ export const simulacaoUmQuilo = (pesoKg: number, paceMin: number): Resultado =>
 
 /* ───────────────────────── Formatação ───────────────────────── */
 
+/**
+ * Inteiro mais próximo, com o meio para cima, a partir de 6 casas: o ponto
+ * flutuante deixa 152,5 como 152,4999… e o arredondamento cairia para baixo.
+ */
+const arred = (x: number): number => Math.round(Number(x.toFixed(6)));
+
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return arred(k / 10) * 10;
+  return arred(k);
 }
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = arred(min);
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -311,8 +317,8 @@ export function formataTempo(min: number): string {
 
 export function formataKm(km: number): string {
   if (!Number.isFinite(km) || km <= 0) return '—';
-  if (km < 1) return `${Math.round(km * 1000)} m`;
-  return `${(Math.round(km * 10) / 10).toLocaleString('pt-BR')} km`;
+  if (km < 1) return `${arred(km * 1000)} m`;
+  return `${(arred(km * 10) / 10).toLocaleString('pt-BR')} km`;
 }
 
 export const formataVelocidade = (v: number): string =>

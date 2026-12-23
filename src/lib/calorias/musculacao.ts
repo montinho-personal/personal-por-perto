@@ -323,10 +323,16 @@ export function leituraDoEstudo(): {
 
 /* ───────────────────────── Formatação ───────────────────────── */
 
+/**
+ * Inteiro mais próximo, com o meio para cima, a partir de 6 casas: o ponto
+ * flutuante deixa 152,5 como 152,4999… e o arredondamento cairia para baixo.
+ */
+const arred = (x: number): number => Math.round(Number(x.toFixed(6)));
+
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return arred(k / 10) * 10;
+  return arred(k);
 }
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
@@ -336,7 +342,7 @@ export const formataMet = (m: number): string =>
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = arred(min);
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;

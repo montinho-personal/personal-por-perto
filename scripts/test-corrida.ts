@@ -227,6 +227,14 @@ console.log('\n[12] Honestidade e formatação\n');
   ok(fraseContexto(70.5, deTempo(30, 70.5, 6)).startsWith('Para uma pessoa de 70,5 kg'), 'peso 70,5 kg aparece como 70,5 na frase');
 }
 
+// Auditoria de 23/12/2026: kcal com final ,5 caía para baixo por erro de ponto
+// flutuante. O gasto líquido de 5 km a 4:00/km com 30,5 kg é 152,5 no papel e
+// 152,4999… no computador: caía para 152, o certo é 153.
+{
+  ok(arredondaKcal(deDistancia(5, 30.5, 4).kcalLiquida) === 153, `5 km a 4:00 com 30,5 kg: líquido 152,5 vira 153 (${arredondaKcal(deDistancia(5, 30.5, 4).kcalLiquida)})`);
+  ok(arredondaKcal(deDistancia(35.5, 30, 12).kcalLiquida) === 1070, `35,5 km a 12:00 com 30 kg: líquido 1.065 vira 1.070 (${arredondaKcal(deDistancia(35.5, 30, 12).kcalLiquida)})`);
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));

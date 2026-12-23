@@ -182,6 +182,13 @@ console.log('\n[9] Frases\n');
 // Auditoria de 05/12/2026: o peso digitado voltava arredondado na frase (70,5 kg → 71 kg).
 ok(fraseSessao(70.5, deSessao(60, 70.5, 'variado')).startsWith('Para uma pessoa de 70,5 kg'), 'peso 70,5 kg aparece como 70,5 na frase');
 
+// Auditoria de 23/12/2026: kcal com final ,5 caía para baixo por erro de ponto
+// flutuante (3,5 METs × 3,5 × 70 kg ÷ 200 × 200 min = 857,4999… → 857; no papel, 857,5 → 858).
+{
+  const r = deSessao(200, 70, 'variado');
+  ok(arredondaKcal(r.kcal) === 858, `70 kg, 200 min, treino variado: 857,5 vira 858 (${arredondaKcal(r.kcal)})`);
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));
