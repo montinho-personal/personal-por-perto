@@ -60,6 +60,11 @@ export const cidade: Cidade = {
     'A cultura esportiva de Uruaçu gira em torno do Lago de Serra da Mesa, usado para pesca esportiva, esportes náuticos e caminhada nas margens, e do Parque das Araras, principal espaço público de exercício da cidade. Não há um calendário consolidado e amplamente divulgado de corridas de rua no município.',
   academias:
     'A oferta de academias é modesta e concentrada no Centro e no Setor Central, com estúdios de musculação e funcional compatíveis com o porte da cidade; parte das academias locais está presente em plataformas como o Wellhub (ex-Gympass), sinal de um mercado fitness pequeno, mas já organizado.',
+  academiasProximas: [
+    { nome: 'World Academia', detalhe: 'na Rua 200, no Setor Sul' },
+    { nome: 'Studio Personal Dias Castro', detalhe: 'na Av. Tocantins, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-23',
 
   destaquesFitness: [
     'BR-153 (Belém-Brasília) corta o município, ligando Uruaçu a Goiânia (269 km) e Brasília (244 km).',
@@ -87,5 +92,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Uruaçu', url: 'https://uruacu.go.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-23',
 };

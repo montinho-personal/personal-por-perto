@@ -71,9 +71,10 @@ export const cidade: Cidade = {
     'A oferta é dominada por academias de bairro que atendem a população metalúrgica e trabalhadora, complementadas por unidades de rede de baixo custo, pela rede municipal de esportes e pelos espaços públicos de treino.',
   academiasProximas: [
     { nome: 'Smart Fit', detalhe: 'unidades no Centro (Av. Gov. Mário Covas Jr.) e na Av. Barão de Mauá' },
-    { nome: 'Do Is Fit', detalhe: 'rede local com unidade no Jardim Zaíra' },
-    { nome: 'CMECs e academias ao ar livre municipais', detalhe: 'gratuitos, distribuídos pelos bairros' },
+    { nome: 'Do Is Fit', detalhe: 'na Av. Presidente Castelo Branco, no Jardim Zaíra' },
+    { nome: 'CMECs e academias ao ar livre municipais', detalhe: 'equipamentos públicos gratuitos' },
   ],
+  academiasVerificadasEm: '2026-12-23',
 
   destaquesFitness: [
     'Rede municipal robusta de esportes (CMECs, ginásios e estádio).',
@@ -119,7 +120,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Mauá', url: 'https://www.maua.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-06',
+  atualizadoEm: '2026-12-23',
   capaArte: {
     src: '/capas-cidade/maua-sp.webp',
     w: 1200,

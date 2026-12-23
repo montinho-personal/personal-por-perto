@@ -65,6 +65,7 @@ export const cidade: Cidade = {
     'A cultura esportiva de Conde gira em torno do surfe (especialmente em Tambaba e Arapuca), da caminhada e do treino funcional na areia das praias da Costa do Conde, e de provas de trail running que exploram as falésias e mirantes da região.',
   academias:
     'A oferta de academias é modesta e concentrada na sede e em Jacumã, complementada por profissionais que atendem em pousadas, condomínios e diretamente nas praias durante a alta temporada turística.',
+  academiasVerificadasEm: '2026-12-23',
 
   destaquesFitness: [
     'Falésias multicoloridas de até 40 metros nas praias de Coqueirinho, Tabatinga e Tambaba, cenário para treino ao ar livre.',

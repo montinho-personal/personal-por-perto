@@ -1809,3 +1809,35 @@ Parte A do dia:
     - CT Gabriel Coelho 2: a página do TotalPass abre sem endereço.
     - Box Marau / Protein Box: o endereço é o mesmo (R. Gilda Fialho, 361), mas o nome muda entre as fontes.
     - Baze e os estúdios de pilates: só o Wellhub.
+
+### 23/12/2026 — leva 74 (rotina, Parte B: Itapevi e Mauá)
+
+**Itapevi/SP**: a página mudou. 3 entradas mantidas; as 3 tiveram o detalhe corrigido ou reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades no Centro e no Ita Shopping Vila Nova" | **mantida, detalhe corrigido**: o site oficial lista unidades abertas no Centro (R. Joaquim Nunes), na Cidade da Saúde (R. José Michelotti) e na Cohab. Nenhuma no "Ita Shopping Vila Nova". A Bella Cidade aparece sem marcação de aberta e não entrou | smartfit.com.br/academias/itapevi-sp |
+| Academias ao ar livre, "gratuitas no Parque da Cidade (com espaço de crossfit), no Parque da Cohab e em bairros como Jardim Dona Elvira e Cidade da Saúde" | genérica, **reduzida** a "gratuitas no Parque da Cidade e no Parque da Cohab". Um requerimento da Câmara de Itapevi (2026) trata dos aparelhos das academias ao ar livre desses dois parques. Nenhuma fonte para o crossfit nem para os bairros | siave.camaraitapevi.sp.gov.br |
+| Ginásio de Esportes João Salvarani, "equipamento público com aulas e modalidades de quadra" | **mantido, detalhe reduzido** a "equipamento esportivo municipal". Um documento da Câmara o lista entre os grandes equipamentos esportivos da cidade; as aulas não têm fonte | siave.camaraitapevi.sp.gov.br |
+
+O texto corrido (`academias` e uma FAQ) também perdeu os bairros e o crossfit. O campo `parques` ainda cita o espaço de crossfit do Parque da Cidade: **fica para a revisão da cidade**.
+
+**Mauá/SP**: a página mudou. 3 entradas mantidas; 2 tiveram o detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades no Centro (Av. Gov. Mário Covas Jr.) e na Av. Barão de Mauá" | **mantida**: as duas unidades estão abertas no site oficial (Av. Gov. Mário Covas Júnior, 287; Av. Barão de Mauá, 2975) | smartfit.com.br/academias/maua-sp |
+| Do Is Fit, "rede local com unidade no Jardim Zaíra" | **mantida, detalhe corrigido** para "na Av. Presidente Castelo Branco, no Jardim Zaíra". As duas fontes dão o nº 1589; "rede local" só se apoia no Wellhub | Wellhub + TotalPass |
+| CMECs e academias ao ar livre municipais, "gratuitos, distribuídos pelos bairros" | genérica, **reduzida** a "equipamentos públicos gratuitos". A imprensa regional (ABCdoABC) noticia CMEC e academias ao ar livre na cidade; "distribuídos pelos bairros" não tem fonte | busca |
+
+Saldo da leva: 6 entradas. 6 mantidas, 5 com o detalhe corrigido ou reduzido, nenhuma removida. Restam 26 cidades na fila.
+
+Parte A do dia:
+- **Uruaçu/GO**, 2 academias. As duas aparecem no Wellhub e no TotalPass com o mesmo endereço e UF GO:
+  - World Academia, R. 200, Setor Sul.
+  - Studio Personal Dias Castro, Av. Tocantins, Centro.
+  - Recusas:
+    - Academia Power, Top Fitness, Impacto e Alto Giro: só o Wellhub, e a Power e a Top Fitness aparecem lá com dois endereços cada.
+- **Conde/PB**, 0 academias (data gravada).
+  - Força e Forma e L & L Aquafit: só o Wellhub, sem rua.
+  - Império Gym e Olympia Gym ficam na "Avenida Conde", em Santa Rita/PB, e não em Conde.

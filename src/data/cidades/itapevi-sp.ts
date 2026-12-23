@@ -60,15 +60,16 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'Itapevi tem forte tradição de esporte comunitário, com campos de várzea, quadras de bairro e ginásios públicos movimentando o futebol amador e modalidades coletivas. A corrida de rua ganhou espaço com a prova oficial anual da cidade, e as academias ao ar livre espalhadas pelos bairros consolidaram o hábito de treino gratuito entre os moradores.',
   academias:
-    'A oferta combina academias de bairro e redes de baixo custo, como a Smart Fit, com as academias ao ar livre gratuitas dos parques e dos bairros, como no Jardim Dona Elvira, na Cidade da Saúde e no Parque da Cidade. Esse mix atende tanto quem prefere o treino indoor quanto quem busca alternativas de custo zero, reforçando a vocação popular do município.',
+    'A oferta combina academias de bairro e redes de baixo custo, como a Smart Fit, com as academias ao ar livre gratuitas dos parques, como o Parque da Cidade e o Parque da Cohab. Esse mix atende tanto quem prefere o treino indoor quanto quem busca alternativas de custo zero, reforçando a vocação popular do município.',
   academiasProximas: [
-    { nome: 'Smart Fit', detalhe: 'unidades no Centro e no Ita Shopping Vila Nova' },
+    { nome: 'Smart Fit', detalhe: 'unidades no Centro, na Cidade da Saúde e na Cohab' },
     {
       nome: 'Academias ao ar livre',
-      detalhe: 'gratuitas no Parque da Cidade (com espaço de crossfit), no Parque da Cohab e em bairros como Jardim Dona Elvira e Cidade da Saúde',
+      detalhe: 'gratuitas no Parque da Cidade e no Parque da Cohab',
     },
-    { nome: 'Ginásio de Esportes João Salvarani', detalhe: 'equipamento público com aulas e modalidades de quadra' },
+    { nome: 'Ginásio de Esportes João Salvarani', detalhe: 'equipamento esportivo municipal' },
   ],
+  academiasVerificadasEm: '2026-12-23',
   destaquesFitness: [
     'Cidade muito populosa e densa (~82 km², 232 mil habitantes) — base ampla de clientes e deslocamentos curtos para atendimento em domicílio.',
     'Parques com academia ao ar livre gratuita: Parque da Cidade (~110 mil m²) e Parque da Cohab.',
@@ -101,7 +102,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde dá para treinar com personal em Itapevi sem pagar academia?',
       resposta:
-        'Os dois principais cenários gratuitos são o Parque da Cidade, com cerca de 110 mil m², pista de caminhada e ciclismo, academia ao ar livre e até espaço de crossfit, e o Parque da Cohab, inaugurado em 2024 com quadras, pista e academia ao ar livre. Um personal com material portátil monta ali treinos funcionais completos — formato que, em dupla ou pequeno grupo, também barateia a sessão.',
+        'Os dois principais cenários gratuitos são o Parque da Cidade, com cerca de 110 mil m², pista de caminhada e ciclismo, academia ao ar livre, e o Parque da Cohab, inaugurado em 2024 com quadras, pista e academia ao ar livre. Um personal com material portátil monta ali treinos funcionais completos — formato que, em dupla ou pequeno grupo, também barateia a sessão.',
     },
     {
       pergunta: 'Quais objetivos são mais comuns entre quem contrata personal em Itapevi?',
@@ -128,5 +129,5 @@ export const cidade: Cidade = {
     w: 1270,
     h: 1600,
   },
-  atualizadoEm: '2026-10-16',
+  atualizadoEm: '2026-12-23',
 };
