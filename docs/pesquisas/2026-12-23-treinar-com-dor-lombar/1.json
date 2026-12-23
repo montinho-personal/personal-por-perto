@@ -1,0 +1,134 @@
+{
+ "busca": "musculação com dor lombar",
+ "data": "2026-12-23",
+ "aparelho": "mobile",
+ "local": "Sao Paulo,State of Sao Paulo,Brazil",
+ "autocompletar": [
+  "musculacao com dor na lombar",
+  "pode fazer musculação com dor lombar",
+  "musculação para dor lombar",
+  "musculação melhora dor lombar"
+ ],
+ "pessoas_tambem_perguntam": [
+  "É bom ir na academia com dor na lombar?",
+  "Quais exercícios não fazer com dor na lombar?",
+  "Qual exercício fazer quando a lombar está doendo?",
+  "Como saber se machuquei a lombar na academia?"
+ ],
+ "outras_pesquisas": [
+  "Posso treinar com dor na lombar",
+  "Exercícios que prejudicam a lombar",
+  "Exercícios para dor lombar hérnia de disco",
+  "Exercícios para lombar academia",
+  "Exercícios para dor lombar fisioterapia",
+  "Como aliviar dor na lombar rápido",
+  "Dor na lombar após treino como aliviar",
+  "10 exercícios para fortalecer a lombar na academia",
+  "Exercício para dor lombar em casa",
+  "Pode fazer esteira com dor na lombar",
+  "Exercícios para lombar em pé",
+  "Exercícios para dor na lombar na cama"
+ ],
+ "visao_de_ia": {
+  "blocos": [
+   {
+    "texto": "Sim, [Início do texto destacado] fazer musculação com dor lombar pode ser seguro e até ajudar a reduzir as crises, desde que o desconforto seja leve/muscular e o treino seja adaptado com orientação profissional [Fim do texto destacado] . Em crises agudas ou quando há sinais de alerta neurológico, o ideal é pausar o treino e buscar avaliação médica.",
+    "lista": []
+   },
+   {
+    "texto": "Quando parar e procurar avaliação médica",
+    "lista": []
+   },
+   {
+    "texto": "Não insista no treino se houver:",
+    "lista": []
+   },
+   {
+    "texto": null,
+    "lista": [
+     "Dor intensa, incapacitante ou que piora progressivamente",
+     "Irradiação para glúteos, pernas (ciática), braços ou mãos",
+     "Formigamento, dormência ou perda de força nos membros",
+     "Dor após queda, trauma ou com travamento severo"
+    ]
+   },
+   {
+    "texto": "Ajustes práticos para treinar com segurança",
+    "lista": []
+   },
+   {
+    "texto": null,
+    "lista": [
+     "Reduza carga e volume no retorno: após uma crise, costuma ser mais seguro voltar com cerca de metade da carga ou do volume habitual e progredir aos poucos.",
+     "Priorize estabilidade do core: exercícios de controle e sustentação (como prancha, elevação pélvica, dead bug e mobilidade gato-vaca) ajudam a proteger a coluna.",
+     "Controle execução e respiração: evite trancos, pressa e perda do alinhamento da coluna durante o esforço.",
+     "Atenção a movimentos que exigem mais da lombar: levantamento terra, agachamento com carga alta, leg press com retroversão/encurtamento lombar, hiperextensões e abdominais com flexão repetida pedem cautela extra ou troca temporária por variações guiadas."
+    ]
+   },
+   {
+    "texto": "Confira orientações práticas sobre como adaptar o treino de força e respeitar limites após crises:",
+    "lista": []
+   },
+   {
+    "texto": "Se quiser ajustar o treino com mais precisão, me diga:",
+    "lista": []
+   },
+   {
+    "texto": null,
+    "lista": [
+     "Tipo e duração da dor (pontada, rigidez, dias de crise)",
+     "Presença de irradiação ou formigamento nas pernas",
+     "Exercícios que costumam incomodar na academia"
+    ]
+   }
+  ],
+  "fontes": [
+   "YouTube",
+   "drguilhermecosta.com",
+   "Smart Fit",
+   "ITC Vertebral",
+   "jamanetwork.com",
+   "YouTube",
+   "Assine Abril",
+   "Dra Ana Gandolfi",
+   "iortsm.com.br"
+  ]
+ },
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Exercícios para dor lombar: como aliviar e fortalecer",
+   "link": "https://www.smartfit.com.br/news/fitness/exercicios-para-dor-lombar/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Exercícios de academia que são perigosos para a coluna",
+   "link": "https://iortsm.com.br/exercicios-de-academia-que-sao-perigosos-para-a-coluna/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Dor lombar: 6 métodos de treino que ajudam a prevenir ou tratar o problema",
+   "link": "https://www.uol.com.br/vivabem/noticias/redacao/2024/09/08/dor-lombar-6-metodos-de-treino-que-ajudam-a-prevenir-ou-tratar-o-problema.htm"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Treinar com dor lombar: é seguro ou pode piorar o problema? - Dr. Guilherme Costa",
+   "link": "https://drguilhermecosta.com/treinar-com-dor-lombar-e-seguro-ou-pode-piorar-o-problema/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Musculação: 13 Dicas para evitar dores nas costas",
+   "link": "https://draanagandolfi.com.br/blog/musculacao-13-dicas-para-evitar-dores-nas-costas/"
+  },
+  {
+   "posicao": 6,
+   "titulo": "Dor lombar após esforço físico: entenda por que acontece e o que fazer",
+   "link": "https://www.itcvertebral.com.br/dor-lombar-apos-esforco-fisico-entenda-por-que-acontece-e-o-que-fazer/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Lombalgia: 6 exercícios para fortalecer o core e melhorar a dor nas costas | Veja Saúde",
+   "link": "https://saude.abril.com.br/fitness/lombalgia-6-exercicios-para-fortalecer-o-core-e-melhorar-a-dor-nas-costas/"
+  }
+ ]
+}
