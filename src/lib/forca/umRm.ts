@@ -337,10 +337,10 @@ export const formataEntrada = (kg: number): string => kg.toLocaleString('pt-BR',
 export const formataFaixaKg = (min: number, max: number): string =>
   arredondaCarga(min) === arredondaCarga(max) ? formataKg(min) : `${formataKg(min)} a ${formataKg(max)}`;
 
-export const formataPct = (p: number): string => `${Math.round(p * 100)}%`;
+export const formataPct = (p: number): string => `${Math.round(Number((p * 100).toFixed(6)))}%`;
 
 export const formataFaixaPct = (min: number, max: number): string =>
-  Math.round(min * 100) === Math.round(max * 100) ? formataPct(min) : `${Math.round(min * 100)} a ${formataPct(max)}`;
+  Math.round(Number((min * 100).toFixed(6))) === Math.round(Number((max * 100).toFixed(6))) ? formataPct(min) : `${Math.round(Number((min * 100).toFixed(6)))} a ${formataPct(max)}`;
 
 export const formataReps = (r: number): string => (r === 1 ? '1 repetição' : `${r} repetições`);
 

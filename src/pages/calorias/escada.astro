@@ -89,7 +89,7 @@ import {
 import { deTempo as caminhadaTempo, ritmo as ritmoCaminhada } from '../../lib/calorias/caminhada';
 
 const path = '/calorias/escada';
-const atualizadoEm = '2026-12-08';
+const atualizadoEm = '2026-12-23';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -158,11 +158,11 @@ const faqs = [
   },
   {
     pergunta: 'Quantas calorias queima 30 minutos de escada?',
-    resposta: `Para ${PESO_PADRAO} kg, cerca de ${formataKcal(T30.normal.kcalBruta)} kcal em ritmo normal (${RIT_NORMAL.cadencia} degraus por minuto) e ${formataKcal(T30.forte.kcalBruta)} kcal em ritmo rápido (${RIT_FORTE.cadencia} por minuto), contando o que o corpo gastaria parado no mesmo tempo. Dez minutos dão ${formataKcal(T10.normal.kcalBruta)} e ${formataKcal(T10.forte.kcalBruta)} kcal. É uma conta de máquina de escada ou de prédio muito alto: meia hora contínua no ritmo normal são cerca de ${formataAndares(Math.round(T30.normal.andares))}.`,
+    resposta: `Para ${PESO_PADRAO} kg, cerca de ${formataKcal(T30.normal.kcalBruta)} kcal em ritmo normal (${RIT_NORMAL.cadencia} degraus por minuto) e ${formataKcal(T30.forte.kcalBruta)} kcal em ritmo rápido (${RIT_FORTE.cadencia} por minuto), contando o que o corpo gastaria parado no mesmo tempo. Dez minutos dão ${formataKcal(T10.normal.kcalBruta)} e ${formataKcal(T10.forte.kcalBruta)} kcal. É uma conta de máquina de escada ou de prédio muito alto: meia hora contínua no ritmo normal são cerca de ${formataAndares(Math.round(Number((T30.normal.andares).toFixed(6))))}.`,
   },
   {
     pergunta: '30 minutos de escada equivalem a quantos andares?',
-    resposta: `Cerca de ${formataAndares(Math.round(T30.normal.andares))} no ritmo normal (${formataDegraus(Math.round(T30.normal.degraus))}, com ${DEGRAUS_POR_ANDAR_PADRAO} degraus por andar) e ${formataAndares(Math.round(T30.forte.andares))} no rápido. Por isso a pergunta quase sempre é sobre a máquina de escada da academia: num prédio, quase ninguém sobe por meia hora seguida.`,
+    resposta: `Cerca de ${formataAndares(Math.round(Number((T30.normal.andares).toFixed(6))))} no ritmo normal (${formataDegraus(Math.round(Number((T30.normal.degraus).toFixed(6))))}, com ${DEGRAUS_POR_ANDAR_PADRAO} degraus por andar) e ${formataAndares(Math.round(Number((T30.forte.andares).toFixed(6))))} no rápido. Por isso a pergunta quase sempre é sobre a máquina de escada da academia: num prédio, quase ninguém sobe por meia hora seguida.`,
   },
   {
     pergunta: 'O que emagrece mais, caminhar ou subir escada?',
@@ -182,11 +182,11 @@ const faqs = [
   },
   {
     pergunta: 'Trocar o elevador pela escada emagrece?',
-    resposta: `Faz bem e emagrece pouco. ${ROTINA.andaresPorDia} andares por dia, cinco dias por semana, dão ${formataKcal(ROTINA.porDia)} kcal por dia e cerca de ${Math.round(ROTINA.porAno).toLocaleString('pt-BR')} kcal no ano — perto de ${n(ROTINA.quilosNoAno, 1)} kg de gordura em doze meses, e isso é uma estimativa otimista. Como hábito de condicionamento e de movimento no dia, vale muito; como alavanca de emagrecimento sozinha, é fraca.`,
+    resposta: `Faz bem e emagrece pouco. ${ROTINA.andaresPorDia} andares por dia, cinco dias por semana, dão ${formataKcal(ROTINA.porDia)} kcal por dia e cerca de ${Math.round(Number((ROTINA.porAno).toFixed(6))).toLocaleString('pt-BR')} kcal no ano — perto de ${n(ROTINA.quilosNoAno, 1)} kg de gordura em doze meses, e isso é uma estimativa otimista. Como hábito de condicionamento e de movimento no dia, vale muito; como alavanca de emagrecimento sozinha, é fraca.`,
   },
   {
     pergunta: 'Descer escada também queima calorias?',
-    resposta: `Queima, mas pouco: cerca de ${Math.round(FATOR_DESCIDA * 100)}% do que custa subir a mesma altura. O músculo trabalha freando o corpo, e não erguendo — é trabalho excêntrico, barato em energia e caro em desgaste. É a descida, não a subida, que costuma castigar o joelho e doer no dia seguinte.`,
+    resposta: `Queima, mas pouco: cerca de ${Math.round(Number((FATOR_DESCIDA * 100).toFixed(6)))}% do que custa subir a mesma altura. O músculo trabalha freando o corpo, e não erguendo — é trabalho excêntrico, barato em energia e caro em desgaste. É a descida, não a subida, que costuma castigar o joelho e doer no dia seguinte.`,
   },
   {
     pergunta: 'Subir escada equivale a quantos minutos de caminhada?',
@@ -327,7 +327,7 @@ const schema = [
           <div id="ce-bloco-descida" class="ce-campo">
             <label class="ce-check">
               <input id="ce-descida" type="checkbox" />
-              <span>Desci a pé também (soma {Math.round(FATOR_DESCIDA * 100)}%)</span>
+              <span>Desci a pé também (soma {Math.round(Number((FATOR_DESCIDA * 100).toFixed(6)))}%)</span>
             </label>
           </div>
 
@@ -604,7 +604,7 @@ erguer ${PESO_PADRAO} kg em 1 metro
               {TAB_TEMPO.map((l) => (
                 <tr>
                   <th scope="row">{formataTempo(l.min)}</th>
-                  <td>≈ {Math.round(l.normal.andares)}</td>
+                  <td>≈ {Math.round(Number((l.normal.andares).toFixed(6)))}</td>
                   <td>≈ {formataKcal(l.normal.kcalBruta)} kcal</td>
                   <td>≈ {formataKcal(l.forte.kcalBruta)} kcal</td>
                 </tr>
@@ -639,8 +639,8 @@ erguer ${PESO_PADRAO} kg em 1 metro
                 <tr>
                   <th scope="row">{r.andaresPorDia} andares/dia</th>
                   <td>≈ {formataKcal(r.porDia)} kcal</td>
-                  <td>≈ {Math.round(r.porMes).toLocaleString('pt-BR')} kcal</td>
-                  <td>≈ {Math.round(r.porAno).toLocaleString('pt-BR')} kcal</td>
+                  <td>≈ {Math.round(Number((r.porMes).toFixed(6))).toLocaleString('pt-BR')} kcal</td>
+                  <td>≈ {Math.round(Number((r.porAno).toFixed(6))).toLocaleString('pt-BR')} kcal</td>
                   <td>≈ {n(r.quilosNoAno, 1)} kg</td>
                 </tr>
               ))}
@@ -706,7 +706,7 @@ erguer ${PESO_PADRAO} kg em 1 metro
           no resumo do bloco "A minha escada", em vez de esconder o padrão.
         </p>
         <p>
-          A descida entra como {Math.round(FATOR_DESCIDA * 100)}% do custo da subida, que é o valor
+          A descida entra como {Math.round(Number((FATOR_DESCIDA * 100).toFixed(6)))}% do custo da subida, que é o valor
           medido diretamente comparando subida e descida da mesma escada.
         </p>
         <p>{NOTA_BRUTO}</p>

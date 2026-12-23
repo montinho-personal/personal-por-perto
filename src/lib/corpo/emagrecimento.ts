@@ -204,16 +204,16 @@ export const arredondaKcal = (k: number): number =>
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 export const formataKg = (k: number): string =>
   k.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-export const formataPct = (p: number): string => `${Math.round(p * 100)}%`;
+export const formataPct = (p: number): string => `${Math.round(Number((p * 100).toFixed(6)))}%`;
 
 /** Prazo em português de gente: semanas até 3 meses, depois meses, depois anos. */
 export function formataPrazo(dias: number): string {
   if (!Number.isFinite(dias) || dias <= 0) return '—';
-  const semanas = Math.round(dias / 7);
+  const semanas = Math.round(Number((dias / 7).toFixed(6)));
   if (dias < 91) return semanas <= 1 ? 'cerca de 1 semana' : `cerca de ${semanas} semanas`;
-  const meses = Math.round(dias / 30.4);
+  const meses = Math.round(Number((dias / 30.4).toFixed(6)));
   if (meses < 24) return `cerca de ${meses} meses`;
-  const anos = Math.round((dias / 365) * 2) / 2;
+  const anos = Math.round(Number(((dias / 365) * 2).toFixed(6))) / 2;
   return `cerca de ${anos.toLocaleString('pt-BR')} anos`;
 }
 

@@ -177,7 +177,7 @@ export function parseNumero(bruto: string): number | null {
 export function parseAltura(bruto: string): number | null {
   const n = parseNumero(bruto);
   if (n === null) return null;
-  return n > 0 && n < 3 ? Math.round(n * 100) : n;
+  return n > 0 && n < 3 ? Math.round(Number((n * 100).toFixed(6))) : n;
 }
 
 /* ───────────────────────── O cálculo ───────────────────────── */

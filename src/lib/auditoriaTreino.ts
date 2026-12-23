@@ -319,7 +319,7 @@ function montarInsights(r: AuditoriaRespostas, freq: Map<Grupo, number>, dias: n
         : 'Seu programa parece exigir mais dias do que a sua rotina comporta',
       oQueSignifica: quase
         ? `Você montou uma semana de ${dias} ${dias === 1 ? 'dia' : 'dias'}, mas relata que quase nunca consegue cumpri-la.`
-        : `Sua semana tem ${dias} ${dias === 1 ? 'dia' : 'dias'} de treino, e você relata que ${ADERENCIA_TXT[r.aderencia]} — o que na prática deixa algo em torno de ${Math.round(diasReais)} ${Math.round(diasReais) === 1 ? 'sessão' : 'sessões'}.`,
+        : `Sua semana tem ${dias} ${dias === 1 ? 'dia' : 'dias'} de treino, e você relata que ${ADERENCIA_TXT[r.aderencia]} — o que na prática deixa algo em torno de ${Math.round(Number((diasReais).toFixed(6)))} ${Math.round(Number((diasReais).toFixed(6))) === 1 ? 'sessão' : 'sessões'}.`,
       porQueImporta:
         'Um programa que não é executado não produz resultado, por melhor que seja no papel. Quando o plano e a rotina não batem, o problema raramente está nos exercícios — está no dimensionamento.',
       oQueRevisar:

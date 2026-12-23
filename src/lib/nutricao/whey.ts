@@ -240,18 +240,18 @@ export const formataDoses = (min: number, max: number): string => (min === max ?
  * continuam saindo da conta exata.
  */
 export const faltaExibida = (d: Doses): string => {
-  const min = Math.max(0, arredondaGramas(d.meta.gramasMin) - Math.round(d.jaCome));
-  const max = Math.max(0, arredondaGramas(d.meta.gramasMax) - Math.round(d.jaCome));
+  const min = Math.max(0, arredondaGramas(d.meta.gramasMin) - Math.round(Number((d.jaCome).toFixed(6))));
+  const max = Math.max(0, arredondaGramas(d.meta.gramasMax) - Math.round(Number((d.jaCome).toFixed(6))));
   return min === max ? `${min}` : `${min} a ${max}`;
 };
 
 export const formataFalta = (min: number, max: number): string =>
-  Math.round(min) === Math.round(max) ? `${Math.round(min)}` : `${Math.round(min)} a ${Math.round(max)}`;
+  Math.round(Number((min).toFixed(6))) === Math.round(Number((max).toFixed(6))) ? `${Math.round(Number((min).toFixed(6)))}` : `${Math.round(Number((min).toFixed(6)))} a ${Math.round(Number((max).toFixed(6)))}`;
 
 export const formataReais = (v: number): string =>
   `R$ ${v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
-export const formataPct = (p: number): string => `${Math.round(p)}%`;
+export const formataPct = (p: number): string => `${Math.round(Number((p).toFixed(6)))}%`;
 
 export const formataInteiro = (n: number): string => Math.floor(n).toLocaleString('pt-BR');
 
@@ -259,7 +259,7 @@ const plural = (n: number, um: string, varios: string): string => (n === 1 ? um 
 
 export function fraseDoses(d: Doses): string {
   const faixa = formataFaixaGramas(d.meta.gramasMin, d.meta.gramasMax);
-  const come = Math.round(d.jaCome);
+  const come = Math.round(Number((d.jaCome).toFixed(6)));
   const dose = `${d.proteinaPorDose} g`;
   switch (d.leitura) {
     case 'fecha':

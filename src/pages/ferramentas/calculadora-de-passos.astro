@@ -75,7 +75,7 @@ const crumbs = [
 /* ── Exemplos resolvidos no servidor, pelo mesmo motor da ferramenta ── */
 const MOD = ritmo('moderado');
 const PASSO = passoEstimado(MOD.cadencia);
-const PASSO_CM = Math.round(PASSO);
+const PASSO_CM = Math.round(Number((PASSO).toFixed(6)));
 const km = (p: number) => formataKm(kmDePassos(p, PASSO));
 const F10 = faixaKm(10000, PASSO);
 const F1KM = faixaPassos(1, PASSO);
@@ -88,11 +88,11 @@ const T5 = formataTempo(minutosDePassos(5000, MOD.cadencia));
 const T1KM = formataTempo(minutosDePassos(passosDeKm(1, PASSO), MOD.cadencia));
 const K10 = kcalDePassos(10000, 70, PASSO, MOD.cadencia);
 const K5 = kcalDePassos(5000, 70, PASSO, MOD.cadencia);
-const DIAS_1KG = Math.round(KCAL_POR_KG_GORDURA / K10.liquida);
+const DIAS_1KG = Math.round(Number((KCAL_POR_KG_GORDURA / K10.liquida).toFixed(6)));
 const P30 = arredondaPassos(30 * MOD.cadencia);
 const P60 = arredondaPassos(60 * MOD.cadencia);
 const P40 = arredondaPassos(40 * MOD.cadencia);
-const INC = Math.round(INCERTEZA_PASSO * 100);
+const INC = Math.round(Number((INCERTEZA_PASSO * 100).toFixed(6)));
 const POR_RITMO = RITMOS.map((r) => {
   const cm = passoEstimado(r.cadencia);
   return { r, cm, km: kmDePassos(10000, cm), min: minutosDePassos(10000, r.cadencia) };
@@ -375,7 +375,7 @@ const urlCompartilhar = new URL(`${path}/`, site.dominio).href;
                 <tr>
                   <th scope="row">{l.r.nome}</th>
                   <td>~{l.r.velocidade.toLocaleString('pt-BR')} km/h</td>
-                  <td>{Math.round(l.cm)} cm</td>
+                  <td>{Math.round(Number((l.cm).toFixed(6)))} cm</td>
                   <td>{formataKm(l.km)}</td>
                   <td>{formataTempo(l.min)}</td>
                 </tr>
@@ -438,7 +438,7 @@ const urlCompartilhar = new URL(`${path}/`, site.dominio).href;
               {TAB_ALT.map((l) => (
                 <tr>
                   <th scope="row">{(l.altura / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2 })} m</th>
-                  <td>{Math.round(l.passoCm)} cm</td>
+                  <td>{Math.round(Number((l.passoCm).toFixed(6)))} cm</td>
                   <td>{formataPassos(l.passosPorKm)}</td>
                   <td>{formataKm(l.km10mil)}</td>
                 </tr>

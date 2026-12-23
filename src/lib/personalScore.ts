@@ -304,7 +304,7 @@ function pontuarPilares(r: ScoreRespostas): Map<PilarId, number | null> {
     const relevantes: ItemAvaliacao[] = ['objetivo', 'experiencia', 'rotina', 'dias', 'tempo', 'historico', 'limitacoes'];
     const marcados = relevantes.filter((i) => itens.includes(i)).length;
     // Quatro itens já indicam um levantamento razoável; sete é completo.
-    m.set('avaliacaoInicial', Math.min(100, Math.round((marcados / 5) * 100)));
+    m.set('avaliacaoInicial', Math.min(100, Math.round(Number(((marcados / 5) * 100).toFixed(6)))));
   }
 
   /* --- Individualização --- */
@@ -385,7 +385,7 @@ function pontuarPilares(r: ScoreRespostas): Map<PilarId, number | null> {
   );
   m.set(
     'clareza',
-    partesClareza.length ? Math.round(partesClareza.reduce((a, b) => a + b, 0) / partesClareza.length) : null,
+    partesClareza.length ? Math.round(Number((partesClareza.reduce((a, b) => a + b, 0) / partesClareza.length).toFixed(6))) : null,
   );
 
   /* --- Comunicação --- */
@@ -674,7 +674,7 @@ export function avaliarAcompanhamento(r: ScoreRespostas): ScoreResultado {
     soma += v * peso;
     pesoTotal += peso;
   }
-  const score = pesoTotal ? Math.round(soma / pesoTotal) : 0;
+  const score = pesoTotal ? Math.round(Number((soma / pesoTotal).toFixed(6))) : 0;
 
   /* --- Quanto do modelo contratado deu para avaliar de fato --- */
   const avaliados = aplicaveis.filter((id) => typeof bruto.get(id) === 'number').length;

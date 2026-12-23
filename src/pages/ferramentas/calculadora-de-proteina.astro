@@ -91,7 +91,7 @@ const EX_GLP1 = proteina(110, 165, 'glp1');
 const gGlp1 = formataFaixaGramas(EX_GLP1.gramasMin, EX_GLP1.gramasMax);
 const EX_GLP1_TREINO = proteina(110, 165, 'glp1treino');
 const gGlp1Treino = formataFaixaGramas(EX_GLP1_TREINO.gramasMin, EX_GLP1_TREINO.gramasMax);
-const pesoSaudavel165 = Math.round(pesoSaudavel(165));
+const pesoSaudavel165 = Math.round(Number((pesoSaudavel(165)).toFixed(6)));
 /* "É suficiente comer 170 gramas de proteína por dia?" — pergunta do Google (30/09). */
 const G170 = 170;
 const QUANDO: Record<string, string> = {
@@ -101,7 +101,7 @@ const QUANDO: Record<string, string> = {
   definicao: 'em dieta de definição de quem já treina',
   idoso: 'depois dos 65 anos',
 };
-const peso170 = (gkg: number) => Math.round(G170 / gkg);
+const peso170 = (gkg: number) => Math.round(Number((G170 / gkg).toFixed(6)));
 /* "Eu tenho 75 kg. Quanta proteína devo comer por dia?" — pergunta do Google (30/09). */
 const P75 = 75;
 const g75 = (id: string) => {
@@ -124,9 +124,9 @@ const DIA_100 = [
   const a = ALIMENTOS.find((x) => x.id === id)!;
   return { a, qtd, g: (a.g100 * a.porcao.gramas * qtd) / 100 };
 });
-const total100 = Math.round(DIA_100.reduce((s, x) => s + x.g, 0));
-const frase100 = DIA_100.map((x) => `${x.qtd > 1 ? `${x.qtd} × ` : ''}${x.a.nome.toLowerCase()} (${x.a.porcao.rotulo}) ≈ ${Math.round(x.g)} g`).join('; ');
-const peso200 = (gkg: number) => Math.round(200 / gkg);
+const total100 = Math.round(Number((DIA_100.reduce((s, x) => s + x.g, 0)).toFixed(6)));
+const frase100 = DIA_100.map((x) => `${x.qtd > 1 ? `${x.qtd} × ` : ''}${x.a.nome.toLowerCase()} (${x.a.porcao.rotulo}) ≈ ${Math.round(Number((x.g).toFixed(6)))} g`).join('; ');
+const peso200 = (gkg: number) => Math.round(Number((200 / gkg).toFixed(6)));
 
 /* 55 caracteres. "Diária" é a primeira sugestão do Google para "calculadora de proteína" (30/09). */
 const title = 'Calculadora de Proteína Diária: Quantos Gramas por Dia?';

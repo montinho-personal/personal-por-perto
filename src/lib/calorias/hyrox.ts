@@ -272,15 +272,15 @@ export const metMedioEstacoes = (): number => ESTACOES.reduce((s, e) => s + e.li
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -291,7 +291,7 @@ export function formataTempo(min: number): string {
 /** "5 min 15 s" — o tempo de cada estação costuma não ser redondo. */
 export function formataMinSeg(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const total = Math.round(min * 60);
+  const total = Math.round(Number((min * 60).toFixed(6)));
   const m = Math.floor(total / 60);
   const s = total % 60;
   if (m === 0) return `${s} s`;
@@ -300,14 +300,14 @@ export function formataMinSeg(min: number): string {
 
 export function formataPace(paceMin: number): string {
   if (!Number.isFinite(paceMin) || paceMin <= 0) return '—';
-  const total = Math.round(paceMin * 60);
+  const total = Math.round(Number((paceMin * 60).toFixed(6)));
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 }
 
 export const formataMet = (m: number): string =>
   m.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-export const formataPct = (p: number): string => `${Math.round(p)}%`;
+export const formataPct = (p: number): string => `${Math.round(Number((p).toFixed(6)))}%`;
 
 /** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 13/12/2026). */
 export const formataPeso = (kg: number): string =>

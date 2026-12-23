@@ -428,8 +428,8 @@ export const formataKcal = (k: number): string =>
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  if (min < 1) return `${Math.round(min * 60)} s`;
-  const m = Math.round(min);
+  if (min < 1) return `${Math.round(Number((min * 60).toFixed(6)))} s`;
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -439,18 +439,18 @@ export function formataTempo(min: number): string {
 
 export function formataAndares(a: number): string {
   if (!Number.isFinite(a) || a <= 0) return '—';
-  const v = Math.round(a * 10) / 10;
+  const v = Math.round(Number((a * 10).toFixed(6))) / 10;
   return `${v.toLocaleString('pt-BR')} ${v === 1 ? 'andar' : 'andares'}`;
 }
 
 export function formataMetros(m: number): string {
   if (!Number.isFinite(m) || m <= 0) return '—';
-  if (m >= 1000) return `${(Math.round(m / 100) / 10).toLocaleString('pt-BR')} km`;
-  return `${Math.round(m)} m`;
+  if (m >= 1000) return `${(Math.round(Number((m / 100).toFixed(6))) / 10).toLocaleString('pt-BR')} km`;
+  return `${Math.round(Number((m).toFixed(6)))} m`;
 }
 
 export const formataDegraus = (d: number): string =>
-  !Number.isFinite(d) || d <= 0 ? '—' : `${Math.round(d).toLocaleString('pt-BR')} degraus`;
+  !Number.isFinite(d) || d <= 0 ? '—' : `${Math.round(Number((d).toFixed(6))).toLocaleString('pt-BR')} degraus`;
 
 export function fraseContexto(pesoKg: number, r: Resultado): string {
   const ida = r.desceu ? 'subir e descer' : 'subir';

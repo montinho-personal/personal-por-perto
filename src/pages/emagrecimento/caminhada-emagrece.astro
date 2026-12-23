@@ -41,7 +41,7 @@ const liq = (min: number, peso: number, v = MOD.velocidade) =>
 const liqKm = (km: number, peso: number) => deDistancia(km, peso, MOD.velocidade, 0, MOD.cadencia).kcalLiquida;
 const kgMes = (kcalDia: number) => (kcalDia * 30) / KCAL_POR_KG_GORDURA;
 const kg = (v: number) => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const horas = (v: number) => Math.round(v).toLocaleString('pt-BR');
+const horas = (v: number) => Math.round(Number((v).toFixed(6))).toLocaleString('pt-BR');
 
 const PESOS = [60, 70, 80, 100];
 const ROTINAS = [
@@ -52,8 +52,8 @@ const ROTINAS = [
 ];
 const TABELA = ROTINAS.map((r) => ({ nome: r.nome, kgs: PESOS.map((p) => kg(kgMes(r.kcal(p)))) }));
 
-const L30 = Math.round(liq(30, 70));
-const L60 = Math.round(liq(60, 70));
+const L30 = Math.round(Number((liq(30, 70)).toFixed(6)));
+const L60 = Math.round(Number((liq(60, 70)).toFixed(6)));
 const MES30 = kg(kgMes(liq(30, 70)));
 const MES60 = kg(kgMes(liq(60, 70)));
 const H1KG = horas(KCAL_POR_KG_GORDURA / liq(60, 70));

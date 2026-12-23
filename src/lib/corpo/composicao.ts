@@ -194,7 +194,7 @@ export const boer = (sexo: Sexo, pesoKg: number, alturaCm: number): number =>
 
 export const imc = (pesoKg: number, alturaCm: number): number => pesoKg / (alturaCm / 100) ** 2;
 /** O IMC como aparece na tela (uma casa): é ele que se compara com os cortes. */
-export const imcExibido = (v: number): number => Math.round(v * 10) / 10;
+export const imcExibido = (v: number): number => Math.round(Number((v * 10).toFixed(6))) / 10;
 
 export interface Faixa {
   /** Identificador estável (analytics e testes). */
@@ -253,7 +253,7 @@ export const cinturaMetadeDaAltura = (alturaCm: number): number => alturaCm / 2;
 
 /** NICE NG246: 0,40–0,49 saudável; 0,50–0,59 aumentada; 0,60 ou mais, alta. */
 export function faixaRce(valor: number): Faixa {
-  valor = Math.round(valor * 100) / 100; // lida com as duas casas que aparecem
+  valor = Math.round(Number((valor * 100).toFixed(6))) / 100; // lida com as duas casas que aparecem
   if (valor < 0.4) return { id: 'abaixo04', rotulo: 'abaixo da faixa descrita pela diretriz', faixa: 'abaixo de 0,40' };
   if (valor < 0.5) return { id: 'saudavel', rotulo: 'faixa saudável', faixa: '0,40 a 0,49' };
   if (valor < 0.6) return { id: 'aumentada', rotulo: 'adiposidade central aumentada', faixa: '0,50 a 0,59' };
@@ -264,7 +264,7 @@ export function faixaRce(valor: number): Faixa {
 export const CORTES_CINTURA: Record<Sexo, [number, number]> = { m: [94, 102], f: [80, 88] };
 
 export function faixaCintura(cinturaCm: number, sexo: Sexo): Faixa {
-  cinturaCm = Math.round(cinturaCm * 10) / 10; // como aparece na tela
+  cinturaCm = Math.round(Number((cinturaCm * 10).toFixed(6))) / 10; // como aparece na tela
   const [a, b] = CORTES_CINTURA[sexo];
   if (cinturaCm < a) return { id: 'abaixo', rotulo: 'abaixo do primeiro corte', faixa: `abaixo de ${a} cm` };
   if (cinturaCm < b) return { id: 'aumentado', rotulo: 'risco aumentado', faixa: `${a} a ${b - 1} cm` };
@@ -278,7 +278,7 @@ export const rcq = (cinturaCm: number, quadrilCm: number): number => cinturaCm /
 export const CORTE_RCQ: Record<Sexo, number> = { m: 0.9, f: 0.85 };
 
 export function faixaRcq(valor: number, sexo: Sexo): Faixa {
-  valor = Math.round(valor * 100) / 100; // como aparece na tela
+  valor = Math.round(Number((valor * 100).toFixed(6))) / 100; // como aparece na tela
   const c = CORTE_RCQ[sexo];
   const fmt = c.toLocaleString('pt-BR', { minimumFractionDigits: 2 });
   return valor < c
@@ -360,7 +360,7 @@ export interface Comparacao {
 
 export function diasEntre(a: string, b: string): number {
   const ms = Date.parse(`${b}T12:00:00`) - Date.parse(`${a}T12:00:00`);
-  return Math.round(ms / 86_400_000);
+  return Math.round(Number((ms / 86_400_000).toFixed(6)));
 }
 
 export function comparar(antes: Avaliacao, depois: Avaliacao): Comparacao {
@@ -419,8 +419,8 @@ const num = (v: number, casas: number) =>
   v.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
 
 /** Percentual: inteiro. Falsa precisão é o defeito clássico dessas calculadoras. */
-export const formataPct = (v: number): string => (Number.isFinite(v) ? `${Math.round(v)}%` : '—');
-export const formataFaixaPct = (min: number, max: number): string => `${Math.round(min)}% a ${Math.round(max)}%`;
+export const formataPct = (v: number): string => (Number.isFinite(v) ? `${Math.round(Number((v).toFixed(6)))}%` : '—');
+export const formataFaixaPct = (min: number, max: number): string => `${Math.round(Number((min).toFixed(6)))}% a ${Math.round(Number((max).toFixed(6)))}%`;
 /** Quilos: uma casa. */
 export const formataKg = (v: number): string => (Number.isFinite(v) ? `${num(v, 1)} kg` : '—');
 /** IMC: uma casa, como a OMS escreve. */
@@ -432,7 +432,7 @@ export const formataCm = (v: number): string =>
 /** Diferença com sinal: "−4 cm", "+1,2 kg". */
 export function formataDelta(v: number, unidade: 'kg' | 'cm' | 'pp'): string {
   if (!Number.isFinite(v)) return '—';
-  const casas = unidade === 'cm' ? (Number.isInteger(Math.round(v * 10) / 10) ? 0 : 1) : 1;
+  const casas = unidade === 'cm' ? (Number.isInteger(Math.round(Number((v * 10).toFixed(6))) / 10) ? 0 : 1) : 1;
   const abs = num(Math.abs(v), casas);
   const sinal = v > 0.0001 ? '+' : v < -0.0001 ? '−' : '';
   if (unidade === 'pp') return `${sinal}${abs} ${abs === '1,0' ? 'ponto' : 'pontos'}`;

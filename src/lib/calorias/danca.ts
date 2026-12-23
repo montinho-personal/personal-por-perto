@@ -368,15 +368,15 @@ export const reproduzEstudo = (): { kcal: number; kcalDoArtigo: number; erro: nu
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -393,7 +393,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   if (r.cenario === 'aula') {
     return (
       `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutosAula)} de aula de ` +
-      `${e.nome.toLowerCase()} com ${Math.round(r.dancando)}% do tempo dançando dão ` +
+      `${e.nome.toLowerCase()} com ${Math.round(Number((r.dancando).toFixed(6)))}% do tempo dançando dão ` +
       `${formataTempo(r.minutosDancando)} de dança e um gasto estimado de aproximadamente ` +
       `${formataKcal(r.kcal)} kcal.`
     );

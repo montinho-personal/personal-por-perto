@@ -520,7 +520,7 @@ export interface LinhaInclinacao {
 export const tabelaPorInclinacao = (pesoKg: number, minutos: number, velocidade: number): LinhaInclinacao[] =>
   INCLINACOES_TABELA.map((inclinacao) => {
     const r = deTempo(minutos, pesoKg, velocidade, inclinacao, 100);
-    return { inclinacao, met: Math.round(r.met * 10) / 10, kcal: arredondaKcal(r.kcal) };
+    return { inclinacao, met: Math.round(Number((r.met * 10).toFixed(6))) / 10, kcal: arredondaKcal(r.kcal) };
   });
 
 export interface LinhaDistancia {

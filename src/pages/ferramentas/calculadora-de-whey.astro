@@ -95,15 +95,15 @@ const EX_TOPO = doses(PESO_PADRAO, ALTURA_PADRAO, PERFIL_PADRAO, 120, PROTEINA_D
 const EX_EMAGRECER = doses(80, ALTURA_PADRAO, 'emagrecer', 70, PROTEINA_DOSE_PADRAO);
 /* Mounjaro: 110 kg e 1,65 m, já come 50 g — a meta usa o peso saudável. */
 const EX_GLP1 = doses(110, 165, 'glp1', 50, PROTEINA_DOSE_PADRAO);
-const pesoSaudavel165 = Math.round(pesoSaudavel(165));
+const pesoSaudavel165 = Math.round(Number((pesoSaudavel(165)).toFixed(6)));
 const EX_CUSTO = custo(PRECO_PADRAO, POTE_PADRAO, DOSE_PO_PADRAO, PROTEINA_DOSE_PADRAO);
 /* O pote "barato" que custa mais por grama: 50% de proteína. O exemplo é o mesmo do teste. */
 const EX_BARATO = custo(EXEMPLO_POTE_BARATO.preco, POTE_PADRAO, DOSE_PO_PADRAO, EXEMPLO_POTE_BARATO.proteinaDose);
 /* "Pode tomar 2 scoops?" — a sugestão por refeição, para 70 kg. */
-const porRefeicao70 = Math.round(porRefeicaoGkg(PESO_PADRAO));
+const porRefeicao70 = Math.round(Number((porRefeicaoGkg(PESO_PADRAO)).toFixed(6)));
 const doisScoops = 2 * PROTEINA_DOSE_PADRAO;
 const quatroScoops = 4 * PROTEINA_DOSE_PADRAO;
-const ovos3 = Math.round(OVOS_3_G);
+const ovos3 = Math.round(Number((OVOS_3_G).toFixed(6)));
 const faixaDoses = (d: typeof EX) => formataDoses(d.dosesMin, d.dosesMax);
 
 /* 60 caracteres. "Quantas doses" e "custo por grama" são as duas perguntas dos prints (01/10). */

@@ -64,7 +64,7 @@ export const proteinaPorcao = (a: Alimento): number => (a.g100 * a.porcao.gramas
 export const formataG100 = (g: number): string => g.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 /** Porção arredondada ao inteiro: precisão de décimo seria fingimento. */
-export const formataPorcao = (g: number): string => `${Math.round(g)}`;
+export const formataPorcao = (g: number): string => `${Math.round(Number((g).toFixed(6)))}`;
 
 /* ── Um dia com 100 g ou mais, montado só com a tabela ── */
 export const DIA_EXEMPLO: { refeicao: string; itens: { id: string; gramas: number; rotulo: string }[] }[] = [

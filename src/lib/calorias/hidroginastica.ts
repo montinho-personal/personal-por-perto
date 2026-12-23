@@ -310,8 +310,8 @@ export const aulaAbaixoDaTabela = (): number => 1 - metHidro('medida') / metHidr
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
@@ -322,7 +322,7 @@ export const formataPeso = (kg: number): string =>
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -337,7 +337,7 @@ export const formataMet = (m: number): string =>
     maximumFractionDigits: 2,
   });
 
-export const formataPct = (f: number): string => `${Math.round(f * 100)}%`;
+export const formataPct = (f: number): string => `${Math.round(Number((f * 100).toFixed(6)))}%`;
 
 /**
  * Tantos minutos, em aulas de uma duração, com uma casa: "1,1 aula",

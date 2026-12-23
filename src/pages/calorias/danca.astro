@@ -131,8 +131,8 @@ const SEMANA = 7;
 /* "Dançar 30 minutos por dia" — a aula coreografada comum, no acréscimo real. */
 const AEROB_30 = deTempo(30, PESO_PADRAO, 'aerobica');
 const AEROB_60 = deTempo(60, PESO_PADRAO, 'aerobica');
-const SEMANA_30 = Math.round((AEROB_30.kcalLiquida * SEMANA) / 100) * 100;
-const SEMANA_60 = Math.round((AEROB_60.kcalLiquida * SEMANA) / 100) * 100;
+const SEMANA_30 = Math.round(Number(((AEROB_30.kcalLiquida * SEMANA) / 100).toFixed(6))) * 100;
+const SEMANA_60 = Math.round(Number(((AEROB_60.kcalLiquida * SEMANA) / 100).toFixed(6))) * 100;
 const KG_SEMANA_60 = (AEROB_60.kcalLiquida * SEMANA) / KCAL_POR_KG_GORDURA;
 /* Dança × academia: uma hora de musculação pelo motor da musculação. */
 const MUSC_HORA = musculacaoSessao(60, PESO_PADRAO, 'variado');

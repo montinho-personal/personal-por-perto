@@ -122,7 +122,7 @@ const CUSTO_CORRIDA_KM = corridaPorKm(10) * PESO_PADRAO;
 function velocidadeEquivalente(met: number): number {
   let v = 5;
   while (v < 20 && metCorrida(v) < met) v += 0.05;
-  return Math.round(v * 10) / 10;
+  return Math.round(Number((v * 10).toFixed(6))) / 10;
 }
 const CORRIDA_EQUIV = velocidadeEquivalente(B.met);
 const CUSTO_NADO_KM = (EX_1000.kcal / EX_1000.metros) * 1000;
@@ -174,11 +174,11 @@ const faqs = [
   },
   {
     pergunta: 'Por que os números da internet sobre natação são tão diferentes entre si?',
-    resposta: `Por três motivos somados. Primeiro, a maioria não diz para qual peso o número vale. Segundo, quase nenhuma separa os estilos, e a diferença entre eles passa de duas vezes e meia. Terceiro, e o maior: quase todas aplicam o MET ao relógio da piscina inteiro, borda incluída — o que num cenário comum de ${30}% de descanso infla o resultado em ${Math.round(INFLACAO * 100)}%.`,
+    resposta: `Por três motivos somados. Primeiro, a maioria não diz para qual peso o número vale. Segundo, quase nenhuma separa os estilos, e a diferença entre eles passa de duas vezes e meia. Terceiro, e o maior: quase todas aplicam o MET ao relógio da piscina inteiro, borda incluída — o que num cenário comum de ${30}% de descanso infla o resultado em ${Math.round(Number((INFLACAO * 100).toFixed(6)))}%.`,
   },
   {
     pergunta: 'Nadar gasta mais calorias que correr?',
-    resposta: `Por minuto, muitas vezes sim: crawl em ritmo médio dá ${n(B.met)} METs, o mesmo que correr a cerca de ${n(CORRIDA_EQUIV)} km/h. Por distância, não há comparação — nadar 1 km custa cerca de ${Math.round(CUSTO_NADO_KM)} kcal para ${PESO_PADRAO} kg, contra cerca de ${Math.round(CUSTO_CORRIDA_KM)} kcal de 1 km de corrida. Mas 1 km de nado leva uns 22 minutos e 1 km de corrida leva uns 6. São unidades diferentes de esforço.`,
+    resposta: `Por minuto, muitas vezes sim: crawl em ritmo médio dá ${n(B.met)} METs, o mesmo que correr a cerca de ${n(CORRIDA_EQUIV)} km/h. Por distância, não há comparação — nadar 1 km custa cerca de ${Math.round(Number((CUSTO_NADO_KM).toFixed(6)))} kcal para ${PESO_PADRAO} kg, contra cerca de ${Math.round(Number((CUSTO_CORRIDA_KM).toFixed(6)))} kcal de 1 km de corrida. Mas 1 km de nado leva uns 22 minutos e 1 km de corrida leva uns 6. São unidades diferentes de esforço.`,
   },
   {
     pergunta: 'Natação emagrece?',
@@ -523,13 +523,13 @@ const schema = [
           <strong>{formataTempo(EX_PISCINA.minutosNado)} de nado</strong>. Contando o relógio
           inteiro, a conta dá {arredondaKcal(EX_60.kcal)} kcal; contando só o nado, dá{' '}
           {arredondaKcal(EX_PISCINA.kcal)} kcal. São{' '}
-          <strong>{Math.round(INFLACAO * 100)}% de inflação</strong> num cenário que não tem nada
+          <strong>{Math.round(Number((INFLACAO * 100).toFixed(6)))}% de inflação</strong> num cenário que não tem nada
           de extremo — é uma aula comum, com séries e descanso entre elas.
         </p>
         <p>
           Um detalhe da conta, para ser exato: no modo piscina, o número é o gasto{' '}
           <strong>do nado</strong>. O tempo parado na borda não entra — e ele custaria pouco, o
-          equivalente a ficar em repouso (cerca de {Math.round(kcalPorMinuto(1, PESO_PADRAO) * (60 - EX_PISCINA.minutosNado))} kcal
+          equivalente a ficar em repouso (cerca de {Math.round(Number((kcalPorMinuto(1, PESO_PADRAO) * (60 - EX_PISCINA.minutosNado)).toFixed(6)))} kcal
           nesses {formataTempo(60 - EX_PISCINA.minutosNado)} para {PESO_PADRAO} kg).
         </p>
         <p>
@@ -663,12 +663,12 @@ const schema = [
           Por minuto, natação e corrida se encontram: crawl em ritmo médio dá {n(B.met)} METs,
           o mesmo que correr a cerca de {n(CORRIDA_EQUIV)} km/h cobra. Por distância, não há
           comparação — nadar um
-          quilômetro custa cerca de {Math.round(CUSTO_NADO_KM)} kcal para {PESO_PADRAO} kg, contra
-          cerca de {Math.round(CUSTO_CORRIDA_KM)} kcal de um quilômetro de corrida.
+          quilômetro custa cerca de {Math.round(Number((CUSTO_NADO_KM).toFixed(6)))} kcal para {PESO_PADRAO} kg, contra
+          cerca de {Math.round(Number((CUSTO_CORRIDA_KM).toFixed(6)))} kcal de um quilômetro de corrida.
         </p>
         <p>
           Só que essa comparação não significa o que parece: um quilômetro de nado leva uns{' '}
-          {Math.round(EX_1000.minutosNado)} minutos e um de corrida leva uns seis. O quilômetro não
+          {Math.round(Number((EX_1000.minutosNado).toFixed(6)))} minutos e um de corrida leva uns seis. O quilômetro não
           é uma unidade comparável entre as duas. Por <em>tempo</em>, que é o que a agenda de
           verdade limita, elas ficam muito próximas.
         </p>

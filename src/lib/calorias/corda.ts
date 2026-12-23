@@ -464,9 +464,9 @@ export const simulacaoUmQuilo = (pesoKg: number, idFaixa = 'moderado'): Resultad
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k < 10) return Math.round(k * 10) / 10;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k < 10) return Math.round(Number((k * 10).toFixed(6))) / 10;
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export const formataKcal = (k: number): string =>
@@ -474,8 +474,8 @@ export const formataKcal = (k: number): string =>
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  if (min < 1) return `${Math.round(min * 60)} s`;
-  const m = Math.round(min);
+  if (min < 1) return `${Math.round(Number((min * 60).toFixed(6)))} s`;
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -484,7 +484,7 @@ export function formataTempo(min: number): string {
 }
 
 export const formataPulos = (p: number): string =>
-  !Number.isFinite(p) || p <= 0 ? '—' : `${Math.round(p).toLocaleString('pt-BR')} pulos`;
+  !Number.isFinite(p) || p <= 0 ? '—' : `${Math.round(Number((p).toFixed(6))).toLocaleString('pt-BR')} pulos`;
 
 /** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 09/12/2026). */
 export const formataPeso = (kg: number): string =>

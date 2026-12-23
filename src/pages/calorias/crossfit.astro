@@ -330,7 +330,7 @@ const schema = [
           responde pela maior parte. Num WOD curto e explosivo, pode não responder.
         </p>
         <p>
-          Rios e colegas mediram o Isabel — 30 arrancos, em cerca de {Math.round(ESTUDO_ISABEL.segundos / 60)}{' '}
+          Rios e colegas mediram o Isabel — 30 arrancos, em cerca de {Math.round(Number((ESTUDO_ISABEL.segundos / 60).toFixed(6)))}{' '}
           minutos — em {ESTUDO_ISABEL.participantes} homens muito treinados. A via oxidativa respondeu
           por {ESTUDO_ISABEL.pctOxidativa}% da energia; a glicolítica, por {ESTUDO_ISABEL.pctGlicolitica}%;
           a dos fosfagênios, por {ESTUDO_ISABEL.pctFosfagenios}%.

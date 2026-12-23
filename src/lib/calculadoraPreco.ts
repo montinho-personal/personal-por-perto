@@ -78,8 +78,8 @@ export interface ResultadoPreco {
  * precisão que o dado não tem.
  */
 export function arredondar(valor: number): number {
-  if (valor < 1000) return Math.round(valor / 10) * 10;
-  return Math.round(valor / 50) * 50;
+  if (valor < 1000) return Math.round(Number((valor / 10).toFixed(6))) * 10;
+  return Math.round(Number((valor / 50).toFixed(6))) * 50;
 }
 
 const arredondarFaixa = (f: Faixa): Faixa => ({ min: arredondar(f.min), max: arredondar(f.max) });
@@ -98,7 +98,7 @@ export const faixaBrl = (f: Faixa): string => `${brl(f.min)} a ${brl(f.max)}`;
 
 /** Sessões por mês a partir da frequência semanal (52 ÷ 12 semanas). */
 export function sessoesPorMes(frequencia: Frequencia): number {
-  return Math.round(frequencia * SEMANAS_POR_MES);
+  return Math.round(Number((frequencia * SEMANAS_POR_MES).toFixed(6)));
 }
 
 /* ------------------------------------------------------------------ *
@@ -219,8 +219,8 @@ export function calcularPreco(cidades: Cidade[], entrada: EntradaCalculo): Resul
       {
         rotulo: 'Valor por sessão dentro do pacote',
         valor: `${faixaBrl(r.mensalPacote)} ÷ ${SESSOES_MES_PACOTE} sessões ≈ ${faixaBrl({
-          min: Math.round(porSessaoPacote.min),
-          max: Math.round(porSessaoPacote.max),
+          min: Math.round(Number((porSessaoPacote.min).toFixed(6))),
+          max: Math.round(Number((porSessaoPacote.max).toFixed(6))),
         })}`,
       },
       {

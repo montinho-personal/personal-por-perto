@@ -393,7 +393,7 @@ const NOMES_DIAS = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado',
 /** Distribui N sessões em 7 dias, espaçando o melhor possível. */
 function distribuir(sessoes: string[], dias: number): DiaSemana[] {
   const posicoes = new Set<number>();
-  for (let i = 0; i < dias; i++) posicoes.add(Math.round((i * 7) / dias));
+  for (let i = 0; i < dias; i++) posicoes.add(Math.round(Number(((i * 7) / dias).toFixed(6))));
   const ordenadas = [...posicoes].sort((a, b) => a - b).slice(0, dias);
 
   let i = 0;

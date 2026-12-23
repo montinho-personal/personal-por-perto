@@ -86,7 +86,7 @@ import { ESTUDO_ZUMBA } from '../../lib/calorias/danca';
 import { metRua } from '../../lib/calorias/bicicleta';
 
 const path = '/calorias/yoga-e-pilates';
-const atualizadoEm = '2026-12-10';
+const atualizadoEm = '2026-12-23';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -178,7 +178,7 @@ const faqs = [
   },
   {
     pergunta: 'Qual estilo de yoga gasta mais calorias?',
-    resposta: `Power yoga, com ${n(metYoga('power'))} METs — ${formataKcal(EX_POWER.kcal)} kcal por hora para ${PESO_PADRAO} kg. Mas a escada inteira vai de ${n(Math.min(...ESTILOS.map((e) => e.met)))} a ${n(Math.max(...ESTILOS.map((e) => e.met)))} METs, uma amplitude de ${n(AMPLITUDE, 2)} vez. A diferença entre o yoga mais leve e o mais forte é de ${Math.round(EX_POWER.kcal - EX_GERAL.kcal)} kcal por hora — trocar de estilo para gastar mais muda pouco.`,
+    resposta: `Power yoga, com ${n(metYoga('power'))} METs — ${formataKcal(EX_POWER.kcal)} kcal por hora para ${PESO_PADRAO} kg. Mas a escada inteira vai de ${n(Math.min(...ESTILOS.map((e) => e.met)))} a ${n(Math.max(...ESTILOS.map((e) => e.met)))} METs, uma amplitude de ${n(AMPLITUDE, 2)} vez. A diferença entre o yoga mais leve e o mais forte é de ${Math.round(Number((EX_POWER.kcal - EX_GERAL.kcal).toFixed(6)))} kcal por hora — trocar de estilo para gastar mais muda pouco.`,
   },
   {
     pergunta: 'Yoga emagrece?',
@@ -506,7 +506,7 @@ sala quente
         <p>{NOTA_ESCADA_CURTA}</p>
         <p>
           Em número: do pé ao topo da escada são{' '}
-          <strong>{Math.round(EX_POWER.kcal - EX_GERAL.kcal)} kcal por hora</strong> de diferença —{' '}
+          <strong>{Math.round(Number((EX_POWER.kcal - EX_GERAL.kcal).toFixed(6)))} kcal por hora</strong> de diferença —{' '}
           {formataKcal(EX_GERAL.kcal)} no yoga geral contra {formataKcal(EX_POWER.kcal)} no power. É
           uma amplitude de {n(AMPLITUDE, 2)} vez. No pedal, só dobrar a velocidade de {PEDAL_DE} para{' '}
           {PEDAL_PARA} km/h multiplica o gasto por {n(FATOR_PEDAL)}; aqui, trocar de estilo é ajuste

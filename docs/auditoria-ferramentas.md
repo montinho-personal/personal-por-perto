@@ -108,6 +108,14 @@ de pontuação (toda combinação de respostas leva a um resultado, e o resultad
 
 **2ª volta da fila iniciada em 19/12/2026:** os 37 itens da 1ª volta foram auditados entre 27/11 e 19/12; a fila recomeça do item 1, com casos novos (não os da 1ª volta) e nova tentativa de abrir as fontes que ficaram sem conferência.
 
+**Correção em lote de 23/12/2026 (arredondamento do meio, autorizada pelo Renato: "Pode seguir"):** o defeito achado em 8 calculadoras entre 15 e 23/12 foi corrigido de uma vez no resto do site. Quando um valor terminava exatamente em ,5, o ponto flutuante o guardava como ,4999… e o arredondamento caía para baixo. Todo `Math.round(x)` de `src/lib`, `src/pages` e `src/components` passou a ser `Math.round(Number((x).toFixed(6)))`, por script, em 208 pontos e 55 arquivos. Na comparação do HTML do site inteiro antes e depois, mudaram números em 4 páginas:
+- **bicicleta**, 3 números: 31,5 → 32 kcal/km duas vezes e 472,5 → 473;
+- **yoga e pilates**: 241,5 → 242 e 136,5 → 137;
+- **escada**: 227,5 → 228 m;
+- **corda**, onde a mudança estava errada. O "11,3 → 11,4 km/h" vinha de um laço que somava 0,01 e acumulava erro. A velocidade passou a sair da equação da ACSM invertida (11,34 → 11,3, como antes), e a página voltou ao texto anterior.
+
+Os números das 3 primeiras foram conferidos com aritmética exata e a data delas subiu. Todos os testes `test:*` passam. As ferramentas da 2ª volta seguem a fila normal, agora sem esse defeito.
+
 ## Auditadas
 
 | data | ferramenta | navegador e botões | contas (casos conferidos) | celular | corrigido | pendente |

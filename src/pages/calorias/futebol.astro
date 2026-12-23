@@ -614,7 +614,7 @@ exatamente o que a conta de dividir deu`}</p>
         </p>
         <p class="cf-formula">{`${formataTempo(EX_PELADA.minutosEmCampo)} de pelada, ${PESO_PADRAO} kg
   ${met(metFutebol('casual'))} × 3,5 × ${PESO_PADRAO} ÷ 200 = ${n(EX_HORA.kcal / 60, 2)} kcal por minuto
-  ${n(EX_HORA.kcal / 60, 2)} × ${Math.round(EX_PELADA.minutosEmCampo)} = ${n(EX_PELADA.kcal, 0)} kcal`}</p>
+  ${n(EX_HORA.kcal / 60, 2)} × ${Math.round(Number((EX_PELADA.minutosEmCampo).toFixed(6)))} = ${n(EX_PELADA.kcal, 0)} kcal`}</p>
         <p>
           Nenhum número desta página foi escrito à mão. Todos saem do mesmo motor que a calculadora
           usa, e os testes conferem duas coisas que seguram a página: que a conta de dividir é a

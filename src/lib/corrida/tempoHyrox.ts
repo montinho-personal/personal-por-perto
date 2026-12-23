@@ -119,10 +119,10 @@ export const paceValido = (s: number | null): s is number =>
   s !== null && Number.isFinite(s) && s >= PACE_MIN_S && s <= PACE_MAX_S;
 
 /** Estações pela proporção do estudo, arredondadas ao minuto, dado o tempo final. */
-export const estacoesPelaMeta = (metaS: number): number => Math.round((metaS * PARTE_ESTACOES) / 60) * 60;
+export const estacoesPelaMeta = (metaS: number): number => Math.round(Number(((metaS * PARTE_ESTACOES) / 60).toFixed(6))) * 60;
 /** Estações pela proporção do estudo, arredondadas ao minuto, dado o pace. */
 export const estacoesPeloPace = (paceS: number): number =>
-  Math.round((paceS * KM_CORRIDA * RAZAO_ESTACOES_CORRIDA) / 60) * 60;
+  Math.round(Number(((paceS * KM_CORRIDA * RAZAO_ESTACOES_CORRIDA) / 60).toFixed(6))) * 60;
 
 /* ───────────────────────── O cálculo ───────────────────────── */
 
@@ -249,8 +249,8 @@ export function tempoPeloPace(paceS: number | null, estacoesS: number | null, co
 
 /** Uma frase para o resultado, sem adjetivo de desempenho. */
 export function frasePlano(p: Plano): string {
-  const pct = Math.round(p.parteCorrida * 100);
-  return `Correndo os 8 km a ${formataPace(p.pace)} por km (${formataTempoExtenso(p.corrida)} de corrida) e fazendo as estações e transições em ${formataTempoExtenso(p.estacoes)}, a prova fecha em ${formataTempo(p.tempoFinal)}. A corrida fica com ${pct}% do tempo — no estudo com atletas amadores, ficou com ${Math.round((1 - PARTE_ESTACOES) * 100)}%.`;
+  const pct = Math.round(Number((p.parteCorrida * 100).toFixed(6)));
+  return `Correndo os 8 km a ${formataPace(p.pace)} por km (${formataTempoExtenso(p.corrida)} de corrida) e fazendo as estações e transições em ${formataTempoExtenso(p.estacoes)}, a prova fecha em ${formataTempo(p.tempoFinal)}. A corrida fica com ${pct}% do tempo — no estudo com atletas amadores, ficou com ${Math.round(Number(((1 - PARTE_ESTACOES) * 100).toFixed(6)))}%.`;
 }
 
 export const NOTA_ESTIMATIVA =

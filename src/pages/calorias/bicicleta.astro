@@ -87,7 +87,7 @@ import { kcalPorKgPorKm as corridaPorKm } from '../../lib/calorias/corrida';
 import { deDistancia as caminhadaDistancia, ritmo as ritmoCaminhada } from '../../lib/calorias/caminhada';
 
 const path = '/calorias/bicicleta';
-const atualizadoEm = '2026-12-05';
+const atualizadoEm = '2026-12-23';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -125,11 +125,11 @@ const ERGO60 = linha(TAB_ERGO_TEMPO, 60);
 /* "Andar 1 km de bicicleta" veio dos prints da caminhada: a comparação é com ela. */
 const CAMINHADA_MOD = ritmoCaminhada('moderado');
 const CAMINHADA_1KM = arredondaKcal(caminhadaDistancia(1, PESO_PADRAO, CAMINHADA_MOD.velocidade, 0, CAMINHADA_MOD.cadencia).kcal);
-const CORRIDA_1KM = Math.round(corridaPorKm(10) * PESO_PADRAO);
+const CORRIDA_1KM = Math.round(Number((corridaPorKm(10) * PESO_PADRAO).toFixed(6)));
 /* Acréscimo real ao dia: é o líquido que entra num déficit. */
 const LIQ_30 = arredondaKcal(EX_30.kcalLiquida);
 const LIQ_60 = arredondaKcal(EX_60.kcalLiquida);
-const LIQ_30_SEMANA = Math.round((EX_30.kcalLiquida * SEMANA) / 100) * 100;
+const LIQ_30_SEMANA = Math.round(Number(((EX_30.kcalLiquida * SEMANA) / 100).toFixed(6))) * 100;
 const RITMO_FAIXA = (kcal: number[]) => `${kcal[0]} kcal em ritmo de passeio a ${kcal[2]} kcal num ritmo forte`;
 
 const MET_LENTO = metRua(14);
@@ -469,7 +469,7 @@ const schema = [
                   <td>{n(l.faixa.met)}</td>
                   <td>≈ {l.kcal} kcal</td>
                   <td>{formataKm(l.km)}</td>
-                  <td>≈ {Math.round(l.porKm)} kcal</td>
+                  <td>≈ {Math.round(Number((l.porKm).toFixed(6)))} kcal</td>
                 </tr>
               ))}
             </tbody>

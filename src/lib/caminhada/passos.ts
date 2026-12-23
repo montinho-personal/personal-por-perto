@@ -153,7 +153,7 @@ export function parsePassos(bruto: string): number | null {
   const mil = /^(\d+(?:[.,]\d+)?)\s*(mil|k)$/.exec(s);
   if (mil) {
     const n = Number(mil[1].replace(',', '.'));
-    return Number.isFinite(n) ? Math.round(n * 1000) : null;
+    return Number.isFinite(n) ? Math.round(Number((n * 1000).toFixed(6))) : null;
   }
   s = s.replace(/[\s.]/g, '');
   if (!/^\d+$/.test(s)) return null;
@@ -186,8 +186,8 @@ export const pesoValido = (p: number | null): p is number =>
  */
 export function sugereCm(valor: number | null, campo: 'altura' | 'passo'): number | null {
   if (valor === null || !Number.isFinite(valor) || valor <= 0) return null;
-  if (campo === 'altura' && valor >= 1 && valor <= 2.3) return Math.round(valor * 100);
-  if (campo === 'passo' && valor >= 0.2 && valor <= 1.5) return Math.round(valor * 100);
+  if (campo === 'altura' && valor >= 1 && valor <= 2.3) return Math.round(Number((valor * 100).toFixed(6)));
+  if (campo === 'passo' && valor >= 0.2 && valor <= 1.5) return Math.round(Number((valor * 100).toFixed(6)));
   return null;
 }
 
@@ -361,10 +361,10 @@ const nf = (n: number, casas = 0) =>
 export function formataKm(km: number): string {
   if (!Number.isFinite(km) || km <= 0) return '0 m';
   if (km < 1) {
-    const m = Math.round((km * 1000) / 10) * 10;
+    const m = Math.round(Number(((km * 1000) / 10).toFixed(6))) * 10;
     return m >= 1000 ? '1 km' : `${Math.max(10, m)} m`;
   }
-  return `${nf(Math.round(km * 10) / 10, 1)} km`;
+  return `${nf(Math.round(Number((km * 10).toFixed(6))) / 10, 1)} km`;
 }
 
 /**
@@ -373,16 +373,16 @@ export function formataKm(km: number): string {
  */
 export function arredondaPassos(p: number): number {
   if (!Number.isFinite(p) || p <= 0) return 0;
-  if (p >= 10000) return Math.round(p / 100) * 100;
-  if (p >= 1000) return Math.round(p / 50) * 50;
-  return Math.round(p / 10) * 10;
+  if (p >= 10000) return Math.round(Number((p / 100).toFixed(6))) * 100;
+  if (p >= 1000) return Math.round(Number((p / 50).toFixed(6))) * 50;
+  return Math.round(Number((p / 10).toFixed(6))) * 10;
 }
 
-export const formataPassos = (p: number): string => nf(Math.round(p));
+export const formataPassos = (p: number): string => nf(Math.round(Number((p).toFixed(6))));
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '0 min';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 1) return 'menos de 1 min';
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
@@ -393,7 +393,7 @@ export function formataTempo(min: number): string {
 /** Calorias: inteiro abaixo de mil, dezena acima — e faixa de 10 em 10. */
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  return k >= 1000 ? Math.round(k / 10) * 10 : Math.round(k);
+  return k >= 1000 ? Math.round(Number((k / 10).toFixed(6))) * 10 : Math.round(Number((k).toFixed(6)));
 }
 
 export function formataFaixaKcal(min: number, max: number): string {

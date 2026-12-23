@@ -304,7 +304,7 @@ export function parseNumero(bruto: string): number | null {
 export function parseAltura(bruto: string): number | null {
   const n = parseNumero(bruto);
   if (n === null) return null;
-  return n > 0 && n < 3 ? Math.round(n * 100) : n;
+  return n > 0 && n < 3 ? Math.round(Number((n * 100).toFixed(6))) : n;
 }
 
 export const imc = (pesoKg: number, alturaCm: number): number => pesoKg / (alturaCm / 100) ** 2;
@@ -398,7 +398,7 @@ export function fraseContexto(r: Resultado): string {
   const p = perfil(r.idPerfil);
   const g = formataFaixaGramas(r.gramasMin, r.gramasMax);
   const base = r.usaPesoSaudavel
-    ? `Com ${formataPeso(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a conta usa ${Math.round(r.pesoConta)} kg — o peso de IMC 25 para a sua altura, porque a diretriz avisa que o peso atual superestima a necessidade — e a referência é ${g} g de proteína por dia, ${formataFaixaGkg(r)} g por kg.`
+    ? `Com ${formataPeso(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a conta usa ${Math.round(Number((r.pesoConta).toFixed(6)))} kg — o peso de IMC 25 para a sua altura, porque a diretriz avisa que o peso atual superestima a necessidade — e a referência é ${g} g de proteína por dia, ${formataFaixaGkg(r)} g por kg.`
     : `Com ${formataPeso(r.pesoKg)} kg, no perfil "${p.nomeCurto}", a referência é ${g} g de proteína por dia — ${formataFaixaGkg(r)} g por kg.`;
   return `${base} Fonte: ${p.fonte}.`;
 }

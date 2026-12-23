@@ -410,7 +410,7 @@ export function tabelaPorPace(pesoKg: number, km: number): LinhaPace[] {
     return {
       paceMin,
       velocidade: r.velocidade,
-      met: Math.round(r.met * 10) / 10,
+      met: Math.round(Number((r.met * 10).toFixed(6))) / 10,
       kcal: arredondaKcal(r.kcal),
       minutos: r.minutos,
       porKm: kcalPorKgPorKm(r.velocidade) * pesoKg,

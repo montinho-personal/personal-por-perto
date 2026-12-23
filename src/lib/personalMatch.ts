@@ -511,7 +511,7 @@ function caracteristicasIdeais(r: MatchRespostas, modelo: Modelo): string[] {
  * Painel de dimensões (0–100)
  * ------------------------------------------------------------------ */
 
-const clamp = (v: number) => Math.max(5, Math.min(95, Math.round(v)));
+const clamp = (v: number) => Math.max(5, Math.min(95, Math.round(Number((v).toFixed(6)))));
 
 function calcularDimensoes(r: MatchRespostas): Dimensoes {
   // Autonomia atual: quanto a pessoa já executa sozinha com segurança.

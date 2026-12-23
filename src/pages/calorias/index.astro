@@ -99,7 +99,7 @@ const RANKING = [
   { nome: 'Musculação', intensidade: 'treino variado, com descanso entre séries', url: '/emagrecimento/quantas-calorias-queima-a-musculacao/', kcal: musculacaoSessao(UMA_HORA, PESO_PADRAO, 'variado').kcal },
   { nome: 'Yoga', intensidade: 'hatha', url: '/calorias/yoga-e-pilates/', kcal: yogaPorTempo(UMA_HORA, PESO_PADRAO, 'hatha').kcal },
 ]
-  .map((r) => ({ ...r, kcal: Math.round(r.kcal / 10) * 10 }))
+  .map((r) => ({ ...r, kcal: Math.round(Number((r.kcal / 10).toFixed(6))) * 10 }))
   .sort((a, b) => b.kcal - a.kcal);
 
 /*

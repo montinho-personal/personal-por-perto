@@ -76,7 +76,7 @@ const PACES = [300, 360, 420, 480].map((p) => ok(tempoPeloPace(p, estacoesPeloPa
 const PACE7 = PACES[2];
 /** Quanto o pace 7 fica acima da mediana dos amadores, em segundos. */
 const PACE7_ACIMA = PACE7.tempoFinal - BRANDT_TOTAL_MIN * 60;
-const pct = (x: number) => `${Math.round(x * 100)}%`;
+const pct = (x: number) => `${Math.round(Number((x * 100).toFixed(6)))}%`;
 const min = (x: number) => x.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 const kmh = (x: number) => x.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
 
@@ -93,7 +93,7 @@ const faqs = [
   },
   {
     pergunta: 'O pace 7 é ruim no Hyrox?',
-    resposta: `Não. Correndo os 8 km a 7:00 por km, a corrida leva ${formataTempoExtenso(PACE7.corrida)}. Com as estações na proporção do estudo com atletas amadores (${formataTempoExtenso(PACE7.estacoes)}), a prova fecha perto de ${formataTempo(PACE7.tempoFinal)} — cerca de ${Math.round(PACE7_ACIMA / 60)} minutos acima da mediana de ${min(BRANDT_TOTAL_MIN)} minutos daquele grupo, que já treinava Hyrox havia mais de um ano. Para a primeira prova, terminar bem é mais importante que o ritmo.`,
+    resposta: `Não. Correndo os 8 km a 7:00 por km, a corrida leva ${formataTempoExtenso(PACE7.corrida)}. Com as estações na proporção do estudo com atletas amadores (${formataTempoExtenso(PACE7.estacoes)}), a prova fecha perto de ${formataTempo(PACE7.tempoFinal)} — cerca de ${Math.round(Number((PACE7_ACIMA / 60).toFixed(6)))} minutos acima da mediana de ${min(BRANDT_TOTAL_MIN)} minutos daquele grupo, que já treinava Hyrox havia mais de um ano. Para a primeira prova, terminar bem é mais importante que o ritmo.`,
   },
   {
     pergunta: 'Qual é um bom tempo no Hyrox?',
@@ -355,7 +355,7 @@ como no estudo com amadores`;
         <p>
           Não. A 7:00 por km, os 8 km de corrida levam {formataTempoExtenso(PACE7.corrida)}. Com as
           estações na proporção do estudo, a prova fecha perto de {formataTempo(PACE7.tempoFinal)} — cerca de{' '}
-          {Math.round(PACE7_ACIMA / 60)} minutos acima da mediana de {min(BRANDT_TOTAL_MIN)} minutos dos atletas
+          {Math.round(Number((PACE7_ACIMA / 60).toFixed(6)))} minutos acima da mediana de {min(BRANDT_TOTAL_MIN)} minutos dos atletas
           amadores do estudo, que já treinavam Hyrox havia mais de um ano. O mesmo raciocínio para outros
           ritmos:
         </p>

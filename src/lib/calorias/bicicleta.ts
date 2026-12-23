@@ -446,13 +446,13 @@ export const formataPeso = (kg: number): string => kg.toLocaleString('pt-BR', { 
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -462,8 +462,8 @@ export function formataTempo(min: number): string {
 
 export function formataKm(km: number): string {
   if (!Number.isFinite(km) || km <= 0) return '—';
-  if (km < 1) return `${Math.round(km * 1000)} m`;
-  return `${(Math.round(km * 10) / 10).toLocaleString('pt-BR')} km`;
+  if (km < 1) return `${Math.round(Number((km * 1000).toFixed(6)))} m`;
+  return `${(Math.round(Number((km * 10).toFixed(6))) / 10).toLocaleString('pt-BR')} km`;
 }
 
 export const formataVelocidade = (v: number): string =>
@@ -473,7 +473,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   if (r.onde === 'ergometrica') {
     return (
       `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutos)} de bicicleta ` +
-      `ergométrica a ${Math.round(r.watts)} W: gasto estimado de aproximadamente ` +
+      `ergométrica a ${Math.round(Number((r.watts).toFixed(6)))} W: gasto estimado de aproximadamente ` +
       `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
     );
   }

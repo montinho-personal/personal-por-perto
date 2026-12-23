@@ -43,7 +43,7 @@ const alphaville = cidades.find((c) => c.slug === 'alphaville-sp')!;
 const brl = (v: number) =>
   `R$ ${v.toLocaleString('pt-BR', { minimumFractionDigits: Number.isInteger(v) ? 0 : 2, maximumFractionDigits: 2 })}`;
 /** Quanto cada um paga, por sessão, se a dupla custar `acrescimo` a mais que a individual. */
-const porPessoa = (individual: number, acrescimo: number) => Math.round((individual * (1 + acrescimo)) / 2 * 100) / 100;
+const porPessoa = (individual: number, acrescimo: number) => Math.round(Number(((individual * (1 + acrescimo)) / 2 * 100).toFixed(6))) / 100;
 
 /* Acréscimos ilustrativos sobre a sessão individual — conta, não preço de mercado. */
 const ACRESCIMOS = [0, 0.25, 0.5, 1];
@@ -205,9 +205,9 @@ const schema = [
           <tbody>
             {ACRESCIMOS.map((a) => (
               <tr>
-                <td>{a === 0 ? 'o mesmo valor' : a === 1 ? 'o dobro' : `${Math.round(a * 100)}% a mais`}</td>
-                <td>{`${Math.round(((1 + a) / 2) * 1000) / 10}% do preço individual`.replace('.', ',')}</td>
-                <td>{a === 1 ? 'nenhuma' : `${Math.round((1 - (1 + a) / 2) * 1000) / 10}%`.replace('.', ',')}</td>
+                <td>{a === 0 ? 'o mesmo valor' : a === 1 ? 'o dobro' : `${Math.round(Number((a * 100).toFixed(6)))}% a mais`}</td>
+                <td>{`${Math.round(Number((((1 + a) / 2) * 1000).toFixed(6))) / 10}% do preço individual`.replace('.', ',')}</td>
+                <td>{a === 1 ? 'nenhuma' : `${Math.round(Number(((1 - (1 + a) / 2) * 1000).toFixed(6))) / 10}%`.replace('.', ',')}</td>
               </tr>
             ))}
           </tbody>

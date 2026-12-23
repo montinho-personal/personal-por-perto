@@ -36,7 +36,7 @@ const mediana = (v: number[]) => {
   return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2;
 };
 const brl = (v: number) => `R$ ${v.toLocaleString('pt-BR')}`;
-const dez = (v: number) => Math.round(v / 10) * 10;
+const dez = (v: number) => Math.round(Number((v / 10).toFixed(6))) * 10;
 const AVULSA = {
   min: mediana(cidades.map((c) => c.precos.avulsaMin)),
   max: mediana(cidades.map((c) => c.precos.avulsaMax)),

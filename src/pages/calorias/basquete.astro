@@ -66,7 +66,7 @@ const TAB_PESO = tabelaPorPeso();
 const MEDIDO = jogoMedidoContraTabela();
 
 const n = (v: number, d = 1) => v.toLocaleString('pt-BR', { maximumFractionDigits: d });
-const pct = (v: number) => `${Math.round(v)}%`;
+const pct = (v: number) => `${Math.round(Number((v).toFixed(6)))}%`;
 
 /* 54 caracteres. */
 const title = 'Quantas Calorias Gasta Jogar Basquete? A Conta do Jogo';

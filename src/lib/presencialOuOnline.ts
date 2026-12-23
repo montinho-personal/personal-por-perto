@@ -873,9 +873,9 @@ export function recomendarFormato(
       has_conflict: Boolean(conflito),
     },
     debug: {
-      presencial: Math.round(p.presencial * 10) / 10,
-      online: Math.round(p.online * 10) / 10,
-      margem: Math.round(margem * 10) / 10,
+      presencial: Math.round(Number((p.presencial * 10).toFixed(6))) / 10,
+      online: Math.round(Number((p.online * 10).toFixed(6))) / 10,
+      margem: Math.round(Number((margem * 10).toFixed(6))) / 10,
       gatilhos: p.gatilhos,
     },
   };

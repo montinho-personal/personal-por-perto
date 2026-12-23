@@ -583,13 +583,13 @@ export const simulacaoUmQuilo = (
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -599,11 +599,11 @@ export function formataTempo(min: number): string {
 
 export function formataMetros(m: number): string {
   if (!Number.isFinite(m) || m <= 0) return '—';
-  if (m >= 1000) return `${(Math.round(m / 10) / 100).toLocaleString('pt-BR')} km`;
+  if (m >= 1000) return `${(Math.round(Number((m / 10).toFixed(6))) / 100).toLocaleString('pt-BR')} km`;
   // Distância digitada em metros inteiros volta como foi digitada (80 m, e não
   // 75 m). As calculadas (fração de metro) seguem de 25 em 25, como a piscina.
   if (Number.isInteger(m)) return `${m} m`;
-  return `${Math.round(m / 25) * 25} m`;
+  return `${Math.round(Number((m / 25).toFixed(6))) * 25} m`;
 }
 
 /** Peso como foi digitado: 70,5 kg, e não 71 kg (auditoria de 08/12/2026). */
@@ -613,7 +613,7 @@ export const formataPeso = (kg: number): string =>
 /** Ritmo em segundos por 100 m vira "2min11" — como nadador fala. */
 export function formataRitmo(segPor100: number): string {
   if (!Number.isFinite(segPor100) || segPor100 <= 0) return '—';
-  const total = Math.round(segPor100);
+  const total = Math.round(Number((segPor100).toFixed(6)));
   const min = Math.floor(total / 60);
   const seg = total % 60;
   if (min === 0) return `${seg}s`;
@@ -622,7 +622,7 @@ export function formataRitmo(segPor100: number): string {
 
 export const formataRitmoCurto = (segPor100: number): string => {
   if (!Number.isFinite(segPor100) || segPor100 <= 0) return '—';
-  const total = Math.round(segPor100);
+  const total = Math.round(Number((segPor100).toFixed(6)));
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 };
 
@@ -635,7 +635,7 @@ export function fraseContexto(pesoKg: number, r: Resultado): string {
   if (r.cenario === 'piscina') {
     return (
       `Para uma pessoa de ${formataPeso(pesoKg)} kg, ${formataTempo(r.minutosPiscina)} de piscina ` +
-      `nadando ${e.nomeCurto.toLowerCase()}${nomeBanda}, com ${Math.round(r.descanso)}% do tempo de ` +
+      `nadando ${e.nomeCurto.toLowerCase()}${nomeBanda}, com ${Math.round(Number((r.descanso).toFixed(6)))}% do tempo de ` +
       `borda, dão ${formataTempo(r.minutosNado)} de nado e um gasto estimado de aproximadamente ` +
       `${arredondaKcal(r.kcal).toLocaleString('pt-BR')} kcal.`
     );

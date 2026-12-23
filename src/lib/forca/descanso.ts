@@ -320,7 +320,7 @@ export function demandaGenerica(tipo: TipoGenerico): Demanda {
 /** Número de repetições digitado → faixa. Fora de 1–100, nada. */
 export function faixaDasReps(reps: number): FaixaReps | null {
   if (!Number.isFinite(reps) || reps < 1 || reps > 100) return null;
-  const r = Math.round(reps);
+  const r = Math.round(Number((reps).toFixed(6)));
   if (r <= 5) return '1-5';
   if (r <= 8) return '6-8';
   if (r <= 12) return '9-12';
@@ -670,7 +670,7 @@ export function ajustar(r: Resultado, degrauAtual: number, fb: Feedback, quedasS
 
 /** 90 → "1:30"; 45 → "0:45". */
 export function formataTempo(seg: number): string {
-  const s = Math.max(0, Math.round(seg));
+  const s = Math.max(0, Math.round(Number((seg).toFixed(6))));
   const m = Math.floor(s / 60);
   const r = s % 60;
   return `${m}:${String(r).padStart(2, '0')}`;
@@ -678,7 +678,7 @@ export function formataTempo(seg: number): string {
 
 /** 90 → "1 min 30 s"; 120 → "2 minutos"; 45 → "45 segundos". Para leitura em voz alta e FAQs. */
 export function formataTempoExtenso(seg: number): string {
-  const s = Math.max(0, Math.round(seg));
+  const s = Math.max(0, Math.round(Number((seg).toFixed(6))));
   const m = Math.floor(s / 60);
   const r = s % 60;
   if (m === 0) return `${r} segundos`;

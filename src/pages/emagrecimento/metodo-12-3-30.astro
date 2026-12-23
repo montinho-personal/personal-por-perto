@@ -51,7 +51,7 @@ import {
 const PESO = 70;
 const MIN = 30;
 const MPH_KMH = 1.609344;
-const VEL = Math.round(3 * MPH_KMH * 10) / 10; // 3 mph ≈ 4,8 km/h
+const VEL = Math.round(Number((3 * MPH_KMH * 10).toFixed(6))) / 10; // 3 mph ≈ 4,8 km/h
 const INCL = 12;
 const sessao = (velocidade: number, inclinacao: number, peso = PESO, minutos = MIN) => {
   const met = metCaminhada(velocidade, inclinacao);
@@ -73,7 +73,7 @@ const LINHAS = [
 /* Quanto é 12% de inclinação: 12 m de subida a cada 100 m. */
 const GRAUS = (Math.atan(INCL / 100) * 180) / Math.PI;
 /* Pela regra antiga dos 7.700 kcal — com a ressalva de Hall. */
-const SESSOES_1KG = Math.round(KCAL_POR_KG_GORDURA / M12330.liquida);
+const SESSOES_1KG = Math.round(Number((KCAL_POR_KG_GORDURA / M12330.liquida).toFixed(6)));
 const SEMANA_7 = M12330.kcal * 7;
 /* O estudo de 2025 (Wong et al.). */
 const FAT_1233 = 41;

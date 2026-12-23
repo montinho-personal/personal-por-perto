@@ -429,7 +429,7 @@ const schema = [
                   <td>{formataVelocidade(l.velocidade)}</td>
                   <td>{formataTempo(l.minutos)}</td>
                   <td>≈ {l.kcal} kcal</td>
-                  <td>≈ {Math.round(l.porKm)} kcal</td>
+                  <td>≈ {Math.round(Number((l.porKm).toFixed(6)))} kcal</td>
                 </tr>
               ))}
             </tbody>

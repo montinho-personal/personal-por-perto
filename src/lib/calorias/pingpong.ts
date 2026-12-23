@@ -253,8 +253,8 @@ export const tabelaContraMedicao = (): {
 
 export function arredondaKcal(k: number): number {
   if (!Number.isFinite(k) || k <= 0) return 0;
-  if (k >= 1000) return Math.round(k / 10) * 10;
-  return Math.round(k);
+  if (k >= 1000) return Math.round(Number((k / 10).toFixed(6))) * 10;
+  return Math.round(Number((k).toFixed(6)));
 }
 
 export const formataKcal = (k: number): string => arredondaKcal(k).toLocaleString('pt-BR');
@@ -265,7 +265,7 @@ export const formataPeso = (kg: number): string =>
 
 export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
-  const m = Math.round(min);
+  const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -286,8 +286,8 @@ export const formataFaixaKcal = (min: number, max: number): string =>
 
 /** "54 min", "41 a 54 min", "1h08 a 1h31": a unidade não se repete abaixo de uma hora. */
 export function formataFaixaTempo(min: number, max: number): string {
-  if (Math.round(min) === Math.round(max)) return formataTempo(min);
-  if (Math.round(max) < 60) return `${Math.round(min)} a ${Math.round(max)} min`;
+  if (Math.round(Number((min).toFixed(6))) === Math.round(Number((max).toFixed(6)))) return formataTempo(min);
+  if (Math.round(Number((max).toFixed(6))) < 60) return `${Math.round(Number((min).toFixed(6)))} a ${Math.round(Number((max).toFixed(6)))} min`;
   return `${formataTempo(min)} a ${formataTempo(max)}`;
 }
 

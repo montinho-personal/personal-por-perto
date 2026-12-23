@@ -104,14 +104,16 @@ const TAB_TEMPO = tabelaPorTempo(PESO_PADRAO);
 
 /* A refutação da lenda, calculada e não escrita à mão. */
 function velocidadeComMet(met: number): number {
-  for (let v = 5; v < 25; v += 0.01) if (metCorrida(v) >= met) return Math.round(v * 10) / 10;
-  return 0;
+  // A equação da ACSM invertida: MET × 3,5 = 0,2 × v(m/min) + 3,5. Sem laço
+  // somando 0,01 (o erro acumulado empurrava 11,34 km/h para 11,35 → 11,4).
+  const vKmh = (((met - 1) * 3.5) / 0.2) * 60 / 1000;
+  return Math.round(Number((vKmh * 10).toFixed(6))) / 10;
 }
 const V_EQUIV = velocidadeComMet(MOD.met);
 const MIN_CORRIDA_10 = EX_10.kcal / kcalPorMinuto(metCorrida(V_EQUIV), PESO_PADRAO);
 const MET_DA_LENDA = metCorrida(V_EQUIV) * 3;
 const PACE_EQUIV = 60 / V_EQUIV;
-const PACE_TXT = `${Math.floor(PACE_EQUIV)}min${String(Math.round((PACE_EQUIV % 1) * 60)).padStart(2, '0')}`;
+const PACE_TXT = `${Math.floor(PACE_EQUIV)}min${String(Math.round(Number(((PACE_EQUIV % 1) * 60).toFixed(6)))).padStart(2, '0')}`;
 
 /* O contraste com a escada. */
 const FISICA = fracaoExplicadaPelaAltura(PESO_PADRAO, 'moderado');
