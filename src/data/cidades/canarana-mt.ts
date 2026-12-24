@@ -66,6 +66,10 @@ export const cidade: Cidade = {
     'A vida esportiva de Canarana gira em torno do Esporte Clube Canarana, que reúne futebol, futsal, vôlei, basquete e natação, e da programação de eventos ligados ao aniversário do município, como a corrida de rua e a Feican. A cidade também recebe etapas regionais de competições escolares mato-grossenses, reforçando o papel de polo esportivo do Vale do Araguaia.',
   academias:
     'A cidade conta com academias de musculação e ginástica, além de estúdios de treino personalizado, distribuídos principalmente pela região central — oferta compatível com uma cidade média que vem crescendo puxada pelo agronegócio.',
+  academiasProximas: [
+    { nome: 'Academia Bio Ritmo', detalhe: 'na Av. Mato Grosso, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-24',
 
   destaquesFitness: [
     'Colonizada a partir de 1975 por migrantes do Rio Grande do Sul, Santa Catarina e Paraná, hoje é polo agroindustrial do Vale do Araguaia (soja, milho e gergelim).',
@@ -93,5 +97,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Canarana', url: 'https://canarana.mt.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-24',
 };

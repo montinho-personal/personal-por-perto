@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'Segundo município mais populoso do Maranhão e parte da Região Metropolitana da Grande São Luís, São José de Ribamar ocupa a porção leste da Ilha de São Luís, em conurbação direta com a capital. A economia combina comércio e serviços nos bairros mais urbanizados, pesca artesanal na orla e um forte turismo religioso ligado ao Santuário de São José de Ribamar, padroeiro do estado, que atrai grandes romarias em setembro.',
 
   mercado:
-    'O mercado fitness acompanha o crescimento urbano da Ilha de São Luís, com a Smart Fit no Maiobão, academias de bairro e estúdios de musculação e funcional nas áreas conurbadas com a capital. A proximidade com São Luís amplia as opções, e a orla com praias de mar calmo favorece o treino ao ar livre e os esportes de areia.',
+    'O mercado fitness acompanha o crescimento urbano da Ilha de São Luís, com a Smart Fit Maiobão, academias de bairro e estúdios de musculação e funcional nas áreas conurbadas com a capital. A proximidade com São Luís amplia as opções, e a orla com praias de mar calmo favorece o treino ao ar livre e os esportes de areia.',
 
   bairrosNobres: ['Maiobão', 'Jardim Tropical', 'Vinhais', 'Mata'],
   bairrosPopulares: ['Vila Luizão', 'Miritiua', 'Forquilha', 'Cohab'],
@@ -68,18 +68,18 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A vida ativa gira em torno da orla e das praias de mar calmo, palco de caminhadas, corrida e esportes de areia, e ganha um caráter próprio com as grandes romarias a pé do padroeiro. O futebol de várzea e de areia também é forte, e a proximidade com São Luís amplia o acesso a um calendário de corridas de rua em expansão.',
   academias:
-    'A oferta reúne a Smart Fit no Maiobão, academias de bairro e estúdios de musculação e funcional, complementados pela estrutura da vizinha São Luís. A orla e as praias funcionam como grandes extensões ao ar livre para treino e atividades de areia.',
+    'A oferta reúne a Smart Fit Maiobão, a Selfit, academias de bairro e estúdios de musculação e funcional, complementados pela estrutura da vizinha São Luís. A orla e as praias funcionam como grandes extensões ao ar livre para treino e atividades de areia.',
 
   academiasProximas: [
-    { nome: 'Smart Fit Maiobão', detalhe: 'no Maiobão' },
-    { nome: 'Selfit Ribamar Moropóia', detalhe: 'na Av. Clodomir Cardoso' },
-    { nome: 'Selfit Vila Sarney Filho', detalhe: 'na Estrada de Ribamar' },
+    { nome: 'Smart Fit Maiobão', detalhe: 'na Estrada de Ribamar (MA-201), no Kiola' },
+    { nome: 'Selfit Ribamar', detalhe: 'na MA-201, em Moropóia' },
   ],
+  academiasVerificadasEm: '2026-12-24',
 
   destaquesFitness: [
     'Praias de mar calmo (Panaquatira, Araçagi) ideais para caminhada, corrida e esportes de areia.',
     'Conurbação total com São Luís, que amplia o acesso a academias e a corridas de rua.',
-    'Smart Fit no Maiobão e estúdios de musculação e funcional nos bairros.',
+    'Smart Fit Maiobão, Selfit e estúdios de musculação e funcional nos bairros.',
     'Tradição de grandes caminhadas religiosas, com a Romaria Caminho de São José.',
   ],
 
@@ -109,5 +109,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São José de Ribamar', url: 'https://www.saojosederibamar.ma.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/211120' },
   ],
-  atualizadoEm: '2026-11-23',
+  atualizadoEm: '2026-12-24',
 };

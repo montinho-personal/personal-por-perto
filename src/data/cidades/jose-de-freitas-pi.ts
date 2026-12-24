@@ -60,10 +60,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta se concentra em academias de musculação do Centro, com bom custo-benefício, atendendo quem treina antes ou depois do expediente na capital.',
   academiasProximas: [
-    { nome: 'Academias do Centro', detalhe: 'musculação e funcional com horários de quem trabalha em Teresina' },
-    { nome: 'Praças centrais', detalhe: 'o circuito de caminhada do fim de tarde' },
-    { nome: 'Entorno dos açudes', detalhe: 'caminhada e treino ao ar livre nos horários frescos' },
+    { nome: 'Academias do Centro', detalhe: 'musculação e treino funcional no Centro' },
+    { nome: 'Praças centrais', detalhe: 'espaço público para caminhada' },
+    { nome: 'Açudes do município', detalhe: 'espelhos-d’água como o Açude Pitombeira' },
   ],
+  academiasVerificadasEm: '2026-12-24',
 
   destaquesFitness: [
     'Refúgio verde da Grande Teresina: chácaras e açudes como cenário de treino.',
@@ -108,5 +109,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — José de Freitas', url: 'https://cidades.ibge.gov.br/brasil/pi/jose-de-freitas/panorama' },
     { nome: 'Prefeitura de José de Freitas', url: 'https://josedefreitas.pi.gov.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-24',
 };

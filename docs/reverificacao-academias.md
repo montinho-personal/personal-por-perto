@@ -1841,3 +1841,34 @@ Parte A do dia:
 - **Conde/PB**, 0 academias (data gravada).
   - Força e Forma e L & L Aquafit: só o Wellhub, sem rua.
   - Império Gym e Olympia Gym ficam na "Avenida Conde", em Santa Rita/PB, e não em Conde.
+
+### 24/12/2026 — leva 75 (rotina, Parte B: José de Freitas e São José de Ribamar)
+
+**José de Freitas/PI**: a página mudou. As 3 entradas são genéricas; todas ficaram, com o detalhe reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro, "musculação e funcional com horários de quem trabalha em Teresina" | genérica. **Detalhe corrigido** para "musculação e treino funcional no Centro" | — |
+| Praças centrais, "o circuito de caminhada do fim de tarde" | genérica. **Reduzida** a "espaço público para caminhada" | — |
+| Entorno dos açudes, "caminhada e treino ao ar livre nos horários frescos" | **reduzida** a "Açudes do município, espelhos-d’água como o Açude Pitombeira". O perfil municipal do IBGE cita o Açude Pitombeira, no Riacho Contendas; nenhuma fonte fala de caminhada no entorno | biblioteca.ibge.gov.br |
+
+**Fica para a revisão da cidade:** o campo `parques` e uma FAQ ainda tratam os açudes como cenário de caminhada e corrida. Isso não contradiz a lista, mas não tem fonte.
+
+**São José de Ribamar/MA**: a página mudou. 2 mantidas com o detalhe corrigido, 1 removida.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Maiobão, "no Maiobão" | **mantida, detalhe corrigido**. O nome da unidade é Maiobão, mas o endereço oficial é Estrada de Ribamar (MA-201), no Kiola, em São José de Ribamar; o bairro Maiobão fica em Paço do Lumiar. A unidade está aberta | smartfit.com.br/academias/maiobao |
+| Selfit Ribamar Moropóia, "na Av. Clodomir Cardoso" | **mantida como "Selfit Ribamar", detalhe corrigido**: a unidade oficial \"Ribamar\" fica na MA-201, 2024, em Moropóia, e não na Av. Clodomir Cardoso | selfitacademias.com.br, unidade `ribamar` |
+| Selfit Vila Sarney Filho, "na Estrada de Ribamar" | **removida**. A Selfit não tem unidade com esse nome; as três da cidade no site oficial são Ribamar, Pátio Norte e Saramanta. A Saramanta fica na Estrada de Ribamar, mas não foi acrescentada, porque a Parte B não acrescenta | selfitacademias.com.br (sitemap) |
+
+O texto corrido falava em \"Smart Fit no Maiobão\" e passou a \"Smart Fit Maiobão\" (o nome da unidade), com a Selfit citada junto.
+
+Saldo da leva: 6 entradas. 5 mantidas, todas com o detalhe corrigido ou reduzido, e 1 removida (a Selfit Vila Sarney Filho, unidade que não existe). Restam 24 cidades na fila.
+
+Parte A do dia (Wellhub + TotalPass, mesmo endereço, UF conferida):
+- **Balneário Piçarras/SC**, 1 academia: Thom Academia, na R. Itajaí, 162, Centro. Recusas:
+  - Academia Esparta e República Fight: só o Wellhub.
+  - Estúdios de pilates e fisioterapia: não são academia.
+- **Canarana/MT**, 1 academia: Academia Bio Ritmo, na Av. Mato Grosso, 96, Centro. É academia local e não tem relação com a rede paulista de mesmo nome. Recusas:
+  - FlexFit e Studio NB Dance: só o Wellhub.

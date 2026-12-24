@@ -69,6 +69,10 @@ export const cidade: Cidade = {
     'A cultura esportiva de Balneário Piçarras é voltada ao mar: vela, jet-ski e outros esportes náuticos a motor marcaram a história recente da cidade, ao lado do surfe na Praia do Jaca e de provas de natação em águas abertas e aquathlon na Praia Central. Caminhada e corrida na orla completam a rotina de quem treina ao ar livre, com programação de esportes de praia reforçada no verão.',
   academias:
     'A oferta reúne academias locais de musculação e treino funcional, concentradas no Centro e nos bairros próximos à orla, com porte compatível com uma cidade litorânea pequena cuja demanda cresce na alta temporada.',
+  academiasProximas: [
+    { nome: 'Thom Academia', detalhe: 'na Rua Itajaí, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-24',
 
   destaquesFitness: [
     'Cidade de veraneio do litoral norte catarinense, com praias como a Central, a Norte (Itacolomi) e a do Jaca.',
@@ -96,5 +100,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Balneário Piçarras', url: 'https://balneariopicarras.atende.net/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/4212809' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-24',
 };
