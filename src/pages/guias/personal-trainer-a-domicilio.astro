@@ -32,7 +32,7 @@ import { cidades, getCidade } from '../../data/cidades';
  */
 const mediana = (v: number[]) => {
   const o = [...v].sort((a, b) => a - b);
-  const m = Math.floor(o.length / 2);
+  const m = Math.floor(Number((o.length / 2).toFixed(6)));
   return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2;
 };
 const brl = (v: number) => `R$ ${v.toLocaleString('pt-BR')}`;

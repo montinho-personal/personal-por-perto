@@ -117,5 +117,13 @@ ok(FONTES.length === 5 && FONTES.some((f) => f.rotulo.includes('TACO')), 'cinco 
   ok(faltaExibida(doses(110, 165, 'glp1', 50, 24)) === '30 a 60', 'GLP-1, 110 kg, 1,65 m, 50 g: 30 a 60 g');
 }
 
+// Auditoria de 25/12/2026: arredondar para cima um valor que o ponto flutuante deixou
+// 110,00000000000001 dava uma dose a mais. 50 kg, ganhar músculo, nada além do whey,
+// dose de 22 g: faltam 80 a 110 g = 4 a 5 doses (a página dizia 4 a 6).
+{
+  const r = doses(50, 175, 'forca', 0, 22);
+  ok(r.dosesMin === 4 && r.dosesMax === 5, `50 kg, dose de 22 g: 4 a 5 doses (${r.dosesMin} a ${r.dosesMax})`);
+}
+
 console.log(falhas ? `\n✗ ${falhas} falha(s)\n` : '\n✓ tudo certo\n');
 process.exit(falhas ? 1 : 0);

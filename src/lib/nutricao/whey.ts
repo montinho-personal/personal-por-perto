@@ -127,8 +127,8 @@ export function doses(
   const meta = proteina(pesoKg, alturaCm, idPerfil);
   const faltaMin = Math.max(0, meta.gramasMin - jaCome);
   const faltaMax = Math.max(0, meta.gramasMax - jaCome);
-  const dosesMin = Math.ceil(faltaMin / proteinaPorDose);
-  const dosesMax = Math.ceil(faltaMax / proteinaPorDose);
+  const dosesMin = Math.ceil(Number((faltaMin / proteinaPorDose).toFixed(6)));
+  const dosesMax = Math.ceil(Number((faltaMax / proteinaPorDose).toFixed(6)));
   let leitura: LeituraDoses = 'falta';
   if (dosesMax === 0) leitura = 'fecha';
   else if (dosesMin === 0) leitura = 'topo';
@@ -219,7 +219,7 @@ export const EXEMPLO_POTE_BARATO = { preco: 120, proteinaDose: 15 } as const;
 
 /** Quantos dias o pote dura. Zero dose por dia: dura "para sempre", e a página não mostra. */
 export const diasQueDura = (c: Custo, dosesPorDia: number): number =>
-  dosesPorDia > 0 ? Math.floor(c.dosesPorPote / dosesPorDia) : 0;
+  dosesPorDia > 0 ? Math.floor(Number((c.dosesPorPote / dosesPorDia).toFixed(6))) : 0;
 
 /* ───────────────────────── Equivalências ───────────────────────── */
 
@@ -253,7 +253,7 @@ export const formataReais = (v: number): string =>
 
 export const formataPct = (p: number): string => `${Math.round(Number((p).toFixed(6)))}%`;
 
-export const formataInteiro = (n: number): string => Math.floor(n).toLocaleString('pt-BR');
+export const formataInteiro = (n: number): string => Math.floor(Number((n).toFixed(6))).toLocaleString('pt-BR');
 
 const plural = (n: number, um: string, varios: string): string => (n === 1 ? um : varios);
 

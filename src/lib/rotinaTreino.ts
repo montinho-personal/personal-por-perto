@@ -415,7 +415,7 @@ function sequenciar(sessoes: string[]): DiaSemana[] {
  */
 function minimaViavel(dias: number): number {
   if (dias <= 2) return 1;
-  return Math.max(2, Math.ceil(dias / 2));
+  return Math.max(2, Math.ceil(Number((dias / 2).toFixed(6))));
 }
 
 /* ------------------------------------------------------------------ *

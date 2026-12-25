@@ -61,7 +61,7 @@ const crumbs = [
 ];
 
 /* Medianas das faixas das cidades publicadas — o mesmo dado do guia de preço. */
-const mediana = (a: number[]) => [...a].sort((x, y) => x - y)[Math.floor(a.length / 2)];
+const mediana = (a: number[]) => [...a].sort((x, y) => x - y)[Math.floor(Number((a.length / 2).toFixed(6)))];
 const ON_MIN = mediana(cidades.map((c) => c.precos.onlineMin));
 const ON_MAX = mediana(cidades.map((c) => c.precos.onlineMax));
 const PR_MIN = mediana(cidades.map((c) => c.precos.mensalMin));

@@ -681,7 +681,7 @@ export function avaliarAcompanhamento(r: ScoreRespostas): ScoreResultado {
   const ressalvaCobertura =
     avaliados === 0
       ? 'Não houve informação suficiente para avaliar nenhum aspecto do acompanhamento. Vale refazer depois de conversar com o seu profissional sobre os pontos abaixo.'
-      : avaliados < Math.ceil(aplicaveis.length / 2)
+      : avaliados < Math.ceil(Number((aplicaveis.length / 2).toFixed(6)))
         ? `Este resultado se apoia em ${avaliados} de ${aplicaveis.length} aspectos — nos demais, as respostas foram "não sei" ou "não lembro". Isso é comum e não é um problema, mas significa que a leitura aqui é parcial: as perguntas abaixo servem justamente para preencher o que falta.`
         : undefined;
 

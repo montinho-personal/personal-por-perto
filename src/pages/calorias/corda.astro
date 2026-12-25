@@ -113,7 +113,7 @@ const V_EQUIV = velocidadeComMet(MOD.met);
 const MIN_CORRIDA_10 = EX_10.kcal / kcalPorMinuto(metCorrida(V_EQUIV), PESO_PADRAO);
 const MET_DA_LENDA = metCorrida(V_EQUIV) * 3;
 const PACE_EQUIV = 60 / V_EQUIV;
-const PACE_TXT = `${Math.floor(PACE_EQUIV)}min${String(Math.round(Number(((PACE_EQUIV % 1) * 60).toFixed(6)))).padStart(2, '0')}`;
+const PACE_TXT = `${Math.floor(Number((PACE_EQUIV).toFixed(6)))}min${String(Math.round(Number(((PACE_EQUIV % 1) * 60).toFixed(6)))).padStart(2, '0')}`;
 
 /* O contraste com a escada. */
 const FISICA = fracaoExplicadaPelaAltura(PESO_PADRAO, 'moderado');
@@ -174,7 +174,7 @@ const faqs = [
   },
   {
     pergunta: '100 pulos de corda queimam quantas calorias?',
-    resposta: `Cerca de ${formataKcal(EX_100.kcal)} kcal para ${PESO_PADRAO} kg, em pouco menos de um minuto. Dá uma ideia de escala: para os 7.700 kcal de um quilo de gordura seriam mais de ${Math.floor(UM_QUILO.pulos / 1000)} mil pulos.`,
+    resposta: `Cerca de ${formataKcal(EX_100.kcal)} kcal para ${PESO_PADRAO} kg, em pouco menos de um minuto. Dá uma ideia de escala: para os 7.700 kcal de um quilo de gordura seriam mais de ${Math.floor(Number((UM_QUILO.pulos / 1000).toFixed(6)))} mil pulos.`,
   },
   {
     pergunta: 'Quantos minutos de corda por dia para emagrecer?',

@@ -311,7 +311,7 @@ const schema = [
             <div class="cd-presets">
               {[15, 30, 45, 60, 90, 120].map((v) => (
                 <button type="button" class="cd-preset" data-alvo="dancando" data-valor={String(v)}>
-                  {v < 60 ? `${v} min` : `${Math.floor(v / 60)}h${v % 60 ? String(v % 60).padStart(2, '0') : ''}`}
+                  {v < 60 ? `${v} min` : `${Math.floor(Number((v / 60).toFixed(6)))}h${v % 60 ? String(v % 60).padStart(2, '0') : ''}`}
                 </button>
               ))}
             </div>
@@ -323,7 +323,7 @@ const schema = [
             <div class="cd-presets">
               {[30, 45, 60, 90].map((v) => (
                 <button type="button" class="cd-preset" data-alvo="aula" data-valor={String(v)}>
-                  {v < 60 ? `${v} min` : `${Math.floor(v / 60)}h${v % 60 ? String(v % 60).padStart(2, '0') : ''}`}
+                  {v < 60 ? `${v} min` : `${Math.floor(Number((v / 60).toFixed(6)))}h${v % 60 ? String(v % 60).padStart(2, '0') : ''}`}
                 </button>
               ))}
             </div>

@@ -193,7 +193,7 @@ export function parsePace(bruto: string): number | null {
 export function formataPace(paceMin: number): string {
   if (!Number.isFinite(paceMin) || paceMin <= 0) return '—';
   const total = Math.round(Number((paceMin * 60).toFixed(6)));
-  const m = Math.floor(total / 60);
+  const m = Math.floor(Number((total / 60).toFixed(6)));
   const s = total % 60;
   return `${m}:${String(s).padStart(2, '0')}`;
 }
@@ -309,7 +309,7 @@ export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = arred(min);
   if (m < 60) return `${m} min`;
-  const h = Math.floor(m / 60);
+  const h = Math.floor(Number((m / 60).toFixed(6)));
   const r = m % 60;
   if (r === 0) return h === 1 ? '1 hora' : `${h} horas`;
   return `${h}h${String(r).padStart(2, '0')}`;

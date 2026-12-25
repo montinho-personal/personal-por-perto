@@ -261,6 +261,6 @@ export function faixaMeta(metaS: number): string {
   const min = metaS / 60;
   if (min < 60) return 'abaixo_60';
   if (min >= 150) return 'acima_150';
-  const base = Math.floor(min / 15) * 15;
+  const base = Math.floor(Number((min / 15).toFixed(6))) * 15;
   return `${base}_${base + 15}`;
 }

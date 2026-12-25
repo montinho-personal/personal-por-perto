@@ -591,7 +591,7 @@ export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
-  const h = Math.floor(m / 60);
+  const h = Math.floor(Number((m / 60).toFixed(6)));
   const r = m % 60;
   if (r === 0) return h === 1 ? '1 hora' : `${h} horas`;
   return `${h}h${String(r).padStart(2, '0')}`;
@@ -614,7 +614,7 @@ export const formataPeso = (kg: number): string =>
 export function formataRitmo(segPor100: number): string {
   if (!Number.isFinite(segPor100) || segPor100 <= 0) return '—';
   const total = Math.round(Number((segPor100).toFixed(6)));
-  const min = Math.floor(total / 60);
+  const min = Math.floor(Number((total / 60).toFixed(6)));
   const seg = total % 60;
   if (min === 0) return `${seg}s`;
   return `${min}min${String(seg).padStart(2, '0')}`;
@@ -623,7 +623,7 @@ export function formataRitmo(segPor100: number): string {
 export const formataRitmoCurto = (segPor100: number): string => {
   if (!Number.isFinite(segPor100) || segPor100 <= 0) return '—';
   const total = Math.round(Number((segPor100).toFixed(6)));
-  return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
+  return `${Math.floor(Number((total / 60).toFixed(6)))}:${String(total % 60).padStart(2, '0')}`;
 };
 
 export function fraseContexto(pesoKg: number, r: Resultado): string {

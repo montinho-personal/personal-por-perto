@@ -385,7 +385,7 @@ export function formataTempo(min: number): string {
   const m = Math.round(Number((min).toFixed(6)));
   if (m < 1) return 'menos de 1 min';
   if (m < 60) return `${m} min`;
-  const h = Math.floor(m / 60);
+  const h = Math.floor(Number((m / 60).toFixed(6)));
   const r = m % 60;
   return r === 0 ? `${h} h` : `${h}h${String(r).padStart(2, '0')}`;
 }
@@ -397,12 +397,12 @@ export function arredondaKcal(k: number): number {
 }
 
 export function formataFaixaKcal(min: number, max: number): string {
-  const a = Math.floor(min / 10) * 10;
-  const b = Math.ceil(max / 10) * 10;
+  const a = Math.floor(Number((min / 10).toFixed(6))) * 10;
+  const b = Math.ceil(Number((max / 10).toFixed(6))) * 10;
   return a === b ? `~${nf(a)} kcal` : `~${nf(a)}–${nf(b)} kcal`;
 }
 
-export const formataPct = (fracao: number): string => `${Math.floor(Math.max(0, Math.min(1, fracao)) * 100)}%`;
+export const formataPct = (fracao: number): string => `${Math.floor(Number((Math.max(0, Math.min(1, fracao)) * 100).toFixed(6)))}%`;
 
 /* ───────────────────────── Tabelas ───────────────────────── */
 

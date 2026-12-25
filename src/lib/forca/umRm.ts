@@ -221,7 +221,7 @@ export function parseNumero(bruto: string): number | null {
 
 function mediana(v: number[]): number {
   const s = [...v].sort((a, b) => a - b);
-  const m = Math.floor(s.length / 2);
+  const m = Math.floor(Number((s.length / 2).toFixed(6)));
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 }
 

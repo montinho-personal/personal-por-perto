@@ -280,7 +280,7 @@ export function deKcal(alvoKcal: number, pesoKg: number, idTipo = 'medida'): Res
 
 /** Quantas aulas de uma duração cabem em tantos minutos. */
 export const aulasEquivalentes = (minutos: number, duracao = MINUTOS_PADRAO): number =>
-  duracao > 0 ? Math.ceil(minutos / duracao - 1e-9) : 0;
+  duracao > 0 ? Math.ceil(Number((minutos / duracao - 1e-9).toFixed(6))) : 0;
 
 export const simulacaoUmQuilo = (pesoKg: number, idTipo = 'medida'): Resultado =>
   deKcal(KCAL_POR_KG_GORDURA, pesoKg, idTipo);
@@ -324,7 +324,7 @@ export function formataTempo(min: number): string {
   if (!Number.isFinite(min) || min <= 0) return '—';
   const m = Math.round(Number((min).toFixed(6)));
   if (m < 60) return `${m} min`;
-  const h = Math.floor(m / 60);
+  const h = Math.floor(Number((m / 60).toFixed(6)));
   const r = m % 60;
   if (r === 0) return h === 1 ? '1 hora' : `${h} horas`;
   return `${h}h${String(r).padStart(2, '0')}`;

@@ -520,7 +520,7 @@ export function calcular(e: Entrada): Resultado {
     fatores.push({ id: 'piso', degraus: piso(e.objetivo, e.demanda) - f.bruto, texto: TEXTO_PISO[e.objetivo] });
   }
 
-  const inicio = f.min + Math.floor((f.max - f.min) / 2);
+  const inicio = f.min + Math.floor(Number(((f.max - f.min) / 2).toFixed(6)));
   return {
     entrada: e,
     degrauMin: f.min,
@@ -671,7 +671,7 @@ export function ajustar(r: Resultado, degrauAtual: number, fb: Feedback, quedasS
 /** 90 → "1:30"; 45 → "0:45". */
 export function formataTempo(seg: number): string {
   const s = Math.max(0, Math.round(Number((seg).toFixed(6))));
-  const m = Math.floor(s / 60);
+  const m = Math.floor(Number((s / 60).toFixed(6)));
   const r = s % 60;
   return `${m}:${String(r).padStart(2, '0')}`;
 }
@@ -679,7 +679,7 @@ export function formataTempo(seg: number): string {
 /** 90 → "1 min 30 s"; 120 → "2 minutos"; 45 → "45 segundos". Para leitura em voz alta e FAQs. */
 export function formataTempoExtenso(seg: number): string {
   const s = Math.max(0, Math.round(Number((seg).toFixed(6))));
-  const m = Math.floor(s / 60);
+  const m = Math.floor(Number((s / 60).toFixed(6)));
   const r = s % 60;
   if (m === 0) return `${r} segundos`;
   if (r === 0) return m === 1 ? '1 minuto' : `${m} minutos`;
@@ -695,7 +695,7 @@ export const formataFaixa = (r: Resultado): string => `${formataTempo(r.min)} a 
 export function formataFaixaFrase(min: number, max: number): string {
   if (max < 60) return `${min} a ${max} segundos`;
   if (min % 60 === 0 && max % 60 === 0) return `${min / 60} a ${max / 60} minutos`;
-  const curto = (s: number) => (s < 60 ? `${s} s` : s % 60 === 0 ? `${s / 60} min` : `${Math.floor(s / 60)} min ${s % 60} s`);
+  const curto = (s: number) => (s < 60 ? `${s} s` : s % 60 === 0 ? `${s / 60} min` : `${Math.floor(Number((s / 60).toFixed(6)))} min ${s % 60} s`);
   return `${curto(min)} a ${curto(max)}`;
 }
 

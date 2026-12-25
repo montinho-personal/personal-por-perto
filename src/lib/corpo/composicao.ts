@@ -407,7 +407,7 @@ export function leitura(c: Comparacao): string | null {
 /** Faixa de %G em blocos de 5 ("15_20"); nunca o valor. */
 export function faixaPctAnalytics(pct: number): string {
   if (!Number.isFinite(pct)) return 'invalido';
-  const b = Math.floor(pct / 5) * 5;
+  const b = Math.floor(Number((pct / 5).toFixed(6))) * 5;
   if (b < 5) return 'abaixo_5';
   if (b >= 50) return 'acima_50';
   return `${b}_${b + 5}`;

@@ -490,7 +490,7 @@ function montarSemana(r: ConstanciaRespostas): SemanaSugerida {
   else alvo = 3;
   alvo = Math.min(6, Math.max(1, alvo));
 
-  const minima = Math.max(1, Math.ceil(alvo / 2));
+  const minima = Math.max(1, Math.ceil(Number((alvo / 2).toFixed(6))));
   const par = DURACAO_PAR[r.duracao];
   return { alvo, minima, duracaoAlvo: par.alvo, duracaoMinima: par.minima };
 }

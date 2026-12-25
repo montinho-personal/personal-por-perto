@@ -34,7 +34,7 @@ const SF_PRECO = 'https://www.smartfit.com.br/news/fitness/quanto-custa-um-perso
 /* Faixas medianas das cidades do portal, calculadas no build. */
 const mediana = (v: number[]) => {
   const o = [...v].sort((a, b) => a - b);
-  const m = Math.floor(o.length / 2);
+  const m = Math.floor(Number((o.length / 2).toFixed(6)));
   return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2;
 };
 type CampoPreco = keyof (typeof cidades)[number]['precos'];

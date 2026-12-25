@@ -104,7 +104,7 @@ const SUB = (id: string, min: number) => paceParaFicarAbaixo(km(id), min * 60);
 const P42_120 = pMeta('42k', 120);
 /** "4:15,95": o pace exato da maratona em 3 horas, com duas casas, calculado — não digitado. */
 const EXATO_SUB3 = paceDe(km('42k'), 3 * 3600);
-const EXATO_SUB3_TXT = `${Math.floor(EXATO_SUB3 / 60)}:${(EXATO_SUB3 % 60).toFixed(2).padStart(5, '0').replace('.', ',')}`;
+const EXATO_SUB3_TXT = `${Math.floor(Number((EXATO_SUB3 / 60).toFixed(6)))}:${(EXATO_SUB3 % 60).toFixed(2).padStart(5, '0').replace('.', ',')}`;
 const P10_55 = pMeta('10k', 55);
 const P_CAMINHADA = paceDaVelocidade(5);
 const TEMPO_10_A_6 = tempoDe(10, 360);

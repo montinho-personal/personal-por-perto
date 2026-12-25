@@ -39,8 +39,8 @@ const LIMITES: { dist: string; km: number; min: number; rotulo: string }[] = [
 ];
 /** Ritmo médio que cabe no limite, arredondado para baixo (lado seguro). */
 const paceLimite = (km: number, min: number) => {
-  const s = Math.floor((min / km) * 60);
-  return `${Math.floor(s / 60)}min${String(s % 60).padStart(2, '0')}s`;
+  const s = Math.floor(Number(((min / km) * 60).toFixed(6)));
+  return `${Math.floor(Number((s / 60).toFixed(6)))}min${String(s % 60).padStart(2, '0')}s`;
 };
 const PACE_42 = paceLimite(42.195, 360);
 

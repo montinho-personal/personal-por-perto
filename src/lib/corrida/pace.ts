@@ -152,7 +152,7 @@ export const pacePorMilha = (paceSKm: number): number => paceSKm * KM_POR_MILHA;
  * pede o tempo total até a meta menos um segundo: o maior pace inteiro P com
  * P × km ≤ meta − 1.
  */
-export const paceParaFicarAbaixo = (km: number, segundos: number): number => Math.floor((segundos - 1) / km + 1e-9);
+export const paceParaFicarAbaixo = (km: number, segundos: number): number => Math.floor(Number(((segundos - 1) / km + 1e-9).toFixed(6)));
 
 /** Alerta de digitação: não bloqueia, só pede para conferir. */
 export function alerta(paceSKm: number, km?: number): string | null {
@@ -185,7 +185,7 @@ const rotuloFinal = (km: number): string =>
 /** Parcial por quilômetro, com o último trecho fracionário quando houver. */
 export function parciaisPorKm(km: number, paceSKm: number): Parcial[] {
   const out: Parcial[] = [];
-  const inteiros = Math.floor(km + 1e-9);
+  const inteiros = Math.floor(Number((km + 1e-9).toFixed(6)));
   for (let i = 1; i <= inteiros; i++) out.push({ km: i, rotulo: rotuloKm(i), trecho: paceSKm, acumulado: i * paceSKm });
   const resto = km - inteiros;
   // Menos de meio metro de sobra (5,0004 km) não vira linha "5 km · 0:00".
@@ -306,15 +306,15 @@ const segundoInteiro = (seg: number): number => Math.round(Number(seg.toFixed(6)
 export function formataPace(seg: number): string {
   if (!Number.isFinite(seg) || seg <= 0) return '—';
   const t = segundoInteiro(seg);
-  return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
+  return `${Math.floor(Number((t / 60).toFixed(6)))}:${String(t % 60).padStart(2, '0')}`;
 }
 
 /** Segundos → "27:30" ou "1:45:00". Com `semZero`, "0:45" vira "45 s" (trechos de pista). */
 export function formataTempo(seg: number): string {
   if (!Number.isFinite(seg) || seg < 0) return '—';
   const t = segundoInteiro(seg);
-  const h = Math.floor(t / 3600);
-  const m = Math.floor((t % 3600) / 60);
+  const h = Math.floor(Number((t / 3600).toFixed(6)));
+  const m = Math.floor(Number(((t % 3600) / 60).toFixed(6)));
   const s = t % 60;
   if (h > 0) return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   return `${m}:${String(s).padStart(2, '0')}`;
@@ -327,8 +327,8 @@ export const formataDiferenca = (seg: number): string => `${seg < 0 ? '−' : ''
 export function formataTempoExtenso(seg: number): string {
   if (!Number.isFinite(seg) || seg < 0) return '—';
   const t = segundoInteiro(seg);
-  const h = Math.floor(t / 3600);
-  const m = Math.floor((t % 3600) / 60);
+  const h = Math.floor(Number((t / 3600).toFixed(6)));
+  const m = Math.floor(Number(((t % 3600) / 60).toFixed(6)));
   const s = t % 60;
   const partes: string[] = [];
   if (h) partes.push(`${h} h`);
@@ -369,7 +369,7 @@ export function categoriaDistancia(km: number): string {
 /** "5_6" = entre 5 e 6 min/km. Nunca o pace exato. */
 export function faixaPace(paceSKm: number): string {
   if (!Number.isFinite(paceSKm) || paceSKm <= 0) return 'invalido';
-  const m = Math.floor(paceSKm / 60);
+  const m = Math.floor(Number((paceSKm / 60).toFixed(6)));
   if (m < 3) return 'abaixo_3';
   if (m >= 12) return 'acima_12';
   return `${m}_${m + 1}`;
