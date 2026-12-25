@@ -66,12 +66,13 @@ export const cidade: Cidade = {
     'A oferta é predominantemente de academias de bairro e estúdios de menor porte voltados aos moradores, complementada pelo Parque Francisco Rizzo como principal espaço de treino outdoor da cidade.',
   academiasProximas: [
     { nome: 'Smart Fit', detalhe: 'unidades na Av. Rotary e na Av. João Paulo II' },
-    { nome: 'Skyfit', detalhe: 'unidade da rede de baixo custo na cidade' },
+    { nome: 'Skyfit', detalhe: 'na Rua Augusto de Almeida Batista, nas Chácaras São Marcos' },
     {
       nome: 'Academia ao ar livre do Parque Francisco Rizzo',
-      detalhe: 'gratuita, junto à pista de caminhada e corrida do principal parque da cidade',
+      detalhe: 'gratuita, junto à pista de caminhada do parque',
     },
   ],
+  academiasVerificadasEm: '2026-12-25',
 
   destaquesFitness: [
     'Parque do Lago Francisco Rizzo com pista de corrida, academia ao ar livre e eventos esportivos — principal polo de treino outdoor.',
@@ -147,5 +148,5 @@ export const cidade: Cidade = {
     w: 901,
     h: 1600,
   },
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-25',
 };

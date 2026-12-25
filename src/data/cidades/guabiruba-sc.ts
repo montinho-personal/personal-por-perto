@@ -64,6 +64,7 @@ export const cidade: Cidade = {
     'A cultura esportiva combina o uso do parque municipal e das trilhas da Serra do Itajaí para caminhada e corrida, o trail running em provas locais e uma vida comunitária marcada pelas festas de herança alemã e italiana do Vale Europeu.',
   academias:
     'A oferta é formada por academias locais de musculação e estúdios de treino funcional distribuídos pelo Centro e bairros próximos, com porte compatível com uma cidade pequena do Vale do Itajaí.',
+  academiasVerificadasEm: '2026-12-25',
 
   destaquesFitness: [
     'Parque Municipal Vereador Érico Vicentini, com cachoeiras, trilhas e o Labirinto Cultural como espaço de atividade ao ar livre.',

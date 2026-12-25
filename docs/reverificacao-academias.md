@@ -1872,3 +1872,35 @@ Parte A do dia (Wellhub + TotalPass, mesmo endereço, UF conferida):
   - Estúdios de pilates e fisioterapia: não são academia.
 - **Canarana/MT**, 1 academia: Academia Bio Ritmo, na Av. Mato Grosso, 96, Centro. É academia local e não tem relação com a rede paulista de mesmo nome. Recusas:
   - FlexFit e Studio NB Dance: só o Wellhub.
+
+### 25/12/2026 — leva 76 (rotina, Parte B: Crateús e Embu das Artes)
+
+**Crateús/CE**: a página mudou. 1 entrada genérica mantida e 1 removida.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias locais, "musculação e funcional no Centro" | genérica, mantida | — |
+| Açudes Realejo e Carnaubal, "percursos tradicionais de caminhada e corrida" | **removida**. O Açude Realejo existe: é barragem do DNOCS de 1980, no distrito de Realejo, zona rural, citada em boletins do DNOCS e no Diário do Nordeste. Nenhuma fonte o liga a caminhada ou corrida. O Carnaubal não apareceu em fonte nenhuma | busca (DNOCS, Diário do Nordeste) |
+
+Os açudes saíram também do texto corrido como lugar de treino: da cultura esportiva, do campo `academias`, de um destaque e de duas FAQs. O campo `parques` ainda descreve os dois açudes: **fica para a revisão da cidade**. Crateús fica com 1 entrada, genérica, e sem nenhuma academia com nome confirmado.
+
+**Embu das Artes/SP**: a página mudou. 3 entradas mantidas; 2 tiveram o detalhe corrigido ou reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades na Av. Rotary e na Av. João Paulo II" | **mantida**: as duas unidades estão abertas no site oficial (Av. Rotary, 3245; Av. João Paulo II, 1431). A rede tem mais duas na cidade, que não foram acrescentadas | smartfit.com.br/academias/embu-das-artes-sp |
+| Skyfit, "unidade da rede de baixo custo na cidade" | **mantida, detalhe corrigido** para "na Rua Augusto de Almeida Batista, nas Chácaras São Marcos" (nº 336, o mesmo nas duas fontes); "baixo custo" não tem fonte | Wellhub + TotalPass |
+| Academia ao ar livre do Parque Francisco Rizzo, "gratuita, junto à pista de caminhada e corrida do principal parque da cidade" | **mantida, detalhe reduzido** a "gratuita, junto à pista de caminhada do parque". Dois guias de turismo citam pista de cooper e academia de ginástica ao ar livre no parque (R. Alberto Giosa, Centro de Embu); "principal parque" não tem fonte | busca (Buser, São Paulo Secreto) |
+
+**Achado para outra página:** o Parque Francisco Rizzo fica em **Embu das Artes**, mas a página de **Taboão da Serra** o lista entre os parques dela (campo `parques`, `ondeTreinar` e destaques). Na leva 73 (22/12) só reduzi o detalhe da lista. A correção do texto de Taboão fica anotada para a revisão daquela cidade.
+
+Saldo da leva: 5 entradas. 4 mantidas (2 com o detalhe corrigido ou reduzido) e 1 removida (os açudes de Crateús, sem fonte de uso para treino). Restam 22 cidades na fila.
+
+Parte A do dia:
+- **Barra Mansa/RJ**, 2 academias:
+  - Smart Fit Barra Mansa, na Av. Joaquim Leite, 640, Centro. Fonte: página oficial; a unidade está aberta.
+  - Academia Best Training, na Av. Argemiro de Paula Coutinho, 880, Centro. Fonte: Wellhub + TotalPass, com o mesmo endereço.
+  - Recusas: o CT Pro Fit tem endereços diferentes em cada fonte (R. São João, 26 × R. São Pedro, 510). As outras só aparecem no Wellhub.
+- **Guabiruba/SC**, 0 academias (data gravada):
+  - GM Academia: só aparece no regulamento de uma corrida de 2020.
+  - JL Academia: só aparece no Wellhub, sem endereço conferido.

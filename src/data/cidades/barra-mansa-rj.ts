@@ -69,6 +69,11 @@ export const cidade: Cidade = {
     'A cidade tem tradição em corrida de rua, com circuitos urbano e rural organizados pela prefeitura, e esportes de quadra; o Parque da Cidade é o principal polo de lazer e atividade física.',
   academias:
     'A oferta reúne academias e estúdios consolidados, complementada pelo Parque da Cidade e pelas margens do Rio Paraíba do Sul.',
+  academiasProximas: [
+    { nome: 'Smart Fit Barra Mansa', detalhe: 'na Av. Joaquim Leite, no Centro' },
+    { nome: 'Academia Best Training', detalhe: 'na Av. Argemiro de Paula Coutinho, no Centro' },
+  ],
+  academiasVerificadasEm: '2026-12-25',
 
   destaquesFitness: [
     'Parque da Cidade — pista de caminhada, skate, quadra e campo às margens do Paraíba do Sul.',
@@ -96,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Barra Mansa', url: 'https://www.barramansa.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-25',
+  atualizadoEm: '2026-12-25',
 };
