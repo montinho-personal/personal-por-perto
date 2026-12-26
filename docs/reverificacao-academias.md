@@ -1904,3 +1904,35 @@ Parte A do dia:
 - **Guabiruba/SC**, 0 academias (data gravada):
   - GM Academia: só aparece no regulamento de uma corrida de 2020.
   - JL Academia: só aparece no Wellhub, sem endereço conferido.
+
+### 26/12/2026 — leva 77 (rotina, Parte B: Ferraz de Vasconcelos e Jaraguá)
+
+**Ferraz de Vasconcelos/SP** — 2 mantidas, 1 removida.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades Avenida Brasil, Cidade Kemel e Estação Gianetti" | **mantida**: as três unidades abertas no site oficial (Av. Brasil, 62, Vila Corrêa; Av. Tancredo Neves, 3105, Jardim Alice; Av. Gov. Jânio Quadros, 552, Parque Dourado) | smartfit.com.br/academias/ferraz-de-vasconcelos-sp |
+| Allp Fit, "na Avenida Brasil, Vila Romanópolis" | **removida**: só o Wellhub (Av. Brasil, 1800, Vila Romanópolis); TotalPass não lista e o site da rede é bloqueado no ambiente (não contornado). Fonte única | Wellhub |
+| Academias de bairro (genérica) | mantida | — |
+
+**Jaraguá/GO** — 3 mantidas, 2 com detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro (genérica) | mantida | — |
+| Serra de Jaraguá, "trilhas e subidas do parque ecológico" | **mantida, detalhe corrigido** para "trilhas do Parque Estadual da Serra de Jaraguá, de entrada livre": é parque estadual (não "ecológico"), com trilhas e visitação sem cobrança | goias.gov.br/parquesdegoias (PESJ) |
+| Praças do centro histórico, "caminhada e estrutura pública" | **mantida, detalhe reduzido** a "caminhada entre as igrejas do período colonial"; "estrutura pública de exercício" sem fonte, tirada também do campo `parques` | goias.gov.br/turismo/jaragua |
+
+Saldo da leva: 6 entradas — 5 mantidas (2 com detalhe corrigido), 1 removida (Allp Fit, fonte única). Fila: 20 cidades.
+
+Parte A do dia:
+- **São Mateus/ES**, 4 academias, cada uma com Wellhub + TotalPass no mesmo endereço:
+  - Academia Corpo e Mente (R. Dr. Arlindo Sodré, 713, Centro);
+  - Academia Boa Forma (R. Cel. Mateus Cunha, Sernamby);
+  - Academia Movimentação Plus (Rod. Othovarino Duarte Santos, 162, Carapina);
+  - Academia Titan Fit (Av. Oceano Atlântico, 702, Guriri Sul).
+  - Sem Smart Fit na cidade.
+- **Guaratinguetá/SP**, 2 academias:
+  - Smart Fit Buriti Shopping (página oficial, aberta: Av. JK, 351, Campo do Galvão);
+  - Academia Biofisic, 2 unidades com Wellhub + TotalPass no mesmo endereço (R. Prof. Silvio José Marcondes Coelho, 3, Chácaras Selles; Av. Claudio Vilela Santos, 36, Portal das Colinas).
+  - Os outros candidatos só tinham uma fonte nesta rodada.

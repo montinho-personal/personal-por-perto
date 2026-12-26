@@ -69,6 +69,13 @@ export const cidade: Cidade = {
     'A cultura esportiva mistura o futebol — com o tradicional Estádio Sernamby — à corrida de rua ligada às festas da cidade e a esportes ao ar livre na orla de Guriri, do ciclismo às atividades de praia.',
   academias:
     'A oferta reúne academias e estúdios no Centro e nos bairros centrais, com a orla de Guriri funcionando como espaço natural de treino, sobretudo no verão.',
+  academiasProximas: [
+    { nome: 'Academia Corpo e Mente', detalhe: 'na Rua Dr. Arlindo Sodré, no Centro' },
+    { nome: 'Academia Boa Forma', detalhe: 'na Rua Coronel Mateus Cunha, no Sernamby' },
+    { nome: 'Academia Movimentação Plus', detalhe: 'na Rodovia Othovarino Duarte Santos, em Carapina' },
+    { nome: 'Academia Titan Fit', detalhe: 'na Avenida Oceano Atlântico, em Guriri Sul' },
+  ],
+  academiasVerificadasEm: '2026-12-26',
 
   destaquesFitness: [
     'Orla de Guriri, com calçadão à beira-mar para corrida, caminhada e ciclismo.',
@@ -96,5 +103,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de São Mateus', url: 'https://www.saomateus.es.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-26',
 };

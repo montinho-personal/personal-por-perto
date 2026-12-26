@@ -31,7 +31,7 @@ export const cidade: Cidade = {
     {
       nome: 'Praças do centro histórico',
       descricao:
-        'Uma das cidades mais antigas de Goiás concentra nas praças centrais a caminhada do fim de tarde e a estrutura pública de exercício.',
+        'Uma das cidades mais antigas de Goiás concentra nas praças centrais, entre as igrejas do período colonial, a caminhada do fim de tarde.',
     },
     {
       nome: 'Margens do Rio das Almas',
@@ -61,9 +61,10 @@ export const cidade: Cidade = {
     'A oferta se concentra em academias de musculação e funcional no Centro, com horários que atendem a jornada das confecções.',
   academiasProximas: [
     { nome: 'Academias do Centro', detalhe: 'musculação e funcional com horários flexíveis para o comércio' },
-    { nome: 'Serra de Jaraguá', detalhe: 'trilhas e subidas do parque ecológico para treino outdoor' },
-    { nome: 'Praças do centro histórico', detalhe: 'caminhada e estrutura pública no coração da cidade' },
+    { nome: 'Serra de Jaraguá', detalhe: 'trilhas do Parque Estadual da Serra de Jaraguá, de entrada livre' },
+    { nome: 'Praças do centro histórico', detalhe: 'caminhada entre as igrejas do período colonial' },
   ],
+  academiasVerificadasEm: '2026-12-26',
 
   destaquesFitness: [
     'Serra de Jaraguá: treino de subida e trilha na porta de casa.',
@@ -108,5 +109,5 @@ export const cidade: Cidade = {
     { nome: 'IBGE Cidades — Jaraguá', url: 'https://cidades.ibge.gov.br/brasil/go/jaragua/panorama' },
     { nome: 'Prefeitura de Jaraguá', url: 'https://jaragua.go.gov.br/' },
   ],
-  atualizadoEm: '2026-11-18',
+  atualizadoEm: '2026-12-26',
 };

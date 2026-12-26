@@ -69,6 +69,11 @@ export const cidade: Cidade = {
     'A cultura esportiva é influenciada pela forte presença militar — a Escola de Especialistas de Aeronáutica (EEAR), em Guaratinguetá, é um dos maiores complexos de ensino técnico-militar da América do Sul — e pela proximidade da AMAN (Academia Militar das Agulhas Negras), em Resende, na mesma região do Vale, ambiente que valoriza preparo físico, corrida e disciplina de treino.',
   academias:
     'A oferta reúne academias de bairro, estúdios de treinamento funcional e personal trainers, complementada por espaços públicos gratuitos como a orla do Rio Paraíba do Sul e as praças do Centro para caminhada e corrida.',
+  academiasProximas: [
+    { nome: 'Smart Fit Buriti Shopping', detalhe: 'na Av. Juscelino Kubitschek de Oliveira, no Campo do Galvão' },
+    { nome: 'Academia Biofisic', detalhe: 'unidades nas Chácaras Selles e no Portal das Colinas' },
+  ],
+  academiasVerificadasEm: '2026-12-26',
 
   destaquesFitness: [
     'Orla do Rio Paraíba do Sul para caminhada e corrida ao ar livre.',
@@ -96,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura da Estância Turística de Guaratinguetá', url: 'https://guaratingueta.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-04',
+  atualizadoEm: '2026-12-26',
 };

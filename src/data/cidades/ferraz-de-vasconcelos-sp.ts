@@ -71,9 +71,9 @@ export const cidade: Cidade = {
     'A oferta é dominada por academias de bairro que atendem a população trabalhadora, complementadas por unidades de rede de baixo custo nos principais eixos da cidade, pelos espaços públicos de treino e pela rede municipal de esportes.',
   academiasProximas: [
     { nome: 'Smart Fit', detalhe: 'unidades Avenida Brasil, Cidade Kemel e Estação Gianetti' },
-    { nome: 'Allp Fit', detalhe: 'na Avenida Brasil, Vila Romanópolis' },
     { nome: 'Academias de bairro', detalhe: 'opções acessíveis no Centro e nos distritos residenciais' },
   ],
+  academiasVerificadasEm: '2026-12-26',
 
   destaquesFitness: [
     'Parque Municipal Nosso Recanto, principal polo de caminhada e corrida da cidade.',
@@ -122,5 +122,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Ferraz de Vasconcelos', url: 'https://ferrazdevasconcelos.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  atualizadoEm: '2026-12-26',
 };
