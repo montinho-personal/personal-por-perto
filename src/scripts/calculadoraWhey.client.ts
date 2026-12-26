@@ -200,7 +200,7 @@ export function iniciarCalculadoraWhey(): void {
 
   /** Leva só as doses. Nunca peso, altura nem o que a pessoa come. */
   function atualizaWhatsapp(d: Doses): void {
-    const link = saidaDoses.querySelector<HTMLAnchorElement>('.wy-whats');
+    const link = document.querySelector<HTMLAnchorElement>('#wy-app .wy-whats');
     if (!link) return;
     const texto =
       d.dosesMax === 0

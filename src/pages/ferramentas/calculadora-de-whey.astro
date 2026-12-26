@@ -33,6 +33,7 @@ import RelatedArticles from '../../components/RelatedArticles.astro';
 import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
 import { formatDateLong } from '../../lib/slug';
 import { site } from '../../data/site';
+import { whatsappUrl } from '../../lib/links';
 import {
   ALTURA_PADRAO,
   NOTA_NAO_PRESCRICAO,
@@ -356,7 +357,7 @@ const schema = [
               </a>
               <a
                 class="wy-btn wy-btn-secundario wy-whats"
-                href="https://wa.me/"
+                href={whatsappUrl('Oi, Montinho! Vim pela calculadora de whey do Personal por Perto e queria entender como o treino entra nisso para o meu objetivo.')}
                 target="_blank"
                 rel="noopener"
                 data-track="ferramenta-whey:cta-whatsapp"
