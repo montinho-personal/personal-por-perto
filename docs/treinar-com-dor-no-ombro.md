@@ -42,7 +42,7 @@ Busca: "treinar com dor no ombro" (celular, São Paulo) + autocompletar de
 | AC "dor no ombro direito musculação" | ❌ sem diferença prática para o treino; o lado esquerdo entrou só pelo alerta cardíaco |
 | IA "gelo por 15–20 minutos na lesão aguda" | ❌ não entrou: nenhuma fonte conferida hoje |
 
-### Proposta de título e descrição (esperam o Renato)
+### Proposta de título e descrição — aprovada pelo Renato em 26/12/2026 e aplicada (título, H1, breadcrumb, lista de artigos e hub de musculação)
 
 - **Título** — ATUAL: "Dor no ombro: dá para treinar? O que ajustar na
   musculação". PROPOSTA: "Treinar com dor no ombro: pode? O que evitar e
