@@ -93,7 +93,23 @@ export const cidade: Cidade = {
   conclusao:
     'Polo industrial da Grande BH com forte tradição de esporte comunitário, Contagem oferece do treino gratuito nos parques às academias do Eldorado. Um personal trainer ajuda a montar uma rotina que se encaixe no seu dia e potencialize seus resultados, seja no formato presencial, seja online.',
 
-  vizinhas: ['belo-horizonte-mg', 'juiz-de-fora-mg', 'uberlandia-mg'],
+  // Revisão de 26/12/2026 (SerpApi, celular, Contagem): 2 das 4 PAA são de
+  // preço ("1 mês", "3x na semana"); a 4ª pergunta se a Smart Fit oferece
+  // personal — a rede tem duas unidades conferidas na cidade.
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+  faqsExtra: [
+    {
+      pergunta: 'A Smart Fit em Contagem oferece personal trainer?',
+      resposta:
+        'A mensalidade inclui o professor de salão, que atende vários alunos ao mesmo tempo, não um personal só para você. Acompanhamento individual é à parte: a rede permite treinar com um personal particular, desde que ele seja credenciado na unidade e siga as regras dela. O valor é combinado entre o profissional e o aluno, por fora da mensalidade. Em Contagem, as unidades conferidas ficam no Big Shopping, no Eldorado, e no Itaú Power Shopping, na Cidade Industrial: confirme na recepção como funciona o acesso do profissional.',
+    },
+  ],
+
+  // Juiz de Fora e Uberlândia (a 250 km ou mais) trocadas em 26/12/2026 por
+  // Betim e Ibirité, da mesma região imediata de Belo Horizonte (API de
+  // localidades do IBGE, região 310001).
+  vizinhas: ['belo-horizonte-mg', 'betim-mg', 'ibirite-mg'],
 
   fontes: [
     { nome: 'IBGE Cidades — Contagem', url: 'https://cidades.ibge.gov.br/brasil/mg/contagem/panorama' },
@@ -101,7 +117,7 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
   academiasVerificadasEm: '2026-10-31',
-  atualizadoEm: '2026-11-10',
+  atualizadoEm: '2026-12-26',
   capaArte: {
     src: '/capas-cidade/contagem-mg.webp',
     w: 1200,
