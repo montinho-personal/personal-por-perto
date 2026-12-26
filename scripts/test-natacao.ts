@@ -10,6 +10,7 @@
  *
  * Uso: npm run test:natacao
  */
+import { readFileSync } from 'node:fs';
 import {
   BORBOLETA_MINUTOS_ALERTA,
   CENARIOS_PISCINA,
@@ -397,6 +398,16 @@ console.log('\n[14] As duas páginas do cluster não podem discordar\n');
   ok(formataMetros(80) === '80 m', `80 m digitados voltam como 80 m (veio ${formataMetros(80)})`);
   ok(formataMetros(685.8) === '675 m', 'distância calculada segue de 25 em 25 m');
   ok(formataMetros(2742) === '2,74 km', 'acima de 1 km, em km com 2 casas');
+}
+
+/* ------------------------------------------------------------------ */
+{
+  // Auditoria de 26/12/2026: os botões de estilo, faixa e atalho tinham
+  // 40 px de altura e o "1h" 38 px de largura — abaixo dos 44 px de toque.
+  const fonte = readFileSync(new URL('../src/pages/calorias/natacao.astro', import.meta.url), 'utf8');
+  const bloco = fonte.match(/\.cn-preset \{[^}]*\}/)?.[0] ?? '';
+  ok(/min-height:\s*44px/.test(bloco), 'botões de atalho com altura mínima de 44 px');
+  ok(/min-width:\s*44px/.test(bloco), 'botões de atalho com largura mínima de 44 px');
 }
 
 /* ------------------------------------------------------------------ */

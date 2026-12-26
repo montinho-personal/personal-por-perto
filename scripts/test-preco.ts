@@ -14,6 +14,7 @@ import {
   arredondar,
   brl,
   calcularPreco,
+  casarCidadeDigitada,
   faixaBrl,
   origemEstadual,
   sessoesPorMes,
@@ -205,6 +206,53 @@ console.log('\n[9] Texto da página sem contagem de cidades fixa\n');
   ok(/cidades\.length/.test(fonte), 'a contagem de cidades vem da base');
   // A data de "Faixas revisadas" não pode ser anterior à última revisão real das faixas (região de Alphaville, 18/11/2026).
   ok(ATUALIZADO_EM >= '2026-11-18', 'a data de revisão das faixas acompanha a última mudança (18/11/2026)');
+}
+
+console.log('\n[10] Cidade digitada sem tocar na sugestão (auditoria de 26/12/2026)\n');
+{
+  // A calculadora caía na faixa nacional quando a pessoa digitava a
+  // cidade e apertava "Calcular" sem escolher a sugestão.
+  const base = cidades.map((c) => ({ n: c.nome, u: c.uf }));
+  for (const digitado of ['Campinas', 'campinas', 'Campinas SP', 'Campinas/SP', 'Campinas — SP', '  campinas - sp ']) {
+    const r = casarCidadeDigitada(base, digitado);
+    ok(r.unica?.n === 'Campinas' && r.unica?.u === 'SP', `"${digitado}" → Campinas/SP`);
+  }
+  ok(casarCidadeDigitada(base, 'Sao Paulo').unica?.u === 'SP', 'sem acento: "Sao Paulo" → São Paulo/SP');
+  ok(casarCidadeDigitada(base, 'Cidade Que Não Existe').unica === null, 'cidade fora da base não casa');
+  ok(casarCidadeDigitada(base, '').unica === null, 'vazio não casa');
+  // Homônimos: nunca escolher sozinho.
+  const nomes = new Map<string, number>();
+  for (const c of base) nomes.set(c.n, (nomes.get(c.n) ?? 0) + 1);
+  const homonimo = [...nomes].find(([, n]) => n > 1)?.[0];
+  if (homonimo) {
+    const r = casarCidadeDigitada(base, homonimo);
+    ok(r.unica === null && r.homonimas.length > 1, `homônimo "${homonimo}" pede escolha na lista`);
+    const uf = base.find((c) => c.n === homonimo)!.u;
+    ok(casarCidadeDigitada(base, `${homonimo} ${uf}`).unica?.u === uf, `homônimo com UF ("${homonimo} ${uf}") desempata`);
+  } else {
+    console.log('     (sem homônimos na base hoje)');
+  }
+}
+
+console.log('\n[11] Faixa publicada da cidade aparece igual na calculadora (auditoria de 26/12/2026)\n');
+{
+  // A calculadora arredondava a avulsa e o online à dezena: Itajubá tinha
+  // R$ 65 a R$ 155 na página da cidade e R$ 70 a R$ 160 na calculadora.
+  for (const slug of ['itajuba-mg', 'campinas-sp', 'sao-paulo-sp']) {
+    const reg = registroDaCidade(cidades.find((c) => c.slug === slug)!);
+    for (const f of [2, 3] as Frequencia[]) {
+      const pr = calcularPreco(cidades, { cidadeSlug: slug, formato: 'presencial', frequencia: f });
+      ok(pr.porSessao!.min === reg.avulsa.min && pr.porSessao!.max === reg.avulsa.max,
+        `${slug} ${f}×: avulsa ${faixaBrl(pr.porSessao!)} = base ${faixaBrl(reg.avulsa)}`);
+      ok(pr.mensal.min === reg.mensalPacote.min && pr.mensal.max === reg.mensalPacote.max,
+        `${slug} ${f}×: pacote ${faixaBrl(pr.mensal)} = base ${faixaBrl(reg.mensalPacote)}`);
+    }
+    const on = calcularPreco(cidades, { cidadeSlug: slug, formato: 'online', frequencia: 3 });
+    ok(on.mensal.min === reg.online.min && on.mensal.max === reg.online.max,
+      `${slug} online: ${faixaBrl(on.mensal)} = base ${faixaBrl(reg.online)}`);
+  }
+  const ita = calcularPreco(cidades, { cidadeSlug: 'itajuba-mg', formato: 'presencial', frequencia: 1 });
+  ok(ita.mensal.min % 10 === 0 && ita.mensal.max % 10 === 0, `extrapolada continua arredondada: Itajubá 1× ${faixaBrl(ita.mensal)}`);
 }
 
 console.log('\n' + '='.repeat(68));

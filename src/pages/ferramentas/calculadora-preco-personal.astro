@@ -26,7 +26,8 @@ import { ATUALIZADO_EM, SESSOES_MES_PACOTE } from '../../data/precos';
 import { brl, faixaBrl, calcularPreco } from '../../lib/calculadoraPreco';
 
 const path = '/ferramentas/calculadora-preco-personal';
-const atualizadoEm = ATUALIZADO_EM;
+/** Revisão da página (texto e calculadora). A das faixas é ATUALIZADO_EM. */
+const atualizadoEm = '2026-12-26';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -99,7 +100,7 @@ const schema = [
       </p>
       <p class="cp-micro">Gratuito, sem cadastro. O resultado aparece na hora.</p>
 
-      <div id="cp-app" class="cp-app" data-calc data-atualizado={atualizadoEm}>
+      <div id="cp-app" class="cp-app" data-calc data-atualizado={ATUALIZADO_EM}>
         <form class="cp-form" id="cp-form">
           <div class="cp-campo">
             <label class="cp-label" for="cp-cidade">Sua cidade</label>
@@ -149,7 +150,7 @@ const schema = [
 
   <div class="container cp-conteudo">
     <article class="prose cp-artigo">
-      <p class="cp-atualizado">Faixas revisadas em {formatDateLong(atualizadoEm)}</p>
+      <p class="cp-atualizado">Faixas revisadas em {formatDateLong(ATUALIZADO_EM)}</p>
 
       <!-- Exemplo server-side: a página responde à busca mesmo sem JS. -->
       <section class="cp-exemplo" aria-label="Exemplo de estimativa">
@@ -275,8 +276,10 @@ const schema = [
           quantidade de sessões — e o resultado é marcado como extrapolação;
         </li>
         <li>
-          arredondamento único: dezena mais próxima até {brl(1000)}, cinquentena
-          acima disso. Estimativa com centavos passaria uma precisão que o
+          as faixas da base (avulsa, pacote de 2 a 3 vezes e online) aparecem
+          exatamente como na página da cidade; só a faixa proporcionalizada é
+          arredondada — dezena mais próxima até {brl(1000)}, cinquentena acima
+          disso —, porque estimativa com centavos passaria uma precisão que o
           dado não tem;
         </li>
         <li>

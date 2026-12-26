@@ -155,11 +155,12 @@ export function calcularPreco(cidades: Cidade[], entrada: EntradaCalculo): Resul
 
   /* ---- Online: contratado por mês, não por sessão ---- */
   if (entrada.formato === 'online') {
-    const mensal = arredondarFaixa(r.online);
+    // Faixa publicada da cidade: aparece como está, igual à página local.
+    const mensal = { ...r.online };
     memoria.push(
       { rotulo: 'Formato', valor: 'acompanhamento online (cobrança mensal)' },
       { rotulo: 'Faixa de referência mensal', valor: faixaBrl(r.online) },
-      { rotulo: 'Arredondamento', valor: 'dezena mais próxima até R$ 1.000; cinquentena acima disso' },
+      { rotulo: 'Arredondamento', valor: 'nenhum: é a faixa publicada da cidade' },
     );
     return {
       nivel: origem.nivel,
@@ -181,7 +182,9 @@ export function calcularPreco(cidades: Cidade[], entrada: EntradaCalculo): Resul
 
   /* ---- Presencial ---- */
   const sessoes = sessoesPorMes(entrada.frequencia);
-  const porSessao = arredondarFaixa(r.avulsa);
+  // Faixas publicadas (avulsa e pacote de 2–3×) aparecem como estão, iguais
+  // às da página da cidade. Só a faixa proporcionalizada é arredondada.
+  const porSessao = { ...r.avulsa };
 
   memoria.push(
     { rotulo: 'Frequência', valor: `${entrada.frequencia}× por semana` },
@@ -199,7 +202,7 @@ export function calcularPreco(cidades: Cidade[], entrada: EntradaCalculo): Resul
   // frequências ele é usado direto; fora delas, é proporcionalizado pelo
   // valor por sessão dentro do pacote — e isso é dito com todas as letras.
   if (entrada.frequencia === 2 || entrada.frequencia === 3) {
-    mensal = arredondarFaixa(r.mensalPacote);
+    mensal = { ...r.mensalPacote };
     extrapolada = false;
     memoria.push({
       rotulo: 'Faixa de pacote mensal',
@@ -233,7 +236,9 @@ export function calcularPreco(cidades: Cidade[], entrada: EntradaCalculo): Resul
     );
   }
 
-  memoria.push({ rotulo: 'Arredondamento', valor: 'dezena mais próxima até R$ 1.000; cinquentena acima disso' });
+  if (extrapolada) {
+    memoria.push({ rotulo: 'Arredondamento', valor: 'dezena mais próxima até R$ 1.000; cinquentena acima disso' });
+  }
 
   return {
     nivel: origem.nivel,
@@ -277,3 +282,33 @@ export const ROTULO_CONFIANCA: Record<Confianca, { titulo: string; texto: string
     texto: 'Baseado em um volume consistente de preços coletados e recentes nesta cidade.',
   },
 };
+
+const semAcentoPreco = (s: string) =>
+  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+/**
+ * Casa o que a pessoa digitou com a base, para quem aperta "Calcular" sem
+ * tocar na sugestão. Aceita "Campinas", "Campinas SP", "Campinas/SP" e
+ * "Campinas — SP". Devolve a cidade quando o nome é único (ou quando a UF
+ * desempata), a lista quando há homônimos, e vazio quando não há base.
+ */
+export function casarCidadeDigitada<T extends { n: string; u: string }>(
+  base: T[],
+  digitado: string,
+): { unica: T | null; homonimas: T[] } {
+  const t = semAcentoPreco(digitado.trim()).replace(/\s+/g, ' ');
+  if (!t) return { unica: null, homonimas: [] };
+  const m = t.match(/^(.*?)(?:\s*[-—–/,]\s*|\s+)([a-z]{2})$/);
+  const nome = (m ? m[1] : t).trim();
+  const uf = m ? m[2].toUpperCase() : null;
+  const mesmoNome = base.filter((c) => semAcentoPreco(c.n) === nome);
+  const comUf = uf ? mesmoNome.filter((c) => c.u === uf) : mesmoNome;
+  if (comUf.length === 1) return { unica: comUf[0], homonimas: [] };
+  if (comUf.length > 1) return { unica: null, homonimas: comUf };
+  // Nome exato sem a UF certa, ou o texto inteiro é um nome (sem UF).
+  const inteiro = base.filter((c) => semAcentoPreco(c.n) === t);
+  if (inteiro.length === 1) return { unica: inteiro[0], homonimas: [] };
+  if (inteiro.length > 1) return { unica: null, homonimas: inteiro };
+  return { unica: null, homonimas: [] };
+}
+

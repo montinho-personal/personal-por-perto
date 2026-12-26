@@ -14,6 +14,7 @@ import {
   brl,
   faixaBrl,
   sessoesPorMes,
+  casarCidadeDigitada,
   ROTULO_CONFIANCA,
   type Frequencia,
 } from '../lib/calculadoraPreco';
@@ -52,6 +53,8 @@ const semAcento = (s: string) =>
 
 let cidades: CidadePreco[] = [];
 let selecionada: CidadePreco | null = null;
+/** Texto digitado que não casou com nenhuma cidade da base. */
+let digitadaForaDaBase = '';
 let formato: Formato = 'presencial';
 let frequencia: Frequencia = 3;
 
@@ -89,7 +92,11 @@ function calcular(): Saida {
   const nivel: 'cidade' | 'nacional' = selecionada ? 'cidade' : 'nacional';
   const origem = selecionada ? `${selecionada.n} (${selecionada.u})` : 'referência nacional';
 
-  if (!selecionada) {
+  if (!selecionada && digitadaForaDaBase) {
+    ressalvas.push(
+      `Não encontramos "${digitadaForaDaBase}" na base do portal. Os valores abaixo são a amplitude nacional inteira — bem mais larga do que a faixa de uma cidade específica.`,
+    );
+  } else if (!selecionada) {
     ressalvas.push(
       'Nenhuma cidade selecionada. Os valores abaixo são a amplitude nacional inteira — bem mais larga do que a faixa de uma cidade específica.',
     );
@@ -107,7 +114,8 @@ function calcular(): Saida {
     return {
       origem,
       nivel,
-      mensal: { min: arredondar(online.min), max: arredondar(online.max) },
+      // Faixa publicada: aparece como está, igual à página da cidade.
+      mensal: { ...online },
       sessoes: sessoesPorMes(frequencia),
       extrapolada: false,
       ressalvas,
@@ -126,7 +134,7 @@ function calcular(): Saida {
   let extrapolada: boolean;
 
   if (frequencia === 2 || frequencia === 3) {
-    mensal = { min: arredondar(pacote.min), max: arredondar(pacote.max) };
+    mensal = { ...pacote };
     extrapolada = false;
     memoria.push(['Faixa de pacote mensal', `${faixaBrl(pacote)} (referência para 2 a 3× por semana)`]);
   } else {
@@ -151,12 +159,12 @@ function calcular(): Saida {
     );
   }
 
-  memoria.push(['Arredondamento', `dezena mais próxima até ${brl(1000)}; cinquentena acima disso`]);
+  if (extrapolada) memoria.push(['Arredondamento', `dezena mais próxima até ${brl(1000)}; cinquentena acima disso`]);
 
   return {
     origem,
     nivel,
-    porSessao: { min: arredondar(avulsa.min), max: arredondar(avulsa.max) },
+    porSessao: { ...avulsa },
     mensal,
     sessoes,
     extrapolada,
@@ -429,6 +437,8 @@ export function iniciarCalculadora(): void {
     // Digitar de novo invalida a seleção anterior: nada de calcular com
     // uma cidade que a pessoa acabou de apagar.
     selecionada = null;
+    const ajuda = app.querySelector<HTMLElement>('#cp-cidade-ajuda');
+    if (ajuda) ajuda.textContent = 'Não encontrou? Você ainda pode calcular com a referência nacional.';
     marcarInicio();
     window.clearTimeout(debounce);
     const v = input.value;
@@ -471,6 +481,28 @@ export function iniciarCalculadora(): void {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     marcarInicio();
+    digitadaForaDaBase = '';
+    // Quem digitou a cidade e apertou "Calcular" sem tocar na sugestão
+    // esperava a faixa da cidade, não a nacional.
+    if (!selecionada && input.value.trim()) {
+      const { unica, homonimas } = casarCidadeDigitada(cidades, input.value);
+      if (unica) {
+        selecionada = unica;
+        input.value = `${unica.n} — ${unica.u}`;
+        lista.replaceChildren();
+        input.setAttribute('aria-expanded', 'false');
+        ev('price_calculator_city_select', { city: unica.s, state: unica.u, via: 'digitada' });
+      } else if (homonimas.length) {
+        // Homônimos: calcular com uma delas seria chutar. Abre a lista.
+        buscar(homonimas[0].n);
+        const ajuda = app.querySelector<HTMLElement>('#cp-cidade-ajuda');
+        if (ajuda) ajuda.textContent = 'Há mais de uma cidade com esse nome: escolha a sua na lista.';
+        input.focus();
+        return;
+      } else {
+        digitadaForaDaBase = input.value.trim();
+      }
+    }
     render(resultado, calcular());
     resultado.scrollIntoView({ block: 'nearest' });
   });
