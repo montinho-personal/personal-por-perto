@@ -94,7 +94,15 @@ export const cidade: Cidade = {
   conclusao:
     'Polo agroindustrial do Centro-Oeste do Paraná, Campo Mourão combina a vida de cidade média com espaços naturais como o Lago Azul para quem quer treinar ao ar livre. Um personal trainer ajuda a transformar essa estrutura em resultado, com método e constância — seja na musculação, no funcional ou na preparação para as corridas da região.',
 
-  vizinhas: ['maringa-pr', 'cascavel-pr', 'guarapuava-pr'],
+  // Revisão de 27/12/2026 (SerpApi, celular, Campo Mourão): 2 das 4 PAA são
+  // de preço ("valor de 1 hora", "2x na semana").
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true, duasVezes: true },
+
+  // Cascavel e Guarapuava (outras regiões do IBGE) trocadas em 27/12/2026 por
+  // Ubiratã (mesma região imediata de Campo Mourão) e Cianorte (mesma região
+  // intermediária de Maringá), pela API de localidades do IBGE.
+  vizinhas: ['maringa-pr', 'ubirata-pr', 'cianorte-pr'],
 
   fontes: [
     { nome: 'IBGE Cidades — Campo Mourão', url: 'https://cidades.ibge.gov.br/brasil/pr/campo-mourao/panorama' },
@@ -102,5 +110,5 @@ export const cidade: Cidade = {
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
   academiasVerificadasEm: '2026-10-18',
-  atualizadoEm: '2026-11-13',
+  atualizadoEm: '2026-12-27',
 };

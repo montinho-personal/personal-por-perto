@@ -1,0 +1,91 @@
+{
+  "busca": "personal trainer campo mourão",
+  "data": "2026-12-27",
+  "device": "mobile",
+  "location": "Campo Mourao,State of Parana,Brazil",
+  "autocompletar": [
+    "personal trainer campo mourao",
+    "personal campo mourão",
+    "personal campo mourao"
+  ],
+  "pessoas_tambem_perguntam": [
+    "Qual o valor de 1 hora de um personal trainer?",
+    "O que não se deve fazer depois do treino?",
+    "Quanto custa um personal 2x na semana?",
+    "É vantajoso pagar um personal trainer?"
+  ],
+  "outras_pesquisas": [],
+  "visao_ia": {
+    "texto": [
+      "Leticia prussak - Personal Trainer em Campo Mourão oferece atendimento presencial na cidade e consultoria online com treinos adaptados e serviços ao ar livre, enquanto Ulisses Sanches Personal foca no acompanhamento individualizado para definição muscular feminina, e GILMAR SOUZA PERSONAL TRAINER atua com foco em treinos ajustados às necessidades do aluno.",
+      "Quer agendar uma avaliação, filtrar por atendimento online ou presencial, ou definir seu objetivo principal como emagrecimento ou hipertrofia?"
+    ],
+    "fontes": [
+      "fichas do Google (perfis do mapa)"
+    ]
+  },
+  "mapa": [
+    {
+      "nome": "Leticia prussak - Personal Trainer em Campo Mourão",
+      "nota": 5,
+      "avaliacoes": 18
+    },
+    {
+      "nome": "Ulisses Sanches Personal",
+      "nota": 5,
+      "avaliacoes": 27
+    },
+    {
+      "nome": "GILMAR SOUZA PERSONAL TRAINER",
+      "nota": 5,
+      "avaliacoes": 26
+    }
+  ],
+  "organicos": [
+    {
+      "posicao": 1,
+      "titulo": "Personal trainer em Campo Mourão - 2 profissionais a partir de R$74/h",
+      "endereco": "https://www.superprof.com.br/aulas/personal-trainer/campo-mourao/"
+    },
+    {
+      "posicao": 2,
+      "titulo": "10 melhores personal trainers para Campo Mourão - StarOfService",
+      "endereco": "https://www.starofservice.com.br/dir/parana/campo-mourao/campo-mourao/personal-training"
+    },
+    {
+      "posicao": 3,
+      "titulo": "PERSONAL TRAINER PREMIUM EM CAMPO MOURÃO - PR (@fitgoldpersonal)",
+      "endereco": "https://www.instagram.com/fitgoldpersonal/"
+    },
+    {
+      "posicao": 4,
+      "titulo": "Health & Performance Personal (@health.performancepersonal) · Campo Mourão, PR",
+      "endereco": "https://www.instagram.com/health.performancepersonal/"
+    },
+    {
+      "posicao": 5,
+      "titulo": "Personal Trainer - Campo Mourão / PR - Revista Saúde",
+      "endereco": "https://rsaude.com.br/campo-mourao/especialidade/personal-trainer/126"
+    },
+    {
+      "posicao": 6,
+      "titulo": "Renata - personal trainer em Campo Mourão - R$ 70/h - 0 avaliações",
+      "endereco": "https://www.superprof.com.br/profissional-educacao-fisica-graduada-pelo-centro-universitario-integrado-campo-mourao-atuo-com-consultoria-line.html"
+    },
+    {
+      "posicao": 7,
+      "titulo": "Health & Performance Personal Trainer | Campo Mourão PR",
+      "endereco": "https://www.facebook.com/p/Health-Performance-Personal-Trainer-100063664715522/"
+    },
+    {
+      "posicao": 8,
+      "titulo": "Campo Mourão :: PERSONAL TRAINER",
+      "endereco": "https://agendadacidade.com.br/campomourao/telefone/personal-trainer"
+    },
+    {
+      "posicao": 9,
+      "titulo": "Início",
+      "endereco": "https://www.traineracademiacm.com.br/"
+    }
+  ]
+}
