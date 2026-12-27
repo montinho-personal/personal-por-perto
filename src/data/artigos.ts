@@ -195,7 +195,7 @@ export const artigos: Artigo[] = [
   { categoria: 'Musculação', url: '/musculacao/cardio-e-musculacao-no-mesmo-dia/', titulo: 'Cardio e musculação no mesmo dia: ordem, horas e minutos' },
   { categoria: 'Musculação', url: '/musculacao/quanto-tempo-para-ver-resultados/', titulo: 'Quanto tempo demora para ver resultados na musculação?' },
   { categoria: 'Musculação', url: '/musculacao/dor-muscular-pos-treino/', titulo: 'Dor muscular pós-treino: posso treinar mesmo assim?' },
-  { categoria: 'Musculação', url: '/musculacao/treino-em-casa-para-iniciantes/', titulo: 'Treino em casa para iniciantes: como começar sem equipamentos' },
+  { categoria: 'Musculação', url: '/musculacao/treino-em-casa-para-iniciantes/', titulo: 'Treino em casa para iniciantes: sem aparelho e em 15 minutos' },
   { categoria: 'Musculação', url: '/musculacao/treinar-com-dor-no-joelho/', titulo: 'Dor no joelho: dá para treinar? O que ajustar na musculação' },
   { categoria: 'Musculação', url: '/musculacao/treinar-com-dor-lombar/', titulo: 'Dor lombar e musculação: como treinar com segurança' },
   { categoria: 'Musculação', url: '/musculacao/treinar-com-dor-no-ombro/', titulo: 'Treinar com dor no ombro: pode? O que evitar e ajustar na musculação' },

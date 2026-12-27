@@ -25,7 +25,7 @@ Pesquisa: `docs/pesquisas/2026-12-27-treino-em-casa-para-iniciantes/1.json` (Ser
 
 **Ficou de fora:** AC "pdf" e OP "pdf", "grátis", "gratuito" (formato de material; o site tem a ficha de treino em PDF, que não é este plano: não recomendo um PDF novo sem pedido); AC "olena" e OP "Carol Borba" (nomes de pessoas); AC "cardio", "aeróbico", "hiit", "leve", "funcional" → vale um artigo (pauta, item 40); AC "calistenia" → reforça o item 26 da pauta; AC "crossfit em casa" (marca, e o site tem a calculadora de CrossFit); OP "para secar" e "para emagrecer" → cabem em `/emagrecimento/emagrecer-sem-academia/`, já linkado no texto.
 
-### Proposta de título e descrição (espera o Renato)
+### Proposta de título e descrição — aprovada pelo Renato em 27/12/2026 e aplicada (title, H1, breadcrumb, lista de artigos e hub de musculação)
 
 - **Título ATUAL:** "Treino em casa para iniciantes: como começar sem equipamentos"
 - **PROPOSTA:** "Treino em casa para iniciantes: sem aparelho e em 15 minutos" (60 caracteres)
