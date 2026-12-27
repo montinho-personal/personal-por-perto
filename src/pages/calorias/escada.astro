@@ -89,7 +89,7 @@ import {
 import { deTempo as caminhadaTempo, ritmo as ritmoCaminhada } from '../../lib/calorias/caminhada';
 
 const path = '/calorias/escada';
-const atualizadoEm = '2026-12-23';
+const atualizadoEm = '2026-12-27';
 
 const crumbs = [
   { nome: 'Início', url: '/' },
@@ -182,7 +182,7 @@ const faqs = [
   },
   {
     pergunta: 'Trocar o elevador pela escada emagrece?',
-    resposta: `Faz bem e emagrece pouco. ${ROTINA.andaresPorDia} andares por dia, cinco dias por semana, dão ${formataKcal(ROTINA.porDia)} kcal por dia e cerca de ${Math.round(Number((ROTINA.porAno).toFixed(6))).toLocaleString('pt-BR')} kcal no ano — perto de ${n(ROTINA.quilosNoAno, 1)} kg de gordura em doze meses, e isso é uma estimativa otimista. Como hábito de condicionamento e de movimento no dia, vale muito; como alavanca de emagrecimento sozinha, é fraca.`,
+    resposta: `Faz bem e emagrece pouco. ${ROTINA.andaresPorDia} andares por dia, cinco dias por semana, dão ${formataKcal(ROTINA.porDia)} kcal por dia e cerca de ${formataKcal(ROTINA.porAno)} kcal no ano — perto de ${n(ROTINA.quilosNoAno, 1)} kg de gordura em doze meses, e isso é uma estimativa otimista. Como hábito de condicionamento e de movimento no dia, vale muito; como alavanca de emagrecimento sozinha, é fraca.`,
   },
   {
     pergunta: 'Descer escada também queima calorias?',
@@ -639,8 +639,8 @@ erguer ${PESO_PADRAO} kg em 1 metro
                 <tr>
                   <th scope="row">{r.andaresPorDia} andares/dia</th>
                   <td>≈ {formataKcal(r.porDia)} kcal</td>
-                  <td>≈ {Math.round(Number((r.porMes).toFixed(6))).toLocaleString('pt-BR')} kcal</td>
-                  <td>≈ {Math.round(Number((r.porAno).toFixed(6))).toLocaleString('pt-BR')} kcal</td>
+                  <td>≈ {formataKcal(r.porMes)} kcal</td>
+                  <td>≈ {formataKcal(r.porAno)} kcal</td>
                   <td>≈ {n(r.quilosNoAno, 1)} kg</td>
                 </tr>
               ))}
@@ -842,7 +842,8 @@ erguer ${PESO_PADRAO} kg em 1 metro
 
     .ce-presets { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
     .ce-preset {
-      min-height: 40px;
+      min-height: 44px;
+      min-width: 44px;
       padding: 0.35rem 0.7rem;
       border: 1px solid var(--line);
       border-radius: 999px;

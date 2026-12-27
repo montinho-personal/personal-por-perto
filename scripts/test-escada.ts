@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 /**
  * Testes do motor de calorias da escada.
  *
@@ -217,6 +218,15 @@ console.log('\n[9] A rotina do elevador, com números honestos\n');
   ok(r.quilosNoAno > 0.5, 'mas não é zero: é meio quilo, e o hábito vale por outras razões');
   // Escala: quem sobe muito mais, ganha proporcionalmente mais.
   ok(perto(projecaoRotina(30, PESO_PADRAO).porAno / r.porAno, 3, 0.0001), 'triplicar os andares triplica o resultado do ano');
+  // Auditoria 27/12/2026: a projeção usava Math.round e mostrava 4.586 e
+  // 13.759, enquanto a calculadora arredonda à dezena acima de 1.000.
+  ok(formataKcal(r.porAno) === '4.590', `projeção do ano no mesmo arredondamento da calculadora (${formataKcal(r.porAno)})`);
+  ok(formataKcal(projecaoRotina(30, PESO_PADRAO).porAno) === '13.760', 'projeção de 30 andares: 13.760');
+  ok(formataKcal(projecaoRotina(30, PESO_PADRAO).porMes) === '1.150', 'por mês com 30 andares: 1.150');
+  {
+    const pg = readFileSync(new URL('../src/pages/calorias/escada.astro', import.meta.url), 'utf8');
+    ok(!/Math\.round\(Number\(\((r|ROTINA)\.por(Ano|Mes)/.test(pg), 'a página não arredonda a projeção por conta própria');
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -293,6 +303,16 @@ console.log('\n[12] Tabelas\n');
 }
 
 /* ------------------------------------------------------------------ */
+
+{
+  // Auditoria de 27/12/2026: os botões de atalho e de ritmo tinham 40 px de
+  // altura no celular, abaixo dos 44 px de área de toque.
+  const fonte = readFileSync(new URL('../src/pages/calorias/escada.astro', import.meta.url), 'utf8');
+  const bloco = fonte.match(/\.ce-preset \{[^}]*\}/)?.[0] ?? '';
+  ok(/min-height:\s*44px/.test(bloco), 'botões de atalho com altura mínima de 44 px');
+  ok(/min-width:\s*44px/.test(bloco), 'botões de atalho com largura mínima de 44 px');
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));

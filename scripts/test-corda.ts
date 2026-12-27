@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 /**
  * Testes do motor de calorias de pular corda.
  *
@@ -346,6 +347,16 @@ console.log('\n[11] Tabelas\n');
 }
 
 /* ------------------------------------------------------------------ */
+
+{
+  // Auditoria de 27/12/2026: os botões de atalho e de ritmo tinham 40 px de
+  // altura no celular, abaixo dos 44 px de área de toque.
+  const fonte = readFileSync(new URL('../src/pages/calorias/corda.astro', import.meta.url), 'utf8');
+  const bloco = fonte.match(/\.cj-preset \{[^}]*\}/)?.[0] ?? '';
+  ok(/min-height:\s*44px/.test(bloco), 'botões de atalho com altura mínima de 44 px');
+  ok(/min-width:\s*44px/.test(bloco), 'botões de atalho com largura mínima de 44 px');
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));
