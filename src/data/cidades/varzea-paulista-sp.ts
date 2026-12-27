@@ -70,6 +70,13 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias de musculação e estúdios de treino funcional distribuídos pelos bairros, com porte compatível com uma cidade média conurbada à malha urbana de Jundiaí, além de espaços públicos de esporte e lazer mantidos pela prefeitura.',
 
+  academiasProximas: [
+    { nome: 'Academia CGE', detalhe: 'na Av. Fernão Dias Paes Leme' },
+    { nome: 'JM Vida Ativa Academia', detalhe: 'na Av. Pacaembu, no Jardim Paulista' },
+    { nome: 'Academia WA Sports', detalhe: 'no Shopping Araguaia, na Av. Duque de Caxias' },
+  ],
+  academiasVerificadasEm: '2026-12-27',
+
   destaquesFitness: [
     'Clima tropical de altitude, ameno, que favorece o treino ao ar livre na maior parte do ano.',
     'Parques e complexos esportivos municipais, como o Kim Nozaki e o Parque das Orquídeas, com pistas de caminhada.',
@@ -96,5 +103,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Várzea Paulista', url: 'https://portal.varzeapaulista.sp.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-10',
+  atualizadoEm: '2026-12-27',
 };

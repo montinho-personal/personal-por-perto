@@ -64,6 +64,7 @@ export const cidade: Cidade = {
     { nome: 'Praças e avenidas centrais', detalhe: 'o circuito de caminhada do fim de tarde' },
     { nome: 'Quadras públicas dos bairros', detalhe: 'esporte comunitário e treino ao ar livre' },
   ],
+  academiasVerificadasEm: '2026-12-27',
 
   destaquesFitness: [
     'Entroncamento do centro maranhense: estrutura que serve a toda a região.',

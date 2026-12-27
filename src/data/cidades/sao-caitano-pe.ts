@@ -67,8 +67,9 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Academias locais', detalhe: 'musculação no Centro' },
-    { nome: 'Percursos do agreste', detalhe: 'estradas e ladeiras da serra para corrida e caminhada' },
+    { nome: 'Percursos do agreste', detalhe: 'estradas e ladeiras para corrida e caminhada' },
   ],
+  academiasVerificadasEm: '2026-12-27',
 
   destaquesFitness: [
     'Integrante do Polo de Confecções do Agreste Pernambucano, com o novo Portal das Feiras 232 reforçando a vocação têxtil da cidade.',
@@ -114,5 +115,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de São Caetano', url: 'https://saocaetano.pe.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-09',
+  atualizadoEm: '2026-12-27',
 };

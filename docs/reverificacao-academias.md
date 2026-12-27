@@ -1936,3 +1936,28 @@ Parte A do dia:
   - Smart Fit Buriti Shopping (página oficial, aberta: Av. JK, 351, Campo do Galvão);
   - Academia Biofisic, 2 unidades com Wellhub + TotalPass no mesmo endereço (R. Prof. Silvio José Marcondes Coelho, 3, Chácaras Selles; Av. Claudio Vilela Santos, 36, Portal das Colinas).
   - Os outros candidatos só tinham uma fonte nesta rodada.
+
+### 27/12/2026 — leva 78 (rotina, Parte B: São Caitano e Presidente Dutra)
+
+**São Caitano/PE** — 2 entradas genéricas mantidas, 1 detalhe reduzido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias locais, "musculação no Centro" | mantida (genérica) | — |
+| Percursos do agreste, "estradas e ladeiras da serra" | **detalhe reduzido** a "estradas e ladeiras": "da serra" sem fonte | — |
+
+**Presidente Dutra/MA** — 3 entradas genéricas, todas mantidas sem mudança (nenhum nome de negócio a conferir).
+
+Saldo da leva: 5 entradas mantidas, 0 removida, 1 detalhe reduzido. As duas cidades seguem só com entradas genéricas; completar com academias de nome confirmado vira tarefa à parte. Fila: 18 cidades.
+
+Parte A do dia:
+- **Várzea Paulista/SP**, 3 academias, cada uma com Wellhub + TotalPass:
+  - Academia CGE (Av. Fernão Dias Paes Leme, 1345). As fontes divergem no bairro (Jardim Maria de Fátima × Centro), por isso entra só a avenida.
+  - JM Vida Ativa Academia (Av. Pacaembu, 2500, Jardim Paulista).
+  - Academia WA Sports, no Shopping Araguaia (Av. Duque de Caxias, 2225). Na TotalPass o nome é "WA 4 Shopping Alegria".
+  - Recusadas por terem uma fonte só (Wellhub): Academia RS, Buiu Rodrigues, Force Fit, StartFit e Performa Fit.
+  - Não há Smart Fit na cidade.
+- **Santana/AP**, 1 academia: Smart Fit Santana, na Rodovia Duca Serra, 1500.
+  - Fontes: página oficial, com a unidade aberta, e TotalPass com o mesmo endereço.
+  - A página oficial traz "Alto Paraná, MT" na linha da cidade, mas o CEP é 68925-000, que é de Santana/AP; a TotalPass diz Santana/AP.
+  - Recusada: Caveira Hardcore, que aparece no Wellhub e no Gympass, a mesma empresa e portanto uma fonte só, e ainda com dois endereços diferentes.

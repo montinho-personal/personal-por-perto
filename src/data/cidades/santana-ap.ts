@@ -70,6 +70,11 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias de bairro e estúdios, complementada por praças com academia ao ar livre e pela orla do Amazonas, além do acesso fácil à estrutura fitness de Macapá.',
 
+  academiasProximas: [
+    { nome: 'Smart Fit Santana', detalhe: 'na Rodovia Duca Serra' },
+  ],
+  academiasVerificadasEm: '2026-12-27',
+
   destaquesFitness: [
     'Orla do Rio Amazonas como principal palco de corrida, caminhada e bike.',
     'Conurbação com Macapá amplia o acesso a academias, estúdios e eventos.',
@@ -96,5 +101,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Santana', url: 'https://santana.ap.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-12',
+  atualizadoEm: '2026-12-27',
 };
