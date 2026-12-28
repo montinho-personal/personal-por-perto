@@ -94,7 +94,15 @@ export const cidade: Cidade = {
   conclusao:
     'Cidade universitária no coração do RS, Santa Maria tem um público jovem e ativo e boa estrutura pública para treinar — do Parque Itaimbé ao campus da UFSM. Um personal trainer ajuda a manter a constância o ano todo, ajustando o treino ao frio do inverno gaúcho.',
 
-  vizinhas: ['porto-alegre-rs', 'caxias-do-sul-rs', 'pelotas-rs'],
+  // Revisão de 28/12/2026 (SerpApi, celular, Santa Maria/RS): 2 das 4 PAA são
+  // de preço ("1 mês de personal", "hora de um personal").
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+
+  // Porto Alegre, Caxias do Sul e Pelotas (outras regiões, a 290 km ou mais)
+  // trocadas em 28/12/2026 por Cachoeira do Sul, São Gabriel e Santiago, da
+  // mesma região intermediária de Santa Maria, pela API de localidades do IBGE.
+  vizinhas: ['cachoeira-do-sul-rs', 'sao-gabriel-rs', 'santiago-rs'],
 
   capaArte: {
     src: '/capas-cidade/santa-maria-rs.webp',
@@ -108,5 +116,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Santa Maria', url: 'https://www.santamaria.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-13',
+  atualizadoEm: '2026-12-28',
 };
