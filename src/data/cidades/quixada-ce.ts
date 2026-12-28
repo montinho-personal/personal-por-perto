@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'Principal polo do Sertão Central cearense, Quixadá é conhecida como a "Terra dos Monólitos" por suas formações rochosas que despontam na paisagem, como a Pedra da Galinha Choca. A economia combina comércio e serviços regionais, pecuária, agricultura e um turismo de aventura em ascensão ligado à escalada e ao ecoturismo. A presença de campi da UECE (Universidade Estadual do Ceará) e da UFC (Universidade Federal do Ceará) reforça o papel da cidade como referência educacional e de serviços para os municípios vizinhos.',
 
   mercado:
-    'O mercado fitness é o de uma cidade média do interior, sustentado pelo comércio regional, pelo funcionalismo e pelo público universitário da UECE e da UFC. A oferta de academias se concentra no centro e nos bairros de maior renda, e o calor do semiárido empurra o treino ao ar livre para o início da manhã e o fim da tarde.',
+    'O mercado fitness é o de uma cidade média do interior, sustentado pelo comércio regional, pelo funcionalismo e pelo público universitário da UECE e da UFC. A oferta de academias se distribui entre o Centro e bairros como o Alto São Francisco e o Jardim Monólitos, e o calor do semiárido empurra o treino ao ar livre para o início da manhã e o fim da tarde.',
 
   bairrosNobres: ['Centro', 'Campo Velho', 'Alto do Cruzeiro', 'Planalto Universitário'],
   bairrosPopulares: ['Combate', 'Renascer', 'Maravilha', 'Triângulo'],
@@ -68,12 +68,13 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'Quixadá tem uma identidade esportiva ligada ao turismo de aventura — a escalada e o trekking nos monólitos atraem praticantes de todo o país —, somada a uma cena local de caminhada, ciclismo no entorno do Açude do Cedro e corridas de rua em ascensão.',
   academias:
-    'A oferta de academias se concentra no centro e nos bairros de maior renda, atendendo ao comércio regional e ao público universitário, e é complementada pelos espaços ao ar livre dos monólitos, do Açude do Cedro e da Serra do Estevão.',
+    'A oferta de academias se distribui entre o Centro e bairros como o Alto São Francisco e o Jardim Monólitos, atendendo ao comércio regional e ao público universitário, e é complementada pelos espaços ao ar livre dos monólitos, do Açude do Cedro e da Serra do Estevão.',
 
   academiasProximas: [
-    { nome: 'Academias locais', detalhe: 'musculação e funcional no Centro' },
-    { nome: 'Açude do Cedro e entorno', detalhe: 'cenário clássico para corrida e caminhada aos pés dos monólitos' },
+    { nome: 'Academias locais', detalhe: 'musculação e funcional no Centro, no Alto São Francisco e no Jardim Monólitos' },
+    { nome: 'Açude do Cedro e entorno', detalhe: 'trilhas e caminhada entre os monólitos, saindo da Pedra da Faladeira' },
   ],
+  academiasVerificadasEm: '2026-12-28',
 
   destaquesFitness: [
     'Polo nordestino de escalada e trekking nos monólitos, com mais de 200 vias.',
@@ -119,5 +120,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Quixadá', url: 'https://www.quixada.ce.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-08',
+  atualizadoEm: '2026-12-28',
 };

@@ -58,6 +58,13 @@ export const cidade: Cidade = {
   academias:
     'A oferta concentra redes nacionais e estúdios locais nos bairros centrais, atendendo também a moradores da região. A musculação ganha ainda mais força no inverno, quando o treino em ambiente fechado é a opção mais confortável.',
 
+  academiasProximas: [
+    { nome: '26 Fit', detalhe: 'na Rua Andradas, 122, no Centro' },
+    { nome: 'AIR Performance', detalhe: 'na Av. Amintas Maciel, 236, no Centro' },
+    { nome: 'Studio Move', detalhe: 'HIIT e pilates na Rua Dr. Sidney Guerra, 54, no José Bonifácio' },
+  ],
+  academiasVerificadasEm: '2026-12-28',
+
   destaquesFitness: [
     'Parque Longines Malinowski: principal espaço para caminhada e corrida, com lago e trilhas.',
     'Avenidas largas do traçado planejado: ótimas para correr e caminhar no dia a dia.',
@@ -84,5 +91,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Erechim', url: 'https://www.pmerechim.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-13',
+  atualizadoEm: '2026-12-28',
 };

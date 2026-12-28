@@ -70,6 +70,12 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias e estúdios na malha urbana, somada à rede municipal de academias ao ar livre distribuídas em vários bairros, que ampliam o acesso popular ao treino.',
 
+  academiasProximas: [
+    { nome: 'Academia Fênix', detalhe: 'na Rua Antônio Ferreira do Amaral, no Centro' },
+    { nome: 'Extrema Academia', detalhe: 'na Rua Geraldo Pinto do Amaral, 877, no Romeu Duarte' },
+  ],
+  academiasVerificadasEm: '2026-12-28',
+
   destaquesFitness: [
     'Capital Nacional do Calçado Esportivo, com forte identidade ligada ao esporte.',
     'Academias ao ar livre instaladas em vários bairros pela prefeitura.',
@@ -96,5 +102,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Nova Serrana', url: 'https://www.novaserrana.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  atualizadoEm: '2026-12-28',
 };

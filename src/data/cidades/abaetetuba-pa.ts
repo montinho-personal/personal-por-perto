@@ -20,7 +20,7 @@ export const cidade: Cidade = {
     'No nordeste paraense, na região do Baixo Tocantins, Abaetetuba se estende às margens do rio Maratauíra, próximo ao encontro do rio Tocantins com o rio Pará. É a maior cidade da microrregião de Cametá e tem na economia ribeirinha o seu eixo: o extrativismo do açaí e do miriti, a pesca e o comércio movimentam o município. Conhecida como a "capital mundial do miriti", a cidade transforma a palmeira (buriti) em famosos brinquedos artesanais — patrimônio cultural do Pará — comercializados especialmente no Círio de Nazaré, em Belém.',
 
   mercado:
-    'O mercado de personal trainers em Abaetetuba é típico de cidade média do interior amazônico: concentrado em academias do Centro e dos bairros mais estruturados, com demanda crescente por acompanhamento individual e por treino ao ar livre. A orla e as praças funcionam como espaços naturais de atividade física para boa parte da população.',
+    'O mercado de personal trainers em Abaetetuba é típico de cidade média do interior amazônico: concentrado em academias de bairros como São Lourenço, Cristo Redentor e Aviação, com demanda crescente por acompanhamento individual e por treino ao ar livre. A orla e as praças funcionam como espaços naturais de atividade física para boa parte da população.',
 
   bairrosNobres: ['Centro', 'Algodoal', 'Aviação', 'Santa Clara'],
   bairrosPopulares: ['Mutirão', 'São Lourenço', 'São Sebastião', 'Francilândia'],
@@ -37,9 +37,9 @@ export const cidade: Cidade = {
         'Conjunto de dezenas de ilhas banhadas pelo rio Pará, em frente à orla, onde vivem as comunidades ribeirinhas entre açaizais e buritizais. Cenário de remo, canoagem e travessias de barco no cotidiano local.',
     },
     {
-      nome: 'Praças e academias ao ar livre',
+      nome: 'Praças do Centro',
       descricao:
-        'Praças do Centro e dos bairros oferecem espaço para caminhada e exercícios; algumas contam com equipamentos de ginástica de uso gratuito.',
+        'Praças do Centro e dos bairros oferecem espaço para caminhada e exercícios leves.',
     },
   ],
   ciclovias:
@@ -68,17 +68,16 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura esportiva mistura tradição ribeirinha e práticas urbanas: futebol e futsal são populares nos bairros, a caminhada predomina na orla e atividades aquáticas como remo e canoagem fazem parte da vida nas ilhas. O calendário cultural forte, ligado ao miriti e ao Círio, também aproxima a população do esporte e do lazer ao ar livre.',
   academias:
-    'A oferta de academias se concentra no Centro e nos bairros mais estruturados, complementada por academias ao ar livre em praças e pela orla como grande espaço gratuito de treino.',
+    'A oferta de academias se espalha por bairros como São Lourenço, Cristo Redentor e Aviação, e a orla do rio é o grande espaço gratuito de treino.',
 
   academiasProximas: [
-    { nome: 'Academias ao ar livre das praças', detalhe: 'estrutura pública gratuita espalhada pela cidade' },
-    { nome: 'Academias locais', detalhe: 'musculação no Centro e bairros' },
-    { nome: 'Orla do Maratauíra', detalhe: 'calçadão ribeirinho para caminhada e corrida' },
+    { nome: 'Academias locais', detalhe: 'musculação nos bairros São Lourenço, Cristo Redentor e Aviação' },
+    { nome: 'Orla do Maratauíra', detalhe: 'a beira do rio no Centro, para caminhada' },
   ],
+  academiasVerificadasEm: '2026-12-28',
 
   destaquesFitness: [
     'Orla do rio Maratauíra como principal espaço de caminhada e treino ao ar livre.',
-    'Academias ao ar livre em praças do Centro e dos bairros.',
     'Tradição de atividades aquáticas (remo e canoagem) ligada à vida ribeirinha das ilhas.',
     'Calendário cultural forte (Miriti Fest e Círio) que movimenta esporte e lazer.',
   ],
@@ -99,7 +98,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde o personal costuma atender em Abaetetuba?',
       resposta:
-        'A orla do rio Maratauíra é o cartão-postal do treino ao ar livre — caminhada e corrida com o movimento dos barcos ao fundo —, complementada pelas academias ao ar livre das praças, pelas academias de musculação do Centro e pelo atendimento em casa. O amanhecer é o horário nobre: o calor amazônico da tarde empurra o treino outdoor para as pontas do dia.',
+        'A orla do rio Maratauíra é o cartão-postal do treino ao ar livre — caminhada e corrida com o movimento dos barcos ao fundo —, complementada pelas academias de musculação dos bairros e pelo atendimento em casa. O amanhecer é o horário nobre: o calor amazônico da tarde empurra o treino outdoor para as pontas do dia.',
     },
     {
       pergunta: 'Como o clima amazônico muda o treino em Abaetetuba?',
@@ -120,5 +119,5 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Abaetetuba', url: 'https://abaetetuba.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-24',
+  atualizadoEm: '2026-12-28',
 };

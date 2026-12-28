@@ -1961,3 +1961,30 @@ Parte A do dia:
   - Fontes: página oficial, com a unidade aberta, e TotalPass com o mesmo endereço.
   - A página oficial traz "Alto Paraná, MT" na linha da cidade, mas o CEP é 68925-000, que é de Santana/AP; a TotalPass diz Santana/AP.
   - Recusada: Caveira Hardcore, que aparece no Wellhub e no Gympass, a mesma empresa e portanto uma fonte só, e ainda com dois endereços diferentes.
+
+### 28/12/2026 — leva 79 (rotina, Parte B: Quixadá e Abaetetuba)
+
+**Quixadá/CE** — 2 entradas genéricas mantidas, 2 detalhes reescritos.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias locais, "musculação e funcional no Centro" | mantida (genérica); **detalhe ampliado** para "no Centro, no Alto São Francisco e no Jardim Monólitos": as academias listadas ficam nesses bairros, não só no Centro | Wellhub (busca CE/Quixadá) |
+| Açude do Cedro, "cenário clássico para corrida e caminhada aos pés dos monólitos" | mantida; **detalhe reescrito** para "trilhas e caminhada entre os monólitos, saindo da Pedra da Faladeira" ("corrida" e "clássico" sem fonte) | O Povo (reportagem especial "Açude Cedro", nov/2026) e Diário do Nordeste ("Monólitos conferem um charme especial a Quixadá") |
+
+O texto do `mercado` e de `academias` dizia "centro e bairros de maior renda": passou a citar os mesmos bairros.
+
+**Abaetetuba/PA** — 1 entrada removida, 2 mantidas com detalhe reescrito.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias ao ar livre das praças, "estrutura pública gratuita espalhada pela cidade" | **removida**: nenhuma fonte achada sobre equipamentos de ginástica em praças da cidade (a Usina da Paz prevista tem academia ao ar livre, mas sem local nem data de abertura) | — |
+| Academias locais, "musculação no Centro e bairros" | mantida (genérica); **detalhe reescrito** para "nos bairros São Lourenço, Cristo Redentor e Aviação": nenhuma academia listada fica no Centro | Wellhub (busca PA/Abaetetuba) |
+| Orla do Maratauíra, "calçadão ribeirinho para caminhada e corrida" | mantida; **detalhe reduzido** a "a beira do rio no Centro, para caminhada" ("calçadão" e "corrida" sem fonte) | dissertação da UFPA sobre a orla de Abaetetuba (repositório UFPA) |
+
+Também saíram as menções a academias ao ar livre em `destaquesFitness`, no texto de `academias`, na FAQ de onde treinar e no parque "Praças e academias ao ar livre" (agora "Praças do Centro", sem a frase dos equipamentos); o `mercado` deixou de dizer "academias do Centro".
+
+Saldo da leva: 4 entradas mantidas, 1 removida, 4 detalhes reescritos. As duas cidades seguem só com entradas genéricas; completar com academias de nome confirmado vira tarefa à parte. Fila: 16 cidades.
+
+Parte A do dia:
+- **Erechim/RS**, 3 academias, cada uma com Wellhub + TotalPass no mesmo endereço: 26 Fit (R. Andradas, 122, Centro), AIR Performance (Av. Amintas Maciel, 236, Centro) e Studio Move (R. Dr. Sidney Guerra, 54, José Bonifácio). Recusadas: TREMA Casa de Artes (endereços diferentes nas duas fontes) e as demais do Wellhub, que só tinham essa fonte. Barão de Cotegipe aparece na busca e é outra cidade.
+- **Nova Serrana/MG**, 2 academias com Wellhub + TotalPass: Academia Fênix (Rua Antônio Ferreira do Amaral, Centro; número diverge, 149 × 139, então entra sem número) e Extrema Academia (R. Geraldo Pinto do Amaral, 877, Romeu Duarte). Recusadas: Mutação / Be Strong (mesmo endereço, mas nome e bairro diferentes nas fontes) e Skyfit Academia Serrana, que é de Serrana/SP.
