@@ -164,7 +164,7 @@ regras do `AGENTS.md`; título e descrição só como proposta.
 | ~~2026-07-18~~ | ~~`/musculacao/treinar-com-dor-lombar/`~~ | ~~Dor lombar e musculação: como treinar com segurança~~ | ✅ revisado em 23/12/2026 (`treinar-com-dor-lombar`): revisão Cochrane de Hayden 2021 na 1ª seção; FAQs "quais exercícios evitar", "como saber se machuquei" e "pode fazer esteira". Título: proposta |
 | ~~2026-07-18~~ | ~~`/musculacao/treinar-com-dor-no-ombro/`~~ | ~~Dor no ombro: dá para treinar? O que ajustar na musculação~~ | revisado em 26/12/2026 (`treinar-com-dor-no-ombro`) |
 | 2026-07-18 | `/musculacao/treino-em-casa-para-iniciantes/` | Treino em casa para iniciantes: como começar sem equipamentos |  |
-| 2026-07-21 | `/emagrecimento/quantas-calorias-queima-a-musculacao/` | Quantas calorias a musculação queima? A conta honesta |  |
+| ~~2026-07-21~~ | ~~`/emagrecimento/quantas-calorias-queima-a-musculacao/`~~ | ~~Quantas calorias a musculação queima? A conta honesta~~ | ✅ revisado em 28/12/2026 (`docs/quantas-calorias-queima-a-musculacao.md`) |
 | 2026-07-21 | `/musculacao/alongamento-antes-do-treino/` | Alongamento antes do treino: ajuda ou atrapalha? |  |
 | 2026-07-21 | `/musculacao/bulking-e-cutting/` | Bulking e cutting: o que são, como fazer e quem realmente precisa |  |
 | 2026-07-21 | `/musculacao/musculacao-feminina-mitos/` | Musculação feminina: 7 mitos que ainda atrapalham (e a verdade) |  |

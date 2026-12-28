@@ -93,6 +93,15 @@ const TEMPOS = [20, 30, 40, 50, 60, 120];
 const rotuloTempo = (m: number) => (m === 60 ? '1 hora' : m === 120 ? '2 horas' : `${m} minutos`);
 const POR_TEMPO = TEMPOS.map((m) => ({ m, kcal: TIPOS.map((t) => deSessao(m, PESO_PADRAO, t.id).kcal) }));
 const M30 = POR_TEMPO.find((l) => l.m === 30)!;
+/* PAA de 28/12/2026: "quantas calorias 40 minutos de musculação queima?" e
+   "é possível queimar 500 calorias por dia?". */
+const M40 = POR_TEMPO.find((l) => l.m === 40)!;
+const MIN_500_VARIADO = 500 / (H_VARIADO.kcal / 60);
+const MIN_500_VIGOROSO = 500 / (H_VIGOROSO.kcal / 60);
+const minutosTexto = (m: number) => {
+  const t = Math.round(m);
+  return t < 60 ? `${t} min` : `${Math.floor(t / 60)}h${String(t % 60).padStart(2, '0')}`;
+};
 
 const n = (v: number, d = 1) => v.toLocaleString('pt-BR', { maximumFractionDigits: d });
 
@@ -132,7 +141,7 @@ const relacionados = [
 ];
 
 const path = '/emagrecimento/quantas-calorias-queima-a-musculacao';
-const atualizadoEm = '2026-10-05';
+const atualizadoEm = '2026-12-28';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Emagrecimento', url: '/emagrecimento/' },
@@ -147,6 +156,14 @@ const faqs = [
   {
     pergunta: '30 minutos de musculação queima quantas calorias?',
     resposta: `Para ${PESO_PADRAO} kg, cerca de ${formataKcal(M30.kcal[0])} kcal num treino variado de academia, ${formataKcal(M30.kcal[1])} num treino de básicos pesados e ${formataKcal(M30.kcal[2])} num treino vigoroso. Com 20, 40 ou 50 minutos, a conta é proporcional ao tempo — a tabela do artigo mostra cada um, e a calculadora faz com o seu peso.`,
+  },
+  {
+    pergunta: 'Quantas calorias 40 minutos de musculação queima?',
+    resposta: `Para ${PESO_PADRAO} kg, cerca de ${formataKcal(M40.kcal[0])} kcal num treino variado de academia, ${formataKcal(M40.kcal[1])} num treino de básicos pesados e ${formataKcal(M40.kcal[2])} num treino vigoroso. Esses números são brutos: incluem o que você gastaria parado nesses 40 minutos. Quem pesa mais gasta mais, na mesma proporção — a calculadora no topo do artigo faz a conta com o seu peso.`,
+  },
+  {
+    pergunta: 'É possível queimar 500 calorias por dia com musculação?',
+    resposta: `Só com sessão longa. Para ${PESO_PADRAO} kg, 500 kcal pedem cerca de ${minutosTexto(MIN_500_VARIADO)} de treino variado de academia, ou ${minutosTexto(MIN_500_VIGOROSO)} de treino vigoroso. Para quem quer um déficit de 500 kcal por dia, o caminho realista é dividir a conta: uma parte na alimentação, uma parte no movimento do dia (caminhada, passos) e a musculação garantindo que o peso perdido seja gordura, e não músculo.`,
   },
   {
     pergunta: 'Musculação leve ou moderada queima quantas calorias?',
@@ -381,6 +398,26 @@ const schema = [
         praticamente o mesmo. Descansar menos não torna cada série mais cara;
         só faz caber mais série na mesma hora.
       </p>
+
+      <h3>Qual exercício de musculação queima mais calorias?</h3>
+      <p>
+        O que mais move músculo. Um grupo português mediu o consumo de
+        oxigênio de 58 homens em oito exercícios comuns de academia, com a
+        mesma intensidade relativa: o <strong>meio agachamento</strong> teve o
+        maior gasto em todas as cargas, e a <strong>rosca direta</strong>, o
+        menor. Leg press, supino, puxada e tríceps ficaram no meio. Em carga
+        leve, o gasto durante o exercício ficou entre 3 e 10 kcal por minuto;
+        em carga pesada (80% da carga máxima) nos exercícios de perna,
+        passou de 20 kcal por minuto.
+      </p>
+      <p>
+        Esse "por minuto" é só o tempo da série. Numa hora de academia, a
+        maior parte do relógio é descanso e troca de aparelho, e é por isso
+        que a hora inteira fica nos números da tabela acima, e não em 20
+        vezes 60. A regra prática não muda: um treino montado em agachamento,
+        leg press, terra e remadas gasta mais que um treino de rosca e
+        elevação lateral com o mesmo tempo.
+      </p>
       <p>
         E os relógios? Aqui eles erram por um motivo medido. Na musculação,
         a frequência cardíaca sobe mais do que o consumo de oxigênio: Collins
@@ -389,6 +426,14 @@ const schema = [
         aeróbico. Para a mesma frequência, o gasto real é bem menor — e um
         aparelho que aplica a lógica da corrida à academia infla o número.
         Trate o número do pulso como curiosidade, não como crédito calórico.
+      </p>
+      <p>
+        Um teste coreano de 2026 confirmou isso com os relógios de hoje: 70
+        homens fizeram supino, remada, agachamento e terra usando Apple Watch,
+        Galaxy Watch, Fitbit e Garmin ao mesmo tempo, com o gasto medido em
+        laboratório. Os quatro acertaram razoavelmente a frequência cardíaca,
+        mas a concordância das calorias com a medição foi praticamente nula
+        em todos eles.
       </p>
 
       <h2>EPOC: o "afterburn" no tamanho certo</h2>
@@ -535,6 +580,12 @@ const schema = [
             <a href={f.url} target="_blank" rel="noopener noreferrer">{f.rotulo}</a> — {f.resumo}
           </li>
         ))}
+        <li>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/28742112/" target="_blank" rel="noopener noreferrer">Reis VM et al. Energy cost of isolated resistance exercises across low- to high-intensities. PLoS One, 2017</a> — gasto medido em oito exercícios: o maior no meio agachamento, o menor na rosca direta.
+        </li>
+        <li>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/42938956/" target="_blank" rel="noopener noreferrer">Yun JH, Ko JM, Lee TH. Criterion validity of smartwatches for measuring heart rate and energy expenditure during resistance exercise. Bioengineering, 2026</a> — quatro relógios contra a calorimetria na musculação: frequência boa, calorias sem concordância.
+        </li>
       </ul>
     </div>
 
