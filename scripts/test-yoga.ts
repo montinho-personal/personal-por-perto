@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 /**
  * Testes do motor de calorias de yoga e pilates.
  *
@@ -332,6 +333,15 @@ console.log('\n[10] Tabelas\n');
 }
 
 /* ------------------------------------------------------------------ */
+{
+  // Auditoria de 28/12/2026: os botões de estilo e de atalho tinham 40 px de
+  // altura no celular (e o "1h", 38 px de largura), abaixo dos 44 px de toque.
+  const fonte = readFileSync(new URL('../src/pages/calorias/yoga-e-pilates.astro', import.meta.url), 'utf8');
+  const bloco = fonte.match(/\.cy-preset \{[^}]*\}/)?.[0] ?? '';
+  ok(/min-height:\s*44px/.test(bloco), 'botões de estilo e atalho com altura mínima de 44 px');
+  ok(/min-width:\s*44px/.test(bloco), 'botões de estilo e atalho com largura mínima de 44 px');
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));
