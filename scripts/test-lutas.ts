@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 /**
  * Testes do motor de calorias do boxe e das lutas.
  *
@@ -226,6 +227,15 @@ console.log('\n[peso] Peso como foi digitado (auditoria de 11/12/2026)\n');
 }
 
 /* ------------------------------------------------------------------ */
+{
+  // Auditoria de 29/12/2026: os botões de seleção tinham 40 px de altura no
+  // celular, abaixo dos 44 px de área de toque.
+  const fonte = readFileSync(new URL('../src/pages/calorias/lutas.astro', import.meta.url), 'utf8');
+  const bloco = fonte.match(/\.cl-preset \{[^}]*\}/)?.[0] ?? '';
+  ok(/min-height:\s*44px/.test(bloco), 'botões de seleção com altura mínima de 44 px');
+  ok(/min-width:\s*44px/.test(bloco), 'botões de seleção com largura mínima de 44 px');
+}
+
 if (falhas.length) {
   console.log(`\n✗ ${falhas.length} falha(s):`);
   falhas.forEach((f) => console.log('   - ' + f));
