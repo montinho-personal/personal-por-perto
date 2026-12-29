@@ -72,7 +72,7 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Belford Roxo', detalhe: 'na Rua Alberto Rocha, no Centro' },
-    { nome: 'Life Fit Belford Roxo', detalhe: 'unidade da rede fluminense na cidade' },
+    { nome: 'Life Fit Belford Roxo' },
   ],
 
   destaquesFitness: [
@@ -105,7 +105,8 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Belford Roxo', url: 'https://prefeituradebelfordroxo.rj.gov.br/' },
     { nome: 'Atlas Brasil — IDHM (Belford Roxo)', url: 'https://www.atlasbrasil.org.br/perfil/municipio/3300456' },
   ],
-  atualizadoEm: '2026-11-22',
+  academiasVerificadasEm: '2026-12-29',
+  atualizadoEm: '2026-12-29',
   capaArte: {
     src: '/capas-cidade/belford-roxo-rj.webp',
     w: 1200,

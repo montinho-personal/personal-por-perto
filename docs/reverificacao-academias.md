@@ -1988,3 +1988,29 @@ Saldo da leva: 4 entradas mantidas, 1 removida, 4 detalhes reescritos. As duas c
 Parte A do dia:
 - **Erechim/RS**, 3 academias, cada uma com Wellhub + TotalPass no mesmo endereço: 26 Fit (R. Andradas, 122, Centro), AIR Performance (Av. Amintas Maciel, 236, Centro) e Studio Move (R. Dr. Sidney Guerra, 54, José Bonifácio). Recusadas: TREMA Casa de Artes (endereços diferentes nas duas fontes) e as demais do Wellhub, que só tinham essa fonte. Barão de Cotegipe aparece na busca e é outra cidade.
 - **Nova Serrana/MG**, 2 academias com Wellhub + TotalPass: Academia Fênix (Rua Antônio Ferreira do Amaral, Centro; número diverge, 149 × 139, então entra sem número) e Extrema Academia (R. Geraldo Pinto do Amaral, 877, Romeu Duarte). Recusadas: Mutação / Be Strong (mesmo endereço, mas nome e bairro diferentes nas fontes) e Skyfit Academia Serrana, que é de Serrana/SP.
+
+### 29/12/2026 — leva 80 (rotina, Parte B: Belford Roxo e Jandira)
+
+**Belford Roxo/RJ** — 2 entradas mantidas, 1 detalhe removido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Belford Roxo, "na Rua Alberto Rocha, no Centro" | mantida | página oficial (smartfit.com.br/academias/belford-roxo: Rua Alberto Rocha, 1130, Centro, CEP 26130-170) |
+| Life Fit Belford Roxo, "unidade da rede fluminense na cidade" | mantida **só com o nome**: "rede fluminense" sem fonte; o endereço (Av. Florípes da Rocha, 333, Centro) só foi lido no Wellhub; a página da TotalPass confirma o nome na cidade, mas não traz o endereço no HTML; o site da rede está fora da rede do ambiente | Wellhub + TotalPass (nome) |
+
+A Smart Fit Belford Roxo II (Av. Joaquim da Costa Lima, São Bernardo) aparece como pré-inauguração: não entra (e a Parte B não acrescenta).
+
+**Jandira/SP** — 3 entradas mantidas, 1 detalhe corrigido.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades no Centro e no Jardim Ouro Verde" | mantida; **detalhe corrigido**: a unidade "Ouro Verde" fica no Jardim São Luiz (Rua Manoel Alves Garcia, 35); a do Centro, na Av. Carmine Gragnano, 20 | páginas oficiais (jandira-centro e jandira-ouro-verde) |
+| Academia ao ar livre da Praça do Figueirão, "gratuita, dez estações, duas adaptadas" | mantida | Prefeitura de Jandira (notícia id 505: 10 aparelhos, 2 para cadeirantes) |
+| Área de Lazer do Trabalhador, "polo esportivo público, com inscrições para as modalidades" | mantida | Prefeitura de Jandira (notícias 1176 e 1494: inscrições na Secretaria de Esporte, na Área de Lazer do Trabalhador, Via de Acesso João de Góes) |
+
+Saldo da leva: 5 entradas mantidas, 0 removidas, 2 detalhes corrigidos. Fila: 14 cidades.
+
+Parte A do dia:
+- **Bacabal/MA**, 3 academias: Smart Fit Bacabal (Rua da Forquilha, 300, Centro: página oficial, aberta), Selfit Bacabal (BR-316, 77E, Centro: página oficial) e Skyfit Academia Bacabal (Wellhub "Rod. Cap. Pedro Teixeira, Centro" × TotalPass "BR 316 km 371, Centro": só o bairro bate, entra "no Centro"). Recusadas: Focus Academia (só TotalPass), Academia JP Fitness e Academia Popular (só Wellhub).
+- **Lucas do Rio Verde/MT**, 4 academias: BlueFit (Av. Mato Grosso, 1636, Alvorada: página oficial), e com Wellhub + TotalPass no mesmo endereço Oficial Fit Academia (Rua Iraí, 212, Menino Deus), Olímpica Academia de Ginástica (Rua dos Tangarás, 2781, Parque das Emas II) e Academia Boa Forma (Av. Brasil, 1425, Veneza IV). Recusada: **Smart Fit Lucas do Rio Verde** (Av. Brasil, 885), em pré-inauguração na página oficial. As demais do Wellhub (estúdios, clínicas e academias só com essa fonte) ficaram de fora.
+- Textos de `academias` ajustados nas duas: Bacabal cita as três redes; Lucas deixou de dizer "a oferta tende ao premium" (sem fonte) e cita a BlueFit e as academias de bairro.

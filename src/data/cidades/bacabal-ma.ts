@@ -63,7 +63,13 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura de movimento em Bacabal combina o futebol e as caminhadas em praças e na beira do Mearim com a tradição cultural do interior maranhense, marcada pelo bumba meu boi e pelas festas de padroeiro. Essa vivência de corpo e ritmo convive com o interesse crescente por academias e treino orientado, próprio de uma cidade que cresce como referência regional.',
   academias:
-    'A oferta é formada principalmente por academias de bairro e estúdios menores, complementada pelo atendimento domiciliar, atendendo uma demanda em crescimento num polo regional de perfil popular.',
+    'Três redes nacionais — Smart Fit, Selfit e Skyfit — têm unidade no Centro; em volta delas, a oferta segue formada por academias de bairro e estúdios menores, complementada pelo atendimento domiciliar, num polo regional de perfil popular.',
+
+  academiasProximas: [
+    { nome: 'Smart Fit Bacabal', detalhe: 'na Rua da Forquilha, no Centro' },
+    { nome: 'Selfit Bacabal', detalhe: 'na BR-316, no Centro' },
+    { nome: 'Skyfit Academia Bacabal', detalhe: 'no Centro' },
+  ],
 
   destaquesFitness: [
     'Principal polo do Médio Mearim, às margens do Rio Mearim, no Centro Maranhense.',
@@ -91,5 +97,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Bacabal', url: 'https://www.bacabal.ma.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/perfil/municipio/210120' },
   ],
-  atualizadoEm: '2026-12-06',
+  academiasVerificadasEm: '2026-12-29',
+  atualizadoEm: '2026-12-29',
 };

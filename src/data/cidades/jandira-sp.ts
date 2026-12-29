@@ -64,7 +64,7 @@ export const cidade: Cidade = {
   academias:
     'A oferta de treino em Jandira é dominada por academias de bairro e estúdios menores, distribuídos pelo Centro e pelas zonas residenciais. Esse perfil, somado à academia ao ar livre da Praça do Figueirão e às atividades públicas, abre espaço para o personal trainer que combina acompanhamento individual com treino em casa, na academia do cliente ou nas praças.',
   academiasProximas: [
-    { nome: 'Smart Fit', detalhe: 'unidades no Centro e no Jardim Ouro Verde' },
+    { nome: 'Smart Fit', detalhe: 'unidades no Centro (Av. Carmine Gragnano) e no Jardim São Luiz (unidade Ouro Verde)' },
     {
       nome: 'Academia ao ar livre da Praça do Figueirão',
       detalhe: 'gratuita, com dez estações de equipamentos — duas adaptadas para cadeirantes',
@@ -126,7 +126,8 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Jandira', url: 'https://www.jandira.sp.gov.br/' },
     { nome: 'Atlas Brasil — Jandira (SP)', url: 'https://www.atlasbrasil.org.br/perfil/municipio/3525003' },
   ],
-  atualizadoEm: '2026-10-16',
+  academiasVerificadasEm: '2026-12-29',
+  atualizadoEm: '2026-12-29',
   capaArte: {
     src: '/capas-cidade/jandira-sp.webp',
     w: 1200,

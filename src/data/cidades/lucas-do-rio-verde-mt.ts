@@ -68,7 +68,14 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'Cidade jovem e planejada, com forte investimento público em lazer (ciclovias, praças e academias da terceira idade) e adesão crescente à corrida de rua.',
   academias:
-    'A oferta tende ao premium, acompanhando a renda do agro, complementada pela maior malha cicloviária de MT e por praças bem equipadas.',
+    'A oferta junta uma unidade da rede BlueFit a academias locais espalhadas pelos bairros, complementada pela maior malha cicloviária de MT e por praças bem equipadas.',
+
+  academiasProximas: [
+    { nome: 'BlueFit Lucas do Rio Verde', detalhe: 'na Av. Mato Grosso, no Alvorada' },
+    { nome: 'Oficial Fit Academia', detalhe: 'na Rua Iraí, no Menino Deus' },
+    { nome: 'Olímpica Academia de Ginástica', detalhe: 'na Rua dos Tangarás, no Parque das Emas II' },
+    { nome: 'Academia Boa Forma', detalhe: 'na Av. Brasil, no Veneza IV' },
+  ],
 
   destaquesFitness: [
     'Renda per capita elevada e público jovem do agro — forte demanda por treino personalizado.',
@@ -96,5 +103,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Lucas do Rio Verde', url: 'https://www.lucasdorioverde.mt.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-21',
+  academiasVerificadasEm: '2026-12-29',
+  atualizadoEm: '2026-12-29',
 };
