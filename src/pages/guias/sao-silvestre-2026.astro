@@ -26,7 +26,7 @@ import { site } from '../../data/site';
  */
 
 /** Data de conferência das fontes, no formato DD/MM/AAAA. */
-const ultimaVerificacao = '08/12/2026';
+const ultimaVerificacao = '29/12/2026';
 /** Data dos prints da plataforma de inscrição e do site oficial (o site dá 403 aqui). */
 const dataDosPrints = '13/10/2026';
 
@@ -43,19 +43,21 @@ const PREFEITURA_CET_2025 =
 const PREFEITURA_RESULTADO_2025 =
   'https://prefeitura.sp.gov.br/w/s%C3%A3o-silvestre-100-anos-prefeito-premia-vencedores-na-edi%C3%A7%C3%A3o-hist%C3%B3rica-com-brasileiros-no-p%C3%B3dio';
 
-/** Largadas de 2026, pelo regulamento (item 2.1). */
-const LARGADAS_2026: [string, string][] = [
-  ['7h25', 'Pessoas com deficiência — cadeirantes'],
-  ['7h40', 'Elite A/B feminina'],
-  ['8h05', 'Elite A/B masculina'],
-  ['8h06', 'Pessoas com deficiência — demais modalidades'],
-  ['8h07', 'Pelotão Premium (feminino e masculino)'],
-  ['8h08', 'Pelotão Geral, em ondas pelo pace da inscrição'],
-];
+const GAZETA_HORARIOS =
+  'https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/';
 
-/** Tempos de corte do regulamento (item 21): horário-limite de passagem em cada km. */
-const CORTES: [string, string][] = [
-  ['km 1', '10h04'], ['km 5', '10h52'], ['km 10', '11h52'], ['km 15 (chegada)', '12h50'],
+/** Largadas de 2026, antecipadas pelo calor (Gazeta Esportiva, 28/12/2026). */
+const LARGADAS_2026: [string, string][] = [
+  ['5h50', 'Cadeirantes'],
+  ['6h00', 'Elite feminina'],
+  ['6h10', 'Elite masculina'],
+  ['6h13', 'Pelotão Premium e pessoas com deficiência'],
+  ['6h15', 'Pelotão Azul (par)'],
+  ['6h25', 'Pelotão Azul (ímpar)'],
+  ['6h40', 'Pelotão Verde (par)'],
+  ['6h50', 'Pelotão Verde (ímpar)'],
+  ['7h10', 'Pelotão Vermelho (par)'],
+  ['7h25', 'Pelotão Vermelho (ímpar)'],
 ];
 
 /** Percurso de 2025, na ordem da CET. */
@@ -113,7 +115,7 @@ const relacionados = [
 
 const path = '/guias/sao-silvestre-2026';
 const publicadoEm = '2026-10-13';
-const atualizadoEm = '2026-12-08';
+const atualizadoEm = '2026-12-29';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Guias', url: '/guias/' },
@@ -144,7 +146,7 @@ const faqs = [
   {
     pergunta: 'Qual o horário da São Silvestre 2026?',
     resposta:
-      'Pelo regulamento de 2026: cadeirantes às 7h25, elite feminina às 7h40, elite masculina às 8h05, demais pessoas com deficiência às 8h06, pelotão Premium às 8h07 e pelotão geral a partir das 8h08, em ondas pelo pace escolhido na inscrição. A última largada programada é às 9h30, e a organização pede chegar 45 minutos antes.',
+      'Mais cedo do que o regulamento previa: em 28/12 a organização antecipou as largadas por causa do calor. Cadeirantes às 5h50, elite feminina às 6h, elite masculina às 6h10, Premium e pessoas com deficiência às 6h13, e os pelotões azul, verde e vermelho entre 6h15 e 7h25. A organização pede chegar com antecedência — o horário do seu pelotão manda.',
   },
   {
     pergunta: 'Qual o percurso da São Silvestre 2026?',
@@ -153,12 +155,12 @@ const faqs = [
   },
   {
     pergunta: 'Quanto tempo dura a corrida de São Silvestre?',
-    resposta: `Depende do seu ritmo: em 15 km, quem corre a 6:00 por km leva cerca de ${tempo15(6)}; a 7:00 por km, cerca de ${tempo15(7)}. O tempo máximo oficial é de 3 horas, contadas a partir das 9h50: a prova fecha às 12h50 para todo mundo, com cortes de horário em cada quilômetro.`,
+    resposta: `Depende do seu ritmo: em 15 km, quem corre a 6:00 por km leva cerca de ${tempo15(6)}; a 7:00 por km, cerca de ${tempo15(7)}. Com as largadas antecipadas, a chegada fecha às 10h25 para todo mundo — três horas depois da última largada, a das 7h25.`,
   },
   {
     pergunta: 'Qual o tempo máximo da São Silvestre 2026?',
     resposta:
-      'Três horas, contadas a partir das 9h50, 20 minutos depois da última largada: a prova fecha às 12h50 para todos, qualquer que seja o pelotão. Há horário de corte em cada quilômetro — o km 5 fecha às 10h52 e o km 10 às 11h52 —, para liberar o trânsito. Às 9h50 o pórtico de largada é fechado.',
+      'Com o novo horário, os corredores têm até as 10h25 para cruzar a chegada, três horas depois da última largada (7h25). O regulamento previa cortes por quilômetro para liberar o trânsito; com a antecipação, os horários de corte de cada km não foram republicados, então vale seguir o aviso da organização no dia.',
   },
   {
     pergunta: 'Qual a idade mínima para correr a São Silvestre?',
@@ -230,8 +232,8 @@ const schema = [
             <tr><th scope="row">Idade mínima</th><td>18 anos completos até 31/12/2026</td></tr>
             <tr><th scope="row">Valor (Lote 1)</th><td>Kit Básico R$ 335,90 (60+: R$ 167,95) · Intermediário R$ 459,90 · Premium R$ 1.039,90</td></tr>
             <tr><th scope="row">Vagas</th><td>Total não conferido; estavam à venda em {dataDosPrints}</td></tr>
-            <tr><th scope="row">Largadas</th><td>7h25 cadeirantes · 7h40 elite feminina · 8h05 elite masculina · 8h06 demais PCD · 8h07 Premium · 8h08 geral, em ondas</td></tr>
-            <tr><th scope="row">Tempo máximo</th><td>3 horas a partir das 9h50; a prova fecha às 12h50, com cortes por km</td></tr>
+            <tr><th scope="row">Largadas</th><td>antecipadas pelo calor: 5h50 cadeirantes · 6h elite feminina · 6h10 elite masculina · 6h13 Premium e PCD · pelotões de 6h15 a 7h25</td></tr>
+            <tr><th scope="row">Tempo máximo</th><td>chegada fecha às 10h25</td></tr>
             <tr><th scope="row">Kit</th><td>Expo São Silvestre, Bienal do Ibirapuera, 26 a 30/12; não há entrega no dia</td></tr>
             <tr><th scope="row">Realização</th><td>Fundação Cásper Líbero, com organização técnica da Vega Sports</td></tr>
           </tbody>
@@ -296,44 +298,35 @@ const schema = [
 
       <h2>Horário de largada</h2>
       <p>
-        Pelo regulamento de 2026, as largadas são estas. O pelotão geral sai em
-        ondas, conforme o pace informado na inscrição, e o horário de cada onda
-        será enviado por e-mail e publicado no site oficial. A organização pede
-        chegar com pelo menos <strong>45 minutos de antecedência</strong>, e
-        quem larga depois do horário pode ser desclassificado.
+        <strong>Os horários mudaram em 28/12.</strong> Por causa da previsão
+        de calor intenso, a organização antecipou todas as largadas, em acordo
+        com a Prefeitura e por recomendação da Confederação Brasileira de
+        Atletismo. Os horários do regulamento de setembro (7h25 a 9h30) não
+        valem mais. Os novos:
       </p>
       <div class="table-wrap">
         <table>
-          <caption>Largadas da São Silvestre 2026 (regulamento)</caption>
+          <caption>Largadas da São Silvestre 2026 (novo horário, 28/12)</caption>
           <thead><tr><th scope="col">Horário</th><th scope="col">Pelotão</th></tr></thead>
           <tbody>
             {LARGADAS_2026.map(([h, p]) => <tr><td>{h}</td><td>{p}</td></tr>)}
           </tbody>
         </table>
       </div>
-
-      <h2>Tempo máximo e horários de corte</h2>
       <p>
-        O tempo máximo é de <strong>3 horas</strong>, contadas a partir das
-        9h50 — 20 minutos depois da última largada programada, às 9h30. A
-        prova fecha às <strong>12h50 para todo mundo</strong>, qualquer que
-        seja o pelotão; às 9h50, o pórtico de largada é fechado. Para liberar
-        as ruas, há horário de corte em cada quilômetro, e a organização avisa
-        que será rigorosa:
+        O seu pelotão (cor e par ou ímpar) é o que está no seu número de
+        peito. Quem larga depois do horário do pelotão pode ser
+        desclassificado, pelo regulamento.
       </p>
-      <div class="table-wrap">
-        <table>
-          <caption>Alguns horários de corte (regulamento, item 21)</caption>
-          <thead><tr><th scope="col">Ponto</th><th scope="col">Passar até</th></tr></thead>
-          <tbody>
-            {CORTES.map(([k, h]) => <tr><td>{k}</td><td>{h}</td></tr>)}
-          </tbody>
-        </table>
-      </div>
+
+      <h2>Tempo máximo</h2>
       <p>
-        Na prática, quem larga numa das últimas ondas tem menos folga que
-        quem larga cedo — vale olhar o seu horário de onda quando ele chegar
-        por e-mail.
+        Com a antecipação, o pórtico de chegada também fecha mais cedo: os
+        corredores têm até as <strong>10h25</strong> para concluir os 15 km —
+        três horas depois da última largada, às 7h25. Na prática, quem larga
+        num dos pelotões vermelhos tem menos folga que quem sai às 6h15. O
+        regulamento previa horários de corte em cada quilômetro; com a mudança
+        eles não foram republicados, então siga o aviso da organização no dia.
       </p>
 
       <h2>Retirada do kit</h2>
@@ -481,7 +474,13 @@ const schema = [
           oficial da 101ª Corrida Internacional de São Silvestre</a> (versão de
           25/09/2026, lido no PDF enviado pelo Renato em 27/10/2026): largadas,
           inscrição e prazos, idade mínima, kits, entrega do kit, premiação,
-          percurso e tempo máximo com cortes por km.
+          percurso e tempo máximo com cortes por km (horários de largada e de
+          fechamento substituídos pelo comunicado de 28/12).
+        </li>
+        <li>
+          <a href={GAZETA_HORARIOS} target="_blank" rel="noopener">Gazeta
+          Esportiva, 28/12/2026</a>: largadas antecipadas pelo calor, chegada até
+          as 10h25, retirada do kit por terceiros e troca de titular (R$ 100).
         </li>
         <li>
           Site oficial, seção "Serviços no percurso" (conferida por print em
