@@ -163,9 +163,9 @@ regras do `AGENTS.md`; título e descrição só como proposta.
 | ~~2026-07-18~~ | ~~`/musculacao/musculacao-depois-dos-40/`~~ | ~~Musculação depois dos 40: o que muda e como treinar~~ | ✅ revisado em 22/12/2026 (`musculacao-depois-dos-40`): metanálise de Peterson 2011 (FAQ e 1ª seção); FAQs "melhor atividade" e "quantas vezes por semana" (OMS 2020) e "perder barriga" (linka emagrecer depois dos 40); item da menopausa; link para sarcopenia; saiu o "3% a 8% por década" sem fonte. Descrição: proposta |
 | ~~2026-07-18~~ | ~~`/musculacao/treinar-com-dor-lombar/`~~ | ~~Dor lombar e musculação: como treinar com segurança~~ | ✅ revisado em 23/12/2026 (`treinar-com-dor-lombar`): revisão Cochrane de Hayden 2021 na 1ª seção; FAQs "quais exercícios evitar", "como saber se machuquei" e "pode fazer esteira". Título: proposta |
 | ~~2026-07-18~~ | ~~`/musculacao/treinar-com-dor-no-ombro/`~~ | ~~Dor no ombro: dá para treinar? O que ajustar na musculação~~ | revisado em 26/12/2026 (`treinar-com-dor-no-ombro`) |
-| 2026-07-18 | `/musculacao/treino-em-casa-para-iniciantes/` | Treino em casa para iniciantes: como começar sem equipamentos |  |
+| ~~2026-07-18~~ | ~~`/musculacao/treino-em-casa-para-iniciantes/`~~ | ~~Treino em casa para iniciantes: como começar sem equipamentos~~ | ✅ revisado em 27/12/2026 (`docs/treino-em-casa-para-iniciantes.md`); linha riscada em 29/12 |
 | ~~2026-07-21~~ | ~~`/emagrecimento/quantas-calorias-queima-a-musculacao/`~~ | ~~Quantas calorias a musculação queima? A conta honesta~~ | ✅ revisado em 28/12/2026 (`docs/quantas-calorias-queima-a-musculacao.md`) |
-| 2026-07-21 | `/musculacao/alongamento-antes-do-treino/` | Alongamento antes do treino: ajuda ou atrapalha? |  |
+| ~~2026-07-21~~ | ~~`/musculacao/alongamento-antes-do-treino/`~~ | ~~Alongamento antes do treino: ajuda ou atrapalha?~~ | ✅ revisado em 29/12/2026 (`docs/alongamento-antes-do-treino.md`) |
 | 2026-07-21 | `/musculacao/bulking-e-cutting/` | Bulking e cutting: o que são, como fazer e quem realmente precisa |  |
 | 2026-07-21 | `/musculacao/musculacao-feminina-mitos/` | Musculação feminina: 7 mitos que ainda atrapalham (e a verdade) |  |
 | 2026-07-21 | `/musculacao/sono-e-ganho-de-massa/` | Sono e ganho de massa muscular: o treino invisível |  |

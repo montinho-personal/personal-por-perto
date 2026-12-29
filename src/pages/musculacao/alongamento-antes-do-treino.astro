@@ -18,6 +18,7 @@ import { fontesExternas } from '../../data/fontesExternas';
 
 const acsm = fontesExternas.acsm;
 const nsca = fontesExternas.nsca;
+const BEHM_2016 = 'https://pubmed.ncbi.nlm.nih.gov/26642915/';
 
 const relacionados = [
   {
@@ -41,7 +42,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/alongamento-antes-do-treino';
-const atualizadoEm = '2026-08-01';
+const atualizadoEm = '2026-12-29';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Musculação', url: '/musculacao/' },
@@ -58,6 +59,16 @@ const faqs = [
     pergunta: 'O que fazer antes do treino no lugar do alongamento?',
     resposta:
       'Aquecimento em duas camadas: 1) geral — 3 a 5 minutos elevando a temperatura (caminhada rápida, bike leve, polichinelos); 2) específico — movimentos dinâmicos que ensaiam o treino do dia (agachamentos com o peso do corpo, rotações de ombro e quadril, avanços) e séries de aproximação com cargas leves subindo até a carga de trabalho. Esse protocolo prepara articulações, sistema nervoso e técnica — exatamente o que o alongamento estático não faz.',
+  },
+  {
+    pergunta: 'Qual o nome do alongamento que se faz antes do treino?',
+    resposta:
+      'Alongamento dinâmico, também chamado de mobilidade ativa: movimentos controlados que levam a articulação pela amplitude sem parar na posição — balanço de perna, rotação de ombro, agachamento com o peso do corpo, avanço com giro de tronco. O alongamento estático, o de segurar a posição parada, é o que costuma ficar para depois do treino.',
+  },
+  {
+    pergunta: 'O que fazer primeiro, cardio ou alongamento?',
+    resposta:
+      'O cardio leve vem primeiro: 3 a 5 minutos de bike, esteira ou polichinelo esquentam o corpo. Depois entra o alongamento dinâmico e, por fim, as séries leves do primeiro exercício. Se você gosta de alongar parado antes, faça depois do cardio leve, curto, e termine com os movimentos dinâmicos — é a ordem que a revisão de Behm e colegas (2016) recomenda. Cardio longo antes da musculação é outra conversa: o guia de aquecimento explica por que 20 minutos de esteira não são aquecimento.',
   },
   {
     pergunta: 'Alongamento previne lesão?',
@@ -103,7 +114,10 @@ const schema = [
       <strong>alongamento estático longo antes da força pode atrapalhar, e o
       que previne problema é aquecimento, não alongamento</strong>. Este
       artigo organiza o que ficou de pé: o que fazer antes do treino, o que
-      deixar para depois e o papel real da flexibilidade.
+      deixar para depois e o papel real da flexibilidade. A resposta curta:
+      antes do treino, o alongamento que funciona é o <strong>dinâmico</strong>,
+      de 5 a 10 minutos, com o músculo já aquecido; o estático longo fica
+      para o fim.
     </p>
 
     <div class="prose">
@@ -117,6 +131,16 @@ const schema = [
         esforços de força e potência reduz temporariamente a
         capacidade de gerar força, um fenômeno replicado em dezenas de
         estudos.
+      </p>
+      <p>
+        A <a href={BEHM_2016} target="_blank" rel="noopener">revisão de Behm,
+        Blazevich, Kay e McHugh (2016)</a>, que juntou esses estudos, deu
+        número à conversa: logo depois do alongamento estático, o desempenho
+        caiu em média 3,7%; com <strong>60 segundos ou mais por músculo</strong>,
+        a queda foi de 4,6%, e com menos de 60 segundos, de só 1,1%. O
+        alongamento dinâmico, ao contrário, melhorou o desempenho em 1,3% quando
+        feito minutos antes da atividade. E o ganho de amplitude de uma sessão
+        de alongamento costuma durar menos de 30 minutos.
       </p>
 
       <p>
@@ -157,6 +181,45 @@ const schema = [
         nas <a href="/musculacao/quanto-tempo-de-treino-por-dia/">sessões curtas de 30 minutos</a>.
       </p>
 
+      <h2>Qual alongamento fazer antes do treino de cada dia</h2>
+      <p>
+        O alongamento de antes do treino tem nome: <strong>dinâmico</strong>.
+        Em vez de segurar a posição, você passa por ela, 8 a 10 vezes, com
+        controle e amplitude crescente. Escolha os movimentos pelo treino do
+        dia — o resto do protocolo, com as séries de aproximação, está no
+        <a href="/musculacao/aquecimento-antes-do-treino/">guia de aquecimento
+        antes do treino</a>.
+      </p>
+      <ul>
+        <li>
+          <strong>Pernas e glúteos:</strong> balanço de perna para a frente e
+          para o lado, agachamento com o peso do corpo, avanço com giro de
+          tronco e ponte de glúteo. Quem sente o posterior da coxa rígido pode
+          somar o "bom dia" sem carga, devagar.
+        </li>
+        <li>
+          <strong>Treino superior (peito, costas, ombro e braço):</strong>
+          círculos de braço nos dois sentidos, abrir e fechar os braços na
+          altura do peito, rotação de ombro com elástico ou bastão e giro de
+          tronco. Para costas e bíceps, some a "remada" no ar, puxando os
+          cotovelos para trás.
+        </li>
+        <li>
+          <strong>Corrida:</strong> elevação de joelho, calcanhar no glúteo,
+          balanço de perna e os primeiros minutos em trote leve — começar
+          devagar já é parte do aquecimento.
+        </li>
+        <li>
+          <strong>Em casa:</strong> os mesmos movimentos, sem equipamento; o
+          cardio leve pode ser polichinelo ou subir e descer um degrau.
+        </li>
+      </ul>
+      <p>
+        Dor articular que aparece no movimento não é rigidez para "soltar" no
+        alongamento: nesse caso, o certo é parar e procurar um médico ou
+        fisioterapeuta.
+      </p>
+
       <h2>"Mas alongar não previne lesão?"</h2>
       <p>
         As revisões da literatura dizem que não — pelo menos não o
@@ -168,6 +231,15 @@ const schema = [
         <a href="/musculacao/dor-muscular-pos-treino/">dor pós-treino</a>. O
         alongamento também não previne a dor tardia do dia seguinte, outro
         papel que a tradição lhe atribuiu sem consultar os dados.
+      </p>
+      <p>
+        A mesma revisão de 2016 não viu efeito claro do alongamento estático
+        sobre lesões em geral nem sobre lesões por sobrecarga. Ainda assim, os
+        autores recomendam alongar <em>dentro</em> de um aquecimento completo,
+        seguido de atividade dinâmica, pensando em lesões musculares e em
+        amplitude — com efeito irrelevante sobre o desempenho. É a mesma
+        mensagem por outro caminho: o problema nunca foi alongar, e sim
+        alongar longo, parado e no lugar do aquecimento.
       </p>
 
       <h2>O lugar de honra do alongamento (porque ele tem um)</h2>
