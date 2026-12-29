@@ -103,12 +103,14 @@ export const cidade: Cidade = {
     },
   ],
 
-  vizinhas: ['manaus-am', 'parintins-am'],
+  vizinhas: ['manaus-am', 'parintins-am', 'maues-am'],
 
   fontes: [
     { nome: 'IBGE Cidades — Itacoatiara', url: 'https://cidades.ibge.gov.br/brasil/am/itacoatiara/panorama' },
     { nome: 'Prefeitura de Itacoatiara', url: 'https://itacoatiara.am.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-24',
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+  atualizadoEm: '2026-12-29',
 };

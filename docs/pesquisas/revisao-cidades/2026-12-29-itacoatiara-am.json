@@ -1,0 +1,104 @@
+{
+ "busca": "personal trainer itacoatiara",
+ "data": "2026-12-29",
+ "aparelho": "mobile",
+ "local": "Itacoatiara,State of Amazonas,Brazil",
+ "autocompletar": [
+  "personal trainer itacare",
+  "personal trainer itacorubi",
+  "personal trainer itaituba",
+  "personal trainer itaguai",
+  "personal trainer itajai sc"
+ ],
+ "perguntas": [
+  "Qual o valor de 1 hora de um personal trainer?",
+  "Quanto custa personal 3x na semana?",
+  "Quanto custa o personal trainer por mês?",
+  "Pode ir 2x por dia na academia?"
+ ],
+ "outras_pesquisas": [
+  "Park Fitness Academia",
+  "Academia itacoatiara Niterói"
+ ],
+ "visao_de_ia": {
+  "texto": [
+   "Personal Michael Saymon oferece acompanhamento presencial e online focado em musculação, emagrecimento e reabilitação de lesões, enquanto JLK Studio de Treinamento-Personal Trainer Juliane Souza atua em formato de estúdio com atendimento personalizado e Vila Fitness Prime funciona como academia com horários até mais tarde.",
+   "Qual é o seu objetivo principal de treino, o formato de atendimento desejado e a faixa de orçamento para direcionar a escolha?"
+  ],
+  "fontes": [
+   {
+    "fonte": "Instagram",
+    "url": "https://www.instagram.com/academiaparkfitness/"
+   },
+   {
+    "fonte": "Instagram",
+    "url": "https://www.instagram.com/personal_michaelsaymon/"
+   },
+   {
+    "fonte": "localtreino.com",
+    "url": "https://localtreino.com/academias/itacoatiara/jlk-studio-de-treinamento-personal-trainer-juliane-souza/"
+   }
+  ]
+ },
+ "mapa": [
+  {
+   "nome": "JLK Studio de Treinamento-Personal Trainer Juliane Souza",
+   "tipo": "Academia"
+  },
+  {
+   "nome": "Personal Michael Saymon",
+   "tipo": "Personal trainer"
+  },
+  {
+   "nome": "Vila Fitness Prime",
+   "tipo": "Academia"
+  }
+ ],
+ "organicos": [
+  {
+   "posicao": 1,
+   "titulo": "Park Fitness Academia | Itacoatiara (@academiaparkfitness) • Instagram photos and videos",
+   "url": "https://www.instagram.com/academiaparkfitness/"
+  },
+  {
+   "posicao": 2,
+   "titulo": "Personal Trainer em Itacoatiara (AM): quanto custa a aula - Personalpor Perto",
+   "url": "https://www.personalporperto.com.br/personal-trainer/itacoatiara-am/"
+  },
+  {
+   "posicao": 3,
+   "titulo": "Os Melhores Personal Trainers em Itacoatiara, AM — WhatsApp",
+   "url": "https://acheioprofissional.com.br/personal-trainer/itacoatiara-am"
+  },
+  {
+   "posicao": 4,
+   "titulo": "Personal - Presencial e Online (@personal_michaelsaymon) • Instagram photos and videos",
+   "url": "https://www.instagram.com/personal_michaelsaymon/"
+  },
+  {
+   "posicao": 5,
+   "titulo": "Izuka Academia em Itacoatiara: nota 4,5, avaliações e WhatsApp | Loqal",
+   "url": "https://loqal.com.br/profissional/izuka-academia-itacoatiara-05800"
+  },
+  {
+   "posicao": 6,
+   "titulo": "▷ JLK Studio de Treinamento-Personal Trainer Juliane Souza | academias em Itacoatiara",
+   "url": "https://localtreino.com/academias/itacoatiara/jlk-studio-de-treinamento-personal-trainer-juliane-souza/"
+  },
+  {
+   "posicao": 7,
+   "titulo": "Academias - boas sugestões em Itacoatiara AM - - WhatsLista",
+   "url": "https://whatslista.com.br/academias-em-itacoatiara-am/"
+  },
+  {
+   "posicao": 8,
+   "titulo": "Victoria - personal trainer em Manaus - R$ 80/h - 0 avaliações",
+   "url": "https://www.superprof.com.br/atleta-personal-nutricionista-especialista-treinamentos-voltados-para-melhora-performance-saude.html"
+  },
+  {
+   "posicao": 9,
+   "titulo": "A Park Fitness, do Dr. Vladimir e da Karine, acaba de elevar o nível da musculação em ...",
+   "url": "https://www.instagram.com/reel/Dbor6PqMsFk/"
+  }
+ ]
+}
