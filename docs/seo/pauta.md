@@ -166,7 +166,7 @@ regras do `AGENTS.md`; título e descrição só como proposta.
 | ~~2026-07-18~~ | ~~`/musculacao/treino-em-casa-para-iniciantes/`~~ | ~~Treino em casa para iniciantes: como começar sem equipamentos~~ | ✅ revisado em 27/12/2026 (`docs/treino-em-casa-para-iniciantes.md`); linha riscada em 29/12 |
 | ~~2026-07-21~~ | ~~`/emagrecimento/quantas-calorias-queima-a-musculacao/`~~ | ~~Quantas calorias a musculação queima? A conta honesta~~ | ✅ revisado em 28/12/2026 (`docs/quantas-calorias-queima-a-musculacao.md`) |
 | ~~2026-07-21~~ | ~~`/musculacao/alongamento-antes-do-treino/`~~ | ~~Alongamento antes do treino: ajuda ou atrapalha?~~ | ✅ revisado em 29/12/2026 (`docs/alongamento-antes-do-treino.md`) |
-| 2026-07-21 | `/musculacao/bulking-e-cutting/` | Bulking e cutting: o que são, como fazer e quem realmente precisa |  |
+| ~~2026-07-21~~ | ~~`/musculacao/bulking-e-cutting/`~~ | ~~Bulking e cutting: o que são, como fazer e quem realmente precisa~~ | ✅ revisado em 30/12/2026 (`docs/bulking-e-cutting.md`) |
 | 2026-07-21 | `/musculacao/musculacao-feminina-mitos/` | Musculação feminina: 7 mitos que ainda atrapalham (e a verdade) |  |
 | 2026-07-21 | `/musculacao/sono-e-ganho-de-massa/` | Sono e ganho de massa muscular: o treino invisível |  |
 | 2026-07-21 | `/musculacao/treino-abc-como-montar/` | Treino ABC: como montar o seu (com exemplo completo) |  |

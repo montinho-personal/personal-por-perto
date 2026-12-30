@@ -17,6 +17,17 @@ import { rotas } from '../../lib/links';
 import { fontesExternas } from '../../data/fontesExternas';
 
 const acsm = fontesExternas.acsm;
+const IRAKI_2019 = 'https://pubmed.ncbi.nlm.nih.gov/31247944/';
+const HELMS_2014 = 'https://pubmed.ncbi.nlm.nih.gov/24864135/';
+/** Ritmo semanal das revisões: bulking 0,25–0,5% do peso (Iraki 2019); cutting 0,5–1% (Helms 2014). */
+const gramas = (peso: number, pct: number) => Math.round(peso * pct * 10);
+const RITMO = [60, 70, 80, 90].map((peso) => ({
+  peso,
+  bulk: [gramas(peso, 0.25), gramas(peso, 0.5)],
+  cut: [gramas(peso, 0.5), gramas(peso, 1)],
+}));
+const g = (n: number) => `${n.toLocaleString('pt-BR')} g`;
+const R70 = RITMO[1];
 
 const relacionados = [
   {
@@ -40,7 +51,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/bulking-e-cutting';
-const atualizadoEm = '2026-10-02';
+const atualizadoEm = '2026-12-30';
 const capa = '/capas-conteudo/bulking-e-cutting.webp';
 const capaAlt =
   'Capa do artigo Bulking e cutting: dois físicos masculinos lado a lado com marmitas de frango e legumes, halteres e fita métrica, contrastando ganho de massa e redução de gordura — Personal por Perto';
@@ -65,6 +76,29 @@ const faqs = [
     pergunta: 'Quanto devo comer a mais no bulking (e a menos no cutting)?',
     resposta:
       'As faixas com melhor suporte: bulking com superávit de cerca de 200 a 500 kcal/dia, mirando ganho de 0,25% a 0,5% do peso corporal por semana (mais que isso vira gordura em quem não é iniciante); cutting com déficit de cerca de 300 a 500 kcal/dia, perdendo 0,5% a 1% do peso por semana. Em ambos, proteína alta (1,6 a 2,2 g/kg) e treino de força pesado são inegociáveis. Números individuais são trabalho para nutricionista — estas são as referências da literatura.',
+  },
+  {
+    pergunta: 'Quantos kg ganhar por semana no bulking?',
+    resposta: `De 0,25% a 0,5% do peso corporal por semana, para iniciantes e intermediários, segundo a revisão de Iraki e colegas (2019) sobre a fase de ganho; avançados devem ficar no lado de baixo. Para 70 kg, isso dá de ${g(R70.bulk[0])} a ${g(R70.bulk[1])} por semana — entre 0,8 e 1,5 kg por mês.`,
+  },
+  {
+    pergunta: 'Quantos kg se perde no cutting?',
+    resposta: `De 0,5% a 1% do peso por semana, a faixa que a revisão de Helms e colegas (2014) recomenda para perder gordura segurando o músculo. Para 70 kg, de ${g(R70.cut[0])} a ${g(R70.cut[1])} por semana. Mais rápido que isso, a conta tende a vir em massa magra.`,
+  },
+  {
+    pergunta: 'É normal ganhar barriga no bulking?',
+    resposta:
+      'Um pouco, sim: com superávit, parte do peso novo é gordura, e a barriga costuma ser onde ela aparece primeiro. O que não é normal é a balança subir mais rápido que a faixa da fase — sinal de superávit grande demais, que constrói o mesmo músculo com mais gordura para tirar depois. Medir a cintura a cada duas semanas, junto com o peso, mostra cedo quando é hora de comer um pouco menos.',
+  },
+  {
+    pergunta: 'O que fazer primeiro, bulking ou cutting?',
+    resposta:
+      'Depende de onde você está: quem tem gordura sobrando começa pelo cutting, e quem já está magro começa pelo bulking. Iniciante, em geral, nem precisa escolher: consegue ganhar músculo e perder gordura ao mesmo tempo comendo perto da manutenção, a chamada recomposição corporal.',
+  },
+  {
+    pergunta: 'Bulking e cutting feminino: muda alguma coisa?',
+    resposta:
+      'A lógica é a mesma, e os ritmos são em porcentagem do peso, então se ajustam sozinhos: uma mulher de 60 kg mira menos gramas por semana que um homem de 80 kg. As revisões usadas aqui não dão faixas separadas por sexo. Na prática, o bulking costuma ser mais lento para mulheres, porque o ganho de músculo também é; por isso a recomposição e os superávits pequenos ganham ainda mais espaço.',
   },
   {
     pergunta: 'Quanto tempo dura cada fase?',
@@ -121,6 +155,9 @@ const schema = [
     </p>
 
     <p class="lead">
+      O nome vem do inglês: <em>bulk</em> é volume, <em>cut</em> é cortar.
+      Bulking é a fase de comer acima do gasto para ganhar músculo; cutting,
+      a de comer abaixo para perder gordura.
       Este guia explica as duas fases, as faixas certas, a duração e a
       alternativa que muitos deveriam usar antes. <em>Números
       individuais de dieta são trabalho para nutricionista.</em>
@@ -148,8 +185,8 @@ const schema = [
 
       <h2>Bulking bem feito: o superávit controlado</h2>
       <ul>
-        <li><strong>Superávit:</strong> cerca de 200 a 500 kcal acima da manutenção.</li>
-        <li><strong>Meta na balança:</strong> +0,25% a 0,5% do peso corporal por semana (um pouco mais para iniciantes).</li>
+        <li><strong>Superávit:</strong> cerca de 200 a 500 kcal acima da manutenção — a <a href={IRAKI_2019} target="_blank" rel="noopener">revisão de Iraki e colegas (2019)</a> fala em 10% a 20% acima.</li>
+        <li><strong>Meta na balança:</strong> +0,25% a 0,5% do peso corporal por semana, para iniciantes e intermediários; avançados, no lado de baixo (mesma revisão).</li>
         <li><strong>Proteína:</strong> 1,6 a 2,2 g/kg/dia — a faixa da maior meta-análise sobre o tema, de 2018, para quem treina força; o posicionamento do <a href={acsm.url} target="_blank" rel="noopener">{acsm.nome}</a> fala em 1,2 a 2,0 g/kg para quem treina em geral.</li>
         <li><strong>Treino:</strong> força pesada e progressiva — o superávit sem estímulo é só engorda organizada. A <a href="/musculacao/progressao-de-carga/">progressão de carga</a> é o termômetro da fase: bulking bom é aquele em que os pesos sobem.</li>
         <li><strong>Duração:</strong> 12 a 24 semanas, ou até o ganho de gordura passar do combinado.</li>
@@ -163,11 +200,34 @@ const schema = [
 
       <h2>Cutting bem feito: definir sem derreter músculo</h2>
       <ul>
-        <li><strong>Déficit:</strong> cerca de 300 a 500 kcal — perdendo 0,5% a 1% do peso por semana. Mais agressivo que isso, a conta vem em massa magra.</li>
+        <li><strong>Déficit:</strong> cerca de 300 a 500 kcal — perdendo 0,5% a 1% do peso por semana, a faixa da <a href={HELMS_2014} target="_blank" rel="noopener">revisão de Helms e colegas (2014)</a> para segurar o músculo. Mais agressivo que isso, a conta vem em massa magra.</li>
         <li><strong>Proteína ainda mais importante:</strong> topo da faixa (até ~2,2 g/kg) para proteger o músculo no déficit.</li>
         <li><strong>Treino continua pesado:</strong> reduzir volume um pouco é aceitável; virar "treino leve de definição" é o erro clássico — carga alta é o sinal que segura o músculo, como detalha o guia de <a href="/emagrecimento/como-preservar-massa-muscular-emagrecendo/">preservação de massa magra</a>.</li>
         <li><strong>Duração:</strong> 8 a 16 semanas típicas; cuttings intermináveis degradam sono, humor e treino — melhor pausar na manutenção e retomar.</li>
       </ul>
+
+      <h2>Quantos quilos por semana em cada fase</h2>
+      <p>
+        As faixas em porcentagem viram gramas assim. A balança oscila de um dia
+        para o outro com água e intestino; vale a média da semana, não a
+        pesagem de um dia.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Ritmo semanal: bulking 0,25% a 0,5% do peso (Iraki 2019); cutting 0,5% a 1% (Helms 2014)</caption>
+          <thead><tr><th scope="col">Peso</th><th scope="col">Bulking, por semana</th><th scope="col">Cutting, por semana</th></tr></thead>
+          <tbody>
+            {RITMO.map((r) => (
+              <tr><td>{r.peso} kg</td><td>+{g(r.bulk[0])} a {g(r.bulk[1])}</td><td>−{g(r.cut[0])} a {g(r.cut[1])}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Se o peso sobe mais rápido que a faixa no bulking, o superávit está
+        grande demais — e a barriga é o primeiro lugar onde isso aparece. Se
+        cai mais rápido no cutting, o déficit está tirando músculo junto.
+      </p>
 
       <h2>Quem precisa dos ciclos — e quem não</h2>
       <p>
