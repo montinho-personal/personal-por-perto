@@ -68,7 +68,12 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'Gaspar reúne a tradição esportiva do Vale do Itajaí — com forte presença de corrida de rua e trail —, herança dos clubes de origem alemã e italiana e a vida ativa puxada também pela proximidade de Blumenau.',
   academias:
-    'A oferta inclui academias de rede e de bairro e estúdios menores, complementadas pelas praças com academia ao ar livre e pelas margens planas do rio para caminhada e corrida.',
+    'A oferta inclui a rede regional UFit, com unidades no Centro e em Santa Terezinha, academias de bairro e estúdios menores, complementadas pelas praças com academia ao ar livre e pelas margens planas do rio para caminhada e corrida.',
+
+  academiasProximas: [
+    { nome: 'UFit Gaspar Centro', detalhe: 'na Rua São Pedro' },
+    { nome: 'UFit Gaspar Santa Terezinha', detalhe: 'na Av. Frei Godofredo, no bairro Santa Terezinha' },
+  ],
 
   destaquesFitness: [
     'Margens planas do rio Itajaí-Açu e ruas do centro boas para caminhada e corrida.',
@@ -96,5 +101,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Gaspar', url: 'https://www.gaspar.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-16',
+  academiasVerificadasEm: '2026-12-30',
+  atualizadoEm: '2026-12-30',
 };

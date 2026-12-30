@@ -77,8 +77,8 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Smart Fit Iandê Shopping Caucaia', detalhe: 'na Av. Edson da Mota Correia, no Centro' },
-    { nome: 'Bluefit Iandê Shopping', detalhe: 'no piso inferior do mesmo shopping' },
-    { nome: 'Smart Fit Rotatória Estruturante', detalhe: 'na rodovia CE-085, na saída para o litoral' },
+    { nome: 'Bluefit Iandê Shopping', detalhe: 'no mesmo shopping' },
+    { nome: 'Smart Fit Rotatória Estruturante', detalhe: 'na Rodovia Estruturante (CE-085), no Curicaca' },
   ],
 
   destaquesFitness: [
@@ -107,7 +107,8 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Caucaia', url: 'https://www.caucaia.ce.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-03',
+  academiasVerificadasEm: '2026-12-30',
+  atualizadoEm: '2026-12-30',
 
 
   faqsExtra: [

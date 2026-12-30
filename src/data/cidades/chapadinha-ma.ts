@@ -58,7 +58,11 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura esportiva mistura o futebol, as caminhadas na orla do Munim e nas praças do centro e os eventos ligados ao calendário da cidade. Como polo regional e cidade universitária, Chapadinha concentra atividades que atraem moradores das cidades vizinhas e o público estudantil do campus da UFMA.',
   academias:
-    'A oferta é dominada por academias de bairro e por personal trainers que atendem em domicílio e em espaços ao ar livre, complementadas por opções de baixo custo voltadas ao público popular e estudantil.',
+    'A oferta é dominada por academias de bairro — como a Wellness, no Centro — e por personal trainers que atendem em domicílio e em espaços ao ar livre, complementadas por opções de baixo custo voltadas ao público popular e estudantil.',
+
+  academiasProximas: [
+    { nome: 'Academia Wellness', detalhe: 'na Av. Presidente Vargas, no Centro' },
+  ],
 
   destaquesFitness: [
     'Polo regional do Baixo Parnaíba, que concentra a oferta de serviços da região.',
@@ -86,5 +90,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Chapadinha', url: 'https://www.chapadinha.ma.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-19',
+  academiasVerificadasEm: '2026-12-30',
+  atualizadoEm: '2026-12-30',
 };

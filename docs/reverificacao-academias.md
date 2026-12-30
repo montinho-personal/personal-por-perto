@@ -2014,3 +2014,30 @@ Parte A do dia:
 - **Bacabal/MA**, 3 academias: Smart Fit Bacabal (Rua da Forquilha, 300, Centro: página oficial, aberta), Selfit Bacabal (BR-316, 77E, Centro: página oficial) e Skyfit Academia Bacabal (Wellhub "Rod. Cap. Pedro Teixeira, Centro" × TotalPass "BR 316 km 371, Centro": só o bairro bate, entra "no Centro"). Recusadas: Focus Academia (só TotalPass), Academia JP Fitness e Academia Popular (só Wellhub).
 - **Lucas do Rio Verde/MT**, 4 academias: BlueFit (Av. Mato Grosso, 1636, Alvorada: página oficial), e com Wellhub + TotalPass no mesmo endereço Oficial Fit Academia (Rua Iraí, 212, Menino Deus), Olímpica Academia de Ginástica (Rua dos Tangarás, 2781, Parque das Emas II) e Academia Boa Forma (Av. Brasil, 1425, Veneza IV). Recusada: **Smart Fit Lucas do Rio Verde** (Av. Brasil, 885), em pré-inauguração na página oficial. As demais do Wellhub (estúdios, clínicas e academias só com essa fonte) ficaram de fora.
 - Textos de `academias` ajustados nas duas: Bacabal cita as três redes; Lucas deixou de dizer "a oferta tende ao premium" (sem fonte) e cita a BlueFit e as academias de bairro.
+
+### 30/12/2026 — leva 81 (rotina, Parte B: São Vicente e Caucaia)
+
+**São Vicente/SP** — 3 entradas mantidas, nada alterado (sem mudança de `atualizadoEm`).
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit, "unidades na Av. Presidente Wilson (Itararé) e na Rua Frei Gaspar" | mantida | páginas oficiais (avenida-presidente-wilson: Av. Presidente Wilson, 1333, Itararé, CEP 11320-001; rua-frei-gaspar: Rua Frei Gaspar, 1677, Parque São Vicente). A rede tem ainda Roldão e Assaí na cidade; a Parte B não acrescenta |
+| Academias de bairro, "boa cobertura no Centro e na área continental" | genérica — fica como descrição | — |
+| Estrutura pública das orlas, "calçadões do Itararé e do Gonzaguinha, gratuitos" | genérica — fica como descrição | — |
+
+**Caucaia/CE** — 3 entradas mantidas, 2 detalhes corrigidos.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Iandê Shopping Caucaia, "na Av. Edson da Mota Correia, no Centro" | mantida | página oficial (Av. Edson da Mota Correia, 620, Centro, CEP 61600-040) |
+| Bluefit Iandê Shopping, "no piso inferior do mesmo shopping" | mantida; **detalhe reduzido** a "no mesmo shopping": "piso inferior/subsolo" só numa fonte. A página da rede não lista unidades sem JavaScript; o site do shopping está fora da rede do ambiente | Tiendeo e cadastro do CNPJ 32.711.916/0001-46 (Diário Cidade), ambos Av. Edson da Mota Correia, 620 |
+| Smart Fit Rotatória Estruturante, "na rodovia CE-085, na saída para o litoral" | mantida; **detalhe corrigido** para "na Rodovia Estruturante (CE-085), no Curicaca": "saída para o litoral" sem fonte | página oficial (Rod. Estruturante – CE 085, s/n, Curicaca, CEP 61601-605) |
+
+A Smart Fit Jurema Caucaia (Av. Dom Almeida Lustosa, 1300) aparece em pré-inauguração: não entra.
+
+Saldo da leva: 6 entradas mantidas, 0 removidas, 2 detalhes corrigidos. Fila: 12 cidades.
+
+Parte A do dia:
+- **Chapadinha/MA**, 1 academia: Academia Wellness (Av. Presidente Vargas, 397, Centro: Wellhub + TotalPass). Recusadas: Extreme Academia, Outset Academia e Ferreira Academia (só cadastro de CNPJ, sem prova de funcionamento) e Academia da Saúde (marcada como fechada).
+- **Gaspar/SC**, 2 academias da rede UFit, ambas com Wellhub + TotalPass: UFit Gaspar Centro (Rua São Pedro, 89; o bairro diverge, Centro × Sete de Setembro, então entra só a rua) e UFit Gaspar Santa Terezinha (Av. Frei Godofredo, 689, Santa Terezinha). Recusadas: Orsi Academia (só Wellhub legível; o site da Página Amarela está fora da rede) e as demais do Wellhub (BluLive e Courtz Arena ficam no bairro Figueira, mas só com essa fonte). Smart Fit não tem unidade em Gaspar. O site da UFit e o portal de turismo da prefeitura não abriram (fora da rede / 403 do próprio site).
+- Textos de `academias` ajustados nas duas para citar as academias da lista.
