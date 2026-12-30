@@ -1,0 +1,290 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const FENWICK_2009 = 'https://pubmed.ncbi.nlm.nih.gov/19620925/';
+
+const relacionados = [
+  {
+    url: '/musculacao/barra-fixa-como-fazer/',
+    titulo: 'Barra fixa: como fazer e evoluir do zero',
+    descricao: 'O próximo passo depois da barra australiana.',
+    tipo: 'Musculação',
+  },
+  {
+    url: '/musculacao/treino-de-costas/',
+    titulo: 'Treino de costas: como montar o seu (e os erros)',
+    descricao: 'Onde a remada invertida se encaixa na semana.',
+    tipo: 'Musculação',
+  },
+  {
+    url: '/musculacao/treino-em-casa-para-iniciantes/',
+    titulo: 'Treino em casa para iniciantes: sem aparelho e em 15 minutos',
+    descricao: 'Um treino completo sem aparelho — com a puxada que costuma faltar.',
+    tipo: 'Musculação',
+  },
+];
+
+const path = '/musculacao/barra-australiana-como-fazer';
+const atualizadoEm = '2026-12-30';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Musculação', url: '/musculacao/' },
+  { nome: 'Barra australiana: como fazer', url: path },
+];
+
+const faqs = [
+  {
+    pergunta: 'Para que serve a barra australiana?',
+    resposta:
+      'Para fortalecer as costas, os bíceps e a parte de trás dos ombros com o peso do próprio corpo, numa puxada horizontal. É a remada de quem não tem aparelho, a porta de entrada para a barra fixa e uma das remadas que menos carregam a lombar.',
+  },
+  {
+    pergunta: 'Barra australiana trabalha qual músculo?',
+    resposta:
+      'Principalmente o grande dorsal e os músculos do meio das costas (romboides e trapézio), com bíceps e deltoide posterior ajudando. O tronco e os glúteos trabalham para manter o corpo reto como uma prancha. Num estudo, ela ativou mais o dorsal, a parte alta das costas e os extensores do quadril do que a remada curvada e a remada unilateral no cabo.',
+  },
+  {
+    pergunta: 'A barra australiana ajuda na barra fixa?',
+    resposta:
+      'Ajuda: fortalece os mesmos músculos de puxar e acostuma a pegada e as escápulas a trabalhar com o peso do corpo. Mas a barra fixa é uma puxada vertical, e a australiana é horizontal; para chegar à primeira barra, ela funciona melhor junto com a suspensão na barra e as negativas.',
+  },
+  {
+    pergunta: 'Qual a altura da barra australiana?',
+    resposta:
+      'Para começar, na altura do quadril ou da cintura, com o corpo bem inclinado. Quanto mais baixa a barra e mais horizontal o corpo, mais difícil. O ponto de partida certo é a altura em que você faz 8 a 12 repetições com o corpo reto.',
+  },
+  {
+    pergunta: 'Barra australiana pronada ou supinada?',
+    resposta:
+      'As duas valem. A pronada (palmas para baixo) puxa mais as costas; a supinada (palmas para cima) recruta mais o bíceps e costuma permitir algumas repetições a mais. Alternar entre elas ao longo das semanas é a forma mais completa.',
+  },
+  {
+    pergunta: 'O que substitui a barra australiana?',
+    resposta:
+      'Qualquer remada que puxe na horizontal: fita de suspensão ou argolas presas num ponto firme, remada com elástico, remada unilateral com halter, remada sentada na polia ou remada curvada. Na academia, a própria barra no Smith ou no rack, com as travas na altura certa, faz o papel da barra baixa.',
+  },
+  {
+    pergunta: 'Dá para fazer barra australiana em casa?',
+    resposta:
+      'Dá, com uma barra presa com segurança ou uma fita de suspensão ancorada numa porta ou viga própria para isso. A mesa da cozinha aparece em muitos vídeos, mas tampo e pés não foram feitos para segurar uma pessoa puxando por baixo: só use se tiver certeza da estrutura.',
+  },
+];
+
+const title = 'Barra australiana: como fazer, músculos e progressão';
+const description =
+  'Barra australiana (remada invertida): como fazer, quais músculos trabalha, a altura certa, pegada pronada ou supinada e se ajuda na barra fixa.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Musculação</p>
+    <h1>Barra australiana (remada invertida): como fazer e progredir</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      A barra australiana, também chamada de remada invertida, é uma
+      <strong>remada com o peso do próprio corpo</strong>: você fica
+      deitado embaixo de uma barra baixa, com o corpo reto, e puxa o peito
+      até ela. Fortalece costas, bíceps e ombros, a dificuldade se ajusta
+      pela inclinação do corpo e ela é o melhor degrau para quem ainda não
+      faz a barra fixa.
+    </p>
+
+    <div class="prose">
+
+      <h2>Para que serve e quais músculos trabalha</h2>
+      <p>
+        É uma puxada horizontal: trabalha principalmente o grande dorsal e
+        os músculos do meio das costas (romboides e trapézio), com o bíceps e
+        a parte de trás do ombro ajudando. Como o corpo fica reto como numa
+        prancha, abdômen e glúteos trabalham o tempo todo.
+      </p>
+      <p>
+        Um <a href={FENWICK_2009} target="_blank" rel="noopener">estudo de
+        Fenwick, Brown e McGill (2009)</a> comparou três remadas: a invertida,
+        a remada curvada em pé e a remada unilateral no cabo. A invertida teve
+        a <strong>maior ativação do grande dorsal, da parte alta das costas e
+        dos extensores do quadril</strong>, e a menor carga na coluna lombar
+        das três. Os autores a indicam justamente para quem quer poupar a
+        lombar.
+      </p>
+
+      <h2>Como fazer a barra australiana, passo a passo</h2>
+      <ol>
+        <li><strong>Barra:</strong> numa altura entre o quadril e a cintura,
+          bem presa (Smith, rack com travas ou barra fixa baixa).</li>
+        <li><strong>Pegada:</strong> mãos um pouco mais abertas que os
+          ombros, braços esticados, corpo embaixo da barra.</li>
+        <li><strong>Corpo reto:</strong> calcanhares no chão, abdômen e
+          glúteos contraídos — da cabeça ao calcanhar, uma linha só.</li>
+        <li><strong>Subida:</strong> junte as escápulas e puxe o peito (a
+          linha do mamilo) até a barra, cotovelos a uns 45 graus do tronco.</li>
+        <li><strong>Descida:</strong> volte devagar até os braços esticarem
+          por completo, sem deixar o quadril cair.</li>
+      </ol>
+
+      <h2>Altura da barra e ângulo: como ajustar a dificuldade</h2>
+      <p>
+        A barra australiana é um dos poucos exercícios com peso do corpo em
+        que a carga se ajusta em segundos:
+      </p>
+      <ul>
+        <li><strong>Mais fácil:</strong> barra mais alta (corpo mais em pé)
+          ou joelhos dobrados, com os pés perto da barra.</li>
+        <li><strong>Padrão:</strong> barra na altura do quadril, pernas
+          esticadas.</li>
+        <li><strong>Mais difícil:</strong> barra mais baixa, corpo quase
+          horizontal; depois, pés apoiados num banco.</li>
+        <li><strong>Avançado:</strong> pausa de 2 segundos com o peito na
+          barra, ou colete com carga.</li>
+      </ul>
+      <p>
+        O ponto certo é a altura em que você faz 8 a 12 repetições com o
+        corpo reto. Quando passar disso com folga, desça a barra um furo.
+      </p>
+
+      <h2>Pegada pronada ou supinada</h2>
+      <p>
+        Com as palmas para baixo (pronada), o trabalho fica mais nas costas;
+        com as palmas para cima (supinada), o bíceps participa mais e o
+        cotovelo tende a ficar mais junto do corpo — muita gente consegue
+        algumas repetições a mais assim. As duas constroem costas;
+        alternar ao longo das semanas é o mais completo.
+      </p>
+
+      <h2>A barra australiana ajuda na barra fixa?</h2>
+      <p>
+        Ajuda, porque fortalece os mesmos músculos de puxar e acostuma
+        pegada e escápulas a trabalhar com o peso do corpo. Mas a
+        <a href="/musculacao/barra-fixa-como-fazer/">barra fixa</a> é uma
+        puxada vertical, e a australiana é horizontal: sozinha, ela não
+        garante a primeira barra. Funciona melhor como parte da escada,
+        junto com a suspensão na barra e as negativas.
+      </p>
+
+      <FerramentaInline
+        id="auditoria"
+        texto="Barra australiana, puxada e remadas puxam as costas de ângulos diferentes, e é fácil acabar com três exercícios de puxar no mesmo dia e nenhum no resto da semana. A análise lê a estrutura do seu treino e mostra quantas vezes as costas aparecem — sem avaliar execução."
+        acao="Analisar o meu treino de costas"
+      />
+
+      <h2>Onde fazer: academia, praça ou em casa</h2>
+      <ul>
+        <li><strong>Academia:</strong> a barra do Smith ou uma barra no rack,
+          apoiada nas travas de segurança, na altura que você quer.</li>
+        <li><strong>Praça e calistenia:</strong> as barras baixas das
+          academias ao ar livre servem bem.</li>
+        <li><strong>Em casa:</strong> fita de suspensão ou argolas ancoradas
+          numa porta ou viga feita para isso, ou uma estrutura própria. A mesa
+          da cozinha aparece em muitos vídeos, mas tampo e pés não foram
+          feitos para segurar uma pessoa puxando por baixo — só com certeza
+          da estrutura.</li>
+      </ul>
+      <p>
+        Sem nenhuma barra, as remadas fazem o mesmo papel: a
+        <a href="/musculacao/remada-unilateral-como-fazer/">remada unilateral</a>
+        com halter, a <a href="/musculacao/remada-curvada-como-fazer/">remada
+        curvada</a> ou uma remada com elástico.
+      </p>
+
+      <h2>Os erros mais comuns</h2>
+      <ul>
+        <li><strong>Quadril caindo:</strong> o corpo dobra no meio e o
+          exercício vira meio movimento.</li>
+        <li><strong>Puxar com o pescoço:</strong> o queixo vai à barra e o
+          peito fica longe.</li>
+        <li><strong>Meia amplitude:</strong> não esticar os braços embaixo
+          nem encostar o peito em cima.</li>
+        <li><strong>Ombros subindo:</strong> encolher os ombros em direção às
+          orelhas tira o trabalho das costas.</li>
+      </ul>
+      <p>
+        Dor no ombro durante a puxada é sinal para parar, e não para
+        insistir: quem já tem dor deve passar por médico ou
+        fisioterapeuta antes, e o guia sobre
+        <a href="/musculacao/treinar-com-dor-no-ombro/">treinar com dor no
+        ombro</a> mostra o que costuma mudar.
+      </p>
+
+      <h2>Quando vale ter alguém olhando</h2>
+      <p>
+        A barra australiana é simples, mas o ajuste que faz ela render —
+        a altura certa para cada fase e o momento de descer a barra — é
+        onde muita gente estaciona. Um personal trainer acerta essa
+        progressão e encaixa o exercício na semana junto com o resto do
+        <a href="/musculacao/treino-de-costas/">treino de costas</a>.
+      </p>
+    </div>
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre a barra australiana" />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="hipertrofia" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+</style>

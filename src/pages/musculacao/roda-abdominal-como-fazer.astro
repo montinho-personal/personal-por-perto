@@ -1,0 +1,300 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Faq from '../../components/Faq.astro';
+import CtaMontinho from '../../components/CtaMontinho.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import RelatedArticles from '../../components/RelatedArticles.astro';
+import InstagramFollow from '../../components/InstagramFollow.astro';
+import AutorMontinho from '../../components/AutorMontinho.astro';
+import ContextualCta from '../../components/ContextualCta.astro';
+import FerramentaInline from '../../components/FerramentaInline.astro';
+import { breadcrumbSchema, articleSchema, faqSchema, personMontinhoSchema } from '../../lib/schema';
+import { formatDateLong } from '../../lib/slug';
+import { site } from '../../data/site';
+
+const ESCAMILLA_2006 = 'https://pubmed.ncbi.nlm.nih.gov/16649890/';
+const VISPUTE_2011 = 'https://pubmed.ncbi.nlm.nih.gov/21804427/';
+
+const relacionados = [
+  {
+    url: '/musculacao/prancha-abdominal-como-fazer/',
+    titulo: 'Prancha abdominal: como fazer e progredir',
+    descricao: 'O degrau antes da roda: segurar o tronco parado antes de rolar.',
+    tipo: 'Musculação',
+  },
+  {
+    url: '/musculacao/treino-de-abdomen/',
+    titulo: 'Treino de abdômen: o que funciona de verdade',
+    descricao: 'Onde a roda entra numa semana de treino de abdômen.',
+    tipo: 'Musculação',
+  },
+  {
+    url: '/emagrecimento/como-perder-barriga/',
+    titulo: 'Como perder barriga: a verdade sobre a gordura localizada',
+    descricao: 'O que de fato tira a gordura da barriga — e por que não é o abdominal.',
+    tipo: 'Emagrecimento',
+  },
+];
+
+const path = '/musculacao/roda-abdominal-como-fazer';
+const atualizadoEm = '2026-12-30';
+const crumbs = [
+  { nome: 'Início', url: '/' },
+  { nome: 'Musculação', url: '/musculacao/' },
+  { nome: 'Roda abdominal: como fazer', url: path },
+];
+
+const faqs = [
+  {
+    pergunta: 'Para que serve o abdominal com roda?',
+    resposta:
+      'Para fortalecer o abdômen e o resto do tronco num movimento em que eles trabalham para impedir a coluna de arquear enquanto a roda vai à frente. Num estudo com eletromiografia, o rollout com roda ficou entre os exercícios que mais ativaram o reto abdominal e os oblíquos, e ainda puxou o grande dorsal, das costas.',
+  },
+  {
+    pergunta: 'Como se chama o abdominal com rodinha?',
+    resposta:
+      'Rollout, ou abdominal com roda (ab wheel, em inglês). A versão mais comum é feita de joelhos; a mais difícil, em pé, quando a pessoa rola a partir dos pés até quase encostar no chão.',
+  },
+  {
+    pergunta: 'A roda abdominal emagrece ou queima gordura da barriga?',
+    resposta:
+      'Não diretamente. Num estudo, seis semanas de exercícios abdominais, cinco vezes por semana, melhoraram a resistência do abdômen, mas não reduziram a gordura da barriga, a circunferência nem o percentual de gordura. A roda fortalece o músculo; o que tira a gordura de cima dele é gastar mais do que se come, por semanas.',
+  },
+  {
+    pergunta: 'Pode fazer abdominal de rodinha todos os dias?',
+    resposta:
+      'Não é proibido, mas não é preciso. A roda é um exercício intenso para o abdômen e para os ombros, e 2 a 3 sessões por semana, com um dia de folga entre elas, costumam ser suficientes para evoluir. Se a lombar reclamar no dia seguinte, a amplitude está grande demais para o seu momento.',
+  },
+  {
+    pergunta: 'Quantas repetições de roda abdominal fazer?',
+    resposta:
+      'Quantas você fizer com a lombar parada — para quem começa, muitas vezes são 5 ou 6 por série, de joelhos e com amplitude curta. Três séries assim, parando antes de a técnica quebrar, rendem mais do que 20 repetições com o quadril afundando.',
+  },
+  {
+    pergunta: 'Qual a melhor roda para fazer abdominal?',
+    resposta:
+      'Para começar, uma roda dupla ou larga, que balança menos para os lados, e um tapete para os joelhos. A roda com mola de retorno ajuda na volta, que é a parte mais difícil — boa para iniciantes, mas tira um pouco do trabalho do abdômen. A roda simples e estreita é a mais instável e fica para depois.',
+  },
+  {
+    pergunta: 'A roda abdominal faz mal para a coluna?',
+    resposta:
+      'Feita com o quadril encaixado e dentro da amplitude que você controla, o trabalho fica no abdômen; no estudo de eletromiografia, a musculatura da lombar teve ativação baixa, parecida com a dos outros abdominais. O risco aparece quando a roda vai longe demais e a lombar afunda. Quem tem dor lombar ou hérnia deve passar antes por médico ou fisioterapeuta.',
+  },
+];
+
+const title = 'Roda abdominal: como fazer, se funciona e como evoluir';
+const description =
+  'Roda abdominal: como fazer sem forçar a lombar, para que serve, se emagrece, quantas vezes por semana e como evoluir do joelho até em pé.';
+
+const schema = [
+  breadcrumbSchema(crumbs),
+  articleSchema({ titulo: title, descricao: description, url: new URL(path, site.dominio).href, atualizadoEm }),
+  faqSchema(faqs),
+  personMontinhoSchema(),
+];
+---
+
+<Base title={title} description={description} path={path} ogType="article" schema={schema}>
+  <Breadcrumbs crumbs={crumbs} />
+  <div class="container guide-layout">
+    <article class="article-page">
+    <p class="eyebrow">Musculação</p>
+    <h1>Roda abdominal: como fazer, para que serve e como evoluir</h1>
+    <p class="updated">Atualizado em {formatDateLong(atualizadoEm)}</p>
+
+    <p class="lead">
+      A roda abdominal (ou <em>ab wheel</em>) serve para fortalecer o
+      abdômen num dos movimentos mais exigentes que existem para ele: rolar
+      à frente sem deixar a lombar afundar. <strong>Funciona para força e
+      para o abdômen ficar firme — não para queimar a gordura da
+      barriga</strong>. O segredo é começar de joelhos, com amplitude curta,
+      e só ir mais longe quando o quadril parar de cair.
+    </p>
+
+    <div class="prose">
+
+      <h2>Para que serve a roda abdominal</h2>
+      <p>
+        Na roda, o abdômen não faz o que faz no abdominal comum (dobrar o
+        tronco). Ele trabalha para <strong>impedir</strong> que a coluna
+        arqueie enquanto os braços vão à frente — o mesmo papel que ele tem
+        na prancha, só que com a alavanca mudando a cada centímetro.
+      </p>
+      <p>
+        Um <a href={ESCAMILLA_2006} target="_blank" rel="noopener">estudo com
+        eletromiografia (Escamilla e colegas, 2006)</a> comparou abdominais
+        tradicionais e com aparelhos em 21 adultos. O rollout feito com roda
+        ficou entre os exercícios que mais ativaram o reto abdominal (parte de
+        cima e de baixo), os oblíquos interno e externo e o grande dorsal, das
+        costas. A musculatura da lombar teve ativação baixa e parecida em
+        todos os exercícios testados.
+      </p>
+
+      <h2>Como fazer a roda abdominal, passo a passo</h2>
+      <ol>
+        <li><strong>Posição:</strong> ajoelhe num tapete, segure a roda com
+          as mãos abaixo dos ombros e braços esticados.</li>
+        <li><strong>Encaixe:</strong> contraia o abdômen e os glúteos, como se
+          fosse puxar o umbigo para dentro e o quadril para baixo. A lombar
+          fica neutra, sem arco.</li>
+        <li><strong>Ida:</strong> role a roda à frente devagar, levando o
+          quadril junto, só até onde você consegue manter esse encaixe.</li>
+        <li><strong>Volta:</strong> puxe a roda de volta com o abdômen,
+          sem dobrar os braços e sem jogar o quadril para trás primeiro.</li>
+        <li><strong>Respiração:</strong> solte o ar na volta; o tronco fica
+          firme o tempo todo.</li>
+      </ol>
+      <p>
+        O ponto de parada é o mais importante: <strong>a ida termina um pouco
+        antes de a lombar começar a afundar</strong>. Uma parede à frente
+        ajuda a limitar a distância nas primeiras semanas.
+      </p>
+
+      <h2>Do joelho ao em pé: como evoluir</h2>
+      <ul>
+        <li><strong>Antes da roda:</strong> se a <a href="/musculacao/prancha-abdominal-como-fazer/">prancha</a>
+          de 30 segundos ainda é difícil, ela vem primeiro.</li>
+        <li><strong>Degrau 1:</strong> de joelhos, amplitude curta, roda
+          parando na parede.</li>
+        <li><strong>Degrau 2:</strong> de joelhos, afastando a parede aos
+          poucos até os braços ficarem quase acima da cabeça.</li>
+        <li><strong>Degrau 3:</strong> pausa de 1 a 2 segundos no ponto mais
+          longe, antes de voltar.</li>
+        <li><strong>Degrau 4:</strong> em pé, em rampa (pés mais altos que a
+          roda) ou com amplitude curta, e só depois a versão completa.</li>
+      </ul>
+      <p>
+        A regra para subir de degrau é a mesma de qualquer exercício: quando
+        três séries saem com a técnica limpa, a próxima sessão aumenta a
+        distância, não o número de repetições.
+      </p>
+
+      <h2>Os erros que sobrecarregam a lombar</h2>
+      <ul>
+        <li><strong>Quadril afundando:</strong> o sinal de que a roda foi
+          mais longe do que o abdômen aguenta.</li>
+        <li><strong>Quadril empinado:</strong> o contrário — o corpo vira
+          uma tenda e o abdômen quase não trabalha.</li>
+        <li><strong>Braços dobrando na volta:</strong> transforma o
+          exercício num puxão de braço.</li>
+        <li><strong>Velocidade:</strong> rolar rápido e voltar no impulso
+          tira o controle, que é o exercício inteiro.</li>
+      </ul>
+      <p>
+        Dor na lombar durante ou depois não é parte do processo: volte um
+        degrau. Quem já tem dor lombar, hérnia ou dor no ombro deve ter a
+        liberação de um médico ou fisioterapeuta antes — e o guia sobre
+        <a href="/musculacao/treinar-com-dor-lombar/">treinar com dor lombar</a>
+        explica o que muda no treino.
+      </p>
+
+      <h2>A roda abdominal emagrece?</h2>
+      <p>
+        Esta é a pergunta que mais aparece, e a resposta é não — pelo menos
+        não a barriga em particular. Num
+        <a href={VISPUTE_2011} target="_blank" rel="noopener">estudo de Vispute e
+        colegas (2011)</a>, 24 adultos sedentários fizeram sete exercícios
+        abdominais, 2 séries de 10, cinco vezes por semana, durante seis
+        semanas, sem mudar a dieta. O abdômen ficou mais resistente, mas o
+        peso, o percentual de gordura, a gordura da barriga e a
+        circunferência não mudaram.
+      </p>
+      <p>
+        A roda constrói o músculo; quem tira a gordura de cima dele é o
+        balanço entre o que se come e o que se gasta, ao longo de semanas.
+        O artigo sobre <a href="/emagrecimento/como-perder-barriga/">como
+        perder barriga</a> mostra esse caminho.
+      </p>
+
+      <FerramentaInline
+        id="gasto-calorico-diario"
+        texto="Se o objetivo é a barriga aparecer, a roda é só metade da conta: a outra metade é comer um pouco menos do que você gasta. A calculadora estima o seu gasto do dia pelo peso, altura, idade e rotina — é o número de partida para saber quanto é esse pouco menos."
+        acao="Calcular o meu gasto do dia"
+      />
+
+      <h2>Quantas vezes por semana e quantas repetições</h2>
+      <p>
+        Duas a três sessões por semana, com um dia de folga entre elas,
+        costumam ser suficientes. A roda cansa abdômen, ombros e dorsal ao
+        mesmo tempo, e esse conjunto precisa de recuperação como qualquer
+        outro grupo. Para quem começa, 3 séries de 5 a 8 repetições de
+        joelhos, parando antes de a técnica quebrar, é um bom ponto de
+        partida. Ela cabe no fim do treino ou dentro do
+        <a href="/musculacao/treino-de-abdomen/">treino de abdômen</a>.
+      </p>
+
+      <h2>Qual roda escolher</h2>
+      <ul>
+        <li><strong>Roda dupla ou larga:</strong> balança menos para os
+          lados; a melhor para começar.</li>
+        <li><strong>Roda simples e estreita:</strong> mais instável, pede mais
+          controle; fica para quem já domina o movimento.</li>
+        <li><strong>Com mola de retorno:</strong> ajuda na volta, a parte
+          mais difícil. Facilita o começo, mas tira parte do trabalho.</li>
+        <li><strong>Com apoio de cotovelo:</strong> encurta a alavanca e deixa
+          o exercício mais leve, parecido com uma prancha em movimento.</li>
+        <li><strong>Tapete:</strong> vale mais do que qualquer modelo de roda
+          para quem faz de joelhos.</li>
+      </ul>
+
+      <h2>Quando vale ter alguém olhando</h2>
+      <p>
+        O detalhe que decide a roda — até onde ir antes de a lombar ceder —
+        é difícil de enxergar em si mesmo. Um personal trainer vê o quadril
+        de lado, marca o ponto de parada e decide quando é hora de afastar
+        a parede.
+      </p>
+    </div>
+
+    <Faq faqs={faqs} titulo="Perguntas frequentes sobre a roda abdominal" />
+
+    <ContextualCta path={path} assunto={title} />
+    <InstagramFollow tema="geral" />
+    <AutorMontinho />
+
+    <RelatedArticles itens={relacionados} />
+    </article>
+
+    <Sidebar />
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+      <CtaMontinho variante="destaque" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .guide-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+    padding-block: var(--sp-7);
+  }
+  @media (min-width: 980px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: var(--sp-7);
+    }
+  }
+  .article-page {
+    min-width: 0;
+    max-width: 760px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: var(--step--1);
+    margin-top: var(--sp-2);
+  }
+  .lead {
+    margin-top: var(--sp-4);
+    font-size: var(--step-1);
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+  .article-page .prose {
+    margin-top: var(--sp-5);
+  }
+</style>

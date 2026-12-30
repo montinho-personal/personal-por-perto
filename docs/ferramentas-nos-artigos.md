@@ -244,3 +244,5 @@ A análise completa — dúvida de cada artigo, frase literal de cada encaixe e 
 - 09/12 — `/guias/treinar-de-ressaca/` — artigo novo: bloco caminhada depois de "o que dá para fazer" — "se o treino do dia vai ser uma caminhada leve, quanto ela gasta?"
 - 09/12 — `/guias/comecar-academia-agora-ou-em-janeiro/` — artigo novo: bloco rotina depois do plano das 4 semanas — "o plano só funciona se couber na sua semana real"
 - 09/12 — `/emagrecimento/projeto-verao/` — artigo novo: bloco calculadora-de-emagrecimento em "quanto dá para mudar em 8 semanas"
+- 30/12 — `/musculacao/roda-abdominal-como-fazer/` — artigo novo: bloco gasto-calorico-diario em "A roda abdominal emagrece?" — "a roda é só metade da conta: a outra metade é comer um pouco menos do que você gasta"
+- 30/12 — `/musculacao/barra-australiana-como-fazer/` — artigo novo: bloco auditoria em "ajuda na barra fixa?" — "é fácil acabar com três exercícios de puxar no mesmo dia e nenhum no resto da semana"

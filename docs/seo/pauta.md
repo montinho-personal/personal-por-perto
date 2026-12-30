@@ -36,8 +36,8 @@ fica "—" até haver número. O sinal de demanda é onde a busca apareceu
 | 16 | Rosca 21: como fazer | idem | 14.800 (idem) | nada; liga em `rosca-direta-como-fazer` · ⚠️ 27/12: o site do Montinho já tem `/blog/rosca-21` |
 | 17 | Tríceps coice: como fazer | idem | 14.800 (idem) | "coice" só no de glúteo · ⚠️ 27/12: o site do Montinho já tem `/blog/triceps-coice` |
 | 18 | Farmer walk (caminhada do fazendeiro) | idem; é estação do HYROX | 9.900 (idem) | nada; liga em `treino-hyrox` e `pegada-e-antebraco` · ⚠️ 27/12: o site do Montinho já tem `/blog/farmer-walk` |
-| 19 | Roda abdominal: como fazer | idem | 4.400 (idem) | nada |
-| 20 | Barra australiana (remada invertida) | idem | 4.400 (idem) | nada; liga em `barra-fixa-como-fazer` |
+| ~~19~~ | ~~Roda abdominal: como fazer~~ — ✅ publicado em 30/12/2026: `/musculacao/roda-abdominal-como-fazer/` | idem | 4.400 (idem) | nada |
+| ~~20~~ | ~~Barra australiana (remada invertida)~~ — ✅ publicado em 30/12/2026: `/musculacao/barra-australiana-como-fazer/` | idem | 4.400 (idem) | nada; liga em `barra-fixa-como-fazer` |
 | 21 | Step up (subida no banco) | idem | 2.900 (idem) | nada |
 | 22 | Nordic curl | idem | 2.400 (idem) | nada; liga em `treino-de-posterior-de-coxa` |
 | 23 | Aula experimental em academia é obrigatória? O que diz a lei | PAA e autocompletar "aula experimental academia lei" (busca do Montinho, 18/11) | — | nada; só com fonte legal (lei ou Procon) |
