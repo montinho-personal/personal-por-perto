@@ -82,8 +82,7 @@ export const cidade: Cidade = {
 
   academiasProximas: [
     { nome: 'Fit Mania Beira Rio', detalhe: 'na Av. Sônia Côrtes, no Beira Rio' },
-    { nome: 'Fit Mania Rua 10', detalhe: 'na Rua 10, na Cidade Nova' },
-    { nome: 'Fit Mania Cidade Jardim', detalhe: 'na Av. dos Ipês, no Cidade Jardim' },
+    { nome: 'Fit Mania União', detalhe: 'na Rua 10, no bairro União' },
   ],
 
   destaquesFitness: [
@@ -136,5 +135,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Parauapebas', url: 'https://www.parauapebas.pa.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-06',
+  academiasVerificadasEm: '2026-12-31',
+  atualizadoEm: '2026-12-31',
 };

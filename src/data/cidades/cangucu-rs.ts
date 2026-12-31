@@ -96,5 +96,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura Municipal de Canguçu', url: 'https://www.cangucu.rs.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
+  academiasVerificadasEm: '2026-12-31',
   atualizadoEm: '2026-11-19',
 };

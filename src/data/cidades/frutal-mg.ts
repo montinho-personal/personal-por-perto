@@ -63,7 +63,13 @@ export const cidade: Cidade = {
   culturaEsportiva:
     'A cultura esportiva de Frutal é a de uma cidade média do interior, com adesão à caminhada e à corrida de rua, uso das áreas verdes públicas e movimentação esportiva ligada à comunidade universitária.',
   academias:
-    'A oferta reúne academias de bairro, estúdios e profissionais autônomos, complementados pela estrutura pública do Parque Ecológico e das praças para treino ao ar livre.',
+    'A oferta reúne uma unidade da rede Skyfit, boxes de cross training, academias de bairro, estúdios e profissionais autônomos, complementados pela estrutura pública do Parque Ecológico e das praças para treino ao ar livre.',
+
+  academiasProximas: [
+    { nome: 'SkyFit Academia Frutal', detalhe: 'na Av. Presidente Juscelino Kubitschek, no Progresso' },
+    { nome: 'Akona Fit Cross Training', detalhe: 'na Av. Campos Sales, no Alto da Boa Vista' },
+    { nome: 'Cross Life Frutal', detalhe: 'na Av. Goiás' },
+  ],
 
   destaquesFitness: [
     'Parque Ecológico de Frutal como principal hub público de treino ao ar livre.',
@@ -91,5 +97,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Frutal', url: 'https://www.frutal.mg.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-17',
+  academiasVerificadasEm: '2026-12-31',
+  atualizadoEm: '2026-12-31',
 };

@@ -102,6 +102,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Petrolina', url: 'https://petrolina.pe.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
+  academiasVerificadasEm: '2026-12-31',
   atualizadoEm: '2026-11-17',
 
   capaArte: {

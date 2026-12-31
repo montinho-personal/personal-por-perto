@@ -2041,3 +2041,29 @@ Parte A do dia:
 - **Chapadinha/MA**, 1 academia: Academia Wellness (Av. Presidente Vargas, 397, Centro: Wellhub + TotalPass). Recusadas: Extreme Academia, Outset Academia e Ferreira Academia (só cadastro de CNPJ, sem prova de funcionamento) e Academia da Saúde (marcada como fechada).
 - **Gaspar/SC**, 2 academias da rede UFit, ambas com Wellhub + TotalPass: UFit Gaspar Centro (Rua São Pedro, 89; o bairro diverge, Centro × Sete de Setembro, então entra só a rua) e UFit Gaspar Santa Terezinha (Av. Frei Godofredo, 689, Santa Terezinha). Recusadas: Orsi Academia (só Wellhub legível; o site da Página Amarela está fora da rede) e as demais do Wellhub (BluLive e Courtz Arena ficam no bairro Figueira, mas só com essa fonte). Smart Fit não tem unidade em Gaspar. O site da UFit e o portal de turismo da prefeitura não abriram (fora da rede / 403 do próprio site).
 - Textos de `academias` ajustados nas duas para citar as academias da lista.
+
+### 31/12/2026 — leva 82 (rotina, Parte B: Parauapebas e Petrolina)
+
+**Parauapebas/PA** — 3 entradas → 1 mantida, 1 corrigida, 1 removida.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Fit Mania Beira Rio, "na Av. Sônia Côrtes, no Beira Rio" | mantida | TotalPass (Av. Sonia Cortes, 02, Quadra 56, Beira Rio) + Wellhub "Fit Mania Beira Rio 2" (Av. Sônia Côrtes, 2, Quadra 56, Beira Rio) |
+| Fit Mania Rua 10, "na Rua 10, na Cidade Nova" | **nome e detalhe corrigidos** para "Fit Mania União", "na Rua 10, no bairro União": as duas fontes põem a unidade no bairro União, não na Cidade Nova (número diverge: 282 × 592, fica sem número) | TotalPass "Fit Mania Academia União" + Wellhub "Fit Mania - União" |
+| Fit Mania Cidade Jardim, "na Av. dos Ipês, no Cidade Jardim" | **removida**: só o Wellhub tem o nome, com endereço incoerente ("Apoena", CEP 65907-230, que é do Maranhão); nenhuma fonte cita a Av. dos Ipês; a TotalPass não tem a unidade; o site da rede está fora da rede do ambiente | — |
+
+Cidade fica com 2 entradas.
+
+**Petrolina/PE** — 3 entradas mantidas, nada alterado (sem mudança de `atualizadoEm`).
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Smart Fit Petrolina, "na Av. da Integração, na Vila Eduardo" | mantida | página oficial (Avenida da Integração, 550, Vila Eduardo) |
+| Selfit Tancredo Neves, "na Av. Presidente Tancredo Neves, no Centro" | mantida | página oficial (selfitacademias.com.br/academias/pernambuco/petrolina/tancredo-neves: Av. Presidente Tancredo Neves, 1079, Centro) |
+| Selfit Antônio Cassimiro, "na Av. Fernando Farias" | mantida | página oficial (Av. Fernando Farias, 380, Antonio Cassimiro) |
+
+Saldo da leva: 4 mantidas, 1 removida, 1 detalhe corrigido. Fila: 10 cidades.
+
+Parte A do dia:
+- **Frutal/MG**, 3 academias, cada uma com Wellhub + TotalPass: SkyFit Academia Frutal (Av. Pres. Juscelino Kubitschek, Progresso; número diverge, 1161 × 1169, entra sem número), Akona Fit Cross Training (Av. Campos Sales, 1017, Alto da Boa Vista) e Cross Life Frutal (Av. Goiás, 1766; bairro "Nova" × "Nova Frutal", entra só a rua). Recusadas: Uai Fit (só Wellhub), Territorio Academia e Connection Trainning DR (só TotalPass), e o estúdio de dança e o de pilates (não são academia).
+- **Canguçu/RS**, 0 academia: o Wellhub lista DC Fitness, Red Fit, Academia Bem Estar, Academia Fitness Center Canguçu e Box 95, mas nenhuma aparece numa segunda fonte (TotalPass sem unidade na cidade; busca aberta só trouxe diretórios de escola). Data registrada; a cidade sai da fila sem lista.
