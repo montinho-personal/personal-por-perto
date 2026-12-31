@@ -26,7 +26,10 @@ import { site } from '../../data/site';
  */
 
 /** Data de conferência das fontes, no formato DD/MM/AAAA. */
-const ultimaVerificacao = '29/12/2026';
+const ultimaVerificacao = '31/12/2026';
+const GAZETA_RES_MASC = 'https://www.gazetaesportiva.com/sao-silvestre-conteudo/queniano-ganha-a-101a-sao-silvestre-e-brasileiros-ficam-fora-do-podio/';
+const GAZETA_RES_FEM = 'https://www.gazetaesportiva.com/sao-silvestre-conteudo/sheila-chepkirui-campea-feminina-sao-silvestre-2026/';
+const GE_RES = 'https://ge.globo.com/atletismo/noticia/2026/12/31/quenianos-sao-campeoes-da-sao-silvestre-2026-nubia-oliveira-completa-o-podio-pelo-3o-ano-seguido.ghtml';
 /** Data dos prints da plataforma de inscrição e do site oficial (o site dá 403 aqui). */
 const dataDosPrints = '13/10/2026';
 
@@ -115,7 +118,7 @@ const relacionados = [
 
 const path = '/guias/sao-silvestre-2026';
 const publicadoEm = '2026-10-13';
-const atualizadoEm = '2026-12-29';
+const atualizadoEm = '2026-12-31';
 const crumbs = [
   { nome: 'Início', url: '/' },
   { nome: 'Guias', url: '/guias/' },
@@ -183,15 +186,20 @@ const faqs = [
       'A organização divulgou a medalha da 101ª edição em novembro: tem o novo logotipo da prova e a frase "A primeira dos próximos cem anos" na fita, grafismos da nova marca na borda e, no verso, o percurso de 15 km em alto-relevo sobre o mapa de São Paulo. Pela primeira vez, combina dourado e prateado. Recebe quem termina a prova.',
   },
   {
+    pergunta: 'Quem ganhou a São Silvestre 2026?',
+    resposta:
+      'Os quenianos. No feminino, Sheila Chepkirui venceu com 50min40s, à frente da tanzaniana Sisilia Panga; a brasileira Núbia de Oliveira foi a terceira, com 52min32s, pelo terceiro ano seguido. No masculino, venceu o queniano Samwel — Samwel Nyamai para a Gazeta Esportiva, veículo da organizadora, e Samwel Mailu para o ge —, com o uruguaio Valentín Soca em segundo e o queniano Collins Kiptoo em terceiro. O melhor brasileiro foi Wendell Jerônimo, em sexto.',
+  },
+  {
     pergunta: 'Quem ganhou a São Silvestre 2025?',
     resposta:
-      'Na 100ª edição, em 31/12/2025, a Prefeitura de São Paulo registrou a vitória da tanzaniana Sicilia Panga no feminino e do etíope Muse Chizachew no masculino, com os brasileiros Fábio Jesus e Núbia Oliveira em terceiro. A grafia dos nomes varia entre veículos; a de 2026 entra aqui depois da prova, com a fonte.',
+      'Na 100ª edição, em 31/12/2025, a Prefeitura de São Paulo registrou a vitória da tanzaniana Sicilia Panga no feminino e do etíope Muse Chizachew no masculino, com os brasileiros Fábio Jesus e Núbia Oliveira em terceiro. A grafia dos nomes varia entre veículos.',
   },
 ];
 
-const title = 'São Silvestre 2026: Data, Inscrição, Percurso e Horário';
+const title = 'São Silvestre 2026: Resultado, Vencedores e Percurso';
 const description =
-  'São Silvestre 2026 em 31/12 na Paulista: 15 km, horário de cada largada, tempo máximo, valor dos kits, inscrição até 27/11, retirada do kit e premiação.';
+  'Resultado da São Silvestre 2026: Sheila Chepkirui e o queniano Samwel vencem, Núbia de Oliveira é 3ª. E mais: percurso de 15 km, horários e premiação.';
 
 const schema = [
   breadcrumbSchema(crumbs),
@@ -206,7 +214,7 @@ const schema = [
   <div class="container guide-layout">
     <article class="article-page">
     <p class="eyebrow">Eventos</p>
-    <h1>São Silvestre 2026: data, inscrição, percurso e horário</h1>
+    <h1>São Silvestre 2026: resultado, vencedores e percurso</h1>
     <p class="updated">
       Última verificação: {ultimaVerificacao} · Atualizado em {formatDateLong(atualizadoEm)}
     </p>
@@ -224,6 +232,7 @@ const schema = [
       <div class="table-wrap">
         <table>
           <tbody>
+            <tr><th scope="row">Resultado</th><td>Feminino: Sheila Chepkirui (Quênia), 50min40s · Masculino: Samwel (Quênia) · Núbia de Oliveira 3ª; Wendell Jerônimo, melhor brasileiro, 6º</td></tr>
             <tr><th scope="row">Data</th><td>Quinta-feira, 31 de dezembro de 2026</td></tr>
             <tr><th scope="row">Edição</th><td>101ª, a primeira depois do centenário</td></tr>
             <tr><th scope="row">Distância</th><td>15 km</td></tr>
@@ -412,6 +421,41 @@ const schema = [
         Brasileira de Atletismo para provas de 15 km.
       </p>
 
+      <h2>Resultado da São Silvestre 2026</h2>
+      <p>
+        A 101ª edição foi dos quenianos, com largadas antecipadas em duas
+        horas por causa do calor. Os dados abaixo saem da Gazeta Esportiva
+        (veículo da Fundação Cásper Líbero, que realiza a prova) e do ge, e
+        só entram aqui quando os dois dizem o mesmo.
+      </p>
+      <ul>
+        <li>
+          <strong>Feminino:</strong> Sheila Chepkirui (Quênia) venceu com
+          <strong>50min40s</strong>. Em segundo, a tanzaniana Sisilia Panga,
+          campeã de 2025; em terceiro, a brasileira <strong>Núbia de
+          Oliveira</strong>, com <strong>52min32s</strong> — o terceiro pódio
+          seguido dela.
+        </li>
+        <li>
+          <strong>Masculino:</strong> venceu o queniano Samwel, que a Gazeta
+          Esportiva chama de Samwel Nyamai e o ge de Samwel Mailu. Em
+          segundo, o uruguaio Valentín Soca; em terceiro, o queniano Collins
+          Kiptoo.
+        </li>
+        <li>
+          <strong>Melhor brasileiro:</strong> Wendell Jerônimo (Wendell Souza,
+          no ge), em sexto. O ge registra que ele subiu de sétimo para sexto
+          após a desclassificação de um atleta por ajuda externa.
+        </li>
+      </ul>
+      <p>
+        O tempo do campeão masculino (44min22s na Gazeta, 44min20s no ge) e
+        os da segunda e do terceiro colocados divergem por poucos segundos
+        entre os dois veículos, então ficam de fora até o resultado oficial.
+        O campeão entre os cadeirantes por enquanto só aparece numa fonte e
+        também fica de fora.
+      </p>
+
       <h2>Resultado da São Silvestre 2025</h2>
       <p>
         Na 100ª edição, em 31/12/2025, a Prefeitura de São Paulo registrou a
@@ -419,15 +463,13 @@ const schema = [
         etíope <strong>Muse Chizachew</strong> no masculino. Os brasileiros
         Fábio Jesus e Núbia Oliveira terminaram em terceiro lugar. A grafia
         dos nomes estrangeiros varia entre veículos; e os tempos não estão
-        aqui porque os números divergem entre as fontes que conferimos. Os
-        vencedores de 2026 entram nesta página depois da prova, somente com
-        fonte oficial.
+        aqui porque os números divergem entre as fontes que conferimos.
       </p>
 
       <h2>Como treinar para os 15 km da São Silvestre</h2>
       <p>
-        Faltam cerca de nove semanas — tempo de verdade para quem já corre 5
-        ou 10 km chegar bem aos 15. O que mais pesa:
+        De olho na próxima edição: quem já corre 5 ou 10 km tem tempo de
+        sobra para chegar bem aos 15. O que mais pesa:
       </p>
       <ul>
         <li>
@@ -462,6 +504,14 @@ const schema = [
 
       <h2>Fontes</h2>
       <ul class="small">
+        <li>
+          Resultado de 2026, em 31/12/2026: <a href={GAZETA_RES_FEM}
+          target="_blank" rel="noopener">Gazeta Esportiva, feminino</a>,
+          <a href={GAZETA_RES_MASC} target="_blank" rel="noopener">Gazeta
+          Esportiva, masculino</a> e <a href={GE_RES} target="_blank"
+          rel="noopener">ge</a>. O site oficial (saosilvestre.com.br) não abre
+          no ambiente em que esta página é conferida.
+        </li>
         <li>
           <a href={GAZETA_2026} target="_blank" rel="noopener">Gazeta
           Esportiva (Fundação Cásper Líbero), 30/09/2026</a>: 101ª edição,
