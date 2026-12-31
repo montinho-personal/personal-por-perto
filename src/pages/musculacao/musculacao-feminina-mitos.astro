@@ -17,6 +17,9 @@ import { rotas } from '../../lib/links';
 import { fontesExternas } from '../../data/fontesExternas';
 
 const oms = fontesExternas.oms;
+const HANDELSMAN_2018 = 'https://pubmed.ncbi.nlm.nih.gov/30010735/';
+const WATSON_2018 = 'https://pubmed.ncbi.nlm.nih.gov/28975661/';
+const SCHOENFELD_2016 = 'https://pubmed.ncbi.nlm.nih.gov/27102172/';
 const sbme = fontesExternas.sbme;
 
 const relacionados = [
@@ -41,7 +44,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/musculacao-feminina-mitos';
-const atualizadoEm = '2026-11-19';
+const atualizadoEm = '2026-12-31';
 const capa = '/capas-conteudo/musculacao-feminina-mitos.webp';
 const capaAlt =
   'Capa do artigo Musculação feminina — 7 mitos: mulher treinando avanço com halter na academia, ao lado da lista dos sete mitos mais comuns sobre treino de força feminino — Personal por Perto';
@@ -52,6 +55,11 @@ const crumbs = [
 ];
 
 const faqs = [
+  {
+    pergunta: 'O que a musculação faz no corpo feminino?',
+    resposta:
+      'Constrói e preserva músculo, deixa o corpo mais firme (o "tônus" é músculo com menos gordura por cima), aumenta a força para o dia a dia e protege os ossos — num estudo com mulheres na pós-menopausa, oito meses de treino pesado, duas vezes por semana, aumentaram a densidade óssea da coluna. Não masculiniza: a testosterona do homem adulto é mais de 15 vezes a da mulher, e é ela que explica boa parte da diferença de massa muscular.',
+  },
   {
     pergunta: 'Musculação deixa a mulher "grande" e masculinizada?',
     resposta:
@@ -76,6 +84,16 @@ const faqs = [
     pergunta: 'Como é um treino de musculação para emagrecer feminino?',
     resposta:
       'O mesmo de qualquer treino para emagrecer: musculação do corpo inteiro 2 a 4 vezes por semana, com carga que sobe aos poucos, cardio como complemento e alimentação em déficit calórico. Não precisa de versão "feminina" com peso leve: numa meta-análise, mulheres e homens no mesmo protocolo ganharam músculo em proporção parecida. A ênfase (mais pernas e glúteos, por exemplo) é escolha de objetivo, não regra.',
+  },
+  {
+    pergunta: 'Quantas vezes por semana a mulher deve fazer musculação?',
+    resposta:
+      'Para quem começa, 2 a 3 vezes por semana já funcionam; 3 a 4 é um bom alvo depois. O que mais pesa é cada grupo muscular ser treinado pelo menos duas vezes na semana: numa meta-análise, duas vezes renderam mais músculo do que uma, com o mesmo volume total. Como dividir esses dias está no artigo sobre divisão de treino.',
+  },
+  {
+    pergunta: 'Se eu parar de treinar, o músculo vira gordura?',
+    resposta:
+      'Não. Músculo e gordura são tecidos diferentes, e um não se transforma no outro. O que acontece ao parar é perder parte do músculo aos poucos e, se a alimentação não acompanhar a queda do gasto, ganhar gordura — as duas coisas juntas dão a impressão de que um virou o outro. E o que foi construído volta mais rápido quando você retoma.',
   },
   {
     pergunta: 'Posso treinar menstruada ou devo pular os dias do ciclo?',
@@ -126,12 +144,23 @@ const schema = [
       atenção no treino das mulheres.
     </p>
 
+    <p class="lead">
+      A resposta curta: <strong>musculação não masculiniza e não atrapalha o
+      emagrecimento</strong>. Ela deixa o corpo mais firme, protege os ossos
+      e ajuda a perder gordura sem perder músculo — com o mesmo treino que
+      funciona para qualquer pessoa, ajustado ao seu objetivo e ao seu nível.
+    </p>
+
     <div class="prose">
       <h2>Mito 1: "Vou ficar grande e masculinizada"</h2>
       <p>
         O medo número um é o mais fácil de aposentar: hipertrofia em
-        larga escala depende de testosterona, e a produção feminina é
-        uma fração pequena da masculina. Com treino sério, o que a
+        larga escala depende de testosterona, e a do homem adulto circula
+        em nível <strong>mais de 15 vezes maior</strong> que a da mulher,
+        segundo uma <a href={HANDELSMAN_2018} target="_blank"
+        rel="noopener">revisão de Handelsman e colegas (2018)</a> — que
+        liga essa diferença à maior parte da distância de massa muscular
+        e força entre os sexos. Com treino sério, o que a
         mulher constrói é o corpo firme e definido que a maioria
         procura — porque <strong>"tônus" é literalmente
         músculo</strong> com menos gordura por cima.
@@ -181,6 +210,19 @@ const schema = [
       <p>
         "Pesado" significa desafiador para o seu nível, com técnica
         limpa — e isso torna o corpo mais resistente, não mais frágil.
+      </p>
+
+      <p>
+        O exemplo mais forte vem de quem mais teria motivo para evitar
+        carga. No <a href={WATSON_2018} target="_blank" rel="noopener">estudo
+        LIFTMOR (Watson e colegas, 2018)</a>, 101 mulheres de 65 anos em média,
+        já com osteopenia ou osteoporose, treinaram duas vezes por semana,
+        30 minutos, com séries de 5 repetições acima de 85% da carga máxima,
+        sempre supervisionadas. Em oito meses, a densidade óssea da coluna
+        subiu 2,9%, contra queda de 1,2% no grupo de exercício leve em casa —
+        e houve um único problema, um espasmo leve nas costas. Quem tem
+        osteoporose só deve seguir esse caminho com liberação médica e
+        acompanhamento.
       </p>
 
       <h2>Mito 4: "Para emagrecer, o negócio é cardio"</h2>
@@ -238,6 +280,41 @@ const schema = [
       />
 
 
+      <h2>Quantas vezes por semana e como dividir o treino</h2>
+      <p>
+        Para quem começa, 2 a 3 treinos por semana já funcionam; 3 a 4 é um
+        bom alvo depois que a rotina pega. O que mais pesa não é o número de
+        idas à academia, e sim quantas vezes cada grupo muscular é treinado:
+        numa <a href={SCHOENFELD_2016} target="_blank" rel="noopener">meta-análise
+        de Schoenfeld e colegas (2016)</a>, treinar cada músculo duas vezes
+        por semana rendeu mais hipertrofia do que uma vez, com o mesmo volume
+        total.
+      </p>
+      <p>
+        Na prática, isso favorece treinos de corpo inteiro (para 2 ou 3 dias)
+        ou divisões em superiores e inferiores (para 4 dias), e não o "dia de
+        perna" uma vez por semana. As opções e quando usar cada uma estão em
+        <a href="/musculacao/divisao-de-treino/">divisão de treino</a> e em
+        <a href="/musculacao/frequencia-de-treino/">frequência de treino</a>.
+        E costas, ombros e braços entram também: treinar a parte de cima
+        com carga não masculiniza, pelo mesmo motivo do Mito 1.
+      </p>
+
+      <h2>Depois dos 30, 40, 50 e 60 anos</h2>
+      <p>
+        Nenhuma idade é tarde para começar — e quanto mais o tempo passa,
+        mais a musculação vale, porque a perda natural de músculo e de osso
+        se acelera, principalmente depois da menopausa. O LIFTMOR, acima, foi
+        feito com mulheres de 65 anos em média. O que muda com a idade é o
+        ritmo de progressão e a atenção a articulações e a condições de
+        saúde, que pedem conversa com o médico antes. Os detalhes estão em
+        <a href="/musculacao/musculacao-depois-dos-40/">musculação depois dos
+        40</a> e <a href="/musculacao/musculacao-na-menopausa/">musculação na
+        menopausa</a>; para quem parou e quer voltar, o
+        <a href="/musculacao/destreino/">artigo sobre destreino</a> mostra o
+        que se perde e quão rápido volta.
+      </p>
+
       <h2>O que muda de verdade no treino feminino</h2>
       <ul>
         <li><strong>Objetivos e ênfases:</strong> o plano respeita o que você quer construir — sem imposição de modelo.</li>
@@ -264,7 +341,10 @@ const schema = [
       <h2>Referências</h2>
       <ul class="fontes">
         <li><a href="https://pubmed.ncbi.nlm.nih.gov/32218059/" target="_blank" rel="noopener noreferrer">Roberts BM, Nuckols G, Krieger JW. Sex differences in resistance training: a systematic review and meta-analysis. Journal of Strength and Conditioning Research, 2020</a></li>
-        <li>Conferidas em 19/11/2026.</li>
+        <li><a href={HANDELSMAN_2018} target="_blank" rel="noopener noreferrer">Handelsman DJ, Hirschberg AL, Bermon S. Circulating testosterone as the hormonal basis of sex differences in athletic performance. Endocrine Reviews, 2018</a></li>
+        <li><a href={WATSON_2018} target="_blank" rel="noopener noreferrer">Watson SL et al. High-intensity resistance and impact training improves bone mineral density and physical function in postmenopausal women with osteopenia and osteoporosis: the LIFTMOR randomized controlled trial. Journal of Bone and Mineral Research, 2018</a></li>
+        <li><a href={SCHOENFELD_2016} target="_blank" rel="noopener noreferrer">Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. Sports Medicine, 2016</a></li>
+        <li>Conferidas em 19/11/2026; as três últimas, em 31/12/2026.</li>
       </ul>
     </div>
 
