@@ -29,6 +29,8 @@ import { site } from '../../data/site';
 const ultimaVerificacao = '31/12/2026';
 const GAZETA_RES_MASC = 'https://www.gazetaesportiva.com/sao-silvestre-conteudo/queniano-ganha-a-101a-sao-silvestre-e-brasileiros-ficam-fora-do-podio/';
 const GAZETA_RES_FEM = 'https://www.gazetaesportiva.com/sao-silvestre-conteudo/sheila-chepkirui-campea-feminina-sao-silvestre-2026/';
+const AB_RES = 'https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/queniano-samwel-nyamai-mailu-vence-sao-silvestre';
+const AB_RES_NUBIA = 'https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira';
 const GE_RES = 'https://ge.globo.com/atletismo/noticia/2026/12/31/quenianos-sao-campeoes-da-sao-silvestre-2026-nubia-oliveira-completa-o-podio-pelo-3o-ano-seguido.ghtml';
 /** Data dos prints da plataforma de inscrição e do site oficial (o site dá 403 aqui). */
 const dataDosPrints = '13/10/2026';
@@ -188,7 +190,7 @@ const faqs = [
   {
     pergunta: 'Quem ganhou a São Silvestre 2026?',
     resposta:
-      'Os quenianos. No feminino, Sheila Chepkirui venceu com 50min40s, à frente da tanzaniana Sisilia Panga; a brasileira Núbia de Oliveira foi a terceira, com 52min32s, pelo terceiro ano seguido. No masculino, venceu o queniano Samwel — Samwel Nyamai para a Gazeta Esportiva, veículo da organizadora, e Samwel Mailu para o ge —, com o uruguaio Valentín Soca em segundo e o queniano Collins Kiptoo em terceiro. O melhor brasileiro foi Wendell Jerônimo, em sexto.',
+      'Os quenianos. No feminino, Sheila Chepkirui venceu com 50min40s, à frente da tanzaniana Sisilia Panga; a brasileira Núbia de Oliveira foi a terceira, com 52min32s, pelo terceiro ano seguido. No masculino, venceu o queniano Samwel Nyamai Mailu, com 44min22s; o uruguaio Valentín Soca foi o segundo (45min05s) e o queniano Collins Kiptoo, o terceiro (45min08s). O melhor brasileiro foi Wendell Jerônimo Souza, em sexto.',
   },
   {
     pergunta: 'Quem ganhou a São Silvestre 2025?',
@@ -199,7 +201,7 @@ const faqs = [
 
 const title = 'São Silvestre 2026: Resultado, Vencedores e Percurso';
 const description =
-  'Resultado da São Silvestre 2026: Sheila Chepkirui e o queniano Samwel vencem, Núbia de Oliveira é 3ª. E mais: percurso de 15 km, horários e premiação.';
+  'Resultado da São Silvestre 2026: Samwel Mailu (44min22s) e Sheila Chepkirui (50min40s) vencem, Núbia de Oliveira é 3ª. Pódios, brasileiros e percurso.';
 
 const schema = [
   breadcrumbSchema(crumbs),
@@ -232,7 +234,7 @@ const schema = [
       <div class="table-wrap">
         <table>
           <tbody>
-            <tr><th scope="row">Resultado</th><td>Feminino: Sheila Chepkirui (Quênia), 50min40s · Masculino: Samwel (Quênia) · Núbia de Oliveira 3ª; Wendell Jerônimo, melhor brasileiro, 6º</td></tr>
+            <tr><th scope="row">Resultado</th><td>Masculino: Samwel Nyamai Mailu (Quênia), 44min22s · Feminino: Sheila Chepkirui (Quênia), 50min40s · Núbia de Oliveira 3ª; Wendell Jerônimo Souza, melhor brasileiro, 6º</td></tr>
             <tr><th scope="row">Data</th><td>Quinta-feira, 31 de dezembro de 2026</td></tr>
             <tr><th scope="row">Edição</th><td>101ª, a primeira depois do centenário</td></tr>
             <tr><th scope="row">Distância</th><td>15 km</td></tr>
@@ -425,35 +427,35 @@ const schema = [
       <p>
         A 101ª edição foi dos quenianos, com largadas antecipadas em duas
         horas por causa do calor. Os dados abaixo saem da Gazeta Esportiva
-        (veículo da Fundação Cásper Líbero, que realiza a prova) e do ge, e
-        só entram aqui quando os dois dizem o mesmo.
+        (veículo da Fundação Cásper Líbero, que realiza a prova), da Agência
+        Brasil e do ge, e só entram aqui quando pelo menos dois dizem o
+        mesmo.
       </p>
       <ul>
         <li>
           <strong>Feminino:</strong> Sheila Chepkirui (Quênia) venceu com
           <strong>50min40s</strong>. Em segundo, a tanzaniana Sisilia Panga,
-          campeã de 2025; em terceiro, a brasileira <strong>Núbia de
+          campeã de 2025, com 51min25s; em terceiro, a brasileira <strong>Núbia de
           Oliveira</strong>, com <strong>52min32s</strong> — o terceiro pódio
           seguido dela.
         </li>
         <li>
-          <strong>Masculino:</strong> venceu o queniano Samwel, que a Gazeta
-          Esportiva chama de Samwel Nyamai e o ge de Samwel Mailu. Em
-          segundo, o uruguaio Valentín Soca; em terceiro, o queniano Collins
-          Kiptoo.
+          <strong>Masculino:</strong> o queniano <strong>Samwel Nyamai
+          Mailu</strong> venceu com <strong>44min22s</strong>. Em segundo, o
+          uruguaio Valentín Soca, com 45min05s; em terceiro, o queniano
+          Collins Kiptoo, com 45min08s.
         </li>
         <li>
-          <strong>Melhor brasileiro:</strong> Wendell Jerônimo (Wendell Souza,
-          no ge), em sexto. O ge registra que ele subiu de sétimo para sexto
+          <strong>Melhor brasileiro:</strong> Wendell Jerônimo Souza, em
+          sexto. O ge registra que ele subiu de sétimo para sexto
           após a desclassificação de um atleta por ajuda externa.
         </li>
       </ul>
       <p>
-        O tempo do campeão masculino (44min22s na Gazeta, 44min20s no ge) e
-        os da segunda e do terceiro colocados divergem por poucos segundos
-        entre os dois veículos, então ficam de fora até o resultado oficial.
-        O campeão entre os cadeirantes por enquanto só aparece numa fonte e
-        também fica de fora.
+        Os tempos acima são os que a Gazeta Esportiva e a Agência Brasil
+        publicam iguais; o ge traz diferenças de até dois segundos. O
+        campeão entre os cadeirantes por enquanto só aparece numa fonte e
+        fica de fora até a confirmação.
       </p>
 
       <h2>Resultado da São Silvestre 2025</h2>
@@ -508,8 +510,10 @@ const schema = [
           Resultado de 2026, em 31/12/2026: <a href={GAZETA_RES_FEM}
           target="_blank" rel="noopener">Gazeta Esportiva, feminino</a>,
           <a href={GAZETA_RES_MASC} target="_blank" rel="noopener">Gazeta
-          Esportiva, masculino</a> e <a href={GE_RES} target="_blank"
-          rel="noopener">ge</a>. O site oficial (saosilvestre.com.br) não abre
+          Esportiva, masculino</a>, Agência Brasil (<a href={AB_RES}
+          target="_blank" rel="noopener">masculino</a> e <a href={AB_RES_NUBIA}
+          target="_blank" rel="noopener">feminino</a>) e <a href={GE_RES}
+          target="_blank" rel="noopener">ge</a>. O site oficial (saosilvestre.com.br) não abre
           no ambiente em que esta página é conferida.
         </li>
         <li>
