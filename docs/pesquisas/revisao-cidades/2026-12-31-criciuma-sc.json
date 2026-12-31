@@ -1,0 +1,80 @@
+{
+ "busca": "personal trainer criciúma",
+ "data": "2026-12-31",
+ "location": "Criciuma,State of Santa Catarina,Brazil",
+ "device": "mobile",
+ "autocompletar": [
+  "personal criciúma",
+  "personal trainer criciuma"
+ ],
+ "perguntas": [
+  "Qual o valor de 1 hora de um personal trainer?",
+  "Qual o valor de um personal trainer por mês?",
+  "Quanto custa personal 3x na semana?",
+  "Existe academia no Criciúma Shopping?"
+ ],
+ "outras_pesquisas": [],
+ "visao_ia": {
+  "texto": [
+   "Daiane Freitas Personal Trainer em Criciúma atua com foco em saúde, performance, funcional, hipertrofia e emagrecimento em academias e condomínios, enquanto In.pulso Fit - Personal Trainer em Criciúma trabalha com consultoria online e treinos em academias, condomínios e ao ar livre, e Jeff Francisco Personal Trainer oferece acompanhamento individualizado, em duplas ou online para emagrecimento, hipertrofia e saúde.",
+   "Qual é o seu objetivo principal e você prefere atendimento presencial ou consultoria online?"
+  ],
+  "fontes": [
+   "Google",
+   "Google",
+   "Google"
+  ]
+ },
+ "mapa": [
+  "Daiane Freitas Personal Trainer em Criciúma",
+  "In.pulso Fit - Personal Trainer em Criciúma",
+  "Jeff Francisco Personal Trainer"
+ ],
+ "organicos": [
+  {
+   "pos": 1,
+   "titulo": "Personal trainer em Criciúma - 20 profissionais a partir de R$83/h",
+   "url": "https://www.superprof.com.br/aulas/personal-trainer/criciuma/"
+  },
+  {
+   "pos": 2,
+   "titulo": "Ana Paula Oliveira• Personal Trainer 🦋⏳ (@anapauladeoliveiraa_)",
+   "url": "https://www.instagram.com/anapauladeoliveiraa_/"
+  },
+  {
+   "pos": 3,
+   "titulo": "Personal Trainer em Criciúma",
+   "url": "https://personalverificado.com.br/personal-trainer/sc/criciuma"
+  },
+  {
+   "pos": 4,
+   "titulo": "10 melhores personal trainers para Criciúma - StarOfService",
+   "url": "https://www.starofservice.com.br/dir/santa-catarina/criciuma/criciuma/personal-training"
+  },
+  {
+   "pos": 5,
+   "titulo": "Personal trainer e aulas em Criciúma (SC)",
+   "url": "https://www.99coach.com.br/cidade/criciuma-sc"
+  },
+  {
+   "pos": 6,
+   "titulo": "10 Melhores Personais Trainers em Criciúma",
+   "url": "https://www.getninjas.com.br/aulas/bem-estar/personal-trainer/sc/criciuma"
+  },
+  {
+   "pos": 7,
+   "titulo": "Lucas Honorato Personal Trainer (@lucashonorato_personaltrainer)",
+   "url": "https://www.instagram.com/lucashonorato_personaltrainer/"
+  },
+  {
+   "pos": 8,
+   "titulo": "Lucas - personal trainer em Criciúma - R$ 50/h - 0 avaliações",
+   "url": "https://www.superprof.com.br/personal-trainer-cidade-criciuma-especialista-fisiologia-exercicio-treinamento-funcional-atendimento-academias.html"
+  },
+  {
+   "pos": 9,
+   "titulo": "Academias em Criciúma, SC, Brasil",
+   "url": "https://wellhub.com/pt-br/search/sc/criciuma/personal-trainer---danca/?term=personal-trainer---danca"
+  }
+ ]
+}

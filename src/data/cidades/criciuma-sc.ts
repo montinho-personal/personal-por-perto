@@ -95,7 +95,7 @@ export const cidade: Cidade = {
   conclusao:
     'Cidade de alto padrão e forte cultura esportiva no sul de SC, Criciúma tem bons espaços públicos e um calendário de corridas robusto. Um personal trainer ajuda a aproveitar o Parque Centenário e a preparar provas — da primeira corrida ao ultra de 24 horas.',
 
-  vizinhas: ['florianopolis-sc', 'itajai-sc', 'chapeco-sc'],
+  vizinhas: ['icara-sc', 'urussanga-sc', 'balneario-rincao-sc', 'orleans-sc'],
 
   capaArte: {
     src: '/capas-cidade/criciuma-sc.webp',
@@ -109,5 +109,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Criciúma', url: 'https://www.criciuma.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-11-01',
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+  atualizadoEm: '2026-12-31',
 };
