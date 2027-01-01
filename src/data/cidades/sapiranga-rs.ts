@@ -31,7 +31,7 @@ export const cidade: Cidade = {
     {
       nome: 'Praças e espaços públicos do Centro',
       descricao:
-        'As praças centrais e os espaços públicos concentram caminhada, academia ao ar livre e o movimento de fim de tarde.',
+        'As praças centrais e os espaços públicos concentram caminhada e o movimento de fim de tarde.',
     },
     {
       nome: 'Margens do Rio dos Sinos',
@@ -60,9 +60,8 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias de musculação e funcional no Centro e nos bairros, com bom custo-benefício e horários que atendem os turnos da indústria calçadista.',
   academiasProximas: [
-    { nome: 'Academias do Centro e bairros', detalhe: 'musculação e funcional com horários de turno industrial' },
-    { nome: 'Trilha do Morro Ferrabraz', detalhe: 'subida clássica para treino de resistência e trail' },
-    { nome: 'Academias ao ar livre das praças', detalhe: 'estrutura pública gratuita no Centro' },
+    { nome: 'Academias do Centro e bairros', detalhe: 'musculação e funcional' },
+    { nome: 'Trilhas do Morro Ferrabraz', detalhe: 'usadas em prova de trail running (TRS Sapiranga)' },
   ],
 
   destaquesFitness: [
@@ -88,7 +87,7 @@ export const cidade: Cidade = {
     {
       pergunta: 'Onde o personal costuma atender em Sapiranga?',
       resposta:
-        'Nas academias de musculação do Centro e dos bairros — acostumadas aos horários de turno da indústria calçadista —, nas praças com academia ao ar livre, em casa e no Morro Ferrabraz, que funciona como estação de treino de subida para corredores e trilheiros. A cidade é compacta: dá para encaixar o treino perto de casa ou do trabalho sem atravessar o município.',
+        'Nas academias de musculação do Centro e dos bairros — acostumadas aos horários de turno da indústria calçadista —, nas praças, em casa e no Morro Ferrabraz, que funciona como estação de treino de subida para corredores e trilheiros. A cidade é compacta: dá para encaixar o treino perto de casa ou do trabalho sem atravessar o município.',
     },
     {
       pergunta: 'Dá para treinar subida no Morro Ferrabraz com orientação?',
@@ -109,5 +108,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Sapiranga', url: 'https://www.sapiranga.rs.gov.br/' },
     { nome: 'Turismo RS — Morro Ferrabraz', url: 'https://www.turismo.rs.gov.br/turismo/atrativo/visualizar/4109' },
   ],
-  atualizadoEm: '2026-11-20',
+  academiasVerificadasEm: '2027-01-01',
+  atualizadoEm: '2027-01-01',
 };

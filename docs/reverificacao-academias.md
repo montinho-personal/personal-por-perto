@@ -2067,3 +2067,37 @@ Saldo da leva: 4 mantidas, 1 removida, 1 detalhe corrigido. Fila: 10 cidades.
 Parte A do dia:
 - **Frutal/MG**, 3 academias, cada uma com Wellhub + TotalPass: SkyFit Academia Frutal (Av. Pres. Juscelino Kubitschek, Progresso; número diverge, 1161 × 1169, entra sem número), Akona Fit Cross Training (Av. Campos Sales, 1017, Alto da Boa Vista) e Cross Life Frutal (Av. Goiás, 1766; bairro "Nova" × "Nova Frutal", entra só a rua). Recusadas: Uai Fit (só Wellhub), Territorio Academia e Connection Trainning DR (só TotalPass), e o estúdio de dança e o de pilates (não são academia).
 - **Canguçu/RS**, 0 academia: o Wellhub lista DC Fitness, Red Fit, Academia Bem Estar, Academia Fitness Center Canguçu e Box 95, mas nenhuma aparece numa segunda fonte (TotalPass sem unidade na cidade; busca aberta só trouxe diretórios de escola). Data registrada; a cidade sai da fila sem lista.
+
+### 01/01/2027 — leva 83 (rotina, Parte B: Sapiranga e São Roque)
+
+As duas cidades vieram da importação com entradas descritivas, não nomes de
+academia. Critério dos casos anteriores: genérica fica como descrição, mas o
+detalhe só fica se alguma fonte sustenta.
+
+**Sapiranga/RS** — 3 entradas → 1 genérica reduzida, 1 corrigida, 1 removida.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro e bairros, "musculação e funcional com horários de turno industrial" | genérica; detalhe reduzido a "musculação e funcional" (o horário de turno não tem fonte) | — |
+| Trilha do Morro Ferrabraz, "subida clássica para treino de resistência e trail" | **corrigida** para "Trilhas do Morro Ferrabraz", "usadas em prova de trail running (TRS Sapiranga)" | página da prova TRS Sapiranga no GoTrail (trilhas do morro, percursos de 8, 13 e 21 km) + ((o))eco (morro usado para voo livre) |
+| Academias ao ar livre das praças, "estrutura pública gratuita no Centro" | **removida**: nenhuma fonte; a única menção achada foi uma proposta de campanha no TSE ("implantar academias ao ar livre"), que não prova que existam. Saíram também as duas menções no texto (parques e FAQ "onde treinar") | — |
+
+Observação para a revisão da cidade (fora do escopo): a página diz 779 m para o
+Ferrabraz; a ((o))eco fala em "até 634 metros". Conferir antes de mexer.
+
+**São Roque/SP** — 3 entradas → 1 genérica reduzida, 2 detalhes corrigidos.
+
+| entrada | resultado | fonte |
+|---|---|---|
+| Academias do Centro, "musculação e funcional para a rotina local" | genérica; detalhe reduzido a "musculação e funcional" | — |
+| Estradas do Roteiro do Vinho, "percursos de pedal e corrida em meio à Mata Atlântica" | **detalhe corrigido**: "cerca de 10 km de estradas rurais, percorridas também de bicicleta" (corrida e Mata Atlântica sem fonte) | DCI (Roteiro do Vinho: Estrada do Vinho, Estrada dos Venâncios e Rod. Quintino de Lima, ~10 km, de carro, moto ou bicicleta) + Catraca Livre (Rota do Vinho) |
+| Trilhas do Morro do Saboó, "caminhada e treino de subida com vista para a região" | **detalhe corrigido**: "caminhada com vista panorâmica" | Gazeta SP (parque municipal criado em 2022; pôr do sol) + Guia da Semana (ponto turístico de serra) |
+
+Saldo da leva: 0 academias nomeadas (as duas cidades só tinham descrições);
+1 removida, 3 detalhes corrigidos, 2 genéricas reduzidas. As duas cidades
+seguem sem nenhuma academia com nome: completar vira tarefa à parte (Parte A).
+Fila: 8 cidades.
+
+Parte A do dia:
+- **Barras/PI**, 0 academia: só o Wellhub tem uma (Academia Performance, R. Projetada Quarenta, Palestina); nenhuma segunda fonte (TotalPass sem unidade na cidade). Data registrada.
+- **Juína/MT**, 0 academia: o Wellhub tem Academia Power Fit (Av. Nove de Maio, Módulo 01) e Power FiT M5 (Av. Londrina, Módulo 05), mais um estúdio de pilates e um espaço de saúde; nenhuma aparece numa segunda fonte (TotalPass sem unidade em Juína; a busca aberta só trouxe Power Fit de outras cidades de MT). Data registrada.

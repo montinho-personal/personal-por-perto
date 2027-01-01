@@ -96,5 +96,6 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Juína', url: 'https://www.juina.mt.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
+  academiasVerificadasEm: '2027-01-01',
   atualizadoEm: '2026-11-15',
 };

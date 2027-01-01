@@ -60,9 +60,9 @@ export const cidade: Cidade = {
   academias:
     'A oferta reúne academias de musculação e funcional no Centro e nos bairros maiores, além de estúdios menores — com o atendimento em domicílio forte no perfil de chácaras e condomínios.',
   academiasProximas: [
-    { nome: 'Academias do Centro', detalhe: 'musculação e funcional para a rotina local' },
-    { nome: 'Estradas do Roteiro do Vinho', detalhe: 'percursos de pedal e corrida em meio à Mata Atlântica' },
-    { nome: 'Trilhas do Morro do Saboó', detalhe: 'caminhada e treino de subida com vista para a região' },
+    { nome: 'Academias do Centro', detalhe: 'musculação e funcional' },
+    { nome: 'Estradas do Roteiro do Vinho', detalhe: 'cerca de 10 km de estradas rurais, percorridas também de bicicleta' },
+    { nome: 'Trilhas do Morro do Saboó', detalhe: 'caminhada com vista panorâmica' },
   ],
 
   destaquesFitness: [
@@ -116,5 +116,6 @@ export const cidade: Cidade = {
     w: 739,
     h: 1600,
   },
-  atualizadoEm: '2026-12-09',
+  academiasVerificadasEm: '2027-01-01',
+  atualizadoEm: '2027-01-01',
 };
