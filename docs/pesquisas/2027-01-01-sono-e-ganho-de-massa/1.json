@@ -1,0 +1,126 @@
+{
+ "busca": "sono e ganho de massa muscular",
+ "data": "2027-01-01",
+ "location": "Sao Paulo,State of Sao Paulo,Brazil",
+ "device": "mobile",
+ "autocompletar": {
+  "q": "sono e ganho de massa",
+  "sugestoes": [
+   "sono e ganho de massa muscular",
+   "sono e massa muscular"
+  ]
+ },
+ "perguntas": [
+  "Quais são os sinais de que estou ganhando massa muscular?",
+  "O que comer à noite para aumentar massa muscular?",
+  "O músculo cresce durante o sono?",
+  "É normal malhar e sentir sono?"
+ ],
+ "outras_pesquisas": [
+  "Quanto tempo devo dormir para ganhar massa muscular",
+  "É normal sentir sono durante o treino",
+  "Dormir 6 horas por dia hipertrofia",
+  "Como ganhar massa muscular"
+ ],
+ "visao_ia": {
+  "texto": [
+   "[Início do texto destacado] Dormir bem é parte direta do ganho de massa muscular [Fim do texto destacado] : a meta prática mais citada para quem treina musculação é 7 a 9 horas por noite (com 8 a 9 horas frequentemente buscadas em blocos de hipertrofia ou força), e noites curtas ou fragmentadas reduzem a recuperação e a síntese proteica.",
+   "O que acontece no corpo durante o sono",
+   "Síntese proteica e reparo: A privação de sono se associa a quedas relevantes na síntese proteica muscular (relatos apontam reduções em torno de 18% a 20% em cenários de restrição/comparação), enquanto a fase de sono profundo (NREM/N3) favorece o fornecimento de sangue, oxigênio e nutrientes para reparar fibras.",
+   "Hormônios e inflamação: Restrição ou fragmentação do sono tende a elevar o cortisol e reduzir picos noturnos de GH e testosterona, além de aumentar marcadores inflamatórios que atrapalham a resposta muscular.",
+   "Força e desempenho: Dormir pouco (especialmente abaixo de 6 horas) costuma derrubar força, coordenação e foco no treino seguinte, elevando o risco de lesão.",
+   "Quanto importa: quantidade vs. continuidade",
+   "Qualidade pesa muito: Dormir muitas horas acordando várias vezes costuma ser menos eficiente para a recuperação do que um sono contínuo.",
+   "Janela pós-treino: A síntese proteica fica elevada por 24 a 48 horas após um treino pesado, então proteger o sono nas noites seguintes ao treino é tão importante quanto antes dele.",
+   "Ajustes práticos para proteger a hipertrofia",
+   "Horários estáveis: Deitar e acordar em horários parecidos, com quarto escuro, silencioso e menos telas perto da hora de dormir.",
+   "Estimulantes e refeições: Evitar cafeína, álcool e refeições muito volumosas nas 2 a 3 horas antes de deitar.",
+   "Proteína antes de dormir: Como a noite é o maior jejum do dia, uma porção de digestão lenta (como laticínios/caseína, na faixa de 24 a 48 g cerca de 30 minutos antes de dormir, se fizer sentido na sua dieta) pode ajudar a sustentar aminoácidos — especialmente após treinos noturnos.",
+   "Déficit calórico: Cortes agressivos de calorias costumam piorar o sono e dificultar a retenção/ganho de massa magra.",
+   "Se quiser explorar estratégias de nutrição esportiva voltadas à noite, o artigo da NutMed sobre sono e ganho de massa muscular detalha exemplos práticos.",
+   "Veja como a falta de sono e o sono leve interferem na recuperação e na hipertrofia muscular:",
+   "Se quiser adaptar isso à sua rotina, me diga:",
+   "Quantas horas você costuma dormir e se acorda cansado",
+   "Horário do treino (manhã, tarde ou noite)",
+   "Fase atual (superávit calórico, manutenção ou cutting)"
+  ],
+  "fontes": [
+   {
+    "fonte": "Portal de Publicações UNIFIMES",
+    "url": "https://publicacoes.unifimes.edu.br/index.php/coloquio/es/article/view/4929/2703"
+   },
+   {
+    "fonte": "Instagram",
+    "url": "https://www.instagram.com/reel/DYW2-aSulel/"
+   },
+   {
+    "fonte": "getfitcraft.com",
+    "url": "https://getfitcraft.com/pt/science/sleep-and-muscle-growth"
+   },
+   {
+    "fonte": "NutMed",
+    "url": "https://nutmed.com.br/sono-fundamental-para-o-ganho-de-massa-muscular/"
+   },
+   {
+    "fonte": "O GLOBO",
+    "url": "https://oglobo.globo.com/saude/bem-estar/noticia/2024/07/26/dormir-ajuda-a-ganhar-massa-muscular-entenda.ghtml"
+   },
+   {
+    "fonte": "Assine Abril",
+    "url": "https://boaforma.abril.com.br/coluna/boa-forma-responde/qualidade-do-sono-ganho-de-musculo/"
+   },
+   {
+    "fonte": "YouTube",
+    "url": "https://www.youtube.com/watch?t=558&v=__PFY6NG88I"
+   },
+   {
+    "fonte": "Instagram",
+    "url": "https://www.instagram.com/reel/DN6m_8YjVVT/"
+   },
+   {
+    "fonte": "Growth Blog",
+    "url": "https://blog.gsuplementos.com.br/calculadora-de-impacto-no-sono-na-hipertrofia/"
+   },
+   {
+    "fonte": "Integralmedica",
+    "url": "https://blog.integralmedica.com.br/sono-e-recuperacao-muscular/"
+   }
+  ]
+ },
+ "videos": {
+  "inline": 4,
+  "shorts": 10
+ },
+ "organicos": [
+  {
+   "pos": 1,
+   "titulo": "Sono e Ganho de Massa Muscular: Por Que Dormir Bem É Parte do Treino?",
+   "url": "https://nutmed.com.br/sono-fundamental-para-o-ganho-de-massa-muscular/"
+  },
+  {
+   "pos": 2,
+   "titulo": "Dormir ajuda a ganhar massa muscular; entenda",
+   "url": "https://oglobo.globo.com/saude/bem-estar/noticia/2024/07/26/dormir-ajuda-a-ganhar-massa-muscular-entenda.ghtml"
+  },
+  {
+   "pos": 3,
+   "titulo": "A INFLUÊNCIA DO SONO REPARADOR NA HIPERTROFIA MUSCULAR THE INFLUENCE OF RESTORING SLEEP ON MUSCLE HYPERTROPHY Amanda Resende de",
+   "url": "https://publicacoes.unifimes.edu.br/index.php/coloquio/es/article/view/4929/2703"
+  },
+  {
+   "pos": 4,
+   "titulo": "Sono e recuperação muscular, você conhece a importância? - Blog Integralmédica",
+   "url": "https://blog.integralmedica.com.br/sono-e-recuperacao-muscular/"
+  },
+  {
+   "pos": 5,
+   "titulo": "Como a má qualidade do sono afeta o ganho de músculo? | BOA FORMA responde",
+   "url": "https://boaforma.abril.com.br/coluna/boa-forma-responde/qualidade-do-sono-ganho-de-musculo/"
+  },
+  {
+   "pos": 6,
+   "titulo": "Calculadora de impacto do sono na hipertrofia: quanto você ganha? - Growth Blog",
+   "url": "https://blog.gsuplementos.com.br/calculadora-de-impacto-no-sono-na-hipertrofia/"
+  }
+ ]
+}

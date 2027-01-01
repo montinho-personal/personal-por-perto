@@ -17,6 +17,12 @@ import { rotas } from '../../lib/links';
 import { fontesExternas } from '../../data/fontesExternas';
 
 const sbme = fontesExternas.sbme;
+const LAMON_2021 = 'https://pubmed.ncbi.nlm.nih.gov/33400856/';
+const NEDELTCHEVA_2010 = 'https://pubmed.ncbi.nlm.nih.gov/20921542/';
+const HIRSHKOWITZ_2015 = 'https://pubmed.ncbi.nlm.nih.gov/29073412/';
+const VAN_CAUTER_2000 = 'https://pubmed.ncbi.nlm.nih.gov/10938176/';
+const STUTZ_2019 = 'https://pubmed.ncbi.nlm.nih.gov/30374942/';
+const SNIJDERS_2015 = 'https://pubmed.ncbi.nlm.nih.gov/25926415/';
 
 const relacionados = [
   {
@@ -40,7 +46,7 @@ const relacionados = [
 ];
 
 const path = '/musculacao/sono-e-ganho-de-massa';
-const atualizadoEm = '2026-08-01';
+const atualizadoEm = '2027-01-01';
 const capa = '/capas-conteudo/sono-e-ganho-de-massa.webp';
 const capaAlt =
   'Capa do artigo Sono e ganho de massa muscular: quarto à noite com despertador marcando 22h30, halter ao pé da cama e quadro com recuperação, hormônios e síntese proteica — Personal por Perto';
@@ -54,22 +60,32 @@ const faqs = [
   {
     pergunta: 'Quantas horas de sono preciso para ganhar massa muscular?',
     resposta:
-      'A faixa associada a melhor recuperação, desempenho e composição corporal na literatura é de 7 a 9 horas por noite para adultos — atletas em treinamento pesado tendem a se beneficiar da parte alta da faixa. Abaixo de 6 horas de forma crônica, os marcadores andam na direção errada: pior síntese proteica, mais fome, menos força no treino. A consistência importa tanto quanto o total: dormir e acordar em horários regulares melhora a qualidade do mesmo número de horas.',
+      'De 7 a 9 horas por noite, a faixa que o painel da National Sleep Foundation recomenda para adultos (de 7 a 8 acima dos 65 anos). Não existe uma faixa própria para hipertrofia: a mesma que sustenta a saúde sustenta a recuperação. Abaixo dela, os estudos de restrição mostram os marcadores indo na direção errada — menos síntese proteica, mais cortisol, mais fome. A regularidade conta tanto quanto o total: dormir e acordar em horários parecidos melhora as mesmas horas.',
   },
   {
     pergunta: 'Dormir pouco atrapalha mesmo o ganho de músculo?',
     resposta:
-      'Atrapalha por várias frentes ao mesmo tempo: a privação de sono reduz a síntese proteica muscular e os hormônios do ambiente anabólico (como o GH, liberado principalmente no sono profundo), aumenta cortisol, derruba o desempenho no treino do dia seguinte (menos carga = menos estímulo) e bagunça o apetite. Estudos de restrição de sono em dieta mostram um dado impressionante: dormindo pouco, uma fração muito maior do peso perdido vem de massa magra em vez de gordura. Sono ruim crônico é freio de mão puxado.',
+      'Atrapalha, e há número para isso. Num estudo com 13 adultos jovens, uma única noite sem dormir reduziu a síntese proteica muscular em 18%, subiu o cortisol em 21% e baixou a testosterona em 24% no dia seguinte. E numa dieta de 14 dias, dormir 5,5 horas em vez de 8,5 fez a perda de massa magra subir 60% (2,4 kg contra 1,5 kg) e a de gordura cair 55%. São estudos pequenos e de curta duração, mas apontam para o mesmo lado.',
   },
   {
     pergunta: 'Treinar à noite atrapalha o sono?',
     resposta:
-      'Para a maioria, não — a pesquisa atual indica que exercício noturno não prejudica o sono, desde que exista uma janela de 1 a 2 horas entre o fim do treino intenso e a cama para o corpo desacelerar. Se você treina tarde e sente dificuldade de dormir, os ajustes práticos: encerrar com volta à calma, reduzir cafeína de pré-treino a partir do meio da tarde (a meia-vida é longa) e manter o ritual pós-treino calmo, com luzes mais baixas. Entre treinar à noite e não treinar, treinar vence sempre.',
+      'Na maioria das pessoas, não. Uma meta-análise de 23 estudos não encontrou prejuízo do exercício à noite no sono — o sono profundo até aumentou um pouco. A exceção é o treino vigoroso que termina até 1 hora antes de deitar, que pode atrasar o adormecer e encurtar a noite. Se você treina tarde, deixe pelo menos 1 hora entre o fim do treino pesado e a cama, e corte o pré-treino com cafeína.',
   },
   {
     pergunta: 'Cochilo durante o dia compensa noite mal dormida?',
     resposta:
       'Compensa parcialmente — e é ferramenta legítima. Cochilos de 20 a 30 minutos melhoram alerta e desempenho sem a inércia de sono dos cochilos longos; em dias de sono noturno ruim, um cochilo antes do treino pode salvar a qualidade da sessão. O que o cochilo não faz é substituir cronicamente a noite completa: as fases profundas e o ciclo hormonal do sono noturno não se replicam em pedaços diurnos. Use como reforço, não como fundação.',
+  },
+  {
+    pergunta: 'Dormir 6 horas por dia atrapalha a hipertrofia?',
+    resposta:
+      'Seis horas fica abaixo da faixa de 7 a 9 recomendada para adultos, e os estudos de restrição apontam na direção de menos síntese proteica e mais perda de massa magra em dieta. Ninguém mediu quanto músculo a menos se ganha dormindo 6 horas em vez de 8, então não há um número honesto para dar. O que dá para dizer: se o treino e a comida estão em ordem e o resultado não vem, o sono curto é um dos primeiros suspeitos.',
+  },
+  {
+    pergunta: 'O que comer à noite para ganhar massa muscular?',
+    resposta:
+      'A proteína antes de dormir tem estudo a favor: em 12 semanas de musculação, jovens que tomavam 27,5 g de proteína toda noite ganharam mais força e mais área no quadríceps do que os que tomavam um placebo sem calorias. A ressalva é que o grupo da proteína comeu mais proteína no total — o estudo não separa o horário da quantidade. Na prática: se falta proteína no seu dia, a ceia é um bom lugar para ela (iogurte, leite, queijo, ovos ou whey).',
   },
   {
     pergunta: 'O que fazer para dormir melhor sem remédio?',
@@ -125,11 +141,12 @@ const schema = [
       <p>
         O ciclo da hipertrofia tem dois tempos: o treino cria o dano e
         o sinal; a recuperação reconstrói por cima — e o sono é o
-        horário nobre dessa obra. Durante o sono profundo, o corpo
-        libera o grosso do <strong>hormônio do crescimento
-        (GH)</strong> do dia, a síntese proteica trabalha sem
-        concorrência e o sistema nervoso — que comanda a força — se
-        restaura.
+        horário nobre dessa obra. Então, sim: o músculo cresce também
+        enquanto você dorme. A secreção do <strong>hormônio do
+        crescimento (GH)</strong> acompanha o sono profundo — num estudo
+        com 149 homens, quanto mais sono profundo, mais GH, em qualquer
+        idade (<a href={VAN_CAUTER_2000} target="_blank"
+        rel="noopener noreferrer">Van Cauter e colegas, 2000</a>).
       </p>
 
       <p>
@@ -142,9 +159,11 @@ const schema = [
       <h2>O estrago de dormir pouco (medido, não suposto)</h2>
       <ul>
         <li>
-          <strong>Menos construção:</strong> a privação de sono reduz a
-          síntese proteica muscular e inclina o ambiente hormonal para o
-          catabólico (mais cortisol, menos testosterona e GH).
+          <strong>Menos construção:</strong> uma única noite sem dormir
+          reduziu a síntese proteica muscular em 18%, subiu o cortisol em
+          21% e baixou a testosterona em 24%, num estudo com 13 adultos
+          jovens (<a href={LAMON_2021} target="_blank"
+          rel="noopener noreferrer">Lamon e colegas, 2021</a>).
         </li>
         <li>
           <strong>Menos estímulo:</strong> com sono ruim, a força e a
@@ -157,10 +176,13 @@ const schema = [
           alvo são justamente os ultraprocessados.
         </li>
         <li>
-          <strong>O dado mais impressionante:</strong> em estudos de dieta
-          com sono encurtado, a proporção do peso perdido vinda de
-          <em>massa magra</em> disparou em comparação aos mesmos
-          participantes dormindo bem. Dormir mal em cutting é doar músculo.
+          <strong>O dado mais impressionante:</strong> em 14 dias de dieta,
+          as mesmas pessoas dormindo 5,5 horas em vez de 8,5 perderam 60%
+          mais <em>massa magra</em> (2,4 kg contra 1,5 kg) e 55% menos
+          gordura (<a href={NEDELTCHEVA_2010} target="_blank"
+          rel="noopener noreferrer">Nedeltcheva e colegas, 2010</a>). Dormir
+          mal em cutting é doar músculo — o lado da balança está em
+          <a href="/emagrecimento/dormir-pouco-engorda/">dormir pouco engorda?</a>
         </li>
       </ul>
       <p>
@@ -173,8 +195,10 @@ const schema = [
       <h2>A dose: 7 a 9 horas, com regularidade</h2>
       <p>
         A faixa para adultos é de <strong>7 a 9 horas por
-        noite</strong>, com quem treina pesado se beneficiando da
-        parte alta. Dois detalhes que valem mais que suplemento:
+        noite</strong> (de 7 a 8 acima dos 65 anos), segundo o painel de
+        especialistas da <a href={HIRSHKOWITZ_2015} target="_blank"
+        rel="noopener noreferrer">National Sleep Foundation</a>. Não há uma
+        faixa à parte para quem quer hipertrofia. Dois detalhes que valem mais que suplemento:
         <strong>regularidade</strong> (dormir e acordar nos mesmos
         horários melhora a qualidade das mesmas horas) e
         <strong>honestidade na conta</strong> — hora na cama com
@@ -189,9 +213,11 @@ const schema = [
 
       <h2>Treino noturno, cafeína e cochilos: as dúvidas práticas</h2>
       <p>
-        <strong>Treinar à noite pode:</strong> a evidência atual absolve o
-        exercício noturno, desde que haja 1 a 2 horas de desaceleração antes
-        da cama. O sabotador real costuma ser o <strong>pré-treino
+        <strong>Treinar à noite pode:</strong> uma meta-análise de 23
+        estudos não achou prejuízo do exercício noturno no sono; a exceção
+        foi o treino vigoroso terminando até 1 hora antes de deitar (<a
+        href={STUTZ_2019} target="_blank" rel="noopener noreferrer">Stutz e
+        colegas, 2019</a>). O sabotador real costuma ser o <strong>pré-treino
         cafeinado das 19h</strong> — a cafeína tem meia-vida de ~5 horas;
         metade dela ainda circula à meia-noite. Quem treina tarde faz melhor
         com pré-treino sem estimulante ou café só até o meio da tarde.
@@ -201,6 +227,24 @@ const schema = [
         antes do treino resgatam alerta e desempenho em dia de noite ruim.
         Não substituem a noite — as fases profundas não se replicam em
         parcelas — mas são ferramenta legítima de quem tem rotina dura.
+      </p>
+
+      <h2>O que comer à noite para ajudar o músculo</h2>
+      <p>
+        A noite é o maior jejum do dia, e a proteína antes de dormir tem um
+        estudo direto a favor: em 12 semanas de musculação, 44 jovens que
+        tomavam 27,5 g de proteína toda noite ganharam mais força (+164 kg
+        contra +130 kg, somando os exercícios testados) e mais área no
+        quadríceps (+8,4 cm² contra +4,8 cm²) do que o grupo do placebo (<a
+        href={SNIJDERS_2015} target="_blank" rel="noopener noreferrer">Snijders
+        e colegas, 2015</a>).
+      </p>
+      <p>
+        A ressalva importa: o placebo não tinha calorias, então o grupo da
+        proteína também comeu mais proteína no dia. O estudo mostra que a
+        ceia é um bom lugar para a proteína que está faltando, não que o
+        horário faça mágica. Iogurte, leite, queijo, ovos ou uma dose de
+        whey resolvem.
       </p>
 
       <h2>O protocolo de higiene do sono (versão de quem treina)</h2>
@@ -236,6 +280,17 @@ const schema = [
         texto="Decidir o que segurar numa semana de sono ruim fica mais fácil quando você sabe como o seu treino está distribuído. A análise não sabe como você dormiu, mas mostra quantas vezes cada grupo aparece, se algum cai em dias seguidos e se a progressão está clara — o ponto de partida para escolher o que manter."
         acao="Ver como o meu treino está distribuído"
       />
+
+      <h2>Referências</h2>
+      <ul class="fontes">
+        <li><a href={HIRSHKOWITZ_2015} target="_blank" rel="noopener noreferrer">Hirshkowitz M et al. National Sleep Foundation's sleep time duration recommendations: methodology and results summary. Sleep Health, 2015</a></li>
+        <li><a href={LAMON_2021} target="_blank" rel="noopener noreferrer">Lamon S et al. The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment. Physiological Reports, 2021</a></li>
+        <li><a href={NEDELTCHEVA_2010} target="_blank" rel="noopener noreferrer">Nedeltcheva AV, Kilkus JM, Imperial J, Schoeller DA, Penev PD. Insufficient sleep undermines dietary efforts to reduce adiposity. Annals of Internal Medicine, 2010</a></li>
+        <li><a href={VAN_CAUTER_2000} target="_blank" rel="noopener noreferrer">Van Cauter E, Leproult R, Plat L. Age-related changes in slow wave sleep and REM sleep and relationship with growth hormone and cortisol levels in healthy men. JAMA, 2000</a></li>
+        <li><a href={STUTZ_2019} target="_blank" rel="noopener noreferrer">Stutz J, Eiholzer R, Spengler CM. Effects of evening exercise on sleep in healthy participants: a systematic review and meta-analysis. Sports Medicine, 2019</a></li>
+        <li><a href={SNIJDERS_2015} target="_blank" rel="noopener noreferrer">Snijders T et al. Protein ingestion before sleep increases muscle mass and strength gains during prolonged resistance-type exercise training in healthy young men. Journal of Nutrition, 2015</a></li>
+        <li>Conferidas em 01/01/2027.</li>
+      </ul>
 
       <div class="callout">
         <strong>Resumindo:</strong> o músculo cresce no intervalo entre
