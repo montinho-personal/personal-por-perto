@@ -113,5 +113,7 @@ export const cidade: Cidade = {
     { nome: 'Prefeitura de Garopaba', url: 'https://www.garopaba.sc.gov.br/' },
     { nome: 'Atlas Brasil — IDHM', url: 'https://www.atlasbrasil.org.br/' },
   ],
-  atualizadoEm: '2026-12-12',
+  metaFoco: 'preco',
+  faqsBusca: { precoMensal: true },
+  atualizadoEm: '2027-01-01',
 };

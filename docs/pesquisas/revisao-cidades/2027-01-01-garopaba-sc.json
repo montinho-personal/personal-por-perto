@@ -1,0 +1,72 @@
+{
+ "busca": "personal trainer garopaba",
+ "data": "2027-01-01",
+ "location": "Garopaba,State of Santa Catarina,Brazil",
+ "device": "mobile",
+ "autocompletar": [
+  "personal garopaba",
+  "personal trainer garibaldi rs",
+  "personal trainer garibaldi"
+ ],
+ "perguntas": [
+  "Qual o valor de 1 hora de um personal trainer?",
+  "Qual o valor de um personal trainer por mês?",
+  "Quanto custa personal 3x na semana?",
+  "O que não se deve fazer depois do treino?"
+ ],
+ "outras_pesquisas": [],
+ "visao_ia": {
+  "texto": [
+   "Guilherme Prates - Personal Trainer atende até às 22:00, assim como Vitor Amaral Personal Trainer, que se destaca pelo foco em treinamento funcional, liberação miofascial e performance esportiva em locais variados, enquanto Juba Personal Trainer oferece atendimento voltado ao público feminino.",
+   "Qual é o seu objetivo principal de treino, o formato desejado entre presencial ou online e a faixa de investimento para filtrar melhor as opções em Garopaba?"
+  ],
+  "fontes": []
+ },
+ "mapa": [
+  "Guilherme Prates - Personal Trainer",
+  "Vitor Amaral Personal Trainer",
+  "Juba Personal Trainer"
+ ],
+ "organicos": [
+  {
+   "pos": 1,
+   "titulo": "Aline - personal trainer em Garopaba - R$ 70/h - 0 avaliações",
+   "url": "https://www.superprof.com.br/aulas-musculacao-funcional-atuando-com-melhor-estrategia-para-quem-busca-emagrecimento-performance-preparacao-para.html"
+  },
+  {
+   "pos": 2,
+   "titulo": "Vitor Amaral - Garopaba/SC (@vapersonaltrainer)",
+   "url": "https://www.instagram.com/vapersonaltrainer/"
+  },
+  {
+   "pos": 3,
+   "titulo": "Personal trainer em Garopaba - 7 profissionais a partir de R$75/h",
+   "url": "https://www.superprof.com.br/aulas/personal-trainer/garopaba/"
+  },
+  {
+   "pos": 4,
+   "titulo": "Paola Soares Jeronimo | Personal Trainer Gestante e Pós-Parto em Garopaba/SC - PGPP",
+   "url": "https://pgpp.com.br/profissionais/145849d6-1f61-414d-a7cd-287af8b585a9"
+  },
+  {
+   "pos": 5,
+   "titulo": "GRP ACADEMIA",
+   "url": "https://grpacademia.com.br/"
+  },
+  {
+   "pos": 6,
+   "titulo": "Ana Cristina l Personal da Mulher 40+ (@anacristina.personaltrainer)",
+   "url": "https://www.instagram.com/anacristina.personaltrainer/"
+  },
+  {
+   "pos": 7,
+   "titulo": "Academias em Garopaba, SC, Brasil | Wellhub (Gympass)",
+   "url": "https://wellhub.com/pt-br/search/sc/garopaba/yoga/"
+  },
+  {
+   "pos": 8,
+   "titulo": "Personal Trainer em Garopaba - SC | Brasil",
+   "url": "https://vapersonal.wixsite.com/garopaba"
+  }
+ ]
+}
